@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  filter: blur(2px);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The filter Property</h1>',
+'',
+'<h2>filter: blur(2px);</h2>',
+'<img class="example" src="flowers.jpg" alt="flowers" height="200" width="300">',
+'',
+'<h2>Original image:</h2>',
+'<img src="flowers.jpg" alt="flowers" height="200" width="300">',
+'',
+'</body>',
+'</html>'
+].join('\n');

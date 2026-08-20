@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Object</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const person = Object.fromEntries([',
+'  ["fname", "John"],',
+'  ["lname", "Doe"],',
+'  ["age", 24],',
+']);',
+'',
+'document.getElementById("demo").innerHTML = person.fname;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

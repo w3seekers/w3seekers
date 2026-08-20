@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Typeof</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const d = new Date();',
+'document.getElementById("demo").innerHTML = isDate(d);',
+'',
+'function isDate(x) {',
+'  return x.constructor === Date;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

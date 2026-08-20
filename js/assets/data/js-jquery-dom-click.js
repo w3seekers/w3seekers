@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript jQuery</h1>',
+'',
+'<p id="demo">Click me to hide!</p>',
+'',
+'<script src="jquery-3.6.1.min.js"></script>',
+'<script>',
+'$(document).ready(function() {',
+'  $("#demo").click(function(){',
+'    $(this).remove()',
+'  })',
+'});',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

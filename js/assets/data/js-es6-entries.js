@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Math</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'const x = mobiles.entries();',
+'',
+'for (let i of x) {',
+'  document.getElementById("demo").innerHTML += i + "<br>";',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  width: calc(100% - 100px);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The calc() Selector</h1>',
+'',
+'<img src="flowers.jpg">',
+'',
+'<p>Try to change screen size.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

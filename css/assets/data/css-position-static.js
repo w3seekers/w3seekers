@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  position: static;',
+'  border: 2px solid #1A73E8;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>position: static;</h1>',
+'',
+'<div>This div element has position: static;</div>',
+'',
+'<p>A static positioned element is always positioned according to the normal flow of the page.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

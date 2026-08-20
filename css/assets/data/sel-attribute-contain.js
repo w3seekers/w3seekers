@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p[title*="Hello"] {',
+'  background: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The [attribute*=value] Selector</h1>',
+'',
+'<p title="Hello World">Hello World. (red)</p>',
+'<p title="HelloWorld">HelloWorld. (red)</p>',
+'<p title="WorldHelloWorld">HelloWorld. (red)</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

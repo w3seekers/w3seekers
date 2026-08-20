@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Pseudo-elements</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Pseudo-elements</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-pseudo-classes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-opacity.html">Next &#10095;</a>
+</div><br>
+
+<h2>What is Pseudo-element?</h2>
+<p>The CSS pseudo-elements allow you to style the elements or parts of the elements without adding any <span class="hilight">ID</span> or <span class="hilight">classe(s)</span>.</p>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>selector::pseudo-element {
+  property: value;
+}</code></pre>
+<p>CSS3 introduced a new double-colon <span class="hilight">::</span> syntax for <span class="hilight">pseudo-elements</span> to distinguish between them and <span class="hilight">pseudo-classes</span>.</p>
+
+<br><hr><br>
+
+<h2>Pseudo-element Uses</h2>
+<p>It will be really helpful in the situations when you just want to style the first letter of a paragraph to create the drop cap effect.</p>
+<p>If you want to insert some content before or after an element only through style sheet.</p>
+
+<br><hr><br>
+
+<h2>The ::first-line Pseudo-element</h2>
+<p>The <span class="hilight">::first-line</span> pseudo-element applies special style to the first line of a text.</p>
+<p>The following properties apply to the <span class="hilight">::first-line</span> pseudo-element:</p>
+<ul>
+<li>font</li>
+<li>color</li>
+<li>background</li>
+<li>word-spacing</li>
+<li>letter-spacing</li>
+<li>text-decoration</li>
+<li>vertical-align</li>
+<li>text-transform</li>
+<li>line-height</li>
+<li>clear</li>
+</ul>
+<p>The following example formats the first line of text in a paragraph.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p::first-line {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: underline;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-first-line" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Notes:</h3>
+<p>The <span class="hilight">::first-line</span> pseudo-element can only be applied to block-level elements.</p>
+<p>The <span class="hilight">::first-line</span> selector is same as <span class="hilight">:first-line</span> changed under CSS3 to make pseudo-elements obvious.</p>
+
+<br><hr><br>
+
+<h2>The ::first-letter Pseudo-element</h2>
+<p>The <span class="hilight">::first-letter</span> pseudo-element is used to add a special style to the first letter of the first line of a text.</p>
+<p>The following properties apply to the <span class="hilight">::first-line</span> pseudo-element:</p>
+<ul>
+<li>font</li>
+<li>color</li>
+<li>background</li>
+<li>word-spacing</li>
+<li>letter-spacing</li>
+<li>text-decoration</li>
+<li>vertical-align</li>
+<li>text-transform</li>
+<li>line-height</li>
+<li>clear</li>
+</ul>
+<p>The following example formats the first letter of the paragraph of text and create the effect like drop cap:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p::first-letter {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-first-letter" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Notes:</h3>
+<p>The <span class="hilight">::first-letter</span> pseudo-element can only be applied to block-level elements.</p>
+<p>The <span class="hilight">::first-letter</span> selector is same as <span class="hilight">:first-letter</span> changed under CSS3 to make pseudo-elements obvious.</p>
+
+<br><hr><br>
+
+<h2>Pseudo-elements and HTML Class(es)</h2>
+<p>The Pseudo-elements can be combined with HTML class(es).</p>
+<p>The following example will demonstration how Pseudo-element will select with class:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example::first-letter {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-pseudo-elements-class" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Multiple Pseudo-elements</h2>
+<p>More than one pseudo-elements can also be combined.</p>
+<p>The following example will demonstration how multiple Pseudo-element will be selected:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p::first-letter {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: red;
+}
+
+p::first-line {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: underline;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-pseudo-elements-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS ::after Pseudo-element</h2>
+<p>The <span class="hilight">::after (:after)</span> selector sets a style to be used immediately following the element.</p>
+<p>This pseudo-element is used in conjunction with the <a href="content.html" class="hilight">content</a> property, and additional properties can be specified to style it.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>a::after {
+  content: " ☞"
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-after" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note</b> that the generated content is only rendered it doesn’t become part of the document.</p>
+<p><b>Note</b> <span class="hilight">::after</span> selector is same as <span class="hilight">:after</span> changed under CSS3 to make pseudo-elements obvious.</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The CSS ::before Pseudo-element</h2>
+<p>The <span class="hilight">::before (:before)</span> selector sets a style to be used immediately before the element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>a::before {
+  content: "☞ "
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-before" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> <span class="hilight">:before</span>changed to <span class="hilight">::before</span> under <span class="hilight">CSS3</span> to make pseudo-elements obvious.</p>
+
+<br><hr><br>
+
+<h2>The CSS ::marker Pseudo-element</h2>
+<p>The <span class="hilight">::marker</span> selector selects the marker box of a list item, which typically contains a bullet or number.</p>
+<p>It works on any element or pseudo-element set to display: list-item, such as the <a href="/html/li.html" class="hilight">&lt;li&gt;</a> and <a href="/html/summary.html" class="hilight">&lt;summary&gt;</a> elements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 li::marker {
+  color: red;
+  font-size: 1.5em;
+}
+
+.example2 li::marker {
+  content: '✝ ';
+  font-size: 1.2em
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-marker" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS ::placeholder Pseudo-element</h2>
+<p>The <span class="hilight">::placeholder</span> selector selects the placeholder text in an <a href="/html/input.html" class="hilight">&lt;input&gt;</a> or <a href="/html/textarea.html" class="hilight">&lt;textarea&gt;</a> element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example::placeholder {
+  color: red;
+  font-style: italic;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-placeholder" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS ::selection Pseudo-element</h2>
+<p>The <span class="hilight">::selection</span> selector applies styles to the part of a document that has been highlighted by the user.</p>
+<p>The following CSS properties can be applied:</p>
+<ul>
+<li><a href="color.html" class="hilight">color</a></li>
+<li><a href="background.html" class="hilight">background</a></li>
+<li><a href="cursor.html" class="hilight">cursor</a></li>
+<li><a href="outline.html" class="hilight">outline</a></li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example::selection {
+  color: red;
+  background-color: yellow;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-selection" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Pseudo Elements</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="sel-after.html">::after</a></td>
+<td>Sets a style to be used immediately following the element.</td>
+</tr>
+<tr>
+<td><a href="sel-backdrop.html">::backdrop</a></td>
+<td>Rendered immediately beneath any element being presented in fullscreen mode.</td>
+</tr>
+<tr>
+<td><a href="sel-before.html">::before</a></td>
+<td>Sets a style to be used immediately before the element.</td>
+</tr>
+<tr>
+<td><a href="sel-first-letter.html">::first-letter (:first-letter)</a></td>
+<td>Applies styles to the first letter of the first line of a block-level element.</td>
+</tr>
+<tr>
+<td><a href="sel-first-line.html">::first-line (:first-line)</a></td>
+<td>Applies styles to the first line of a block-level element.</td>
+</tr>
+<tr>
+<td><a href="sel-marker.html">::marker</a></td>
+<td>Selects the marker box of a list item, which typically contains a bullet or number.</td>
+</tr>
+<tr>
+<td><a href="sel-placeholder.html">::placeholder</a></td>
+<td>Selects the placeholder text in an <a href="/html/input.html" class="hilight">&lt;input&gt;</a> or <a href="/html/textarea.html" class="hilight">&lt;textarea&gt;</a> element.</td>
+</tr>
+<tr>
+<td><a href="sel-selection.html">::selection</a></td>
+<td>Applies styles to the part of a document that has been highlighted by the user.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-pseudo-classes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-opacity.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

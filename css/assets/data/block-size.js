@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  writing-mode: vertical-rl;',
+'  background-color: yellow;',
+'  block-size: 50px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The border-size Property</h1>',
+'',
+'<p>Hello World!</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

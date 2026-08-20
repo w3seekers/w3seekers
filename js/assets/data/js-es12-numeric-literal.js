@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES2021</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;',
+'let y = 2_2;',
+'',
+'let z = x + y;',
+'',
+'document.getElementById("demo").innerHTML = z;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

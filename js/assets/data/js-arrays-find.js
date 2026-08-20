@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const numbers = [1, 3, 8, 5, 7];',
+'',
+'// Finding Even Number',
+'document.getElementById("demo").innerHTML = ',
+'numbers.find((x) => x % 2 == 0);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

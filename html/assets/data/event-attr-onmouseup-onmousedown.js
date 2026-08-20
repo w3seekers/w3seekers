@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onmouseup and onmousedown Event Attribute</h1>',
+'',
+'<p id="demo" onmousedown="mouseDown()" onmouseup="mouseUp()">Click the text The mouseDown() function is will run then the mouse button is pressed down over this paragraph. The function sets the color of the text to red. The mouseUp() function is triggered when the mouse button is released. The mouseUp() function sets the color of the text to yellow.',
+'</p>',
+'',
+'<script>',
+'function mouseDown() {',
+'  document.getElementById("demo").style.color = "red";',
+'}',
+'',
+'function mouseUp() {',
+'  document.getElementById("demo").style.color = "yellow";',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

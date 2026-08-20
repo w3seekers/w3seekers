@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'ruby {',
+'  ruby-align: start;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The ruby-align Property</h1>',
+'',
+'<ruby>',
+'  <rb>This is a long text to check</rb>',
+'  <rp>（</rp><rt>short ruby</rt><rp>）</rp>',
+'</ruby>',
+'',
+'</body>',
+'</html>'
+].join('\n');

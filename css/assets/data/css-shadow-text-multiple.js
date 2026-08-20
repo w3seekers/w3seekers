@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'h1 {',
+'  text-shadow: 1px 1px 1px red,',
+'               5px 5px 5px green,',
+'               10px 10px 10px blue;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<p>The Text Shadow Effects</p>',
+'',
+'<h1>Hello World</h1>',
+'',
+'</body>',
+'</html>'
+].join('\n');

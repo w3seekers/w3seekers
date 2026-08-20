@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'    display: inline-block;',
+'}',
+'span {',
+'    display: inline-block;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>Display Inline Block</h1>',
+'',
+'<div>div</div>',
+'<span>span</span>',
+'',
+'</body>',
+'</html>'
+].join('\n');

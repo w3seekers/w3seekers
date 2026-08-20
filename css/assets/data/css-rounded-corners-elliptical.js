@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  background: #0069FF;',
+'  height: 100px;',
+'  padding: 10px;',
+'  border-radius: 10px 60px/50px 10px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Elliptical Rounded Corners </h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

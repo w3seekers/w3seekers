@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="demo"></p>
+
+<script type="text/javascript">
+(function() {
+  let parameters = location.search.substring(1).split("&");
+  let temp = parameters[0].split("=");
+  l = unescape(temp[1]);
+  document.getElementById("demo").innerHTML = l;
+})();
+</script>
+
+</body>
+</html>

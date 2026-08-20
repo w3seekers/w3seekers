@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Function Parameters - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Function Parameters</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-function-methods.html">Next &#10095;</a>
+</div><br>
+
+<h2>Function Parameters vs. Arguments</h2>
+<p>A <span class="hilight">function</span> can also be declared with parameters.</p>
+<p>A <span class="hilight">parameter</span> is a value that is passed when declaring a function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(a, b) {
+  return a * b;
+}
+
+myFunction(2, 3)</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<ul>
+<li>When a value is passed when declaring a function, it is called <span class="hilight">parameter</span>.</li>
+<li>And when the function is called, the value passed is called <span class="hilight">argument</span>.</li>
+</ul>
+<p>Parameter Rules</p>
+<ul>
+<li>JavaScript function definitions do not specify <span class="hilight">data types</span> for parameters.</li>
+<li>JavaScript functions do not perform type checking on the passed arguments.</li>
+<li>JavaScript functions do not check the number of arguments received.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Too many or not enough arguments</h2>
+<p>JavaScript does not complain if a function call provides a different number of arguments than expected by the function definition:</p>
+<p>Extra arguments are ignored and missing parameters are set to undefined.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y) {
+  return [x, y];
+}
+
+document.getElementById("demo").innerHTML = myFunction("a", "b", "c");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-parameters" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Parameter default values</h2>
+<p>Parameter default values specify the value to use if a parameter has not been provided:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y=3) {
+  return [x, y];
+}
+
+document.getElementById("demo").innerHTML = myFunction("2");  // Returns 2,3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-parameters-default" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Rest parameters</h2>
+<p>A <span class="hilight">rest</span> parameter is declared by prefixing an identifier with three dots (<span class="hilight">...</span>).</p>
+<p>During a function or method call, it receives an Array with all remaining arguments.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, ...y) {
+  return [x, y];
+}
+
+myFunction("a", "b", "c", "d");  // Returns a,b,c,d</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-parameters-reset" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> If there are no extra arguments at the end, it is an empty Array:</p>
+<p>There are two restrictions related to how we can use rest parameters:</p>
+<ol>
+<li>A rest parameter must always come last. we can’t access the last parameter.</li>
+<li>We cannot use more than one rest parameter per function definition.</li>
+</ol>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Spreading (...) into function calls</h2>
+<p>By using three dots (<span class="hilight">...</span>) in front of the argument of a function call, then you spread it.</p>
+<p>That means that the argument must be an iterable object and the iterated values all become arguments.</p>
+<p>In simple words, a single argument is expanded into multiple arguments.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y, z) {
+  return x + y + z;
+}
+const myArray = ["a", "b", "c"];
+myFunction(...myArray);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-parameters-spreading" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-function-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

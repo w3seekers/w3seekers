@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+':where(p.example) a {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :where Selector</h1>',
+'',
+'<h2>Custom</h2>',
+'<p class="example">Lorem <a href="#" >Ipsum</a> is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'<h2>Default</h2>',
+'<p>Lorem <a href="#" >Ipsum</a> is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

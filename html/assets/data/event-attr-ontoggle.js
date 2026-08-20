@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The ontoggle Event Attribute</h1>',
+'',
+'<p>Click on the details.</p>',
+'',
+'<details ontoggle="myFunction()">',
+'<summary>HTML</summary>',
+'<p>The first version of HTML was written by Tim Berners-Lee in 1993. Since then, there have been many different versions of HTML. The most widely used version throughout the 2000`s was HTML 4.01, which became an official standard in December 1999.</p>',
+'</details>',
+'',
+'<script>',
+'function myFunction() {',
+'  alert("You toggled it!");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

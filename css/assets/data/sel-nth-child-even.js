@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* sets the background color to red if the p element is its parents even childs(2, 4, 6, etc.) */',
+'p:nth-child(even) {',
+'  background-color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :nth-child(even) Selector</h1>',
+'',
+'<p>First paragraph.</p>',
+'<p>Second paragraph.</p>',
+'<p>Third paragraph.</p>',
+'<p>Fourth paragraph.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

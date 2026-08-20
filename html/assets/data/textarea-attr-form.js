@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The textarea Element form Attribute</h1>',
+'',
+'<form action="action.php" id="form1">',
+'  <input type="submit" value="Submit">',
+'</form>',
+'',
+'<br><br>',
+'',
+'<textarea form="form1" id="demo" name="textareaText">Hello world!</textarea>',
+'',
+'<p>Click the "Submit" button.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

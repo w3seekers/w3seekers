@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  min-width: 400px;',
+'  display: inline-block;',
+'  background: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The min-width Property</h1>',
+'',
+'<span class="example">lorem...</span>',
+'',
+'</body>',
+'</html>'
+].join('\n');

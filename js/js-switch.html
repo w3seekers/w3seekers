@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Switch Statement - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Switch Statement</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-if-else.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-loop-for.html">Next &#10095;</a>
+</div><br>
+
+<p>The JavaScript <span class="hilight">switch</span> statement is used in decision making.</p>
+<p>The <span class="hilight">switch</span> statement evaluates an expression and executes the corresponding block code that matches the expression's result.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>switch(expression) {
+    case value1:  
+        // block code 1
+        break;
+
+    case value2:  
+        // block code 2
+        break;
+
+    case valueN:
+        // block code N
+        break;
+
+    default:
+        // default block code
+}</code></pre>
+<p>The default case is optional but recommended to use.</p>
+<ul>
+<li>In JavaScript, the switch statement checks the value strictly.</li>
+<li>Then the switch statement goes to the second case.</li>
+<li>The <span class="hilight">break</span> statement terminates the block and control flow of the program jumps to outside of the switch block.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = new Date();
+
+switch (x.getDay()) {
+  case 0:
+    day = "Sunday";
+    break;
+  case 1:
+    day = "Monday";
+    break;
+  case 2:
+    day = "Tuesday";
+    break;
+  case 3:
+    day = "Wednesday";
+    break;
+  case 4:
+    day = "Thursday";
+    break;
+  case 5:
+    day = "Friday";
+    break;
+  case  6:
+    day = "Saturday";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The break keyword</h2>
+<p>In JavaScript switch statement reaches a break keyword, it breaks out of the switch block and will stop the execution inside the switch block.</p>
+<p>If the <span class="hilight">break</span> statement is <span class="hilight">omitted</span>, the next case will be executed even if the evaluation does not match the case.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 21;
+
+switch (x > 18) {
+  case true:
+    result = "eligible";
+
+  default:
+    result = "not eligible";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch-break" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>With break:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 21;
+
+switch (x > 18) {
+  case true:
+    result = "eligible";
+    break;
+  default:
+    result = "not eligible";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch-break-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>It is not necessary to break the last case in a switch block so block breaks (ends) there anyway.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The default Keyword</h2>
+<p>In JavaScript switch statement the <span class="hilight">default</span> keyword specifies the code to run if there is no case match:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = new Date();
+
+switch (x.getDay()) {
+  case 0:
+    day = "Sunday";
+    break; 
+  case 6:
+    day = "Saturday";
+    break; 
+  default: 
+    day = "Working day";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">default</span> case doesn't have to be in the last case in a switch block:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = new Date();
+
+switch (x.getDay()) {
+  default:
+    day = "Working day";
+    break;
+  case 0:
+    day = "Sunday";
+    break;
+  case 6:
+    day = "Saturday";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript switch With Multiple Case</h2>
+<p>If default is not the last case in the switch block, remember to end the default case with a <span class="hilight">break</span>.</p>
+<h3>JavaScript switch With Multiple Case</h3>
+<p>In a JavaScript switch statement, cases can be grouped for the same code.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = new Date();
+
+switch (x.getDay()) {
+  case 1:
+  case 2:
+  case 3:
+  case 4:
+  case 5:
+    day = "not a Weekend";
+    break; 
+  case 0:
+  case 6:
+    day = "is Weekend";
+    break;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Switch Comparison is Strict</h2>
+<p>In JavaScript, the switch statement checks the cases strictly (should be of the same data type) with the expression's result.</p>
+<p>The values must be of the same type to match.</p>
+<p>The following  example, 1 does not match with "1":</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 1;
+
+switch (x) {
+  case "1":
+    ans = 1;
+    break;
+  case 1:
+    ans = "one";
+    break;
+  case 2:
+    ans = "two";
+    break;
+  default:
+    ans = "not found";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-switch-strict" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-if-else.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-loop-for.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

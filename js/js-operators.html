@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Operators - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Operators</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-const.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-functions.html">Next &#10095;</a>
+</div><br>
+
+<p>The JavaScript <span class="hilight">Operators</span> is a symbol which is used to perform operations.</p>
+<p>JavaScript provides many types of operators which can be used according to the need.</p>
+<p>The JavaScript operators can be classified into 8 as shown below:</p>
+<ul>
+<li><a href="#ArithmeticOperators" class="hilight">Arithmetic Operators</a></li>
+<li><a href="#AssignmentOperators" class="hilight">Assignment Operator</a></li>
+<li><a href="#RelationalOperators" class="hilight">Relational Operators(Comparison)</a></li>
+<li><a href="#LogicalOperators" class="hilight">Logical Operators</a></li>
+<li><a href="#TernaryOperators" class="hilight">Ternary Operators (Conditional)</a></li>
+<li><a href="#UnaryOperators" class="hilight">Unary Operators</a></li>
+<li><a href="#BitwiseOperators" class="hilight">Bitwise Operators</a></li>
+<li><a href="#ShiftOperators" class="hilight">Shift Operators</a></li>
+</ul>
+
+<p>Always remember that calculation will be done by <span class="hilight">BODMAS</span> method (Bracket, Order, Division, Multiplication, Addition, and Subtraction).</p>
+<p><span class="hilight">BODMAS</span> means the order of operations to be followed while solving expressions in mathematics.</p>
+
+<br id="ArithmeticOperators"><hr><br>
+
+<h2>JavaScript Arithmetic Operators</h2>
+<p>The <span class="hilight">Arithmetic Operators</span> are used to perform simple arithmetic operations on primitive data types.</p>
+<p>The following are the Arithmetic Operators:</p>
+<p>Following are the arithmetic operators are:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operator Name</th>
+<th>Example</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hilight">+</span></td>
+<td>Addition</td>
+<td>x + y</td>
+<td>Sum of x and y</td>
+</tr>
+<tr>
+<td><span class="hilight">-</span></td>
+<td>Subtraction</td>
+<td>x - y</td>
+<td>Difference of x and y</td>
+</tr>
+<tr>
+<td><span class="hilight">*</span></td>
+<td>Multiplication</td>
+<td>x * y</td>
+<td>Product of x and y</td>
+</tr>
+<tr>
+<td><span class="hilight">/</span></td>
+<td>Division</td>
+<td>x / y</td>
+<td>Quotient of x and y</td>
+</tr>
+<tr>
+<td><span class="hilight">%</span></td>
+<td>Modulus</td>
+<td>x % y</td>
+<td>Remainder of x divided by y</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Remember that the numbers are called <span class="hilight">operands</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+
+let sum = x + y;
+
+// x(2) + y(3): 5;
+// result will be: 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-arithmetic" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can also do complicated calculation, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+let z = 5;
+
+var sum = (x + y) * z;
+
+// first bracket will be calculated x(2) + y(3): 5;
+// And than 5 * z(5): 25
+// result will be: 25</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-arithmetic-advance" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+let add = x + y;  // Additional
+let sub = x - y;  // Substraction
+let mul = x * y;  // Multiplication
+let div = x / y;  // Division
+let rem = x % y;  // Remainder
+
+/* Result will be:
+Additional: 5
+Substraction: -1
+Multiplication: 6
+Division: 0.6666666666666666
+Remainder: 2
+*/</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-arithmetic-all" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="AssignmentOperator"><hr><br>
+
+<h2>JavaScript Assignment Operators</h2>
+<p>The JavaScript <span class="hilight">Assignment operator</span> is used to assign a value to any variable.</p>
+<p>It has a right to left associativity, i.e. value given on right hand side of operator is assigned to the variable on the left and therefore righthand side value must be declared before using it or should be a constant.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>variable = value;</code></pre>
+<p>Following are the assignment operators are:</p>
+<div class="overflow">
+<table style="min-width:600px;">
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operators Name</th>
+<th>Example</th>
+<th>Equal to</th>
+<td>Description</td>
+</tr></thead>
+<tbody><tr>
+<td>=</td>
+<td>Assign</td>
+<td>x = y</td>
+<td>x = y</td>
+<td></td>
+</tr>
+<tr>
+<td>+=</td>
+<td>Add and assign</td>
+<td>x += y</td>
+<td>x = x + y</td>
+<td>for adding left operand with right operand and then assigning it to variable on the left.</td>
+</tr>
+<tr>
+<td>-=</td>
+<td>Subtract and assign</td>
+<td>x -= y</td>
+<td>x = x - y</td>
+<td>Subtracting left operand with right operand and then assigning it to variable on the left.</td>
+</tr>
+<tr>
+<td>*=</td>
+<td>Multiply and assign</td>
+<td>x *= y</td>
+<td>x = x * y</td>
+<td>Multiplying left operand with right operand and then assigning it to variable on the left.</td>
+</tr>
+<tr>
+<td>/=</td>
+<td>Divide and assign quotient</td>
+<td>x /= y</td>
+<td>x = x / y</td>
+<td>Dividing left operand with right operand and then assigning it to variable on the left.</td>
+</tr>
+<tr>
+<td>%=</td>
+<td>Divide and assign modulus</td>
+<td>x %= y</td>
+<td>x = x % y</td>
+<td>Assigning modulo of left operand with right operand and then assigning it to variable on the left.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2; // x assigned value is 2
+let y = 3; // y assigned value is 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-assignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>In many cases assignment operator can be combined with other operators to build a shorter version of statement called Compound Statement.</p>
+<p><b>For example</b>, instead of <span class="hilight">x = x + 5</span>, we can write <span class="hilight">x += 5</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x;
+x = 2;
+x += 3;
+
+// x += 3 Equal to x = x + 3
+// x(2) + 3
+// results will be 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-assignment-advance" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="RelationalOperators"><hr><br>
+
+<h2>Relational Operators</h2>
+<p>The JavaScript <span class="hilight">Relational Operator</span> is used to check for relations like equality, greater than, less than.</p>
+<p>And they return boolean result after the comparison and are extensively used in looping statements as well as conditional if else statements.</p>
+<p><span class="hilight">Relational Operators</span> is also know as <span class="hilight">Comparison Operators</span>.</p>
+<p>Following are the relational operators are:</p>
+<div class="overflow">
+<table style="min-width:600px;">
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operators Name</th>
+<th>Example</th>
+<td>Description</td>
+</tr>
+</thead><tbody>
+<tr>
+<td><span class="hilight">==</span></td>
+<td>Equal to</td>
+<td>x == y</td>
+<td>True if x is equal to y</td>
+</tr>
+<tr>
+<td><span class="hilight">===</span></td>
+<td>Identical</td>
+<td>x === y</td>
+<td>True if x is equal to y, and they are of the same type</td>
+</tr>
+<tr>
+<td><span class="hilight">!=</span></td>
+<td>Not equal</td>
+<td>x != y</td>
+<td>True if x is not equal to y</td>
+</tr>
+<tr>
+<td><span class="hilight">!==</span></td>
+<td>Not identical</td>
+<td>x !== y</td>
+<td>True if x is not equal to y, or they are not of the same type</td>
+</tr>
+<tr>
+<td><span class="hilight">&lt;</span></td>
+<td>Less than</td>
+<td>x &lt; y</td>
+<td>True if x is less than y</td>
+</tr>
+<tr>
+<td><span class="hilight">&gt;</span></td>
+<td>Greater than</td>
+<td>x &gt; y</td>
+<td>True if x is greater than y</td>
+</tr>
+<tr>
+<td><span class="hilight">&gt;=</span></td>
+<td>Greater than or equal to</td>
+<td>x &gt;= y</td>
+<td>True if x is greater than or equal to y</td>
+</tr>
+<tr>
+<td><span class="hilight">&lt;=</span></td>
+<td>Less than or equal to</td>
+<td>x &lt;= y</td>
+<td>True if x is less than or equal to y</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><span class="hilight">x</span> is not equal so results will be <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+
+let ans = x == y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-relational" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="LogicalOperators"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Logical Operator</h2>
+<p>The <span class="hilight">Logical Operators</span> are used to perform <span class="hilight">logical AND</span> and <span class="hilight">logical OR</span> operation, i.e. the function similar to AND gate and OR gate in digital electronics.</p>
+<p>The following are Conditional operators:</p>
+<div class="overflow">
+<table style="min-width:600px;">
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operators Name</th>
+<th>Example</th>
+<td>Description</td>
+</tr>
+</thead><tbody>
+<tr>
+<td>&&</td>
+<td>Logical AND</td>
+<td>x && y</td>
+<td>Returns true when both conditions are true</td>
+</tr>
+<tr>
+<td>||</td>
+<td>Logical OR</td>
+<td>x || y</td>
+<td>Returns true if at least one condition is true</td>
+</tr>
+<tr>
+<td>!</td>
+<td>Logical not operator</td>
+<td>!(x == y)</td>
+<td>Used for converting a boolean value</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>x and y are not equal results will be <span class="hilight">not equal</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+
+if (!(x == y)){
+  alert("x and y are not equal.");
+} else{
+  alert("x and y are equal.");
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-logical" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="TernaryOperators"><hr><br>
+
+<h2>Ternary (Conditional) operator</h2>
+<p>The JavaScript <span class="hilight">Ternary Operator</span> is a shorthand version of <span class="hilight">if-else</span> statement.</p>
+<h3>Syntax:</h3>
+<p>It has three operands and hence the name ternary.</p>
+<pre class="language-javascript"><code>variableName = condition? if true : if false</code></pre>
+<p>The above statement means that if the condition evaluates to true, then execute the statements after the <span class="hilight">?</span> else execute the statements after the <span class="hilight">:</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let age = 19;
+
+let result = (age &lt; 21) ? "Not Eligible":"Eligible";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-ternary" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="UnaryOperators"><hr><br>
+
+<h2>Unary Operators</h2>
+<p>The JavaScript <span class="hilight">Unary operators</span> need only one operand. They are 
+used to <span class="hilight">increment</span>, <span class="hilight">decrement</span> or <span class="hilight">negate</span> a value.</p>
+<p>Unary Operators also called as JavaScript Incrementing and Decrementing Operators.</p>
+
+<p>The following are Unary operators:</p>
+<div class="overflow">
+<table style="min-width:600px;">
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operators Name</th>
+<th>Example</th>
+<td>Description</td>
+</tr>
+</thead><tbody>
+<tr>
+<td>-</td>
+<td>Unary minus</td>
+<td>-x</td>
+<td>Used for negating the values</td>
+</tr>
+<tr>
+<td>++</td>
+<td>Post-Increment</td>
+<td>x++</td>
+<td>Value is first used for computing the 
+result and then incremented.
+</td>
+</tr>
+<tr>
+<td>++</td>
+<td>Pre-Increment</td>
+<td>++x</td>
+<td>Value is incremented first and then 
+result is computed.
+</td>
+</tr>
+<tr>
+<td>--</td>
+<td>Post-decrement</td>
+<td>x--</td>
+<td>Value is first used for computing the result and then decremented.</td>
+</tr>
+<tr>
+<td>--</td>
+<td>Pre-decrement</td>
+<td>--x</td>
+<td>Value is decremented first and then result is computed.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p></p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 10;
+let sum = ++x;
+
+// Results will be 11</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-unary" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="BitwiseOperators"><hr><br>
+
+<h2>Bitwise operators</h2>
+<p>The JavaScript <span class="hilight">Bitwise operators</span> are used to perform 
+manipulation of individual bits of a number.</p>
+<p>It can be used with any 
+of the integer types.</p>
+
+<p>The following are Bitwise operators:</p>
+<div class="overflow">
+<table style="min-width:600px;">
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operators Name</th>
+<td>Description</td>
+</tr>
+</thead><tbody>
+<tr>
+<td>&</td>
+<td>Bitwise AND operator</td>
+<td>Returns bit by bit AND of input 
+values.
+</td>
+</tr>
+<tr>
+<td>|</td>
+<td>Bitwise OR operator</td>
+<td>Returns bit by bit OR of input 
+values.
+</td>
+</tr>
+<tr>
+<td>^</td>
+<td>Bitwise XOR operator</td>
+<td>Returns bit by bit XOR of input 
+values.</td>
+</tr>
+<tr>
+<td>~</td>
+<td>Bitwise Complement Operator</td>
+<td>Returns the one’s compliment representation of the input value, i.e. with all bits inversed.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>They are used when performing update and query 
+operations of Binary indexed tree.
+</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>3 & 2;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-bitwise" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> You will learn more about this in <a href="js-bitwise.html" class="hilight">JavaScript bitwise</a> chapter.</p>
+
+<br id="ShiftOperators"><hr><br>
+
+<h2>Shift Operator</h2>
+<p>The JavaScript <span class="hilight">Shift operators</span> are used for the manipulation of data by shifting the bits of the first operand from one side to another.</p>
+<p>Shift operators are used to perform logical operations on bits because mathematical operations are not applicable on bits.</p>
+
+<p>The following are Shift operators:</p>
+<div class="overflow">
+<table style="min-width:600px;">
+<thead>
+<tr>
+<th>Operator</th>
+<th>Operators Name</th>
+<td>Description</td>
+</tr>
+</thead><tbody>
+<tr>
+<td>&lt;&lt;</td>
+<td>Signed left shift</td>
+<td>The left shift operator moves all bits by a given number of bits to the left.</td>
+</tr>
+<tr>
+<td>&gt;&gt;</td>
+<td>Signed right shift</td>
+<td>The right shift operator moves all bits by a given number of bits to the right.</td>
+</tr>
+<tr>
+<td>&gt;&gt;&gt;</td>
+<td>Unsigned Right Shift</td>
+<td>It is the same as the signed right shift, but the vacant leftmost position is filled with 0 instead of the sign bit.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="note"><b>Note:</b> You will learn more about this in <a href="js-shift.html" class="hilight">JavaScript Shift</a> chapter.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>30 &gt;&gt; 2;
+
+// Result will be 7</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-shift" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Exponentiation Operator</h2>
+<p>This was introduces new features in ECMAScript 2016.</p>
+<p>The exponentiation operator <span class="hilight">**</span> returns the result of raising the first operand to the power of the second operand.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 3;
+let y = 2;
+let z = x ** y;
+
+// result will be 9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-exponentiation" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>It is equivalent to <span class="hilight">Math.pow</span>, except it also accepts <span class="hilight">BigInts</span> as operands.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 3;
+let y = 2;
+let z = Math.pow(x,y);
+
+// result will be 9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-operators-exponentiation-math-pow" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="js-const.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-functions.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

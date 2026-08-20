@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript JSON Object Literals - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript JSON Object Literals</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-json-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-json-arrays.html">Next &#10095;</a>
+</div><br>
+
+<h2>JavaScript Object</h2>
+<p>In JavaScript <span class="hilight">Objects</span> are unordered set of <span class="hilight">property/value</span> pairs.</p>
+<p>Objects are enclosed in curly braces that is, it starts with <span class="hilight">{</span> and ends with <span class="hilight">}</span>.</p>
+<p>Each property is followed by <span class="hilight">:</span> colon and the <span class="hilight">property/value</span> pairs are separated by <span class="hilight">,</span> comma.</p>
+<p class="note"><b>Note:</b> The keys must be strings and should be different from each other.</p>
+<p>Objects should be used when the key names are arbitrary strings.</p>
+<h3>Syntax:</h3>
+<p>The syntax to declare an object is:</p>
+<pre class="language-javascript"><code>const objectName = {
+  key1: value1,
+  key2: value2,
+  keyN: valueN
+}</code></pre>
+<p><b>Note:</b> key is also called as property(name).</p>
+
+<br><hr><br>
+
+<h2>JavaScript Objects</h2>
+<p>You can create a JavaScript object from a JSON object literal:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const obj = {"name":"John", "age":24, "eligible":true};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You create a JavaScript object by parsing a JSON string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const jsonObj = '{"name":"John", "age":24, "eligible":true}';
+const obj = JSON.parse(jsonObj);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-object-json" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Accessing Object Values</h2>
+<p>You can access object values by using dot (<span class="hilight">.</span>) notation:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const jsonObj = '{"name":"John", "age":24, "eligible":true}';
+const obj = JSON.parse(jsonObj);
+
+obj.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-object-json" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also access object values by using bracket (<span class="hilight">[]</span>) notation:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const jsonObj = '{"name":"John", "age":24, "eligible":true}';
+const obj = JSON.parse(jsonObj);
+
+obj["name"];  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-object-json-bracket" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Looping an Object</h2>
+<p>You can loop through object properties with a <span class="hilight">for-in</span> loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const jsonObj = '{"name":"John", "age":24, "eligible":true}';
+const obj = JSON.parse(jsonObj);
+
+let txt = "";
+for (let x in obj) {
+  txt += x + "&lt;br&gt;";
+}
+
+document.getElementById("demo").innerHTML = txt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-object-looping" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>By using the bracket notation to access the property values:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const jsonObj = '{"name":"John", "age":24, "eligible":true}';
+const obj = JSON.parse(jsonObj);
+
+let txt = "";
+for (let x in obj) {
+  txt += obj[x] + "&lt;br&gt;";
+}
+
+document.getElementById("demo").innerHTML = txt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-object-looping-bracket" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-json-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-json-arrays.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

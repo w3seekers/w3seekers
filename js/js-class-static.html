@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Class Static - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Class Static</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-inheritance.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">static</span> keyword defines a static method or property for a class, or a class static initialization block.</p>
+<p>Neither static methods nor static properties can be called on instances of the class. Instead, they're called on the class <span class="hilight">itself</span>.</p>
+<p><span class="hilight">Static methods</span> are often utility functions, such as functions to <span class="hilight">create</span> or <span class="hilight">clone</span> objects.</p>
+<p>And <span class="hilight">static properties</span> are useful for caches, fixed-configuration, or any other data you don't need to be replicated across instances.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>static methodName() { ... }
+static propertyName [= value];
+
+// Class static initialization block
+static {
+  ...
+}</code></pre>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class ClassWithStaticMethod {
+  static staticProperty = "someValue";
+  static staticMethod() {
+    return "static method has been called.";
+  }
+  static {
+    document.getElementById("demo").innerHTML = "Class static initialization block called";
+  }
+}
+
+ClassWithStaticMethod.staticProperty; // Returns "someValue"
+
+ClassWithStaticMethod.staticMethod();  // Returns "static method has been called."</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Calling static members from another static method</h2>
+<p>By using <span class="hilight">this</span> keyword to call a static method or property within another static method of the same class:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class StaticMethodCall {
+  static staticProperty = "static property";
+  static staticMethod() {
+    return `Static method and ${this.staticProperty} has been called`;
+  }
+  static anotherStaticMethod() {
+    return `${this.staticMethod()} from another static method`;
+  }
+}
+StaticMethodCall.staticMethod();  // Static method and static property has been called
+
+StaticMethodCall.anotherStaticMethod(); // Static method and static property has been called from another static method</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-this" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Static public methods and accessors</h2>
+<p>In the following example class declaration create static properties and properties of StaticClass itself.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class StaticPublicMethodsClass {
+  static staticMethod() {
+    return "staticMethod";
+  }
+  static get staticAccessor() {
+    return "staticGetter";
+  }
+}
+
+StaticPublicMethodsClass.staticMethod(); // staticMethod
+StaticPublicMethodsClass.staticAccessor; // staticGetter</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Static public fields</h2>
+<p>This is introduced in <span class="hilight">ES2022</span>.</p>
+<p>The following code demonstrates static public fields.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const computedFieldKey = Symbol("computedFieldKey");
+class StaticPublicFieldClass {
+   static identifierFieldKey = 2;
+   static "quoted field key" = 5;
+   static [computedFieldKey] = 10;
+}
+
+StaticPublicFieldClass.identifierFieldKey; // 2
+StaticPublicFieldClass["quoted field key"]; // 5
+StaticPublicFieldClass[computedFieldKey]; // 10</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-public-fields" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Static private fields</h2>
+<p>This is introduced in <span class="hilight">ES2022</span>.</p>
+<p>The following class has two static private slots.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class StaticPrivateClass {
+  static #staticPrivateField = "hello";
+  static #hello() {
+    return StaticPrivateClass.#staticPrivateField;
+  }
+  static getResultOfHello() {
+    return StaticPrivateClass.#hello();
+  }
+}
+
+StaticPrivateClass.getResultOfHello(); // hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-private-fields" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>this Keyword</h2>
+<p>Using <span class="hilight">this</span> keyword in static public fields:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class PublicClass {
+	static publicData = 5;
+	static getPublicDataViaThis() {
+		return this.publicData;
+	}
+	static getPublicDataViaClassName() {
+		return PublicClass.publicData;
+	}
+}
+
+document.getElementById("demo").innerHTML = 
+PublicClass.getPublicDataViaThis(); // 5
+PublicClass.getPublicDataViaClassName(); // 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-public-fields-this" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using <span class="hilight">this</span> keyword in static private fields:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class PrivateClass {
+	static #privateData = 5;
+	static getPrivateDataViaThis() {
+		return this.#privateData;
+	}
+	static getPrivateDataViaClassName() {
+		return PrivateClass.#privateData;
+	}
+}
+
+PrivateClass.getPrivateDataViaThis(); // 5
+PrivateClass.getPrivateDataViaClassName(); // 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-private-fields-this" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The following is basic example to use classes for calculation:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Calculate {
+  static add(x, y) {
+    return x + y;
+  }
+}
+
+Calculate.add(2, 3) // 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-calculation" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-inheritance.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

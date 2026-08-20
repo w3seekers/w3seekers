@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example:focus-within {',
+'  font-weight: bold;',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :focus-within Selector</h1>',
+'',
+'<label>Default: <input value="focus me to see changes"></label><br><br>',
+'<label>:focus-within <input class="example" value="focus me to see changes"></label>',
+'',
+'</body>',
+'</html>'
+].join('\n');

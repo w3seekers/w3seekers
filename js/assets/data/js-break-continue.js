@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Break Statement</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = "";',
+'let i = 1;',
+'for (i; i < 10; i++) {',
+'  if (i === 5) { continue; }',
+'  x += i + "<br>";',
+'}',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

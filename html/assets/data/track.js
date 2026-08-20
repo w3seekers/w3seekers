@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The track Element</h1>',
+'',
+'<video width="340" height="260" controls playsinline>',
+'  <source src="video.mp4" type="video/mp4">',
+'  <source src="video.webm" type="video/webm">',
+'  <track src="ensubtitle.vtt" kind="subtitles" srclang="en" label="English">',
+'  <track src="frsubtitle.vtt" kind="subtitles" srclang="fr" label="French">',
+'  Your browser does not support the video tag.',
+'</video>',
+'',
+'<p>See <a href="ensubtitle.vtt" target="_blank">ensubtitle.vtt</a> and <a href="frsubtitle.vtt" target="_blank">frsubtitle.vtt</a></p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

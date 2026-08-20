@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Animations</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Animations</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-transitions.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-styling-images.html">Next &#10095;</a>
+</div><br>
+
+<p>The CSS animations make it possible to animate transitions from one CSS style configuration to another.</p>
+<p>Animations consist of two components, a style describing the CSS animation and a set of <span class="hilight">keyframes</span> that indicate the <span class="hilight">start</span> and <span class="hilight">end</span> states of the animation's style, as well as possible intermediate waypoints.</p>
+
+<p>The following are the advantages to CSS animations:</p>
+<ul>
+<li>They're easy to use for simple animations.</li>
+<li>You can create them without even having to know JavaScript.</li>
+<li>The animations run well, even under moderate system load.</li>
+<li>Simple animations can often perform poorly in JavaScript.</li>
+<li>The rendering engine can use frame-skipping and other techniques to keep the performance as smooth as possible.</li>
+<li>Let the browser control the animation sequence lets the browser optimize performance and efficiency.</li>
+</ul>
+
+<br><hr><br>
+
+<p>The following are the animation related properties:</p>
+<ul>
+<li><span class="hilight">@keyframes</span></li>
+<li><span class="hilight">animation-name</span></li>
+<li><span class="hilight">animation-duration</span></li>
+<li><span class="hilight">animation-delay</span></li>
+<li><span class="hilight">animation-iteration-count</span></li>
+<li><span class="hilight">animation-direction</span></li>
+<li><span class="hilight">animation-timing-function</span></li>
+<li><span class="hilight">animation-fill-mode</span></li>
+<li><span class="hilight">animation</span></li>
+</ul>
+
+<br><hr><br>
+
+
+
+<h2>@keyframes</h2>
+<p>The <span class="hilight">@keyframes</span> rule controls the intermediate steps in a CSS animation sequence by defining styles for keyframes (or waypoints) along the animation sequence.</p>
+<p>This gives more control over the intermediate steps of the animation sequence than transitions.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>@keyframes animation-name {
+    keyframes-selector {
+         property: value;
+    }
+}</code></pre>
+<ul>
+<li><span class="hilight">animation-name</span> - A name identifying the keyframe list. This must match the identifier production in CSS syntax.</li>
+<li><span class="hilight">keyframes-selector</span> - 
+	<ul>
+	<li><span class="hilight">from</span> - A starting offset of 0%.</li>
+	<li><span class="hilight">to</span> - An ending offset of 100%.</li>
+	</ul>
+</li>
+<li><span class="hilight">percentage or length</span> - A percentage or length of the time through the animation sequence at which the specified keyframe should occur.</li>
+</ul>
+
+<style>
+.livedemo1 {
+width: 100px;
+height: 100px;
+background:red;
+position:relative;
+animation-iteration-count:infinite;
+animation-name:livedemo1;
+animation-duration:2s;
+}
+
+@keyframes livedemo1 {
+from {left: 0%;}
+to {left: 50%;}
+}
+</style>
+<div class="livedemo1"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation-iteration-count: infinite;
+  animation-name: demo;
+  animation-duration: 2s;
+}
+
+@keyframes demo {
+  from {left: 0%;}
+  to {left: 50%;}
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-animations" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation-name</h2>
+<p>The <span class="hilight">animation-name</span> property is used to define the animations that should be run.</p>
+<p>The <span class="hilight">@keyframe</span> directive specified defines the properties to animate. The keyword none can be used to override a cascade.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-name: keyframename|none;</code></pre>
+<ul>
+<li><span class="hilight">keyframename</span> - Specifies the name of the keyframe you want to bind to the selector.</li>
+<li><span class="hilight">none</span> - Specifies that there will be no animation. This can be used to override or deactivate any animations coming from the cascade.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  animation-name: myDiv;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=animation-name" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation-duration</h2>
+<p>The <span class="hilight">animation-duration</span> property is used to define the time it takes one iteration of an animation to play.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-duration: time;</code></pre>
+<p><span class="hilight">time</span> - The time that an animation takes to complete one cycle. This may be specified in either seconds (s) or milliseconds (ms). The value must be positive or zero and the unit is required. A value of 0s, which is the default value, indicates that no animation should occur.</p>
+<style>
+#livedemo2 {
+width: 100px;
+height: 100px;
+background:red;
+position:relative;
+animation-iteration-count:infinite;
+animation-name:livedemo2;
+animation-duration:2s;
+}
+
+@keyframes livedemo2 {
+from {left: 0%;}
+to {left: 50%;}
+}
+</style>
+<button onclick="document.getElementById('livedemo2').style.animationDuration='0.5s'">0.5s</button>
+<button onclick="document.getElementById('livedemo2').style.animationDuration='10s'">10s</button>
+<br><div id="livedemo2"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation-iteration-count: infinite;
+  animation-name: demo;
+  animation-duration: 2s;
+}
+
+@keyframes demo {
+  from {left: 0%;}
+  to {left: 50%;}
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-animations" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation-delay</h2>
+<p>This property is used to define a delay before an animation starts.</p>
+<p>The animation-delay CSS property specifies the amount of time to wait from applying the animation to an element before beginning to perform the animation.</p>
+<p>The animation can start later, immediately from its beginning, or immediately and partway through the animation.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-delay: time;</code></pre>
+<p><span class="hilight">time</span> -The default value is 0s. Defines the number of seconds (s) or milliseconds (ms) to wait before the animation will start.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  animation-delay: 2s;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=animation-delay" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation-iteration-count</h2>
+<p>The <span class="hilight">animation-iteration-count</span> property is used to define the number of times an animation should play.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-iteration-count: number|infinite;</code></pre>
+<ul>
+<li><span class="hilight">number</span> - Default value is 1. The number of times the animation will repeat.</li>
+<li><span class="hilight">infinite</span> - The animation will repeat infinite times.</li>
+</ul>
+<style>
+#livedemo3 {
+width: 100px;
+height: 100px;
+background:red;
+position:relative;
+animation-iteration-count:infinite;
+animation-name:livedemo3;
+animation-duration:2s;
+}
+
+@keyframes livedemo3 {
+from {left: 0%;}
+to {left: 50%;}
+}
+</style>
+<div id="livedemo3"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation-iteration-count: infinite;
+  animation-name: demo;
+  animation-duration: 2s;
+}
+
+@keyframes demo {
+  from {left: 0%;}
+  to {left: 50%;}
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-animations" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>animation-direction</h2>
+<p>The animation-direction CSS property sets whether an animation should play forward, backward, or alternate back and forth between playing the sequence forward and backward.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-direction: normal|reverse|alternate|alternate-reverse;</code></pre>
+<ul>
+<li><span class="hilight">normal</span> - This is default. The animation should play forward in each cycle.</li>
+<li><span class="hilight">reverse</span> - The animation should play backward in each cycle.</li>
+<li><span class="hilight">alternate</span> - The animation plays forward in the first cycle, then play backward, then continues to alternate.</li>
+<li><span class="hilight">alternate-reverse</span> - The animation plays backward in the first cycle, then play forward, then continues to alternate.</li>
+</ul>
+<style>
+#livedemo4 {
+width: 100px;
+height: 100px;
+background:red;
+position:relative;
+animation-iteration-count:infinite;
+animation-name:livedemo4;
+animation-duration:2s;
+animation-direction: alternate;
+}
+
+@keyframes livedemo4 {
+from {left: 0%;}
+to {left: 50%;}
+}
+</style>
+<button onclick="document.getElementById('livedemo4').style.animationDirection='normal'">normal</button>
+<button onclick="document.getElementById('livedemo4').style.animationDirection='reverse'">reverse</button>
+<button onclick="document.getElementById('livedemo4').style.animationDirection='alternate'">alternate</button>
+<button onclick="document.getElementById('livedemo4').style.animationDirection='alternate-reverse'">alternate-reverse</button>
+<br><div id="livedemo4"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation-iteration-count: infinite;
+  animation-name: demo;
+  animation-duration: 2s;
+  animation-direction: alternate;
+}
+
+@keyframes demo {
+  from {left: 0%;}
+  to {left: 50%;}
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-animations-direction" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation-timing-function</h2>
+<p>The <span class="hilight">animation-timing-function</span> CSS property sets how an animation progresses through the duration of each cycle.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-timing-function: linear|ease|ease-in|ease-out|ease-in-out|step-start|step-end|steps(int,start|end)|cubic-bezier(n,n,n,n);</code></pre>
+<ul>
+<li><span class="hilight">linear</span> - The animation has the same speed from start to end.</li>
+<li><span class="hilight">ease</span> - Default value. The animation has a slow start, then fast, before it ends slowly.</li>
+<li><span class="hilight">ease-in</span> - The animation start slowly.</li>
+<li><span class="hilight">ease-out</span> - The animation ends slowly.</li>
+<li><span class="hilight">ease-in-out</span> - The animation has slow start and a slow end</li>
+<li><span class="hilight">step-start</span> - Equivalent to steps(1, start)</li>
+<li><span class="hilight">step-end</span> - Equivalent to steps(1, end)</li>
+<li><span class="hilight">steps(int,start|end)</span> - Displays an animation iteration along n stops along the transition, displaying each stop for equal lengths of time.</li>
+<li><span class="hilight">cubic-bezier(n,n,n,n)</span> - Specifies your own values in the cubic-bezier function. Possible values are numeric values from 0 to 1.</li>
+</ul>
+<style>
+#livedemo5 {
+width: 25px;
+height: 100px;
+background:red;
+position:relative;
+animation-iteration-count:infinite;
+animation-name:livedemo5;
+animation-duration:2s;
+animation-direction: alternate;
+}
+
+@keyframes livedemo5 {
+from {left: 0%;}
+to {left: 80%;}
+}
+</style>
+<button onclick="document.getElementById('livedemo5').style.animationTimingFunction='linear'">linear</button>
+<button onclick="document.getElementById('livedemo5').style.animationTimingFunction='ease'">ease</button>
+<button onclick="document.getElementById('livedemo5').style.animationTimingFunction='ease-in'">ease-in</button>
+<button onclick="document.getElementById('livedemo5').style.animationTimingFunction='ease-out'">ease-out</button>
+<button onclick="document.getElementById('livedemo5').style.animationTimingFunction='ease-in-out'">ease-in-out</button>
+<br><div id="livedemo5"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  animation-timing-function: ease-in;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=animation-timing-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation-fill-mode</h2>
+<p>The <span class="hilight">animation-fill-mode</span> CSS property sets how a CSS animation applies styles to its target before and after its execution.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation-fill-mode: none|forwards|backwards|both;</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  animation-fill-mode: forwards;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=animation-fill-mode" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>animation</h2>
+<p>The animation shorthand CSS property applies an animation between styles.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>animation: [ name duration timing-function delay iteration-count direction fill-mode play-state ];</code></pre>
+<p>The following example uses six animation properties:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  animation-name: demo;
+  animation-duration: 5s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-animations-longhand" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The following example apply same animation by using the shorthand <span class="hilight">animation</span> property:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  animation: demo 5s ease-in-out 2s infinite alternate;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-animations-shorthand" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Animation Properties</h2>
+<div>
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="at-keyframes.html">@keyframes</a></td>
+<td>Specifies the animation code.</td>
+</tr>
+<tr>
+<td><a href="animation.html">animation</a></td>
+<td>A shorthand property for all the animation-* properties.</td>
+</tr>
+<tr>
+<td><a href="animation-delay.html">animation-delay</a></td>
+<td>Define a delay before an animation starts.</td>
+</tr>
+<tr>
+<td><a href="animation-direction.html">animation-direction</a></td>
+<td>Sets whether an animation should play forward, backward, or alternate back and forth between playing the sequence forward and backward.</td>
+</tr>
+<tr>
+<td><a href="animation-duration.html">animation-duration</a></td>
+<td>Define the time it takes one iteration of an animation to play.</td>
+</tr>
+<tr>
+<td><a href="animation-fill-mode.html">animation-fill-mode</a></td>
+<td>Sets how a CSS animation applies styles to its target before and after its execution.</td>
+</tr>
+<tr>
+<td><a href="animation-iteration-count.html">animation-iteration-count</a></td>
+<td>Define the number of times an animation should play.</td>
+</tr>
+<tr>
+<td><a href="animation-name.html">animation-name</a></td>
+<td>Define the animations that should be run.</td>
+</tr>
+<tr>
+<td><a href="animation-play-state.html">animation-play-state</a></td>
+<td>Sets whether an animation is running or paused.</td>
+</tr>
+<tr>
+<td><a href="animation-timing-function.html">animation-timing-function</a></td>
+<td>Sets how an animation progresses through the duration of each cycle.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-transitions.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-styling-images.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

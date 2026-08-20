@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Data Type</h1>',
+'',
+'<p id="demo"></p>',
+'<p id="demo2"></p>',
+'',
+'<script>',
+'let x = 12e5;   // 1200000',
+'let y = 12e-5;  // 0.0012',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'document.getElementById("demo2").innerHTML = y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

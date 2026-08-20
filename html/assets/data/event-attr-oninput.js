@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The oninput Event Attribute</h1>',
+'',
+'<label for="myInput">Enter your first name:</label> <input type="text" id="myInput" oninput="myFunction()">',
+'',
+'<p>You wrote: <output id="demo"></output></p>',
+'',
+'<script>',
+'function myFunction() {',
+'  var x = document.getElementById("myInput").value;',
+'  document.getElementById("demo").innerHTML = x;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

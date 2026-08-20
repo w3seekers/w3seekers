@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style media="(max-width: 600px)">',
+'body {background: tomato;}',
+'</style>',
+'',
+'<style media="(min-width: 600px)">',
+'body {background: red;}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The style media attribute</h1>',
+'',
+'<p>Try to change window screen size to see changes.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

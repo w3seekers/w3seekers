@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Background</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Background</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-colors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-borders.html">Next &#10095;</a>
+</div><br>
+
+<p>These are the following CSS background properties:</p>
+<ul>
+<li>background-color</li>
+<li>background-image</li>
+<li>background-position</li>
+<li>background-size</li>
+<li>background-attachment</li>
+<li>background-repeat</li>
+<li>background-origin</li>
+<li>background-blend-mode</li>
+<li>background-clip</li>
+<li>background (shorthand property)</li>
+</ul>
+
+<p>In the following section we will discuss each of these properties in more detail.</p>
+
+<br><hr><br>
+
+<h2>background-color</h2>
+<p>The <a href="background-color.html" class="hilight">background-color</a> property sets an element’s background color. The default value, transparent, allows any underlying content to show through.</p>
+<div style="background-color: red;height:100px;width:100px"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  background-color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-color" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b></p>
+<ul>
+<li>This property is often used in conjunction with the color property.</li>
+<li>Used with block elements, this property colors content and padding but not margins.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>background-image</h2>
+<p>The <a href="background-image.html" class="hilight">background-image</a> property associates a background image with an element. Underlying content may show through transparent regions in the source image.</p>
+<p>The background image requires a URL (absolute or relative) to link it to the source image specified with the <span class="hilight">url(image-file)</span> syntax.</p>
+<p>The default value is <span class="hilight">none</span> and sets the background so that it doesn’t display an image.</p>
+<div style="background:url('bg-paper.jpg');height:100px;width:100px"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body  {
+  background-image: url("bg-paper.jpg");
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-image" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background-position</h2>
+<p>The <a href="background-position.html" class="hilight">background-position</a> CSS property sets the initial position for each background image. The position is relative to the position layer set by background-origin.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body { 
+  background-image: url("smiley.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center; 
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-position" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background-size</h2>
+<p>The <a href="background-size.html" class="hilight">background-size</a> CSS property sets the size of the element's background image. The image can be left to its natural size, stretched, or constrained to fit the available space.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#example1 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: url(smiley.png);
+  background-repeat: no-repeat;
+  background-size: auto;
+}
+
+#example2 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: url(smiley.png);
+  background-repeat: no-repeat;
+  background-size: 200px 100px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-size" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background-attachment</h2>
+<p>The <a href="background-attachment.html" class="hilight">background-attachment</a> CSS property sets whether a background image's position is fixed within the viewport, or scrolls with its containing block.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  background-image: url("smiley.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-attachment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>background-repeat</h2>
+<p>The <a href="background-repeat.html" class="hilight">background-repeat</a> CSS property sets how background images are repeated. A background image can be repeated along the horizontal and vertical axes, or not repeated at all.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body { 
+  background-image: url("smiley.png");
+  background-repeat: repeat-x;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-repeat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background-origin</h2>
+<p>The <a href="background-origin.html" class="hilight">background-origin</a> CSS property sets the background's origin: from the border start, inside the border, or inside the padding.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#example1 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: url(bg-paper.jpg);
+  background-repeat: no-repeat;
+  background-origin: padding-box;
+}
+
+#example2 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: url(bg-paper.jpg);
+  background-repeat: no-repeat;
+  background-origin: border-box;
+}
+
+#example3 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: url(bg-paper.jpg);
+  background-repeat: no-repeat;
+  background-origin: content-box;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-origin" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background-blend-mode</h2>
+<p>The <a href="background-blend-mode.html" class="hilight">background-blend-mode</a> CSS property sets how an element's background images should blend with each other and with the element's background color.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body { 
+  background-repeat: no-repeat, repeat;
+  background-image: url("fox.png"), url("bg-paper.jpg");
+  background-blend-mode: luminosity;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-blend-mode" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background-clip</h2>
+<p>The <a href="background-clip.html" class="hilight">background-clip</a> CSS property sets whether an element's background extends underneath its border box, padding box, or content box.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#example1 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: red;
+  background-clip: border-box;  
+}
+
+#example2 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: green;
+  background-clip: padding-box; 
+}
+
+#example3 {
+  border: 5px dashed black;
+  padding: 10px;
+  background: blue;
+  background-clip: content-box;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background-clip" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>background (shorthand property)</h2>
+<p>The background shorthand CSS property sets all background style properties at once, such as color, image, origin and size, or repeat method.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  background: green url("smiley.png") repeat-y fixed center; 
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The following are all background related properties reference:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background.html">background</a></td>
+<td>A shorthand property for all the background-* properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-attachment.html">background-attachment</a></td>
+<td>Sets whether a background image's position is fixed within the viewport, or scrolls with its containing block.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-blend-mode.html">background-blend-mode</a></td>
+<td>Sets how an element's background images should blend with each other and with the element's background color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-clip.html">background-clip</a></td>
+<td>Sets whether an element's background extends underneath its border box, padding box, or content box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-color.html">background-color</a></td>
+<td>Sets an element’s background color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-image.html">background-image</a></td>
+<td>Specifies one or more background images for an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-origin.html">background-origin</a></td>
+<td>Sets the background's origin: from the border start, inside the border, or inside the padding.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-position.html">background-position</a></td>
+<td>Sets the initial position for each background image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-repeat.html">background-repeat</a></td>
+<td>Sets how background images are repeated.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-size.html">background-size</a></td>
+<td>Sets the size of the element's background image.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-colors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-borders.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

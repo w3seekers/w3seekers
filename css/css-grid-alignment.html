@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Grid Alignment</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Grid Alignment</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid-items.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid-spacing.html">Next &#10095;</a>
+</div><br>
+
+<style type="text/css">
+.livedemogrid {
+  border: 2px dashed #0069FF;
+  display: grid;
+  padding: 10px;
+  gap: 10px;
+  grid-template-columns: auto auto auto;
+}
+.livedemogrid > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+
+<p>After a <a href="css-grid-containers.html" class="hilight">grid container’s</a> grid tracks have been sized, and the dimensions of all grid items are finalized, grid items can be aligned within their grid areas.</p>
+<p>The margin properties can be used to align items in a manner similar to what margins can do in block layout.</p>
+<p>Grid alignment of items in both the row axis and column axis.</p>
+<p>By default, grid items <span class="hilight">stretch</span> to fill their grid area.</p>
+<p><b>Note</b> - If <span class="hilight">justify-self</span> or <span class="hilight">align-self</span> compute to a value other than stretch or margins are auto, grid items will <span class="hilight">auto-size</span> to fit their contents.</p>
+
+<br><hr><br>
+
+<h2>Row-axis:</h2>
+<p>The CSS grid items can be aligned in the inline dimension by using the following properties:</p>
+<ul>
+<li><span class="hilight">justify-self</span> property used on the grid item</li>
+<li><span class="hilight">justify-items</span> property used on the grid container</li>
+</ul>
+
+<br><hr><br>
+
+<h2>justify-self</h2>
+<p>The CSS <span class="hilight">justify-self</span> property sets the way a box is justified inside its alignment container along the appropriate axis.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>justify-self: auto | normal | stretch | baseline-position | overflow-position ? [ self-position | left | right ];</code></pre>
+<br>
+<button onclick="livedemo('livedemo1','justify-self','auto')" class="lvbtn">auto</button>
+<button onclick="livedemo('livedemo1','justify-self','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo1','justify-self','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo1','justify-self','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo1','justify-self','safe center')" class="lvbtn">safe center</button>
+<button onclick="livedemo('livedemo1','justify-self','unsafe center')" class="lvbtn">unsafe center</button>
+<button onclick="livedemo('livedemo1','justify-self','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo1','justify-self','end')" class="lvbtn">end</button>
+<button onclick="livedemo('livedemo1','justify-self','self-start')" class="lvbtn">self-start</button>
+<button onclick="livedemo('livedemo1','justify-self','self-end')" class="lvbtn">self-end</button>
+<button onclick="livedemo('livedemo1','justify-self','left')" class="lvbtn">left</button>
+<button onclick="livedemo('livedemo1','justify-self','right')" class="lvbtn">right</button>
+<button onclick="livedemo('livedemo1','justify-self','baseline')" class="lvbtn">baseline</button>
+<button onclick="livedemo('livedemo1','justify-self','first baseline')" class="lvbtn">first baseline</button>
+<button onclick="livedemo('livedemo1','justify-self','last baseline')" class="lvbtn">last baseline</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo1" style="justify-self: center;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  justify-self: center;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-justify-self" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+
+
+
+<br><hr><br>
+
+<h2>justify-items</h2>
+<p>The CSS <span class="hilight">justify-items</span> property defines the default justify-self for all items of the box, giving them all a default way of justifying each box along the appropriate axis.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>justify-items: auto | normal | stretch | baseline-position | overflow-position ? [ self-position | left | right ] | legacy;</code></pre>
+<br>
+<button onclick="livedemo('livedemo2','justify-items','legacy')" class="lvbtn">legacy</button>
+<button onclick="livedemo('livedemo2','justify-items','auto')" class="lvbtn">auto</button>
+<button onclick="livedemo('livedemo2','justify-items','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo2','justify-items','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo2','justify-items','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo2','justify-items','safe center')" class="lvbtn">safe center</button>
+<button onclick="livedemo('livedemo2','justify-items','unsafe center')" class="lvbtn">unsafe center</button>
+<button onclick="livedemo('livedemo2','justify-items','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo2','justify-items','end')" class="lvbtn">end</button>
+<button onclick="livedemo('livedemo2','justify-items','self-start')" class="lvbtn">self-start</button>
+<button onclick="livedemo('livedemo2','justify-items','self-end')" class="lvbtn">self-end</button>
+<button onclick="livedemo('livedemo2','justify-items','left')" class="lvbtn">left</button>
+<button onclick="livedemo('livedemo2','justify-items','right')" class="lvbtn">right</button>
+<button onclick="livedemo('livedemo2','justify-items','baseline')" class="lvbtn">baseline</button>
+<button onclick="livedemo('livedemo2','justify-items','first baseline')" class="lvbtn">first baseline</button>
+<button onclick="livedemo('livedemo2','justify-items','last baseline')" class="lvbtn">last baseline</button>
+<br><br>
+<div id="livedemo2" class="livedemogrid" style="justify-items: center;max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-items: center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-justify-items" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Column-axis:</h2>
+<p>The CSS <span class="hilight">Grid items</span> can also be aligned in the block dimension (perpendicular to the inline dimension) by using the following CSS properties:</p>
+<ul>
+<li><a href="#target-alignSelf" class="hilight">align-self</a> property on the grid item </li>
+<li><a href="#target-alignItems" class="hilight">align-items</a> property on the grid container</li>
+</ul>
+<p>If baseline alignment is specified on a grid item whose size in that axis depends on the size of an intrinsically-sized track.</p>
+
+<br id="target-alignSelf"><hr><br>
+
+<h2>align-self</h2>
+<p>The <span class="hilight">align-self</span> property specifies the default alignment for items within the flex container.</p>
+<p>The <span class="hilight">align-self</span> CSS property overrides a grid or flex item's <a href="align-items.html" class="hilight">align-items</a> value.</p>
+<p><b>Note</b> - auto margins effectively adjust the size of the margin area, take precedence over align-self.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>align-self: auto|baseline|center|flex-end|flex-start|inherit|initial|stretch;</code></pre>
+<button onclick="livedemo('livedemo3','align-self','auto')" class="lvbtn">auto</button>
+<button onclick="livedemo('livedemo3','align-self','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo3','align-self','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo3','align-self','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo3','align-self','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo3','align-self','end')" class="lvbtn">end</button>
+<button onclick="livedemo('livedemo3','align-self','self-start')" class="lvbtn">self-start</button>
+<button onclick="livedemo('livedemo3','align-self','self-end')" class="lvbtn">self-end</button>
+<button onclick="livedemo('livedemo3','align-self','baseline')" class="lvbtn">baseline</button>
+<button onclick="livedemo('livedemo3','align-self','first baseline')" class="lvbtn">first baseline</button>
+<button onclick="livedemo('livedemo3','align-self','last baseline')" class="lvbtn">last baseline</button>
+<br><br>
+<div class="livedemogrid" style="grid-template: 120px 120px / auto auto auto;max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo3" style="border: 2px solid red;align-self: center;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template: 120px 120px / auto auto auto;
+}
+
+.item3 {
+  align-self: center;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-align-self" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-alignItems"><hr><br>
+
+<h2>align-items</h2>
+<p>The CSS <span class="hilight">align-items</span> property sets the align-self value on all direct children as a group.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>align-items: normal | stretch | baseline-position | [ overflow-position ? self-position] |inherit|initial;</code></pre>
+<button onclick="livedemo('livedemo4','align-items','auto')" class="lvbtn">auto</button>
+<button onclick="livedemo('livedemo4','align-items','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo4','align-items','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo4','align-items','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo4','align-items','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo4','align-items','end')" class="lvbtn">end</button>
+<button onclick="livedemo('livedemo4','align-items','self-start')" class="lvbtn">self-start</button>
+<button onclick="livedemo('livedemo4','align-items','self-end')" class="lvbtn">self-end</button>
+<button onclick="livedemo('livedemo4','align-items','baseline')" class="lvbtn">baseline</button>
+<button onclick="livedemo('livedemo4','align-items','first baseline')" class="lvbtn">first baseline</button>
+<button onclick="livedemo('livedemo4','align-items','last baseline')" class="lvbtn">last baseline</button>
+<br><br>
+<div id="livedemo4" class="livedemogrid" style="grid-template: 120px 120px / auto auto auto;align-items: center;max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template: 120px 120px / auto auto auto;
+  align-items: center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-align-items" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Aligning the grid:</h2>
+<p>If the grid’s outer edges do not correspond to the grid container’s content edges the grid tracks are aligned within the content box according to the following CSS properties:</p>
+<ul>
+<li><a href="#target-justifyContent" class="hilight">justify-content</a> property used on the grid item</li>
+<li><a href="#target-alignContent" class="hilight">align-content</a> property used on the grid container</li>
+</ul>
+<p>If there are no grid tracks (the explicit grid is empty, and no tracks were created in the implicit grid), the sole grid line in each axis is aligned with the start edge of the grid container.</p>
+<p>Some values of justify-content and align-content can cause the tracks to be spaced apart (space-around, space-between, space-evenly) or to be resized (stretch).</p>
+<p>If the grid is fragmented between tracks, any such additional spacing between those tracks must be suppressed.</p>
+
+<br id="target-justifyContent"><hr><br>
+
+<h2>justify-content</h2>
+<p>The <span class="hilight">justify-content</span> property defines how the browser distributes space between and around content items along the main-axis of a flex container, and the inline axis of a grid container.</p>
+<p>The <span class="hilight">justify-content</span> property aligns flex items along the main axis of the current line of the flex container.</p>
+<p>This is done after any flexible lengths and any auto margins have been resolved.</p>
+<p>Typically it helps distribute extra free space leftover when either all the flex items on a line are inflexible, or are flexible but have reached their maximum size.</p>
+<p>It also exerts some control over the alignment of items when they overflow the line.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>justify-content: normal|baseline|start|stretch|flex-start|flex-end|center|left|right|space-between|space-around|space-evenly|initial|inherit;</code></pre>
+<button onclick="livedemo('livedemo5','justify-content','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo5','justify-content','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo5','justify-content','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo5','justify-content','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo5','justify-content','end')" class="lvbtn">end</button>
+<button onclick="livedemo('livedemo5','justify-content','left')" class="lvbtn">left</button>
+<button onclick="livedemo('livedemo5','justify-content','right')" class="lvbtn">right</button>
+<button onclick="livedemo('livedemo5','justify-content','space-around')" class="lvbtn">space-around</button>
+<button onclick="livedemo('livedemo5','justify-content','space-between')" class="lvbtn">space-between</button>
+<button onclick="livedemo('livedemo5','justify-content','space-evenly')" class="lvbtn">space-evenly</button>
+<button onclick="livedemo('livedemo5','justify-content','safe center')" class="lvbtn">safe center</button>
+<button onclick="livedemo('livedemo5','justify-content','unsafe center')" class="lvbtn">unsafe center</button>
+<br><br>
+<div id="livedemo5" class="livedemogrid" style="grid-template: 120px 120px / auto auto auto;height: 350px;justify-content: center;max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template: 120px 120px / auto auto auto;
+  justify-content: center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-justify-content" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-alignContent"><hr><br>
+
+<h2>align-content</h2>
+<p>The CSS <span class="hilight">align-content</span> property sets the distribution of space between and around content items along a flexbox's cross-axis or a grid's block axis.</p>
+<p>The <span class="hilight">align-content</span> property aligns a flex container’s lines within the flex container when there is extra space in the cross-axis, similar to how <span class="hilight">justify-content</span> aligns individual items within the main-axis.</p>
+<p>This property has no effect on a single-line flex container.</p>
+<p>Only multi-line flex containers ever have free space in the cross-axis for lines to be aligned in, because in a single-line flex container the sole line automatically stretches to fill the space.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>align-content:stretch|center|flex-end|flex-start|space-around|space-between|start|end|normal|baseline|space-evenly|safe|unsafe|inherit|initial;</code></pre>
+<button onclick="livedemo('livedemo6','align-content','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo6','align-content','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo6','align-content','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo6','align-content','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo6','align-content','end')" class="lvbtn">end</button>
+<!--button onclick="livedemo('livedemo6','align-content','left')" class="lvbtn">left</button>
+<button onclick="livedemo('livedemo6','align-content','right')" class="lvbtn">right</button-->
+<button onclick="livedemo('livedemo6','align-content','space-around')" class="lvbtn">space-around</button>
+<button onclick="livedemo('livedemo6','align-content','space-between')" class="lvbtn">space-between</button>
+<button onclick="livedemo('livedemo6','align-content','space-evenly')" class="lvbtn">space-evenly</button>
+<button onclick="livedemo('livedemo6','align-content','safe center')" class="lvbtn">safe center</button>
+<button onclick="livedemo('livedemo6','align-content','unsafe center')" class="lvbtn">unsafe center</button>
+<br><br>
+<div id="livedemo6" class="livedemogrid" style="grid-template: 120px 120px / 100px 100px 100px;height: 350px;align-content: center;max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template: 120px 120px / auto auto auto;
+  height: 250px;
+  align-content: center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-align-content" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Grid Alignment Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th style="min-width:300px;">Description</th>
+</tr>
+<tr>
+<td><a href="align-content.html">align-content</a></td>
+<td>Sets the distribution of space between and around content items along a flexbox's cross-axis or a grid's block axis.</td>
+</tr>
+<tr>
+<td><a href="align-items.html">align-items</a></td>
+<td>Sets the align-self value on all direct children as a group.</td>
+</tr>
+<tr>
+<td><a href="align-self.html">align-self</a></td>
+<td>Specifies the default alignment for items within the flex container.</td>
+</tr>
+<tr>
+<td><a href="justify-content.html">justify-content</a></td>
+<td>Specifies the alignment between the items inside a flexible container when the items do not use all available space.</td>
+</tr>
+<tr>
+<td><a href="justify-items.html">justify-items</a></td>
+<td>sets the way of justifying each box along the appropriate axis.</td>
+</tr>
+<tr>
+<td><a href="justify-self.html">justify-self</a></td>
+<td>Sets the way a box is justified inside its alignment container along the appropriate axis.</td>
+</tr>
+</table>
+</div>
+
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<div class="btn-container">
+	<a class="btn left" href="css-grid-items.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid-spacing.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

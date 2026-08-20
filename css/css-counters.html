@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Counters</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Counters</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-forms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-website-layout.html">Next &#10095;</a>
+</div><br>
+
+<p>Counters are properties that tally repeated instances of a particular CSS element, for example list item. They are maintained by the browser but can be incremented by using CSS (e.g., to change its styling if used five times).</p>
+
+<br><hr><br>
+
+<h2>Required Properties</h2>
+<p>To work counters we will use the following properties:</p>
+<ul>
+<li><a href="counter-reset.html" class="hilight">counter-reset</a> - Resets a CSS counter to a given value. This property will create a new counter or reversed counter with the given name on the specified element.</li>
+<li><a href="counter-increment.html" class="hilight">counter-increment</a> - Increases or decreases the value of a CSS counter by a given value.</li>
+<li><a href="content.html" class="hilight">content</a> - Generates content in a document and is used with the <span class="hilight">:before</span> and <span class="hilight">:after</span> pseudo-elements.</li>
+<li><a href="func-counters.html" class="hilight">counter()</a> or counters() - Sets nested counters, returning a concatenated string representing the current values of the named counters, if there are any.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Steps</h2>
+<p>The following are the steps to create counters in CSS:</p>
+
+<h3>Step 1:</h3>
+<p>First create counter-reset to reset the counter:</p>
+<pre class="language-css"><code>body {
+  counter-reset: uniqueName;
+}</code></pre>
+
+<h3>Step 2:</h3>
+<p>And use <span class="hilight">::before</span> or <span class="hilight">::after</span> selectors to set content before or after the list.</p>
+
+<h3>Step 3:</h3>
+<p>Use <span class="hilight">counter-increment</span> property and set value of uniqueName(counter-reset property value).</p>
+
+<h3>Step 4:</h3>
+<p>Use <span class="hilight">content</span> property to generates content in a document. and use <span class="hilight">counters()</span> CSS function to display increased value.</p>
+<pre class="language-css"><code>h1::before {
+  counter-increment: section;
+  content: "Section " counter(section) ": ";
+}</code></pre>
+
+<br><hr><br>
+
+<h2>Examples:</h2>
+<p>The following example creates a simple counter:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h2::before {
+  counter-increment: chapter;
+  content: counter(chapter);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Add some space-between and colon counter and element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h2::before {
+  counter-increment: chapter;
+  content: counter(chapter) ": ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Add some text before the counter and element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h2::before {
+  counter-increment: chapter;
+  content: "Chapter " counter(chapter) ": ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Create decreased counter:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h2::before {
+  counter-increment: chapter -1;
+  content: "Chapter " counter(chapter) ": ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Create counter from 5:</p>
+<p><b>Note:</b> The counter will start from 6.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter 5;
+}
+
+h2::before {
+  counter-increment: chapter;
+  content: "Chapter " counter(chapter) ": ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Create counter jump 5 steps:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h2::before {
+  counter-increment: chapter 5;
+  content: "Chapter " counter(chapter) ": ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Create Nested Counters</h2>
+<p>The following example creates nested counters:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h1 {
+  counter-reset: point;
+}
+
+h1::before {
+  counter-increment: chapter;
+  content: "Chapter " counter(chapter) ". ";
+}
+
+h2::before {
+  counter-increment: point;
+  content: counter(chapter) "." counter(point) " ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-nested" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Changing Style of Counter:</h2>
+<p>The following example will show how to change counter styles:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  counter-reset: chapter;
+}
+
+h2::before {
+  counter-increment: chapter;
+  content:  counter(chapter, upper-roman) ": ";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-counters-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Counter Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="counter-reset.html">counter-reset</a></td>
+<td>Resets a CSS counter to a given value.</td>
+</tr>
+<tr>
+<td><a href="counter-increment.html">counter-increment</a></td>
+<td>Increases or decreases the value of a CSS counter by a given value.</td>
+</tr>
+<tr>
+<td><a href="content.html">content</a></td>
+<td>Used with the :before and :after pseudo-elements, to insert generated content.</td>
+</tr>
+<tr>
+<td><a href="func-counters.html" >counters()</a> or counter()</td>
+<td>Sets nested counters, returning a concatenated string representing the current values of the named counters, if there are any.</td>
+</tr>
+<tr>
+<td><a href="sel-after.html">::after</a></td>
+<td>Sets a style to be used immediately following the element.</td>
+</tr>
+<tr>
+<td><a href="sel-before.html">::before</a></td>
+<td>Sets a style to be used immediately before the element.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-forms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-website-layout.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

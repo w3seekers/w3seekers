@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES10</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'function myFunction(x, y) {',
+'  // This is a comment',
+'  return x * y;',
+'}',
+'',
+'document.getElementById("demo").innerHTML = myFunction.toString();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

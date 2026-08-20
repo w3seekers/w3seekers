@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Loop For In - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Loop For In</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-loop-for.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-loop-for-of.html">Next &#10095;</a>
+</div><br>
+
+<p>In this tutorial, you will learn about the JavaScript for in loop.</p>
+<p>The <span class="hilight">for in</span> loop is used to iterate through the keys of an object.</p>
+<p>You can use <span class="hilight">for in</span> to iterate over an iterable such arrays and strings.</p>
+
+<br><hr><br>
+
+<h2>The For In Loop</h2>
+<p>The JavaScript <span class="hilight">for in</span> statement loops through the properties(property keys) of an Object.</p>
+<h3>Syntax:</h3>
+<p>In each iteration of the loop, a key is assigned to the key variable. The loop continues for all object properties.</p>
+<pre class="language-javascript"><code>for (key in object) {
+  // loop statements
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const user = {fname:"John", lname:"Doe", age:24}; 
+
+let x = "";
+for (let i in user) {
+  x += user[i] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-of" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>In the above example, the <span class="hilight">for in</span> loop is used to iterate over the user object and display all its properties.</p>
+<p>The object key is assigned to the variable key.</p>
+<p>user[key] is used to access the value of key.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>For In Over Arrays</h2>
+<p>The JavaScript for in statement can also loop over the properties(property keys) of an Array.</p>
+<h3>Syntax:</h3>
+<p>In each iteration of the loop, a key is assigned to the key variable. The loop continues for all array properties.</p>
+<pre class="language-javascript"><code>for (variable in array) {
+  // loop statements
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = ""
+let i;
+
+for (i in mobiles) {
+  x += mobiles[i] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-of-array" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> You should not use <span class="hilight">for in</span> to iterate over an array where the index order is important.</p>
+
+<br><hr><br>
+
+<h2>Array.forEach()</h2>
+<p>It is better to use a <span class="hilight">for</span> loop, a <span class="hilight">for of</span> loop, or <span class="hilight">Array.forEach()</span> when the order is important.</p>
+<p>The JavaScript <span class="hilight">Array.forEach()</span> method calls a function (a callback function) once for each array element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Nokia"];
+
+x = ""
+mobiles.forEach(myFunction);
+
+function myFunction(i) {
+  x += i + "<br>"; 
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-of-foreach" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Don’t use for-in to loop over an Array.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-loop-for.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-loop-for-of.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

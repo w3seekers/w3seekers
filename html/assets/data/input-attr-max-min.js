@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The input Element max/min Attribute</h1>',
+'',
+'<form action="action.php">',
+'  <label for="date">Enter a date between (2020-01-01 - 2021-01-01):</label>',
+'  <input type="date" id="date" name="date" min="2020-01-01" max="2021-01-01"><br><br>',
+'',
+'  <label for="quantity">Quantity (between 1 and 10):</label>',
+'  <input type="number" id="quantity" name="quantity" min="0" max="10"><br><br>',
+'',
+'  <input type="submit" value="submit">',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'body {',
+'  color: red;',
+'  font-family: courier, serif;',
+'  font-size: 50px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'  <h1>Heading</h1>',
+'  <p>Paragraph.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

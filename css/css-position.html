@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Position</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Position</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-display.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-layers.html">Next &#10095;</a>
+</div><br>
+
+<p>Positioning elements appropriately on the web pages is a necessity for a good layout design.</p>
+<p>The position property specifies the type of positioning method used for an element.</p>
+<p>There are several methods in CSS that you can use for positioning elements.</p>
+
+<br><hr><br>
+
+<h2>The position Property</h2>
+<p>The position property specifies the type of positioning method for an element.</p>
+<p>These are the possible position values:</p>
+<ul>
+<li><span class="hilight">static</span></li>
+<li><span class="hilight">relative</span></li>
+<li><span class="hilight">fixed</span></li>
+<li><span class="hilight">absolute</span></li>
+<li><span class="hilight">sticky</span></li>
+</ul>
+<p>And the <a href="top.html" class="hilight">top</a>, <a href="bottom.html" class="hilight">bottom</a>, <a href="left.html" class="hilight">left</a>, and <a href="right.html" class="hilight">right</a> properties are used to allocate position of element. They also work differently depending on the position value.</p>
+
+<br><hr><br>
+
+<h2>position: static;</h2>
+<p>A static positioned element is always positioned according to the normal flow of the page.</p>
+<p>Static positioned elements are not affected by the <span class="hilight">top</span>, <span class="hilight">bottom</span>, <span class="hilight">left</span>, and <span class="hilight">right</span> properties.</p>
+<div style="border: 2px solid #1A73E8;position: static">This &lt;div&gt; element has position: static;</div>
+<p>See the below example to know how CSS is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  position: static;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-position-static" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> HTML elements are positioned static by default.</p>
+
+<br><hr><br>
+
+<h2>position: relative;</h2>
+<p>A relative positioned element is positioned relative to its normal position.</p>
+<p>In the relative positioning scheme the element's box position is calculated according to the normal flow. Then the box is shifted from this normal position according to the properties: <span class="hilight">top</span>, <span class="hilight">bottom</span>, <span class="hilight">left</span>, or <span class="hilight">right</span>.</p>
+<div style="overflow: scroll;border: 2px solid #f2f2f2;padding:8px"><div style="border: 2px solid #1A73E8;position: relative;left: 50px;">This &lt;div&gt; element has position: relative;</div></div>
+<p>See the below example to know how CSS is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  position: relative;
+  left: 50px;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-position-relative" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>position: fixed;</h2>
+<p>Fixed positioning is a subcategory of absolute positioning. A fixed element does not leave a gap in the page where it would normally have been located.</p>
+<p>The only difference is, a fixed positioned element is fixed with respect to the browser's viewport and does not move when scrolled.</p>
+<p>An element with position: fixed; is positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled. The <span class="hilight">top</span>, <span class="hilight">right</span>, <span class="hilight">bottom</span>, and <span class="hilight">left</span> properties are used to position the element.</p>
+<p>See the lower-right corner of the page.</p>
+<div style="position: fixed;bottom: 0;right: 0;width: 300px;background: #f2f2f2;border: 2px solid #1A73E8;">This &lt;div&gt; element has position: fixed;</div>
+<p>See the below example to know how CSS is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-position-fixed" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> In case of the printing the page, the fixed positioned element is rendered on every page, and is fixed with respect to the page box (even in print-preview).</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>position: absolute;</h2>
+<p>An absolutely positioned element is positioned relative to the first parent element that has a position other than <span class="hilight">static</span>.</p>
+<p>Absolutely positioned elements are taken out of the normal flow entirely and thus take up no space when placing sibling elements.</p>
+<p>If no relative parent element is found, it will be positioned on a page relative to the <span class="hilight">top-left</span> corner of the browser window.</p>
+<p>The box's offsets further can be specified using one or more of the properties top, right, bottom, and left.</p>
+<p>An absolute positioning can overlap other elements depending on the <a href="z-index.html" class="hilight">z-index</a> property value.</p>
+<p>An absolutely positioned element can have margins, and they do not collapse with any other margins.</p>
+<div style="position: relative;width: 200px;height: 200px;border: 2px solid #1A73E8;">This div element has position: relative;
+<div style="position: absolute;bottom: 10px;right: 10px;width: 100px;height: 100px;border: 2px solid #1A73E8;">  This div element has position: absolute;</div>
+</div>
+<p>See the below example to know how CSS is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.relative {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border: 2px solid #1A73E8;
+} 
+
+.absolute {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 100px;
+  height: 100px;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-position-absolute" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> Absolute positioned elements are removed from the normal flow, and can overlap elements.</p>
+
+<br><hr><br>
+
+<h2>position: sticky;</h2>
+<p>An element with <span class="hilight">position: sticky;</span> is positioned based on the user's scroll position.</p>
+<p>Position in CSS a sticky element toggles between relative and fixed, depending on the scroll position.</p>
+
+<div style="position:relative; border:5px solid #e5e5e5;height:300px;max-width:300px;overflow:scroll">
+<h2>Try to scroll inside this element to understand how sticky positioning works.</h2>
+<p style="padding:8px;position:-webkit-sticky;position:sticky;top:0;background-color:rgba(26,115,232, 0.25);border: 2px solid #1A73E8;">I am sticky!</p>
+<div>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+</div>
+<div style="height:500px;"></div>
+</div>
+
+<p>See the below example to know how CSS is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.sticky {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  padding: 5px;
+  background-color: rgba(26,115,232, 0.25);
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-position-sticky" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> It is positioned relative until a given offset position is met in the viewport - then it "sticks" in place.</p>
+
+<br><hr><br>
+
+<h2>All CSS Margin Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="bottom.html">bottom</a></td>
+<td>Sets the elements position, from the bottom of its parent element.</td>
+</tr>
+<tr>
+<td><a href="left.html">left</a></td>
+<td>Defines the x (horizontal) coordinate for a positioned element, relative to the left side of the containing element or browser window.</td>
+</tr>
+<tr>
+<td><a href="position.html">position</a></td>
+<td>Defines how an element is positioned relative to other elements.</td>
+</tr>
+<tr>
+<td><a href="right.html">right</a></td>
+<td>Defines the right position of a positioned element.</td>
+</tr>
+<tr>
+<td><a href="top.html">top</a></td>
+<td>Defines the top position of a positioned element.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-display.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-layers.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

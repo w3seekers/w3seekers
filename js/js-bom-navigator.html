@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM  - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript BOM Navigator</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-history.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-popup-alert.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">window.navigator</span> property is a reference to a Navigator object; it is a read-only property which contains information about the user's browser.</p>
+<p>The <span class="hilight">window.navigator</span> object can be written without the <span class="hilight">window</span> prefix.</p>
+
+<br><hr><br>
+
+<h2>Browser Cookies</h2>
+<p>The <span class="hilight">cookieEnabled</span> property returns <span class="hilight">true</span> if cookies are enabled, otherwise it will returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.cookieEnabled;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-cookieenabled" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Browser Version</h2>
+<p>The <span class="hilight">appVersion</span> property returns version information about the browser:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.appVersion;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-appversion" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Browser Agent</h2>
+<p>The <span class="hilight">userAgent</span> property returns the <span class="hilight">user agent</span> header sent by the browser to the server:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.userAgent;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-useragent" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Browser Platform</h2>
+<p>The <span class="hilight">platform</span> property returns the browser platform (operating system):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.platform;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-platform" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Browser Language</h2>
+<p>The <span class="hilight">language</span> property returns the browser's language:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.language;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-language" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Browser Online</h2>
+<p>The <span class="hilight">onLine</span> property returns <span class="hilight">true</span> if the browser is online, otherwise returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.onLine;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-online" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The JavaEnabled Method</h2>
+<p>The <span class="hilight">javaEnabled()</span> method returns <span class="hilight">true</span> if Java is enabled, otherwise returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.javaEnabled();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-javaenabled" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Browser Application Name</h2>
+<p class="deprecated">This property is deprecated.</p>
+<p>The <span class="hilight">appName</span> property returns the application name of the browser:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.appName;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-appname" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Almost all browsers returns <span class="hilight">Netscape</span> as appName.</p>
+
+<br><hr><br>
+
+<h2>Browser Application Code Name</h2>
+<p class="deprecated">This property is deprecated.</p>
+<p>The <span class="hilight">appCodeName</span> property returns the application code name of the browser:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.appCodeName;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-appcodename" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Almost all browsers returns <span class="hilight">Mozilla</span> as appCodeName.</p>
+
+<br><hr><br>
+
+<h2>The Browser Engine</h2>
+<p class="deprecated">This property is deprecated.</p>
+<p>The <span class="hilight">product</span> property returns the product name of the browser engine:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = navigator.product;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-navigator-product" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Almost all browsers returns <span class="hilight">Gecko</span> as product.</p>
+
+<br><hr><br>
+
+<p class="note"><b>Note:</b> The <span class="hilight">navigator</span> object can often be misleading, and it should not be used to detect browser versions because some browsers misidentify themselves to <span class="hilight">bypass</span> site.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-history.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-popup-alert.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

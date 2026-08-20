@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Date and Time Methods - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Date and Time Methods</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-date-and-time.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-math.html">Next &#10095;</a>
+</div><br>
+
+<h2>JavaScript Date and Time Methods</h2>
+<p>In this tutorial you will learn following JavaScript Date object methods:</p>
+<ul>
+<li><a href="#target1" class="hilight">JavaScript Date and Time Get Methods</a></li>
+<li><a href="#target2" class="hilight">JavaScript Date and Time Get UTC Methods</a></li>
+<li><a href="#target3" class="hilight">JavaScript Date and Time Set Methods</a></li>
+<li><a href="#target4" class="hilight">JavaScript Date and Time Set UTC Methods</a></li>
+<li><a href="#target5" class="hilight">JavaScript Date and Time Convert Methods</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>JavaScript Date and Time Get Methods</h2>
+<p>The following are JavaScript date and time Get Methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>now()</td>
+<td>Returns the numeric value corresponding to the current time in milliseconds since January 1, 1970 00:00:00 UTC.</td>
+</tr>
+<tr>
+<td>getFullYear()</td>
+<td>Gets the year of the local time.</td>
+</tr>
+<tr>
+<td>getMonth()</td>
+<td>Gets the month, from 0 to 11 of the local time.</td>
+</tr>
+<tr>
+<td>getDate()</td>
+<td>Gets the day of the month (1–31) of the local time.</td>
+</tr>
+<tr>
+<td>getDay()</td>
+<td>Gets the day of the week (0-6) of the local time.</td>
+</tr>
+<tr>
+<td>getHours()</td>
+<td>Gets the hour from 0 to 23 of the local time.</td>
+</tr>
+<tr>
+<td>getMinutes()</td>
+<td>Gets the minute from 0 to 59 of the local time.</td>
+</tr>
+<tr>
+<td>getSeconds()</td>
+<td>Gets the second (0-59) of the local time.</td>
+</tr>
+<tr>
+<td>getMilliseconds()</td>
+<td>Gets the millisecond (0-999) of the local time.</td>
+</tr>
+<tr>
+<td>getTime()</td>
+<td>Gets the time (milliseconds January 1, 1970 on words) of the local time.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Date.now()</h2>
+<p>The <span class="hilight">Date.now()</span> method introduced in ECMAScript 5. Returns the numeric value corresponding to the current time in milliseconds since January 1, 1970 00:00:00 UTC:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Date.now();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getFullYear()</h2>
+<p>The <span class="hilight">getFullYear()</span> method returns the year of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getFullYear();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getfullyear" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getMonth()</h2>
+<p>The <span class="hilight">getMonth()</span> method returns the month, from 0 to 11 of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getMonth();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getmonth" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> In JavaScript, months are counted from <span class="hilight">0</span> to <span class="hilight">11</span>. <span class="hilight">January</span> is <span class="hilight">0</span> and <span class="hilight">December</span> is <span class="hilight">11</span>.</p>
+<p>You can use an array to get months name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+months[x.getMonth()];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getmonth-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getDate()</h2>
+<p>The <span class="hilight">getDate()</span> method returns the day of the month (1–31) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getDate();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getdate" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getDay()</h2>
+<p>The <span class="hilight">getDay()</span> method returns the day of the week (0-6) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getDay();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getday" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> In JavaScript, days are counted from <span class="hilight">0</span> to <span class="hilight">6</span>. <span class="hilight">Sunday</span> is <span class="hilight">0</span> and <span class="hilight">Saturday</span> is <span class="hilight">6</span>.</p>
+
+<p>You can use an array to get weekday names:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+days[x.getDay()];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getday-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getHours()</h2>
+<p>The <span class="hilight">getHours()</span> method returns the hour from 0 to 23 of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getHours();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-gethours" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getMinutes()</h2>
+<p>The <span class="hilight">getMinutes()</span> method returns the minute from 0 to 59 of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getMinutes();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getminutes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getSeconds()</h2>
+<p>The <span class="hilight">getSeconds()</span> method returns the second (0-59) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getSeconds();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getseconds" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getMilliseconds()</h2>
+<p>The <span class="hilight">getMilliseconds()</span> method returns the millisecond (0-999) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getMilliseconds();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-getmilliseconds" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>getTime()</h2>
+<p>The <span class="hilight">getTime()</span> method returns the time (milliseconds January 1, 1970 on words) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.getTime();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-gettime" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>JavaScript Date and Time Get UTC Methods</h2>
+<p>The following are UTC date and time get methods are used for working with UTC dates (Universal Time Zone dates):</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>getUTCDate()</td>
+<td>Gets the day of the month (1–31) of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCDay()</td>
+<td>Gets the day of the week (0-6) of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCFullYear()</td>
+<td>Gets the year of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCHours()</td>
+<td>Gets the hour from 0 to 23 of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCMilliseconds()</td>
+<td>Get the millisecond (0-999) of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCMinutes()</td>
+<td>Gets the minute from 0 to 59 of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCMonth()</td>
+<td>Gets the month, from 0 to 11 of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCSeconds()</td>
+<td>Get the second (0-59) of the universal time.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br id="target3"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Date and Time Set Methods</h2>
+<p>The following are JavaScript date and time Set Methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>setFullYear()</td>
+<td>Sets the full year according of the local time.</td>
+</tr>
+<tr>
+<td>setMonth()</td>
+<td>Set the month (0-11) of the local time.</td>
+</tr>
+<tr>
+<td>setDate()</td>
+<td>Sets the day of the month of the local time.</td>
+</tr>
+<tr>
+<td>setHours()</td>
+<td>Set the hour (0-23) of the local time.</td>
+</tr>
+<tr>
+<td>setMilliseconds()</td>
+<td>Set the milliseconds (0-999) of the local time.</td>
+</tr>
+<tr>
+<td>setMinutes()</td>
+<td>Set the minutes (0-59) of the local time.</td>
+</tr>
+<tr>
+<td>setSeconds()</td>
+<td>Set the seconds (0-59) of the local time.</td>
+</tr>
+<tr>
+<td>setTime()</td>
+<td>Set the time (milliseconds January 1, 1970 on words) of the local time.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>setFullYear()</h2>
+<p>The <span class="hilight">setFullYear()</span> method sets the full year according of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setFullYear(2022);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-setfullyear" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setMonth()</h2>
+<p>The <span class="hilight">setMonth()</span> mothod sets the month (0-11) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setMonth(01);  // Result: February</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-setmonth" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setDate()</h2>
+<p>The <span class="hilight">setDate()</span> method sets the day of the month of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setDate(01);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-setdate" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setHours()</h2>
+<p>The <span class="hilight">setHours()</span> method sets the hour (0-23) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setHours(22);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-sethours" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setMilliseconds()</h2>
+<p>The <span class="hilight">setMilliseconds()</span> method sets the milliseconds (0-999) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setMilliseconds(222);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-setmilliseconds" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> This method is just ignorable.</p>
+
+<br><hr><br>
+
+<h2>setMinutes()</h2>
+<p>The <span class="hilight">setMinutes()</span> method sets the minutes (0-59) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setMinutes(22);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-setminutes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setSeconds()</h2>
+<p>The JavaScript <span class="hilight">setSeconds()</span> method sets the seconds (0-59) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setSeconds(22);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-setseconds" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setTime()</h2>
+<p>The JavaScript <span class="hilight">setTime()</span> method set the time (milliseconds January 1, 1970 on words) of the local time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setTime(1660573135137);
+
+// Mon Aug 15 2022 19:48:55</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-settime" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also reverse the time by adding minus sign before the milliseconds:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+x.setTime(-1660573135137);
+
+// Sat May 19 1917 15:11:04</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-settime-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target4"><hr><br>
+
+<h2>JavaScript Date and Time Set UTC Methods</h2>
+<p>The following are UTC date and time get methods are used for working with UTC dates (Universal Time Zone dates):</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>setUTCDate()</td>
+<td>Sets the day of the month (1–31) of the universal time.</td>
+</tr>
+<tr>
+<td>setUTCDay()</td>
+<td>Sets the day of the week (0-6) of the universal time.</td>
+</tr>
+<tr>
+<td>setUTCFullYear()</td>
+<td>Sets the year of the universal time.</td>
+</tr>
+<tr>
+<td>setUTCHours()</td>
+<td>Sets the hour from 0 to 23 of the universal time.</td>
+</tr>
+<tr>
+<td>setUTCMilliseconds()</td>
+<td>Set the millisecond (0-999) of the universal time.</td>
+</tr>
+<tr>
+<td>setUTCMinutes()</td>
+<td>Sets the minute from 0 to 59 of the universal time.</td>
+</tr>
+<tr>
+<td>setUTCMonth()</td>
+<td>Sets the month, from 0 to 11 of the universal time.</td>
+</tr>
+<tr>
+<td>getUTCSeconds()</td>
+<td>Set the second (0-59) of the universal time.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br id="target5"><hr><br>
+
+<h2>JavaScript Date and Time Convert Methods</h2>
+<p>The following are the JavaScript date and time converting methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>toString()</td>
+<td>Convert date in to string.</td>
+</tr>
+<td>toUTCString()</td>
+<td>Converts a date to a UTC string.</td>
+</tr>
+<td>toDateString()</td>
+<td>Converts a date to a more readable format.</td>
+</tr>
+<td>toISOString()</td>
+<td>Converts a Date object to a string, using the ISO standard format.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>toString()</h2>
+<p>The <span class="hilight">toString()</span> method convert date in to string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.toString();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-tostring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>toUTCString()</h2>
+<p>The JavaScript <span class="hilight">toUTCString()</span> method converts a date to a UTC string (a date display standard):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code><pre class="language-javascript"><code>const x = new Date();
+
+x.toUTCString();</code></pre></code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-toutcsstring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>toDateString()</h2>
+<p>The JavaScript <span class="hilight">toDateString()</span> method converts a date to a more readable format:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.toDateString();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-todatestring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>toISOString()</h2>
+<p>The JavaScript <span class="hilight">toISOString()</span> method converts a Date object to a string, using the ISO standard format:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+x.toISOString();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-methods-toisostring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-date-and-time.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-math.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

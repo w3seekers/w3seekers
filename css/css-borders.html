@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Borders</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Borders</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-links.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-margins.html">Next &#10095;</a>
+</div><br>
+
+<p>The CSS border properties allow you to set the style, width and color of an element's border.</p>
+<p>The <a href="border.html" class="hilight">border</a> property is a shorthand property for the following individual border properties:</p>
+<ul>
+<li><a href="border-color.html" >border-color</a></li>
+<li><a href="border-style.html" >border-style</a></li>
+<li><a href="border-width.html" >border-width</a></li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  border: 5px solid red;
+}
+
+h2 {
+  border: 10px dotted blue;
+}
+
+p {
+  border: 10px double;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>CSS Border Style</h2>
+<p>The <a href="border-style.html" class="hilight">border-style</a> property defines the visual style of up to four different sides of a border.</p>
+<p>The following values are allowed:</p>
+<ul>
+<li><span class="hilight">none</span> - This is the default. No border will be applied.</li>
+<li><span class="hilight">hidden</span> - Same as none, except the case where table cells have collapsed borders and the two cells share a border.</li>
+<li><span class="hilight">dotted</span> - Specifies a dotted border.</li>
+<li><span class="hilight">dashed</span> - Specifies a dashed border.</li>
+<li><span class="hilight">solid</span> - Specifies a solid border.</li>
+<li><span class="hilight">double</span> - Specifies a double border.</li>
+<li><span class="hilight">groove</span> - Specifies a 3D grooved border.</li>
+<li><span class="hilight">ridge</span> - Specifies a 3D ridged border.</li>
+<li><span class="hilight">inset</span> - Specifies a 3D inset border.</li>
+<li><span class="hilight">outset</span> - Specifies a 3D outset border.</li>
+</ul>
+<p>The <span class="hilight">border-style</span> property can have from one to four values (for the top border, right border, bottom border, and the left border).</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  border-style: dashed;
+}
+
+p {
+  border-style: dotted;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border-style" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>CSS Border Width</h2>
+<p>The <a href="border-width.html" class="hilight">border-width</a> property sets the width of an element’s complete border.</p>
+<p>The following values are allowed:</p>
+<ul>
+<li><span class="hilight">medium</span> - This is default. Specifies a medium border.</li>
+<li><span class="hilight">thin</span> - Specifies a thin border.</li>
+<li><span class="hilight">thick</span> - Specifies a thick border.</li>
+<li><span class="hilight">length</span> - Specifies a length value in px, pt, cm, em, etc. Negative values are not allowed.</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  border-style: dashed;
+  border-width: thick;
+}
+
+div {
+  border-style: solid;
+  border-style: dotted;
+  border-width: thin;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>CSS Border Color</h2>
+<p>The color can be set by:</p>
+<ul>
+<li>color keyword (name) - specify a color name, like "red"</li>
+<li>HEX - specify a HEX value, like "#ff0000"</li>
+<li>RGB - specify a RGB value, like "rgb(255,0,0)"</li>
+<li>HSL - specify a HSL value, like "hsl(0, 100%, 50%)"</li>
+<li>HWB - specify a HWB value, like "hwb(0, 100%, 50%)"</li>
+<li>transparent</li>
+</ul>
+<p>See <a href="css-colors.html" class="hilight">CSS colors chapter</a> for more detail related colors.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.exmp1 {
+  border-style: solid;
+  border-color: red;
+}
+.exmp2 {
+  border-style: solid;
+  border-color: red green;
+}
+.exmp3 {
+  border-style: solid;
+  border-color: red green blue;
+}
+.exmp4 {
+  border-style: solid;
+  border-color: red green blue yellow;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border-color" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The border-color property can have from one to four values (for the top border, right border, bottom border, and the left border).</p>
+<p><b>Note:</b> If <span class="hilight">border-color</span> is not set, it inherits the color of the element.</p>
+
+<br><hr><br>
+
+<h2>CSS Border Image</h2>
+<p>The <a href="border-image.html" class="hilight">border-image</a> CSS property draws an image around a given element. It replaces the element's regular border.</p>
+<p>The <span class="hilight">border-image</span> property is a shorthand for the following CSS properties:</p>
+<ul>
+<li><a href="border-image-outset.html" >border-image-outset</a></li>
+<li><a href="border-image-repeat.html" >border-image-repeat</a></li>
+<li><a href="border-image-slice.html" >border-image-slice</a></li>
+<li><a href="border-image-source.html" >border-image-source</a></li>
+<li><a href="border-image-width.html" >border-image-width</a></li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#example1 { 
+  border: 10px solid transparent;
+  padding: 10px;
+  border-image: url(border.png) 30 round;
+}
+
+#example2 { 
+  border: 10px solid transparent;
+  padding: 10px;
+  border-image: url(border.png) 30 stretch;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border-image" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>CSS Border Radius</h2>
+<p>The <a href="border-radius.html" class="hilight">border-radius</a> CSS property rounds the corners of an element's outer border edge.</p>
+<p>You can set a single radius to make circular corners, or two radius to make elliptical corners.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#example1 {
+  border: 2px solid red;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+#example2 {
+  border: 2px solid red;
+  padding: 10px;
+  border-radius: 50px 25px;
+}
+
+#example3 {
+  border: 2px solid red;
+  padding: 10px;
+  border-radius: 50px 25px 10px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border-radius" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> Read more about <a href="border-radius.html" class="hilight">border-radius</a>.</p>
+
+<br><hr><br>
+
+<h2>All CSS Border Properties</h2>
+
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="border.html">border</td>
+<td>Defines in a shorthand form the border-color, border-style and border-width for all four sides of an element’s border.</td>
+</tr>
+<tr>
+<td><a href="border-bottom.html">border-bottom</td>
+<td>A shorthand property for border-bottom-width, border-bottom-style and border-bottom-color.</td>
+</tr>
+<tr>
+<td><a href="border-bottom-color.html">border-bottom-color</td>
+<td>Defines the color of an element’s bottom border.</td>
+</tr>
+<tr>
+<td><a href="border-bottom-left-radius.html">border-bottom-left-radius</td>
+<td>Defines the radius of the border of the bottom-left corner.</td>
+</tr>
+<tr>
+<td><a href="border-bottom-right-radius.html">border-bottom-right-radius</td>
+<td>Defines the radius of the border of the bottom-right corner.</td>
+</tr>
+<tr>
+<td><a href="border-bottom-style.html">border-bottom-style</td>
+<td>Sets the line style of an element's bottom border.</td>
+</tr>
+<tr>
+<td><a href="border-bottom-width.html">border-bottom-width</td>
+<td>Sets the width of the bottom border of an element.</td>
+</tr>
+<tr>
+<td><a href="border-collapse.html">border-collapse</td>
+<td>sets whether cells inside a <a href="/html/table.html" class="hilight">&lt;table&gt;</a> have shared or separate borders.</td>
+</tr>
+<tr>
+<td><a href="border-color.html">border-color</td>
+<td>A shorthand property for setting the individual border color properties.</td>
+</tr>
+<tr>
+<td><a href="border-image.html">border-image</td>
+<td>Sets the distance by which an element's border image is set out from its border box.</td>
+</tr>
+<tr>
+<td><a href="border-image-outset.html">border-image-outset</td>
+<td>Sets the distance by which an element's border image is set out from its border box.</td>
+</tr>
+<tr>
+<td><a href="border-image-repeat.html">border-image-repeat</td>
+<td>Defines how the edge regions of a source image are adjusted to fit the dimensions of an element's border image.</td>
+</tr>
+<tr>
+<td><a href="border-image-slice.html">border-image-slice</td>
+<td>Divides the image specified by border-image-source into regions.</td>
+</tr>
+<tr>
+<td><a href="border-image-source.html">border-image-source</td>
+<td>Sets the source image used to create an element's border image.</td>
+</tr>
+<tr>
+<td><a href="border-image-width.html">border-image-width</td>
+<td>Specifies the width of an element's border image.</td>
+</tr>
+<tr>
+<td><a href="border-left.html">border-left</td>
+<td>A shorthand property for all the border-left-* properties.</td>
+</tr>
+<tr>
+<td><a href="border-left-color.html">border-left-color</td>
+<td>Defines the color of an element’s left border.</td>
+</tr>
+<tr>
+<td><a href="border-left-style.html">border-left-style</td>
+<td>Defines the style for the left border of an element.</td>
+</tr>
+<tr>
+<td><a href="border-left-width.html">border-left-width</td>
+<td>sets the width of an element’s left border.</td>
+</tr>
+<tr>
+<td><a href="border-radius.html">border-radius</td>
+<td>A shorthand property for the four border-*-radius properties.</td>
+</tr>
+<tr>
+<td><a href="border-right.html">border-right</td>
+<td>A shorthand property for all the border-right-* properties.</td>
+</tr>
+<tr>
+<td><a href="border-right-color.html">border-right-color</td>
+<td>Defines the color of an element’s right border.</td>
+</tr>
+<tr>
+<td><a href="border-right-style.html">border-right-style</td>
+<td>Defines the style for the right border of an element.</td>
+</tr>
+<tr>
+<td><a href="border-right-width.html">border-right-width</td>
+<td>Sets the width of an element’s right border.</td>
+</tr>
+<tr>
+<td><a href="border-spacing.html">border-spacing</td>
+<td>Defines the space between cells in a table.</td>
+</tr>
+<tr>
+<td><a href="border-style.html">border-style</td>
+<td>Defines the visual style of up to four different sides of a border.</td>
+</tr>
+<tr>
+<td><a href="border-top.html">border-top</td>
+<td>A shorthand property for border-top-width, border-top-style and border-top-color.</td>
+</tr>
+<tr>
+<td><a href="border-top-color.html">border-top-color</td>
+<td>Defines the color of an element’s top border.</td>
+</tr>
+<tr>
+<td><a href="border-top-left-radius.html">border-top-left-radius</td>
+<td>Defines the radius of the border of the top-left corner.</td>
+</tr>
+<tr>
+<td><a href="border-top-right-radius.html">border-top-right-radius</td>
+<td>Defines the radius of the border of the top-right corner.</td>
+</tr>
+<tr>
+<td><a href="border-top-style.html">border-top-style</td>
+<td>Sets the line style of an element's top border.</a>
+</tr>
+<tr>
+<td><a href="border-top-width.html">border-top-width</td>
+<td>Sets the width of the top border of an element.</td>
+</tr>
+<tr>
+<td><a href="border-width.html">border-width</td>
+<td>Sets the width of an element’s complete border.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="css-links.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-margins.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

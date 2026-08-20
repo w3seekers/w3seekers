@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Grid Containers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Grid Containers</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid-items.html">Next &#10095;</a>
+</div><br>
+
+<style type="text/css">
+.livedemogrid {
+  border: 2px dashed #0069FF;
+  display: grid;
+  padding: 10px;
+}
+.livedemogrid > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+
+<p>The grid-template-columns property specifies the track list for the grid’s columns, while grid-template-rows specifies the track list for the grid’s rows.</p>
+<img alt="rows and columns" src="css-grid-row-column.png">
+
+<br><hr><br>
+
+<h2>grid-template-columns</h2>
+<p>The <span class="hilight">grid-template-columns</span> property defines the line names and track sizing functions of the grid columns.</p>
+<br>
+<button onclick="livedemo('livedemo1','grid-template-columns','100px 100px auto')" class="lvbtn">100px 100px auto</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','1fr 1fr')" class="lvbtn">1fr 1fr</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','1fr 2fr')" class="lvbtn">1fr 2fr</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','50px 100px 1fr')" class="lvbtn">50px 100px 1fr</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','none')" class="lvbtn">none</button>
+<br><br>
+<div id="livedemo1" class="livedemogrid" style="max-width: 500px;grid-template-columns: 100px 100px auto;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: 100px 100px auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template-columns" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>grid-template-rows</h2>
+<p>The <span class="hilight">grid-template-rows</span> property defines the line names and track sizing functions of the grid rows.</p>
+<button onclick="livedemo('livedemo2','grid-template-rows','100px 100px 100px 200px 200px auto')" class="lvbtn">100px 100px 100px 200px 200px auto;</button>
+<button onclick="livedemo('livedemo2','grid-template-rows','1fr 1fr')" class="lvbtn">1fr 1fr</button>
+<button onclick="livedemo('livedemo2','grid-template-rows','1fr 150px')" class="lvbtn">1fr 150px</button>
+<button onclick="livedemo('livedemo2','grid-template-rows','none')" class="lvbtn">none</button>
+<br><br>
+<div id="livedemo2" class="livedemogrid" style="max-width: 500px;grid-template-rows: 100px 100px 100px 200px 200px auto;;">
+<div>1</div>
+<div>2</div>
+<div>3 Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-rows: 100px 100px 100px 200px 200px auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template-rows" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>grid-auto-columns and grid-auto-rows</h2>
+<p>If a grid item is positioned into a row or column that is not explicitly sized by <span class="hilight">grid-template-rows</span> or <span class="hilight">grid-template-columns</span>, implicit grid tracks are created to hold it.</p>
+<p>This can happen either by explicitly positioning into a row or column that is out of range, or by the auto-placement algorithm creating additional rows or columns.</p>
+<p>The <span class="hilight">grid-auto-columns</span> and <span class="hilight">grid-auto-rows</span> properties specify the size of such implicitly-created tracks.</p>
+<p><b>Note</b> - If multiple track sizes are given, the pattern is repeated as necessary to find the size of the implicit tracks.</p>
+
+<h3>grid-auto-rows:</h3>
+<button onclick="livedemo('livedemo3','grid-auto-rows','100px')" class="lvbtn">100px</button>
+<button onclick="livedemo('livedemo3','grid-auto-rows','1fr 2fr 5fr')" class="lvbtn">1fr 2fr 5fr</button>
+<button onclick="livedemo('livedemo3','grid-auto-rows','100px 150px 300px')" class="lvbtn">100px 150px 390px</button>
+<button onclick="livedemo('livedemo3','grid-auto-rows','10% 100px')" class="lvbtn">10% 100px</button>
+<button onclick="livedemo('livedemo3','grid-auto-rows','minmax(20%, 80vmax)')" class="lvbtn">minmax(20%, 80vmax)</button>
+<br><br>
+<div id="livedemo3" class="livedemogrid" style="max-width: 500px;grid-template-rows:50px;grid-auto-rows:100px;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-rows: 50px;
+  grid-auto-rows: 100px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-auto-rows" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3>grid-auto-column:</h3>
+<button onclick="livedemo('livedemo4','grid-auto-columns','100px')" class="lvbtn">100px</button>
+<button onclick="livedemo('livedemo4','grid-auto-columns','1fr 2fr 5fr')" class="lvbtn">1fr 2fr 5fr</button>
+<button onclick="livedemo('livedemo4','grid-auto-columns','100px 150px 300px')" class="lvbtn">100px 150px 390px</button>
+<button onclick="livedemo('livedemo4','grid-auto-columns','10% 100px')" class="lvbtn">10% 100px</button>
+<button onclick="livedemo('livedemo4','grid-auto-columns','minmax(20%, 80vmax)')" class="lvbtn">minmax(20%, 80vmax)</button>
+<br><br>
+<div id="livedemo4" class="livedemogrid" style="max-width:500px;grid-template-columns: 50px;grid-auto-columns: 75px 2fr 300px;grid-auto-flow: column;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: 50px;
+  grid-auto-columns: 75px 2fr 300px;
+  grid-auto-flow: column;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-auto-columns" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>grid-auto-flow</h2>
+<p>The <span class="hilight">grid-auto-flow</span> controls how the auto-placement algorithm works, specifying exactly how auto-placed items get flowed into the grid.</p>
+<button onclick="livedemo('livedemo5','grid-auto-flow','row')" class="lvbtn">row</button>
+<button onclick="livedemo('livedemo5','grid-auto-flow','column')" class="lvbtn">column</button>
+<button onclick="livedemo('livedemo5','grid-auto-flow','dense')" class="lvbtn">dense</button>
+<button onclick="livedemo('livedemo5','grid-auto-flow','row dense')" class="lvbtn">row dense</button>
+<button onclick="livedemo('livedemo5','grid-auto-flow','column dense')" class="lvbtn">column dense</button>
+<br><br>
+<div id="livedemo5" class="livedemogrid" style="max-width: 500px;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(4, 1fr);
+grid-auto-flow: row;">
+<div>1</div>
+<div>2</div>
+<div style="grid-column:span 3;grid-row:span 3;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-auto-flow: row;
+}
+
+.item3 {
+  grid-column:span 3;
+  grid-row:span 3;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-auto-flow" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>grid-template-areas</h2>
+<p>The <span class="hilight">grid-template-area</span> specifies named grid areas, which are not associated with any particular grid item, but can be referenced from the grid-placement properties.</p>
+<p>The syntax of the grid-template-areas property also provides a visualization of the structure of the grid, making the overall layout of the grid container easier to understand.</p>
+<style type="text/css">
+#livedemo6 {
+display: grid;
+border: 2px dashed #ddd;
+padding: 10px;
+grid-gap: 10px;
+grid-template-areas: 
+"header header header"
+"nav nav nav"
+"column1 column2 column3"
+"footer footer footer";
+}
+#livedemo6 > div {
+  background-color: #0069FF;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 16px;
+}
+.item1 { grid-area: header; }
+.item2 { grid-area: nav; }
+.item3 { grid-area: column1; }
+.item4 { grid-area: column2; }
+.item5 { grid-area: column3; }
+.item6 { grid-area: footer; }
+</style>
+<div id="livedemo6">
+<div class="item1">Header</div>
+<div class="item2">Nav</div>
+<div class="item3">Column1</div>
+<div class="item4">Column2</div>
+<div class="item5">Column3</div>
+<div class="item6">Footer</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-areas: 
+  "header header header"
+  "nav nav nav"
+  "column1 column2 column3"
+  "footer footer footer";
+}
+
+.item1 { grid-area: header; }
+.item2 { grid-area: nav; }
+.item3 { grid-area: column1; }
+.item4 { grid-area: column2; }
+.item5 { grid-area: column3; }
+.item6 { grid-area: footer; }</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template-areas" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>grid-template</h2>
+<p>The <span class="hilight">grid-template</span> property is a shorthand for setting grid-template-columns, grid-template-rows, and grid-template-areas in a single declaration.</p>
+<p>It has several distinct syntax forms the following is simplified:</p>
+<pre class="syntax language-css" ><code>grid-template: none|grid-template-rows / grid-template-columns|grid-template-areas;</code></pre>
+<p><b>Note</b> - The grid shorthand accepts the same syntax, but also resets the implicit grid properties to their initial values.</p>
+<button onclick="livedemo('livedemo7','grid-template','auto 1fr / auto 1fr')" class="lvbtn">auto 1fr / auto 1fr</button>
+<button onclick="livedemo('livedemo7','grid-template','1fr 1fr / 1fr 1fr 1fr')" class="lvbtn">auto / 1fr 1fr 1fr</button>
+<button onclick="livedemo('livedemo7','grid-template','100px 1fr / 100px 100px 1fr')" class="lvbtn">100px 1fr / 100px 100px 1fr</button>
+<br><br>
+<div id="livedemo7" class="livedemogrid" style="grid-template:auto 1fr / auto 1fr;max-width:500px">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  border: 2px dashed #ddd;
+  padding: 10px;
+  grid-gap: 10px;
+  grid-template: auto 1fr / auto 1fr;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid-items.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

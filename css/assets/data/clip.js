@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  position: absolute;',
+'  clip: rect(0px,100px,55px,50px);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The clip Property</h1>',
+'',
+'<p><a href="fox.png" target="_blank">Original Image</a></p>',
+'',
+'<img src="fox.png" width="100" height="150">',
+'',
+'</body>',
+'</html>'
+].join('\n');

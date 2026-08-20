@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Text Properties</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Text Properties</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-shadows.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-2d-transforms.html">Next &#10095;</a>
+</div><br>
+
+<p>The CSS text properties are used to style texts.</p>
+<p>The following are some important CSS text properties:</p>
+<ul>
+<li><span class="hilight">text-indent</span></li>
+<li><span class="hilight">text-justify</span></li>
+<li><span class="hilight">text-overflow</span></li>
+<li><span class="hilight">text-transform</span></li>
+<li><span class="hilight">word-break</span></li>
+<li><span class="hilight">word-spacing</span></li>
+<li><span class="hilight">word-wrap</span></li>
+<li><span class="hilight">writing-mode</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>The CSS text-indent Property</h2>
+<p>The <span class="hilight">text-indent</span> property specifies the indent in the first line of a block-level element.</p>
+<h3>Syntax:</h3>
+<pre class="language-css"><code>text-indent: length;</code></pre>
+<p style="text-indent: 50px;border: 1px solid;padding: 10px;max-width:300px;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>The following example text-indent to 50px so paragraph will start 50px from left:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p {
+  max-width:300px;
+  border: 1px solid;
+  padding: 10px;
+  text-indent: 50px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-text-properties-text-indent" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>text-overflow</h2>
+<p>The <span class="hilight">text-overflow</span> property sets how hidden overflow content is signaled to users.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>text-overflow: clip|ellipsis;</code></pre>
+<h3>text-overflow: clip (default):</h3>
+<p style="white-space:nowrap;width:200px;overflow:hidden;text-overflow:clip;border:1px solid black;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>text-overflow: ellipsis:</h3>
+<p style="white-space:nowrap;width:200px;overflow:hidden;text-overflow:ellipsis;border:1px solid black;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  white-space: nowrap;
+  width: 200px;
+  overflow: hidden;
+  text-overflow: clip;
+  border: 1px solid black;
+}
+
+.example2 {
+  white-space: nowrap;
+  width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border: 1px solid black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=text-overflow" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>text-transform</h2>
+<p>The <span class="hilight">text-transform</span> property transforms the case of the affected text.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>text-transform: capitalize|uppercase|lowercase;</code></pre>
+<h3>text-transform: uppercase;</h3>
+<p style="text-transform: uppercase">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>text-transform: lowercase;</h3>
+<p style="text-transform: lowercase">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>text-transform: capitalize;</h3>
+<p style="text-transform: capitalize">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  text-transform: uppercase;
+}
+
+.example2 {
+  text-transform: lowercase;
+}
+
+.example3 {
+  text-transform: capitalize;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=text-transform" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>word-break</h2>
+<p>The <span class="hilight">word-break</span> property sets whether line breaks appear wherever the text would otherwise overflow its content box.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>word-break: normal|break-all|keep-all|break-word;</code></pre>
+<h3>word-break: break-all;</h3>
+<p style="width:50px;border:1px solid black;word-break: break-all;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>word-break: keep-all;</h3>
+<p style="width:50px;border:1px solid black;word-break: keep-all;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>word-break: break-word;</h3>
+<p style="width:50px;border:1px solid black;word-break: break-word;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  word-break: break-all;
+}
+
+.example2 {
+  word-break: keep-all;
+}
+
+.example3 {
+  word-break: break-word;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=word-break" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>word-spacing</h2>
+<p>The <span class="hilight">word-spacing</span> property sets the spacing between words.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>word-spacing: normal|length;</code></pre>
+<h3>word-spacing: normal; (default)</h3>
+<p style="word-spacing: normal;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>word-spacing: 50px;</h3>
+<p style="word-spacing: 50px;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  word-spacing: normal;
+}
+
+.example2 {
+  word-spacing: 50px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=word-spacing" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>word-wrap</h2>
+<p>The <span class="hilight">word-wrap</span> property applies to inline elements, setting whether the browser should insert line breaks within an otherwise unbreakable string to prevent text from overflowing its line box.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>word-wrap: normal|break-word;</code></pre>
+<h3>word-wrap: normal; (default)</h3>
+<p style="word-wrap:normal;width:50px;border:1px solid black">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>word-wrap: break-word;</h3>
+<p style="word-wrap:break-word;width:50px;border:1px solid black">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  word-wrap: normal;
+  width: 50px;
+  border: 1px solid black
+}
+
+.example2 {
+  word-wrap: break-word;
+  width: 50px;
+  border: 1px solid black
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=word-wrap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>writing-mode</h2>
+<p>The <span class="hilight">writing-mode</span> property sets whether lines of text are laid out horizontally or vertically, as well as the direction in which blocks progress.</p>
+<p>When set for an entire document, it should be set on the root element (html element for HTML documents).</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>writing-mode: horizontal-tb|vertical-rl|vertical-lr;</code></pre>
+<h3>writing-mode: horizontal-tb;</h3>
+<p style="writing-mode: horizontal-tb;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>writing-mode: vertical-rl;;</h3>
+<p style="max-height:100px;writing-mode: vertical-rl;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<h3>writing-mode: vertical-lr;</h3>
+<p style="max-height:100px;writing-mode: vertical-lr;">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  writing-mode: horizontal-tb;
+}
+
+.example2 {
+  writing-mode: vertical-rl;
+}
+
+.example3 {
+  writing-mode: vertical-lr;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=writing-mode" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Text Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="text-indent.html">text-indent</a></td>
+<td>Specifies the indent in the first line of a block-level element.</td>
+</tr>
+<tr>
+<td><a href="text-justify.html">text-justify</a></td>
+<td>Sets what type of justification should be applied to text when text-align: justify; is set on an element.</td>
+</tr>
+<tr>
+<td><a href="text-overflow.html">text-overflow</a></td>
+<td>Sets how hidden overflow content is signaled to users.</td>
+</tr>
+<tr>
+<td><a href="text-transform.html">text-transform</a></td>
+<td>Controls the capitalization of text.</td>
+</tr>
+<tr>
+<td><a href="word-break.html">word-break</a></td>
+<td>Sets whether line breaks appear wherever the text would otherwise overflow its content box.</td>
+</tr>
+<tr>
+<td><a href="word-spacing.html">word-spacing</a></td>
+<td>Sets the spacing between words.</td>
+</tr>
+<tr>
+<td><a href="word-wrap.html">word-wrap</a></td>
+<td>Sets unbreakable words to be broken and wrap to the next line.</td>
+</tr>
+<tr>
+<td><a href="writing-mode.html">writing-mode</a></td>
+<td>Sets whether lines of text are laid out horizontally or vertically, as well as the direction in which blocks progress.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-shadows.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-2d-transforms.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

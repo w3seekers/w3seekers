@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 2021 (ES12) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 2021 (ES12)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es11.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es13.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript original version name is ECMAScript 2021, version is ES12.</p>
+<p>The following features were introduced in ECMAScript 2021:</p>
+
+<ul>
+<li><a href="#target1" class="hilight">String.prototype.replaceAll</a></li>
+<li><a href="#target2" class="hilight">promise.any()</a></li>
+<li><a href="#target3" class="hilight">AggregateError</a></li>
+<li><a href="#target4" class="hilight">New logical assignment operators</a></li>
+<li><a href="#target5" class="hilight">Underscores (_) as separators</a></li>
+<li>WeakRef</li>
+<li>FinalizationRegistry</li>
+<li><a href="#target6" class="hilight">Array.prototype.sort improvements</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>String.prototype.replaceAll</h2>
+<p><span class="hilight">String.replace()</span> only replaces the first occurrence of a string.</p>
+<p>But <span class="hilight">String.replaceAll()</span> allows to replace all matches of a regular expression or a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"aabbaabb".replaceAll("b", "c");  // Returns aaccaacc</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-replaceall" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>promise.any()</h2>
+<p>The <span class="hilight">Promise.any()</span> returns a Promise that is fulfilled as soon as the first Promise in an iterable of Promises is fulfilled.</p>
+<p>We use <span class="hilight">Promise.any()</span> when we are only interested in the first fulfilled Promise among several.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const promise1 = new Promise((resolve, reject) => {
+  setTimeout(resolve, 1000, "First promises");
+});
+
+const promise2 = new Promise((resolve, reject) => {
+  setTimeout(resolve, 3000, "Second promises");
+});
+
+let promises = [promise1, promise2];
+
+Promise.any(promises).then((firstResolved) => {
+  document.getElementById("demo").innerHTML = firstResolved;  // Returns First promises
+})</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-promise-any" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>AggregateError</h2>
+<p>If there are only rejections, they are put into an <span class="hilight">AggregateError</span> which becomes the rejection value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const promise1 = new Promise((resolve, reject) => {
+  setTimeout(reject, 1000, "1 second");
+});
+
+const promise2 = new Promise((resolve, reject) => {
+  setTimeout(reject, 2000, "2 second");
+});
+
+let promises = [promise1, promise2];
+
+Promise.any(promises).then((firstResolved) => {
+  console.log(firstResolved);
+}).catch((err) => { document.getElementById("demo").innerHTML = err }) // outputs error: AggregateError: All promises were rejected</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-aggregateerror" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target4"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>New logical assignment operators</h2>
+<p>ECMAScript 2021 introduced the logical assignment operators: <span class="hilight">||</span>, <span class="hilight">??</span>, and <span class="hilight">&&</span>.</p>
+<h3>And assignment (&&=)</h3>
+<p>The and assignment operator (&&=) tests the left side of an expression.</p>
+<p>If the left side is <span class="hilight">true</span>, it assigns the right side of the expression.</p>
+<p>If the left side is <span class="hilight">false</span>, the operator does nothing.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+let y = "Hello";
+
+x &&= "JavaScript";  // Returns ""
+y &&= "JavaScript";  // Returns JavaScript</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-and-assignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Nullish assignment (??=)</h3>
+<p>You can use the nullish assignment operator to test a variable for being <span class="hilight">null</span> or <span class="hilight">undefined</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+let y = null;
+
+x ??= y;
+y ??= x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-nullish-assignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Or assignment (||=)</h3>
+<p>The <span class="hilight">Or</span> assignment operator is the opposite of the <span class="hilight">and</span> assignment operator.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+let y = "Hello";
+
+x ||= "JavaScript"; returns JavaScript
+y ||= "JavaScript";  // Returns Hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-or-assignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target5"><hr><br>
+
+<h2>Underscores (_) as separators</h2>
+<p>Numeric separators makes number to readable easily.</p>
+<p>There are to places were underscore separators can be used:</p>
+<ul>
+<li>Number literals</li>
+<li>Bigint literals</li>
+</ul>
+
+<h3>Numeric literal</h3>
+<p>JavaScript can’t use commas like natural languages, because that symbol is already taken.</p>
+<p>So, ECMAScript 2021 introduced the <span class="hilight">underscore</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 2_2;
+
+let z = x + y;  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-numeric-literal" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Bigint literals</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 877_475_90n;
+let y = x + 5n;  // Returns 87747595</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es12-bigint-literals" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target6"><hr><br>
+
+<h2>Array.prototype.sort improvements</h2>
+<p>The ECMAScript 2021 Specification is more exact in its description of how <span class="hilight">Array.prototype.sort</span> works.</p>
+
+<br><hr><br>
+
+<p>The <span class="hilight">WeakRef</span> and <span class="hilight">FinalizationRegistry</span> features are beyond the scope of this tutorial.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es11.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es13.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

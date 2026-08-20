@@ -1,0 +1,15 @@
+var content = [
+'# Heading level 1',
+'',
+'## Heading level 2',
+'',
+'This is paragraph.',
+'',
+'This is **bold text**.',
+'',
+'> This is blockquotes.',
+'',
+'1. Milk',
+'2. Orange',
+'3. Tomato',
+].join('\n');

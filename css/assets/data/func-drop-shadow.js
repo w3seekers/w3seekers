@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  width: 300px;',
+'  filter: drop-shadow(10px 10px 10px red);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The drop-shadow() Function</h1>',
+'',
+'<img src="flowers.jpg">',
+'',
+'</body>',
+'</html>'
+].join('\n');

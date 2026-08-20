@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onsubmit Event Attribute</h1>',
+'',
+'<p>When you submit the form, a function is triggered a alert box with some text.</p>',
+'',
+'<form action="action.php" onsubmit="myFunction()">',
+'	Enter name: <input type="text" name="fname">',
+'	<input type="submit" value="Submit">',
+'</form>',
+'',
+'<script>',
+'function myFunction() {',
+'  alert("The form has beed submitted");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

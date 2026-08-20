@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS PX to EM to REM TO Percentage TO Point Conversion</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS PX to EM to REM TO Percentage TO Point Conversion</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-animatable-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="css-color-names.html">Next &#10095;</a>
+</div><br>
+
+
+<style type="text/css">
+.pxemconverter{
+  height: 55px;
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.pxemconverter input{
+  height: 100%;
+  width: 100%;
+  outline: none;
+  padding: 0 50px 0 20px;
+  font-size: 20px;
+  caret-color: #58cff1;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  transition: all 0.1s ease;
+}
+.pxemconverter input::selection{
+  color: #fff;
+  background: #58cff1;	
+}
+.pxemconverter input:focus,
+.pxemconverter input:valid{
+  border-color: #58cff1;
+}
+.pxemconverter input::placeholder{
+  color: #c4c4c4;
+}
+.pxemconverter .counter{
+  position: absolute;
+  right: 3px;
+  width: 55px;
+  font-size: 20px;
+  color: #c4c4c4;
+  text-align: center;
+  border-left: 1px solid #d8d8d8;
+  pointer-events: none;
+}
+.pxemconverter input:valid ~ .counter{
+  color: #58cff1;
+  border-color: #58cff1;
+}
+.pxemconverter #dpx,
+.pxemconverter #dpx ~ .counter{
+  border-color: #3850B7;
+  color: #3850B7
+}
+.pxemconverter #dem,
+.pxemconverter #dem ~ .counter{
+  border-color: #00947E;
+  color: #00947E
+}
+.pxemconverter #drem,
+.pxemconverter #drem ~ .counter{
+  border-color: #257953;
+  color: #257953
+}
+.pxemconverter #dper,
+.pxemconverter #dper ~ .counter{
+  border-color: #CC0F35;
+  color: #CC0F35
+}
+.pxemconverter #dpoi,
+.pxemconverter #dpoi ~ .counter{
+  border-color: #296FA8;
+  color: #296FA8
+}
+.uctable th{background:black;color:white}
+.uctable td:nth-child(1){background:#EFF1FA;}
+.uctable td:nth-child(2){background:#EBFFFC;}
+.uctable td:nth-child(3){background:#EFFAF5;}
+.uctable td:nth-child(4){background:#FEECF0;}
+.uctable td:nth-child(5){background:#EFF5FB;}
+.dreset {
+background: white;
+color: #363636;
+padding: 8px;
+border: 5px solid #DBDBDB;
+border-radius: 5px;
+transition: all 0.1s ease;
+}
+.dreset:focus {
+border: 5px solid #3850B7;
+}
+</style>
+<form> 
+<div class="pxemconverter">
+  <input id="dpx" onkeyup="pxFunction(this)" value="16" type="number" placeholder="Pixel" maxlength="03" required>
+  <span class="counter">px</span>
+</div>
+<div class="pxemconverter">
+  <input id="dem" onkeyup="emFunction(this)" value="1" type="number" placeholder="RE" maxlength="03" required>
+  <span class="counter">em</span>
+</div>
+<div class="pxemconverter">
+  <input id="drem" onkeyup="remFunction(this)" value="1" type="number" placeholder="REM" maxlength="03" required>
+  <span class="counter">rem</span>
+</div>
+<div class="pxemconverter">
+  <input id="dper" onkeyup="perFunction(this)" value="100" type="number" placeholder="Percentage" maxlength="03" required>
+  <span class="counter">%</span>
+</div>
+<div class="pxemconverter">
+  <input id="dpoi" onkeyup="poiFunction(this)" value="12" type="number" placeholder="Point" maxlength="03" required>
+  <span class="counter">pt</span>
+</div>
+<button class="dreset" type="reset">Reset</button>
+</form>
+<script type="text/javascript">
+
+var px = document.getElementById("dpx");
+var em = document.getElementById("dem");
+var rem = document.getElementById("drem");
+var per = document.getElementById("dper");
+var poi = document.getElementById("dpoi");
+
+function pxFunction(x) {
+var x = x.value
+em.value =  x * 0.0625;
+rem.value = x * 0.0625;
+per.value = x * 6.25;
+poi.value = x * 0.75;
+}
+
+function emFunction(x) {
+var x = x.value
+px.value =  x * 16;
+rem.value = x * 1;
+per.value = x * 100;
+poi.value = x * 12;
+}
+
+function remFunction(x) {
+var x = x.value
+px.value =  x * 16;
+em.value = x * 1;
+per.value = x * 100;
+poi.value = x * 12;
+}
+
+function perFunction(x) {
+var x = x.value
+px.value = x * 0.16;
+em.value =  x * 0.01;
+rem.value = x * 0.01;
+poi.value = x * 0.12;
+}
+
+function poiFunction(x) {
+var x = x.value
+px.value = x * 1.33;
+em.value =  x * 0.0831;
+rem.value = x * 0.0831;
+per.value = x * 8.31;
+}
+</script>
+
+<h2>Unit Conversion Table</h2>
+<div class="overflow">
+<table class="uctable">
+<thead>
+<tr>
+<th>EM</th>
+<th>Pixel</th>
+<th>REM</th>
+<th>Percent</th>
+<th>Point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8px</td>
+<td>0.5em</td>
+<td>0.5rem</td>
+<td>50%</td>
+<td>6pt</td>
+</tr>
+<tr>
+<td>9px</td>
+<td>0.5625em</td>
+<td>0.5625rem</td>
+<td>56.25%</td>
+<td>6.75pt</td>
+</tr>
+<tr>
+<td>10px</td>
+<td>0.625em</td>
+<td>0.625rem</td>
+<td>62.50%</td>
+<td>7.5pt</td>
+</tr>
+<tr>
+<td>11px</td>
+<td>0.6875em</td>
+<td>0.6875rem</td>
+<td>68.75%</td>
+<td>8.25pt</td>
+</tr>
+<tr>
+<td>12px</td>
+<td>0.75em</td>
+<td>0.75rem</td>
+<td>75%</td>
+<td>9pt</td>
+</tr>
+<tr>
+<td>13px</td>
+<td>0.8125em</td>
+<td>0.8125rem</td>
+<td>81.25%</td>
+<td>9.75pt</td>
+</tr>
+<tr>
+<td>14px</td>
+<td>0.875em</td>
+<td>0.875rem</td>
+<td>87.50%</td>
+<td>10.50pt</td>
+</tr>
+<tr>
+<td>15px</td>
+<td>0.9375em</td>
+<td>0.9375rem</td>
+<td>93.75%</td>
+<td>11.25pt</td>
+</tr>
+<tr>
+<td>16px</td>
+<td>1em</td>
+<td>1rem</td>
+<td>100%</td>
+<td>12pt</td>
+</tr>
+<tr>
+<td>17px</td>
+<td>1.0625em</td>
+<td>1.0625rem</td>
+<td>106.25%</td>
+<td>12.75pt</td>
+</tr>
+<tr>
+<td>18px</td>
+<td>1.125em</td>
+<td>1.125rem</td>
+<td>112.50%</td>
+<td>13.5pt</td>
+</tr>
+<tr>
+<td>19px</td>
+<td>1.1875em</td>
+<td>1.1875rem</td>
+<td>118.75%</td>
+<td>14.25pt</td>
+</tr>
+<tr>
+<td>20px</td>
+<td>1.25em</td>
+<td>1.25rem</td>
+<td>125%</td>
+<td>15pt</td>
+</tr>
+<tr>
+<td>21px</td>
+<td>1.3125em</td>
+<td>1.3125rem</td>
+<td>131.25%</td>
+<td>15.75pt</td>
+</tr>
+<tr>
+<td>22px</td>
+<td>1.375em</td>
+<td>1.375rem</td>
+<td>137.50%</td>
+<td>16.50pt</td>
+</tr>
+<tr>
+<td>23px</td>
+<td>1.4375em</td>
+<td>1.4375rem</td>
+<td>143.75%</td>
+<td>17.25pt</td>
+</tr>
+<tr>
+<td>24px</td>
+<td>1.5em</td>
+<td>1.5rem</td>
+<td>150%</td>
+<td>18pt</td>
+</tr>
+<tr>
+<td>25px</td>
+<td>1.5625em</td>
+<td>1.5625rem</td>
+<td>156.25%</td>
+<td>18.75pt</td>
+</tr>
+<tr>
+<td>26px</td>
+<td>1.625em</td>
+<td>1.625rem</td>
+<td>162.50%</td>
+<td>19.5pt</td>
+</tr>
+<tr>
+<td>27px</td>
+<td>1.6875em</td>
+<td>1.6875rem</td>
+<td>168.75%</td>
+<td>20.25pt</td>
+</tr>
+<tr>
+<td>28px</td>
+<td>1.75em</td>
+<td>1.75rem</td>
+<td>175%</td>
+<td>21pt</td>
+</tr>
+<tr>
+<td>29px</td>
+<td>1.8125em</td>
+<td>1.8125rem</td>
+<td>181.25%</td>
+<td>21.75pt</td>
+</tr>
+<tr>
+<td>30px</td>
+<td>1.875em</td>
+<td>1.875rem</td>
+<td>187.50%</td>
+<td>22.5pt</td>
+</tr>
+<tr>
+<td>31px</td>
+<td>1.9375em</td>
+<td>1.9375rem</td>
+<td>193.75%</td>
+<td>23.25pt</td>
+</tr>
+<tr>
+<td>32px</td>
+<td>2em</td>
+<td>2rem</td>
+<td>200%</td>
+<td>24pt</td>
+</tr>
+<tr>
+<td>33px</td>
+<td>2.0625em</td>
+<td>2.0625rem</td>
+<td>206.25%</td>
+<td>24.75pt</td>
+</tr>
+<tr>
+<td>34px</td>
+<td>2.125em</td>
+<td>2.125rem</td>
+<td>212.50%</td>
+<td>25.5pt</td>
+</tr>
+<tr>
+<td>35px</td>
+<td>2.1875em</td>
+<td>2.1875rem</td>
+<td>218.75%</td>
+<td>26.25pt</td>
+</tr>
+<tr>
+<td>36px</td>
+<td>2.25em</td>
+<td>2.25rem</td>
+<td>225%</td>
+<td>27pt</td>
+</tr>
+<tr>
+<td>37px</td>
+<td>2.3125em</td>
+<td>2.3125rem</td>
+<td>231.25%</td>
+<td>27.75pt</td>
+</tr>
+<tr>
+<td>38px</td>
+<td>2.375em</td>
+<td>2.375rem</td>
+<td>237.50%</td>
+<td>28.5pt</td>
+</tr>
+<tr>
+<td>39px</td>
+<td>2.4375em</td>
+<td>2.4375rem</td>
+<td>243.75%</td>
+<td>29.25pt</td>
+</tr>
+<tr>
+<td>40px</td>
+<td>2.5em</td>
+<td>2.5rem</td>
+<td>250%</td>
+<td>30pt</td>
+</tr>
+<tr>
+<td>41px</td>
+<td>2.5625em</td>
+<td>2.5625rem</td>
+<td>256.25%</td>
+<td>30.75pt</td>
+</tr>
+<tr>
+<td>42px</td>
+<td>2.625em</td>
+<td>2.625rem</td>
+<td>262.50%</td>
+<td>31.5pt</td>
+</tr>
+<tr>
+<td>43px</td>
+<td>2.6875em</td>
+<td>2.6875rem</td>
+<td>268.75%</td>
+<td>32.25pt</td>
+</tr>
+<tr>
+<td>44px</td>
+<td>2.75em</td>
+<td>2.75rem</td>
+<td>275%</td>
+<td>33pt</td>
+</tr>
+<tr>
+<td>45px</td>
+<td>2.8125em</td>
+<td>2.8125rem</td>
+<td>281.25%</td>
+<td>33.75pt</td>
+</tr>
+<tr>
+<td>46px</td>
+<td>2.875em</td>
+<td>2.875rem</td>
+<td>287.50%</td>
+<td>34.5pt</td>
+</tr>
+<tr>
+<td>47px</td>
+<td>2.9375em</td>
+<td>2.9375rem</td>
+<td>293.75%</td>
+<td>35.25pt</td>
+</tr>
+<tr>
+<td>48px</td>
+<td>3em</td>
+<td>3rem</td>
+<td>300%</td>
+<td>36pt</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p class="note"><b>Note:</b> Pixel is a static measurement, while percent and EM are relative measurements.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="css-animatable-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="css-color-names.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

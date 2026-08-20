@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript String Search - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript String Search</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-string-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-numbers.html">Next &#10095;</a>
+</div><br>
+
+<p>The following are JavaScript search methods:</p>
+<ul>
+<li><a href="#target-search" class="hilight">search()</a></li>
+<li><a href="#target-includes" class="hilight">includes()</a></li>
+<li><a href="#target-startswith" class="hilight">startsWith()</a></li>
+<li><a href="#target-endswith" class="hilight">endsWith()</a></li>
+<li><a href="#target-indexof" class="hilight">indexOf()</a></li>
+<li><a href="#target-lastindexof" class="hilight">lastIndexOf()</a></li>
+<li><a href="#target-match" class="hilight">match()</a></li>
+</ul>
+
+<br id="target-search"><hr><br>
+
+<h2><span class="hilight">search()</span></h2>
+<p>The <span class="hilight">search()</span> method searches a string for a specified value and returns the position of the match, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.search("World"); // result: 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-includes"><hr><br>
+
+<h2><span class="hilight">includes()</span></h2>
+<p>Searches for a string and returns a boolean value and this method is case sensitive:</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>includes(searchvalue, start)</code></pre>
+<h3 class="hilight">Parameter Values:</h3>
+<div class="overflow">
+<table style="max-width: 300px;">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>searchvalue</td>
+<td>(Required) Specifies the string to search for.</td>
+</tr>
+<tr>
+<td>start</td>
+<td>Specifies the position to start the search. (Optional) Default value is 0.</td>
+</tr>
+</table>
+</div>
+<p>Returns true if the string contains the value, otherwise false:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.includes("World");  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-includes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-startswith"><hr><br>
+
+<h2><span class="hilight">startsWith()</span></h2>
+<p>The <span class="hilight">startsWith()</span> method returns true if a string begins with a specified value, otherwise it will returns false and this method is case sensitive..</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>startsWith(searchValue, start)</code></pre>
+<h3 class="hilight">Parameter Values</h3>
+<div class="overflow">
+<table style="max-width: 300px;">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>searchValue</td>
+<td>(Required)  Specifies the value to search for.</td>
+</tr>
+<tr>
+<td>start</td>
+<td>Specifies the position to start the search. (Optional) Default value is 0.</td>
+</tr>
+</table>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.startsWith("Hello");  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-startswith" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Second parameter will specifies the position to start the search:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.startsWith("World!", 6);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-startswith-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-endswith"><hr><br>
+
+<h2><span class="hilight">endsWith()</span></h2>
+<p>The <span class="hilight">endsWith()</span> method returns true if a string ends with a specified value, otherwise it will returns false:</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>endsWith(searchValue, length)</code></pre>
+<h3 class="hilight">Parameter Values</h3>
+<div class="overflow">
+<table style="max-width: 300px;">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>searchValue</td>
+<td>(Required)  Specifies the value to search for.</td>
+</tr>
+<tr>
+<td>length</td>
+<td>Specifies the length to search. (Optional)</td>
+</tr>
+</table>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.endsWith("World!");  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-endswith" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Second parameter specifies the length to search:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.endsWith("World!", 12);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-endswith-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-indexof"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+<h2><span class="hilight">indexOf()</span></h2>
+<p>The <span class="hilight">indexOf()</span> method returns the index of the first occurence of the substring in a string.</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>indexOf(searchValue, fromIndex)</code></pre>
+<h3 class="hilight">Parameter values:</h3>
+<div class="overflow">
+<table style="max-width: 300px;">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>searchValue</td>
+<td>Specifies the value to search for in the string. If no string is provided explicitly, "undefined" will be searched.</td>
+</tr>
+<tr>
+<td>fromIndex</td>
+<td>The index to start the search at. By default it is 0. (optional)</td>
+</tr>
+</table>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World and hello Earth!";
+
+x.indexOf("hello");  // Result: 16</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-indexof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Second parameter specifies the index to start the search at. By default it is 0. If fromIndex &lt; 0, the search starts at index 0:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World and hello Earth!";
+
+x.indexOf("hello", 17);  // Result: -1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-indexof-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> return <span class="hilight">-1</span> if the text is not found.</p>
+
+<br id="target-lastindexof"><hr><br>
+
+<h2><span class="hilight">lastIndexOf()</span></h2>
+<p>The <span class="hilight">lastIndexOf()</span> method returns the last index of occurence of a given substring in the string.</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>lastIndexOf(searchValue, fromIndex)</code></pre>
+<h3 class="hilight">Parameter values:</h3>
+<div class="overflow">
+<table style="max-width: 300px;">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>searchValue</td>
+<td>Specifies the value to search for in the given string.</td>
+</tr>
+<tr>
+<td>fromIndex</td>
+<td>Specifies the index to start searching the string backwards. By default it is +Infinity. (optional)</td>
+</tr>
+</table>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World and hello Earth!";
+
+x.lastIndexOf("hello");  // Result: 16</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-lastindexof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Second parameter specifies the index to start searching the string backwards.</p>
+<ul>
+<li>If fromIndex <span class="hilight">&gt;=</span> string.length, the whole string is searched.</li>
+<li>If fromIndex <span class="hilight">&lt; 0</span>, it is considered to be the same as 0.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World and hello Earth!";
+
+x.lastIndexOf("hello", 10);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-lastindexof-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target-match"><hr><br>
+
+<h2><span class="hilight">match()</span></h2>
+<p>The <span class="hilight">match()</span> method returns the result of matching a string against a regular expression.</p>
+<p>Returns an Array containing the matches, one item for each match or returns null if no match is found.</p>
+<p>If you don't give any parameters, match() returns [""].</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>match(regExp)</code></pre>
+<h3 class="hilight">Parameter values:</h3>
+<div class="overflow">
+<table style="max-width: 300px;">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>regExp</td>
+<td>A regular expression object (Argument is implicitly converted to RegExp if it is a non-RegExp object)</td>
+</tr>
+</table>
+</div>
+<p>Using global and case-insensitive regular expression:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello world and hello earth!";
+
+x.match(/hello/gi);  result: Hello,hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-search-match" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>This are are the commonly used JavaScript String Search methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>search()</td>
+<td>Searches for a string and returns a position of a match</td>
+</tr>
+<tr>
+<td>includes()</td>
+<td>Searches for a string and returns a boolean value</td>
+</tr>
+<tr>
+<td>startsWith()</td>
+<td>Returns true if a string begins with a specified value, otherwise it will returns false and this method is case sensitive.</td>
+</tr>
+<tr>
+<td>endsWith()</td>
+<td>Returns true if a string ends with a specified value, otherwise it will returns false.</td>
+</tr>
+<tr>
+<td>indexOf()</td>
+<td>Returns the index of the first occurence of the substring in a string.</td>
+</tr>
+<tr>
+<td>lastIndexOf()</td>
+<td>Returns the last index of occurence of a given substring in the string.</td>
+</tr>
+<tr>
+<td>match</td>
+<td>Returns the result of matching a string against a regular expression.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-string-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-numbers.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

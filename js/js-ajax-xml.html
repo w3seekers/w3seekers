@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript AJAX XML - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript AJAX XML</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-ajax-response.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-intro.html">Next &#10095;</a>
+</div><br>
+
+
+<p>AJAX can be used for interact with an XML file.</p>
+<p>The following example will show how a web page can fetch information from an XML file with AJAX:</p>
+<p>The loadUser() function creates an <span class="hilight">XMLHttpRequest</span> object, adds the function to be executed when the server response is ready, and sends the request off to the server:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function loadUser() {
+  const xhttp = new XMLHttpRequest();
+  xhttp.onload = function() {
+    myFunction(this);
+  }
+  xhttp.open("GET", "js-ajax.xml");
+  xhttp.send();
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<p>When the server response is ready, an HTML table is built, nodes (elements) are extracted from the XML file, and it finally updates the element "demo" with the HTML table filled with XML data:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(xml) {
+const xmlUser = xml.responseXML;
+const x = xmlUser.getElementsByTagName("person");
+let table="&lt;tr&gt;&lt;th&gt;First Name&lt;/th&gt;&lt;th&gt;Last Name&lt;/th&gt;&lt;/tr&gt;";
+
+for (let i = 0; i &lt;x.length; i++) { 
+  table += "&lt;tr&gt;&lt;td&gt;" +
+  x[i].getElementsByTagName("firstname")[0].childNodes[0].nodeValue +
+  "&lt;/td&gt;&lt;td&gt;" +
+  x[i].getElementsByTagName("lastname")[0].childNodes[0].nodeValue +
+  "&lt;/td&gt;&lt;/tr&gt;";
+}
+
+document.getElementById("demo").innerHTML = table;
+
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-ajax-xml" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See <a href="js-ajax.xml" target="_blank" class="hilight">js-alax.xml</a> file.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-ajax-response.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-intro.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

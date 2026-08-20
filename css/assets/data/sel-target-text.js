@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'::target-text {',
+'  background-color: red;',
+'  color: white;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The ::target-text Selector</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy Hello World! text of the printing and typesetting industry.</p>',
+'',
+'<p>See <b>::target-text</b> demo <a href="sel-target-text-demo.html#:~:text=Hello%20World!" target="_blank">sel-target-text-demo.html#:~:text=Hello%20World!</a>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Arrow Function - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Arrow Function</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-this-keyword.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-classes.html">Next &#10095;</a>
+</div><br>
+
+
+<p>Arrow function were introduced in the ES6 version of JavaScript.</p>
+<p>It create functions in a cleaner way compared to regular functions.</p>
+
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>let functionName = (argument1, argument2, ... argumentN) => {
+  statement(s)
+}</code></pre>
+<p>If arrow function has single statement or expression:</p>
+<pre class="language-javascript"><code>let myFunction = (argument1, argument2, ... argumentN) => // single statement</code></pre>
+<p>Arrow shorter function syntax:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = (x, y) => x * y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note">By default arrow functions <span class="hilight">return</span> value. And This works only if the function has only one statement.</p>
+<p>Without arrow function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = function(x, y) {
+  return x * y;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>With arrow function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = (x, y) => {
+  return x * y;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Arrow Function Parameters</h2>
+<p>If you have parameters, you pass them inside the parentheses:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = (x, y) => x * y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you have only one parameter, you can skip the parentheses:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = x => 2 * x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>This allows you to create function without the function keyword, the return keyword, and the curly brackets.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// ES5
+var myFunction = function(x, y) {
+  return x * y;
+}
+
+// ES6
+let myFunction = (x, y) => x * y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<p>Arrow function without Argument:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = () => "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>You can create a function with multiple expression:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let age = 16;
+
+let myFunction = (age &lt; 18) ? () =&gt; "Not Eligible" : () => "Eligible";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>You can create function with multiple statements also, you have to use curly brackets <span class="hilight">{}</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = (x, y) => {
+  let sum = x * y;
+  return sum;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2><span class="hilight">this</span> with Arrow Function</h2>
+<p><span class="hilight">this</span> keyword refers to the function where it is called, see following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = () => {
+  this.name = "John";
+  this.age = 24;
+  return this.name + " " + this.age;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-this" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>You should not use arrow functions to create methods inside objects (this will returns undefined):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = {
+    name: "John",
+    age: 24,
+    user: () => {
+       return this.name + " " + this.age;
+    }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-method" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>This works fine:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let myFunction = {
+    name: "John",
+    age: 24,
+    user: function() {
+       return this.name + " " + this.age;
+    }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function-method-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Arrow functions was introduced in <span class="hilight">ES6</span>. So see the browsers support to use arrow functions:</p>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>Arrow Function</span>",
+"Chrome": "45",
+"Chrome Android": "105",
+"Edge": "12",
+"Firefox": "22",
+"Firefox Android": "104",
+"IE": "No",
+"Opera": "32",
+"Opera Android": "64",
+"Safari": "10",
+"Safari IOS": "10",
+"Samsung Internet Android": "5",
+"Webview Android": "105",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+
+<div class="btn-container">
+	<a class="btn left" href="js-this-keyword.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-classes.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

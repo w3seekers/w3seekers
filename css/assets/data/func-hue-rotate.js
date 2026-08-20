@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  width: 300px;',
+'  filter: hue-rotate(-0.25turn);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The hue-rotate() Function</h1>',
+'',
+'<img src="flowers.jpg">',
+'',
+'</body>',
+'</html>'
+].join('\n');

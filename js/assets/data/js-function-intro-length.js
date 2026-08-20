@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Function</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'function myFunction(a, b) {',
+'  return a * b',
+'}',
+'',
+'document.getElementById("demo").innerHTML = myFunction.length;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

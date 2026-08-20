@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Number Methods</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'document.getElementById("demo").innerHTML = ',
+'parseFloat("-2") + "<br>" +',
+'parseFloat("-2.22") + "<br>" +',
+'parseFloat("2") + "<br>" +',
+'parseFloat("2.22") + "<br>" +',
+'parseFloat("2 5 10") + "<br>" +',
+'parseFloat("2 years") + "<br>" +',
+'parseFloat("years 2");',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

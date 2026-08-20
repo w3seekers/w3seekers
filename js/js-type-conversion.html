@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Type Conversion - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Type Conversion</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-typeof.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bitwise.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, type conversion is the means converting data of one type to another:</p>
+<ul>
+<li>Converting Strings to Numbers</li>
+<li>Converting Numbers to Strings</li>
+<li>Converting Dates to Numbers</li>
+<li>Converting Numbers to Dates</li>
+<li>Converting Booleans to Numbers</li>
+<li>Converting Numbers to Booleans</li>
+</ul>
+
+<p>There are two types of type conversion in JavaScript.</p>
+<ul>
+<li><span class="hilight">Coercion conversion</span> -automatic conversion between types</li>
+<li><span class="hilight">Explicit Conversion</span> - manual type conversion</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Coercion Conversion</h2>
+<p>In JavaScript many operations automatically converts the <span class="hilight">operands/parameters</span> if their types don’t fit they are know as coercion conversion.</p>
+<p>For example, the multiplication operator coerces its operands to numbers:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "2" * "3";  // Result: 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Many <span class="hilight">built-in</span> functions coerce, too:</p>
+<p>For example, <span class="hilight">Number.parseInt()</span> coerces its parameter to a string before parsing it.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.parseInt(123.45);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The number 123.22 is converted to the string "123.22" before it is parsed. Parsing stops before the first non-digit character, which is why the result is "123".</p>
+
+<br><hr><br>
+
+<h2>Coercion Conversion to String</h2>
+<p>The following will automatically convert to <span class="hilight">String</span> dada type:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>
+'2' + 3  // Returns 23
+'2' + true  // Returns 2true
+'2' + undefined  // Returns 2undefined
+'2' + null  // Returns 2null</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-string" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> When a number is added to a string, JavaScript converts the number to a string before concatenation.</p>
+
+<br><hr><br>
+
+<h2>Coercion Conversion to Number</h2>
+<p>Numeric string used with (- / *) convert to <span class="hilight">Number</span> type:</p>
+
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>("4" - "2")  // Returns 2
+("4" - 2)  // Returns 2
+("4" * 2)  // Returns 8
+("4" / 2)  // Returns 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-number" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Non-numeric String Returns to NaN (Coercion)</h2>
+<p>JavaScript will convert non-numeric string to <span class="hilight">NaN</span> if you use (- / *):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>("Hello" - "World")  // Returns NaN
+("Hello" * "World")  // Returns NaN
+("Hello" / "World")  // Returns NaN
+("2" - "Hello")  // Returns NaN</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-nan" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Coercion Conversion Boolean to Number</h2>
+<p>JavaScript considers <span class="hilight">0</span> as <span class="hilight">false</span> and all non-zero number as <span class="hilight">true</span>.</p>
+<p>And, if <span class="hilight">true</span> is converted to a number, the result is always <span class="hilight">1</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>("2" - true)  // Returns 1
+(2 + true)   // Returns 3
+(2 - false)  // Returns 2
+(2 + false)  // Returns 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-boolean" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> If boolean is used, true is 1, false is 0.</p>
+
+<br><hr><br>
+
+<h2>null Conversion to Number (Coercion)</h2>
+<p><span class="hilight">null</span> is <span class="hilight">0</span> when used with number:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>(2 + null)  // Returns 2
+(2 * null)  // Returns 0
+(2 - null)  // Returns 2
+(2 / null)  // Returns Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-null" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>undefined used with number, boolean or null (Coercion)</h2>
+<p>Arithmetic operation of undefined with number, boolean or null gives <span class="hilight">NaN</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>(2 + undefined)     // NaN
+(2 - undefined)     // NaN
+(true + undefined)  // NaN
+(null + undefined)  // NaN</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-coercion-undefined" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Explicit Conversion</h2>
+<p>The type conversion that you do manually is known as <span class="hilight">explicit</span> type conversion.</p>
+<p>In JavaScript, explicit type conversions are done using <span class="hilight">built-in</span> methods.</p>
+
+<h2>Convert to Number</h2>
+<p>To convert numeric strings and boolean values to numbers, you can use <span class="hilight">Number()</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// These will convert
+Number('123')     // Returns 123
+Number('123e-1')  // Returns 12.3
+Number(Math.PI)   // Returns 3.141592653589793
+Number(true)      // Returns 1
+Number(false)     // Returns 0
+Number(null)      // Returns 0
+Number(" ")       // Returns 0
+
+// These will not convert
+Number("22+32")  // Returns NaN
+Number("22 32")  // Returns NaN
+Number("John")   // Returns NaN
+Number(undefined)  // Returns NaN
+Number(NaN)  // Returns NaN</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-explicit" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can also convert strings to numbers by using <span class="hilight">parseInt()</span>, <span class="hilight">parseFloat()</span>, <span class="hilight">unary operator</span> + and <span class="hilight">Math.floor()</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>parseInt("2.2")    // Returns 2
+parseFloat("2.2")  // Returns 2.2
+Math.floor("2.2")  // Returns 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-explicit-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">unary</span> + operator can be used to convert a variable to a number:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "2";  // y is a string
+let y = + x;  // x is a number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-explicit-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Convert to String</h2>
+<p>You can convert other data types to strings by using either <span class="hilight">String()</span> or <span class="hilight">toString()</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>String(123);  // Returns 123
+String(2 + 4);  // Returns 6
+
+//other data types to string
+String(null);  // Returns null
+String(undefined);  // Returns undefined
+String(NaN);  // Returns NaN
+String(true);  // Returns true
+String(false);  // Returns false
+
+// using toString()
+(123).toString();  // Returns 123
+true.toString();  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-explicit-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">String()</span> takes null and undefined and converts them to string. However, <span class="hilight">toString()</span> gives error when null are passed.</p>
+
+<br><hr><br>
+
+<h2>Convert to Boolean</h2>
+<p>You can convert any other data type to boolean by using <span class="hilight">Boolean()</span> method.</p>
+<p>In JavaScript, <span class="hilight">undefined</span>, <span class="hilight">null</span>, <span class="hilight">0</span>, <span class="hilight">NaN</span>, <span class="hilight">" "</span> converts to <span class="hilight">false</span> and other values converted to <span class="hilight">true</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Boolean("");  // Returns false
+Boolean(0);   // Returns false
+Boolean(undefined);  // Returns false
+Boolean(null);  // Returns false
+Boolean(NaN);  // Returns false
+
+Boolean(324);  // Returns true
+Boolean("hello");  // Returns true
+Boolean(" ");  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-explicit-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Converting to Dates</h2>
+<p>You can use <span class="hilight">Number()</span> and <span class="hilight">String()</span> method to convert dates to numbers and strings:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = new Date();
+
+Number(x.getDate());
+Number(x.getDay());
+Number(x.getFullYear());
+Number(x.getHours());
+Number(x.getMilliseconds());
+Number(x.getMinutes());
+Number(x.getMonth());
+Number(x.getSeconds());
+Number(x.getTime());
+
+String(x.getDate());
+String(x.getDay());
+String(x.getFullYear());
+String(x.getHours());
+String(x.getMilliseconds());
+String(x.getMinutes());
+String(x.getMonth());
+String(x.getSeconds());
+String(x.getTime());;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-type-conversion-explicit-date" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Type Conversion Table</h2>
+<p>The table shows the conversion of different values to String, Number, and Boolean in JavaScript:</p>
+<p class="hilight">Highlighted is not expected.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Original<br>Value</th>
+<th>Converted<br>to Number</th>
+<th>Converted<br>to String</th>
+<th>Converted<br>to Boolean</th>
+</tr>
+<tr>
+<td>false</td>
+<td>0</td>
+<td>&quot;false&quot;</td>
+<td>false</td>
+</tr>
+<tr>
+<td>true</td>
+<td>1</td>
+<td>&quot;true&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>&quot;0&quot;</td>
+<td>false</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>&quot;1&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>&quot;0&quot;</td>
+<td>0</td>
+<td>&quot;0&quot;</td>
+<td class="hilight">true</td>
+</tr>
+<tr>
+<td>&quot;000&quot;</td>
+<td>0</td>
+<td>&quot;000&quot;</td>
+<td class="hilight">true</td>
+</tr>
+<tr>
+<td>&quot;1&quot;</td>
+<td>1</td>
+<td>&quot;1&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>NaN</td>
+<td>NaN</td>
+<td>&quot;NaN&quot;</td>
+<td>false</td>
+</tr>
+<tr>
+<td>Infinity</td>
+<td>Infinity</td>
+<td>&quot;Infinity&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>-Infinity</td>
+<td>-Infinity</td>
+<td>&quot;-Infinity&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>&quot;&quot;</td>
+<td class="hilight">0</td>
+<td>&quot;&quot;</td>
+<td class="hilight">false</td>
+</tr>
+<tr>
+<td>&quot;2&quot;</td>
+<td>2</td>
+<td>&quot;2&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>&quot;two&quot;</td>
+<td>NaN</td>
+<td>&quot;two&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>[ ]</td>
+<td class="hilight">0</td>
+<td>&quot;&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>[2]</td>
+<td class="hilight">2</td>
+<td>&quot;2&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>[1,2,3]</td>
+<td>NaN</td>
+<td>&quot;1,2,3&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>[&quot;two&quot;]</td>
+<td>NaN</td>
+<td>&quot;two&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>[&quot;one&quot;,&quot;two&quot;,&quot;three&quot;]</td>
+<td>NaN</td>
+<td>&quot;one,two,three&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>function(){}</td>
+<td>NaN</td>
+<td>&quot;function(){}&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>{ }</td>
+<td>NaN</td>
+<td>&quot;[object Object]&quot;</td>
+<td>true</td>
+</tr>
+<tr>
+<td>null</td>
+<td class="hilight">0</td>
+<td>&quot;null&quot;</td>
+<td>false</td>
+</tr>
+<tr>
+<td>undefined</td>
+<td>NaN</td>
+<td>&quot;undefined&quot;</td>
+<td>false</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-typeof.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bitwise.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

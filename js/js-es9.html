@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 2018 (ES9) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 2018 (ES9)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es8.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es10.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript original version name is ECMAScript 2019, version is ES9.</p>
+<p>The following are new features in ECMAScript 2018:</p>
+<ul>
+<li><a href="#target1" class="hilight">Asynchronous Iteration</a></li>
+<li><a href="#target2" class="hilight">Object Rest Properties</a></li>
+<li><a href="#target3" class="hilight">Promise Finally</a></li>
+<li><a href="#target4" class="hilight">New RegExp Features</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>Asynchronous Iteration</h2>
+<p>Async iterators are like iterators, but this time, next() returns a promise.</p>
+<p>This promise resolves with the tuple { value, done }.</p>
+<p>A promise needs to be returned because, at the time, the iterator returns the values of value and done are unknown.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function asyncIterator() {
+  const array = [1, 2];
+  return {
+    next: function() {
+      if (array.length) {
+        return Promise.resolve({
+          value: array.shift(),
+          done: false
+        });
+      } else {
+        return Promise.resolve({
+          done: true
+        });
+      }
+    }
+  };
+}
+
+let iterator = asyncIterator();
+
+(async function() {
+    await iterator.next().then(console.log); // { value: 1, done: false }
+    await iterator.next().then(console.log); // { value: 2, done: false }
+    await iterator.next().then(console.log); // { done: true }
+})();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es9-asynchronous-iteration" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>Object Rest Properties (destructuring)</h2>
+<p>Rest properties for object destructuring assignment.</p>
+<p>When object-destructuring a value, we can now use rest syntax (<span class="hilight">...</span>) to get all previously unmentioned properties in an object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let { x, y, ...z } = { x: 1, y: 2, a: 3, b: 4, c: 5 };
+x; // 1
+y; // 2
+z; // { a: 3, b: 4, c: 5 }</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br id="target3"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Promise Finally</h2>
+<p>Promise API is extended by an optional finally block which is called in any case (after the Promise is resolved or is rejected).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function testFinally() {
+  return new Promise((resolve,reject) => resolve())
+}
+
+testFinally().then(() => console.debug("resolved")).finally(() => console.debug("finally"))
+// resolved
+// finally</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br id="target4"><hr><br>
+
+<h2>New RegExp Features</h2>
+<p>New Regular expression features:</p>
+<p><b>1.</b> RegExp named capture groups</p>
+<p>In addition to accessing groups by number, we can now name them and access them by name:</p>
+<pre class="language-javascript"><code>const obj = '---123---'.match(/(?&lt;digits&gt;[0-9]+)/)</code></pre>
+
+<p><b>2.</b> RegExp lookbehind assertions complement lookahead assertions:</p>
+<ul>
+<li><span class="hilight">Positive lookbehind:</span> - <span class="hilight">(?<=x)</span> matches if the current location is preceded by <span class="hilight">x</span>.</li>
+<li><span class="hilight">Negative lookbehind:</span> - <span class="hilight">(?&lt;!x)</span> matches if the current location is not preceded by <span class="hilight">(?&lt;!x)</span>.</li>
+</ul>
+<p><b>3.</b> s (dotAll) flag for regular expressions.</p>
+<p>The dot matches line terminators (by default, it doesn’t).</p>
+
+<p><b>4.</b> RegExp Unicode property escapes</p>
+<p>Syntax: \p{...}</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>/^\p{White_Space}+$/u.test("\n \t") + "<br>" +
+/^\p{Script=Greek}+$/u.test("ΩΔΨ") + "<br>" +
+/^\p{Lowercase_Letter}+$/u.test("hello") + "<br>" +
+/^\p{Uppercase_Letter}+$/u.test("HELLO");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es9" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es8.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es10.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

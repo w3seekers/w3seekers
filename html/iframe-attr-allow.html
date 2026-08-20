@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;iframe&gt; allow Attribute</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML &lt;iframe&gt; allow Attribute</h1>
+
+<div class="btn-container clearfix">
+	<a class="btn-2 left" href="iframe.html">&#10094;  HTML &lt;iframe&gt; tag</a>
+</div>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe src="https://example.com" allow="geolocation 'self' https://examplea.com https://exampleb.com; fullscreen 'none'"&gt;
+
+&lt;iframe src="https://example.com" allow="geolocation"&gt;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>Specifies a Permissions Policy for the <span class="hilight">&lt;iframe&gt;</span>. The policy defines what features are available to the <span class="hilight">&lt;iframe&gt;</span> (for example, access to the microphone, camera, battery, web-share, etc.) based on the origin of the request.</p>
+<p><b>Note:</b> A Permissions Policy specified by the allow attribute implements a further restriction on top of the policy specified in the Permissions-Policy header. It doesn't replace it.</p>
+
+<hr>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>&lt;iframe allow="directive 'allowlist'"&gt;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Attribute Values</h2>
+
+<h3>directive</h3>
+<p>The Permissions Policy directive to apply the allowlist to. The following are <span class="hilight">directives</span> list of the permitted directive names:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>accelerometer</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to gather information about the acceleration of the device through the Accelerometer interface.</td>
+</tr>
+<tr>
+<td>ambient-light-sensor</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to gather information about the amount of light in the environment around the device through the AmbientLightSensor interface.</td>
+</tr>
+<tr>
+<td>autoplay</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to autoplay media requested through the HTMLMediaElement interface. When this policy is disabled and there were no user gestures, the Promise returned by HTMLMediaElement.play() will reject with a DOMException. The autoplay attribute on <audio> and <video> elements will be ignored.</td>
+</tr>
+<tr>
+<td>battery</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the use of the Battery Status API is allowed. When this policy is disabled, the Promise returned by Navigator.getBattery() will reject with a NotAllowedError DOMException.</td>
+</tr>
+<tr>
+<td>camera</td>
+<td>Controls whether the current document is allowed to use video input devices. When this policy is disabled, the Promise returned by getUserMedia() will reject with a NotAllowedError DOMException.</td>
+</tr>
+<tr>
+<td>display-capture</td>
+<td>Controls whether or not the current document is permitted to use the getDisplayMedia() method to capture screen contents. When this policy is disabled, the promise returned by getDisplayMedia() will reject with a NotAllowedError if permission is not obtained to capture the display's contents.</td>
+</tr>
+<tr>
+<td>document-domain</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to set document.domain. When this policy is disabled, attempting to set document.domain will fail and cause a SecurityError DOMException to be thrown.</td>
+</tr>
+<tr>
+<td>encrypted-media</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Encrypted Media Extensions API (EME). When this policy is disabled, the Promise returned by Navigator.requestMediaKeySystemAccess() will reject with a DOMException.</td>
+</tr>
+<tr>
+<td>execution-while-not-rendered</td>
+<td><span class="hilight"> Experimental</span>. Controls whether tasks should execute in frames while they're not being rendered (e.g. if an iframe is hidden or has display: none set).</td>
+</tr>
+<tr>
+<td>execution-while-out-of-viewport</td>
+<td><span class="hilight"> Experimental</span>. Controls whether tasks should execute in frames while they're outside of the visible viewport.</td>
+</tr>
+<tr>
+<td>fullscreen</td>
+<td>Controls whether the current document is allowed to use Element.requestFullscreen(). When this policy is disabled, the returned Promise rejects with a TypeError.</td>
+</tr>
+<tr>
+<td>gamepad</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Gamepad API. When this policy is disabled, calls to Navigator.getGamepads() will throw a SecurityError DOMException, and the gamepadconnected and gamepaddisconnected events will not fire.</td>
+</tr>
+<tr>
+<td>geolocation</td>
+<td>Controls whether the current document is allowed to use the Geolocation Interface. When this policy is disabled, calls to getCurrentPosition() and watchPosition() will cause those functions' callbacks to be invoked with a GeolocationPositionError code of PERMISSION_DENIED.</td>
+</tr>
+<tr>
+<td>gyroscope</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to gather information about the orientation of the device through the Gyroscope interface.</td>
+</tr>
+<tr>
+<td>hid</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the WebHID API to connect to uncommon or exotic human interface devices such as alternative keyboards or gamepads.</td>
+</tr>
+<tr>
+<td>idle-detection</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Idle Detection API to detect when users are interacting with their devices, for example to report "available"/"away" status in chat applications.</td>
+</tr>
+<tr>
+<td>local-fonts</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to gather data on the user's locally-installed fonts via the Window.queryLocalFonts() method (see also the Local Font Access API).</td>
+</tr>
+<tr>
+<td>magnetometer</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to gather information about the orientation of the device through the Magnetometer interface.</td>
+</tr>
+<tr>
+<td>microphone</td>
+<td>Controls whether the current document is allowed to use audio input devices. When this policy is disabled, the Promise returned by MediaDevices.getUserMedia() will reject with a NotAllowedError DOMException.</td>
+</tr>
+<tr>
+<td>midi</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Web MIDI API. When this policy is disabled, the Promise returned by Navigator.requestMIDIAccess() will reject with a DOMException.</td>
+</tr>
+<tr>
+<td>payment</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Payment Request API. When this policy is enabled, the PaymentRequest() constructor will throw a SecurityError DOMException.</td>
+</tr>
+<tr>
+<td>picture-in-picture</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to play a video in a Picture-in-Picture mode via the corresponding API.</td>
+</tr>
+<tr>
+<td>publickey-credentials-get</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Web Authentication API to retrieve already stored public-key credentials, i.e. via navigator.credentials.get({publicKey: ..., ...}).</td>
+</tr>
+<tr>
+<td>screen-wake-lock</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use Screen Wake Lock API to indicate that device should not turn off or dim the screen.</td>
+</tr>
+<tr>
+<td>serial</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Web Serial API to communicate with serial devices, either directly connected via a serial port, or via USB or Bluetooth devices emulating a serial port.</td>
+</tr>
+<tr>
+<td>speaker-selection</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the Audio Output Devices API to list and select speakers.</td>
+</tr>
+<tr>
+<td>usb</td>
+<td><span class="hilight"> Experimental</span>. Controls whether the current document is allowed to use the WebUSB API.</td>
+</tr>
+<tr>
+<td>web-share</td>
+<td>Controls whether or not the current document is allowed to use the Navigator.share() of Web Share API to share text, links, images, and other content to arbitrary destinations of user's choice, e.g. mobile apps.</td>
+</tr>
+<tr>
+<td>xr-spatial-tracking</td>
+<td><span class="hilight"> Experimental</span>. Controls whether or not the current document is allowed to use the WebXR Device API to interact with a WebXR session.</td>
+</tr>
+</table>
+</div>
+
+
+<h3>allowlist</h3>
+<p>An allowlist is a list of origins that takes one or more of the following values contained in parentheses, separated by spaces:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>*</td>
+<td>The feature will be allowed in this document, and all nested browsing contexts (<span class="hilight">&lt;iframe&gt;</span>s) regardless of their origin.</td>
+</tr>
+<tr>
+<td>() (empty allowlist)</td>
+<td>The feature is disabled in top-level and nested browsing contexts. The equivalent for <span class="hilight">&lt;iframe&gt;</span> allow attributes is 'none'.</td>
+</tr>
+<tr>
+<td>self</td>
+<td>The feature will be allowed in this document, and in all nested browsing contexts (<span class="hilight">&lt;iframe&gt;</span>s) in the same origin only. The feature is not allowed in cross-origin documents in nested browsing contexts. self can be considered shorthand for https://your-site.example.com. The equivalent for <span class="hilight">&lt;iframe&gt;</span> allow attributes is self.</td>
+</tr>
+<tr>
+<td>src</td>
+<td>The feature will be allowed in this <span class="hilight">&lt;iframe&gt;</span>, as long as the document loaded into it comes from the same origin as the URL in its src attribute. This value is only used in the <span class="hilight">&lt;iframe&gt;</span> allow attribute, and is the default allowlist value in <span class="hilight">&lt;iframe&gt;</span>s.</td>
+</tr>
+<tr>
+<td>origin</td>
+<td>The feature is allowed for specific origins (for example, "https://a.example.com"). Origins should be separated by spaces. Note that origins in <span class="hilight">&lt;iframe&gt;</span> allow attributes are not quoted.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container clearfix">
+	<a class="btn-2 left" href="iframe.html">&#10094;  HTML &lt;iframe&gt; tag</a>
+</div>
+<script type="text/javascript">
+var browsersup = [{
+"Browsers": "<span class='hilight'>allow</span>",
+"Chrome": "Yes",
+"Chrome Android": "Yes",
+"Edge": "Yes",
+"Firefox": "Yes",
+"Firefox Android": "Yes",
+"IE": "<span class='nosup'>No</span>",
+"Opera": "Yes",
+"Opera Android": "N/A",
+"Safari": "Yes",
+"Safari IOS": "Yes",
+"Samsung Internet Android": "Yes",
+"Webview Android": "Yes",
+}]
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}]
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

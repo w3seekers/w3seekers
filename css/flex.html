@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS flex Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS flex Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="filter.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="flex-basis.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.item3 {
+  flex: 1 0 30%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=flex" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemoContainer {
+  display: flex;
+}
+.livedemoContainer > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+  flex: 1;
+}
+</style>
+<button onclick="livedemo('livedemo','flex','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo','flex','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo','flex','3')" class="lvbtn">3</button>
+<button onclick="livedemo('livedemo','flex','0 1 auto')" class="lvbtn">0 1 auto</button>
+<button onclick="livedemo('livedemo','flex','0 1 30%')" class="lvbtn">0 1 30%</button>
+<button onclick="livedemo('livedemo','flex','1 0 30%')" class="lvbtn">1 0 30%</button>
+<button onclick="livedemo('livedemo','flex','none')" class="lvbtn">none</button>
+<button onclick="livedemo('livedemo','flex','auto')" class="lvbtn">auto</button>
+<br><br>
+<button onclick="livedemo('livedemo','flex','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','flex','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','flex','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','flex','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','flex','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<div>1</div>
+<div>2</div>
+<div id="livedemo" style="color:white;flex: 1 0 30%;">3</div>
+<div>4</div>
+<div>5</div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">flex</span> is shorthand property sets how a flex item will grow or shrink to fit the space available in its flex container.</p>
+<p>The flex shorthand can better accommodate the most common cases.</p>
+<ul>
+<li><a href="flex-grow.html" class="hilight">flex-grow</a></li>
+<li><a href="flex-shrink.html" class="hilight">flex-shrink</a></li>
+<li><a href="flex-basis.html" class="hilight">flex-basis</a></li>
+</ul>
+<p>It specifies the components of a flexible length: the flex factors (grow and shrink) and the flex basis.</p>
+<p>When a box is a flex item, flex is consulted instead of the main size property to determine the main size of the box.</p>
+<p>If a box is not a flex item, flex has no effect.</p>
+<p>The default values of the flex components are equivalent to <span class="hilight">flex: 0 1 auto;</span>.</p>
+<p><b>Note:</b> The default values of <span class="hilight">flex-grow</span> and <span class="hilight">flex-basis</span> are different from their defaults when omitted in the flex shorthand.</p>
+<p>A unitless <span class="hilight">zero</span> that is not already preceded by two flex factors must be interpreted as a flex factor. To avoid misinterpretation or invalid declarations, authors must specify a zero <span class="hilight">flex-basis</span> component with a unit or precede it by two flex factors.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>0 1 auto</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>Yes</td></tr>
+<tr><td><b>Version:</b></td><td>CSS3</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.flex="flex-grow flex-shrink flex-basis|none|auto|initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>flex: flex-grow flex-shrink flex-basis|none|auto|initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>flex-grow</td>
+<td>Specifies the flex grow factor or positive flexibility for the flex item.</td>
+</tr>
+<tr>
+<td>flex-shrink</td>
+<td>Specifies the flex shrink factor or negative flexibility for the flex item.</td>
+</tr>
+<tr>
+<td>flex-basis</td>
+<td>Specifies the initial size of the flex item.</td>
+</tr>
+<tr>
+<td>none</td>
+<td>Sets to flex to 0 0 auto.</td>
+</tr>
+<tr>
+<td>auto</td>
+<td>Sets to flex to 1 1 auto.</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  flex: 0 1 auto;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>More Example</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.item3 {
+  flex: 1 0 30%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-flexbox-flex" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="filter.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="flex-basis.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>flex</span>",
+"Chrome": "22",
+"Chrome Android": "22",
+"Edge": "12",
+"Firefox": "20",
+"Firefox Android": "22",
+"IE": "10",
+"Opera": "12.1",
+"Opera Android": "12.5",
+"Safari": "8.1",
+"Safari IOS": "8.2",
+"Samsung Internet Android": "22",
+"Webview Android": "4.0",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

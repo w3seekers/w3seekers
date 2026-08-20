@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Float</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Float</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-overflow.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-alignment.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">float</span> property influences the horizontal alignment of an element, making it <span class="hilight">“float”</span> toward the left or right margin of its containing element.</p>
+<p>The <span class="hilight">clear</span> property specifies the placement of an element in relation to floating objects.</p>
+<button class="lvbtn" onclick="document.getElementById('livedemo').style.float='left'">left</button>
+<button class="lvbtn" onclick="document.getElementById('livedemo').style.float='right'">right</button>
+<br><br>
+<span id="livedemo" style="background-color:#1A73E8;color:white;padding:16px;float:right;width:30%;opacity:0.85;text-align:center;">Float</span>
+<br><br>
+
+<br><hr><br>
+
+<h2>Floating Elements with CSS</h2>
+<p>You can float elements to the left or right, but only applies to the elements that generate boxes that are not absolutely positioned. Any element that follows the floated element will flow around the floated element on the other side.</p>
+<p>The float property possible values are:</p>
+<ul>
+<li><span class="hilight">none:</span> This is default value. Specifies that the element does not float.</li>
+<li><span class="hilight">left:</span> Specifies that the element floats to the left of its container.</li>
+<li><span class="hilight">right:</span> Specifies that the element floats the right of its container.</li>
+<li><span class="hilight">inherit:</span> The element inherits the float value of its parent.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>float: right;</h2>
+<p>The following example demonstrate an image float to the right in a text:</p>
+<div style="border: 1px solid #CCCCCC;padding:8px;border-radius:4px"><img src="fox.png" style="float:right;height:100px;border:0">
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+ float:right;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-right" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>float: left;</h2>
+<p>The following example demonstrate an image float to the left in a text:</p>
+<div style="border: 1px solid #CCCCCC;padding:8px;border-radius:4px"><img src="fox.png" style="float:left;height:100px;border:0">
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+ float: left;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-left" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>No float</h2>
+<p>The following example demonstrate an image float to the none in a text:</p>
+<div style="border: 1px solid #CCCCCC;padding:8px;border-radius:4px"><img src="fox.png" style="float:none;height:100px;border:0">
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+ float: none;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-none" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>clear</h2>
+<p>The <span class="hilight">clear</span> property specifies what should happen with the element that is next to a floating element.</p>
+<p>Possible Values are:</p>
+<ul>
+<li><span class="hilight">none:</span> Is a keyword indicating that the element is not moved down to clear past floating elements.</li>
+<li><span class="hilight">left:</span> The element is moved down to clear past left floats.</li>
+<li><span class="hilight">right:</span> The element is moved down to clear past right floats.</li>
+<li><span class="hilight">both:</span> The element is moved down to clear past both left and right floats.</li>
+<li><span class="hilight">initial:</span> Sets this property to its default value.</li>
+</ul>
+<p>The following example demonstrate element float to the left in a text clear:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.clear {
+  clear: left;
+}
+p {
+  float: left;
+  margin: 10px;
+  padding: 10px;
+  color: white;
+  background: #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-clear" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+
+
+<h2>Clearfix</h2>
+<p>If a floated element is taller than the containing element, it will "overflow" outside of its container.</p>
+<p>You can then add a clearfix to solve this problem.</p>
+<div style="border: 1px solid #CCCCCC;padding:8px;border-radius:4px">
+<h2>Without Clearfix</h2>
+<div style="border: 3px solid #1A73E8;padding:5px;">
+  <img src="fox.png" style="height:100px;float: right;border:0">
+  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+</div>
+
+<h2>With Clearfix</h2>
+<div style="border: 3px solid #1A73E8;padding:5px;overflow:auto;">
+  <img src="fox.png" style="height:100px;float:right;border:0">
+  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.clearfix {
+  overflow: auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-clearfix" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The new, modern clearfix hack however, is safer to use, and the following code is used for most webpages.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-clearfix-new" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Margin Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="clear.html">clear</a></td>
+<td>Specifies the placement of an element in relation to floating objects.</td>
+</tr>
+<tr>
+<td><a href="float.html">float</a></td>
+<td>Sets whether an element should float to the left, right, or not at all.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-overflow.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-alignment.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'ruby {',
+'  ruby-position: over;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The ruby-position Property</h1>',
+'',
+'<ruby>',
+'  <rb>超電磁砲</rb>',
+'  <rp>（</rp><rt>レールガン</rt><rp>）</rp>',
+'</ruby>',
+'',
+'</body>',
+'</html>'
+].join('\n');

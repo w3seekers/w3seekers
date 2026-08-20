@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML YouTube Videos - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML YouTube Videos</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-plugins.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-canvas.html">Next &#10095;</a>
+</div>
+
+<p>YouTube is a video sharing service where users can watch, like, share, comment and upload their own videos. The video service can be accessed on PCs, laptops, tablets and via mobile phones and it can be embedded in HTML document also.</p>
+
+<br><hr><br>
+
+<h2>YouTube Video Id</h2>
+<p>Go to YouTube and find the video you want to share. ... On the "Share" portion, you'll see a YouTube URL. The YouTube ID will be the portion at the end of the URL after the last slash.</p>
+<h3>Syntax</h3>
+<pre class="language-html syntax"><code>https://www.youtube.com/embed/VIDEO_ID</code></pre>
+<p>In this example, the YouTube ID is "KrM107U_uRg".</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Embedding YouTube Video in HTML</h2>
+<p>To play your video on a web page using YouTube server, the following is the spets:</p>
+<h3>Steps:</h3>
+<p><b>1.</b> Firts, upload the video to YouTube.</p>
+<p><b>2.</b> Click on share video copy or there will be embed option also.</p>
+<p><b>3.</b> Use <a href="iframe.html" class="hilight">&lt;iframe&gt;</a> element in your web page.</p>
+<p><b>4.</b> Specify src attribute point to the video URL, specify the width and height attributes and add any other parameters to the URL.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>YouTube Start and End</h2>
+<p>To set a specific start and end time for an embedded YouTube video on your site, you just need to grab the embed code, add a line of code to the source link, then your start and end times.</p>
+<h3>Steps:</h3>
+<p><b>1.</b> First, copy your video embed code.</p>
+<p><b>2.</b> Next, create your line of code to change the start and end times.<br><b>For example</b>, this code starts at 30 seconds and ends at 120 seconds into the video. Change it to your own start and end times.</p>
+<p><b>Example:</b><br>
+<br>
+<span class="hilight">?start=30&end=120</span></p>
+<p><b>3.</b> Now, add your code to the end of the source link in the embed code.</p>
+<p><b>4.</b> The highlighted section is the source link. Once you have found the source link, add the code you created to the end of that.</p>
+<p><b>5.</b> The end result should look like this:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg?start=30&end=120" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube-start-and-end" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>YouTube Mute</h2>
+<p>You can set video to mute when a user visits the page, by adding <span class="hilight">mute=1</span> to the YouTube URL. However, muting a video is good for your visitors.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg?mute=1" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube-mute" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>YouTube Autoplay</h2>
+<p>This parameter specifies whether the initial video will automatically start to play when the player loads. Supported values are 0 or 1. The default value is 0.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg?autoplay=1" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube-autoplay" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+
+<h2>YouTube Controls</h2>
+<p>This parameter indicates whether the video player controls are displayed:</p>
+<ul>
+<li>controls=0 – Player controls do not display in the player.</li>
+<li>controls=1 (default) – Player controls display in the player.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg?controls=0" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube-controls" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>YouTube Loop</h2>
+<p>YouTube has a loop feature on that allows users to watch a single video on loop.</p>
+In the case of a single video player, a setting of 1 causes the player to play the initial video again and again. In the case of a playlist player (or custom player), the player plays the entire playlist and then starts again at the first video.
+<p>Add loop=1 to your video loop forever.</p>
+<p><b>Value 0 (default):</b> The video will play only once.</p>
+<p><b>Value 1:</b> The video will loop forever.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/KrM107U_uRg?loop=1" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube-loop" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> This parameter has limited support in IFrame embeds.</p>
+
+<br><hr><br>
+
+<h2>YouTube Playlist</h2>
+<p>This parameter specifies a comma-separated list of video IDs to play. If you specify a value, the first video that plays will be the VIDEO_ID specified in the URL path, and the videos specified in the playlist parameter will play thereafter.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLnj9UGe965p36Q4ETJihwNKVCajCnZHks" title="YouTube video player" &gt;&lt;/iframe&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-youtube-playlist" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="html-plugins.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-canvas.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

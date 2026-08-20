@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS grid-template-columns Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS grid-template-columns Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="grid-template-areas.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="grid-template-rows.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=grid-template-columns" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  grid-gap: 10px;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.livedemo > div {
+  background-color: #1A73E8;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 30px;
+}
+</style>
+<button onclick="livedemo('livedemo','grid-template-columns','auto auto auto auto')" class="lvbtn">auto auto auto auto</button>
+<button onclick="livedemo('livedemo','grid-template-columns','100px 100px auto')" class="lvbtn">100px 100px auto</button>
+<button onclick="livedemo('livedemo','grid-template-columns','1fr 100px')" class="lvbtn">1fr 100px</button>
+<button onclick="livedemo('livedemo','grid-template-columns','1fr 1fr')" class="lvbtn">1fr 1fr</button>
+<button onclick="livedemo('livedemo','grid-template-columns','25% 25% 50%')" class="lvbtn">25% 25% 50%</button>
+<br><br>
+<button onclick="livedemo('livedemo','grid-template-columns','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','grid-template-columns','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','grid-template-columns','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','grid-template-columns','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','grid-template-columns','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<div id="livedemo" class="livedemo">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+</div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">grid-template-columns</span> property defines the line names and track sizing functions of the grid columns.</p>
+<p><b>Note:</b> The size of the grid is not purely the sum of the track sizes, as row-gap, column-gap and justify-content, align-content can add additional space between tracks.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>none</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>Yes</td></tr>
+<tr><td><b>Version:</b></td><td>CSS Grid Layout Module Level 1</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.gridTemplateColumns="none|auto|linename|flex|percentage|max-content|min-content|length|minmax(min, max)|repeat([positive-integer|auto-fill|auto-fit] , track-list)|fit-content([length|percentage])|subgrid|initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>grid-template-columns: none|auto|linename|flex|percentage|max-content|min-content|length|minmax(min, max)|repeat([positive-integer|auto-fill|auto-fit] , track-list)|fit-content([length|percentage])|subgrid|initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>none</td>
+<td>This is default value. Columns are created if needed.</td>
+</tr>
+<tr>
+<td>auto</td>
+<td>Specifies that the size of the columns is determined by the size of the container and on the size of the content of the items in the column.</td>
+</tr>
+<tr>
+<td>linename</td>
+<td>A customIdent specifying a name for the line in that location.</td>
+</tr>
+<tr>
+<td>percentage</td>
+<td>It is a non-negative percentage value relative to the inline size of the grid container.</td>
+</tr>
+<tr>
+<td>flex</td>
+<td>It is a non-negative dimension with the unit fr specifying the track's flex factor.</td>
+</tr>
+<tr>
+<td>max-content</td>
+<td>Specifies that the size of each column to depend on the largest item in the column.</td>
+</tr>
+<tr>
+<td>min-content</td>
+<td>Specifies that the size of each column to depend on the smallest item in the column.</td>
+</tr>
+<tr>
+<td>length</td>
+<td>Specifies the size of the columns, by using a legal length value.</td>
+</tr>
+<tr>
+<td>fit-content([length|percentage])</td>
+<td>Defines the formula max(minimum, min(limit, max-content)), where minimum represents an auto minimum (which is often, but not always, equal to a min-content minimum), and limit is the track sizing function passed as an argument to fit-content(). This is essentially calculated as the smaller of minmax(auto, max-content) and minmax(auto, limit).</td>
+</tr>
+<tr>
+<td>repeat([positive-integer|auto-fill|auto-fit] , track-list) </td>
+<td>Specifies a repeated fragment of the track list, allowing a large number of columns that exhibit a recurring pattern to be written in a more compact form.</td>
+</tr>
+<tr>
+<td>minmax(min, max)</td>
+<td>Defines a size range greater than or equal to min and less than or equal to max. If max is smaller than min, then max is ignored and the function is treated as min.</td>
+</tr>
+<tr>
+<td>subgrid</td>
+<td>Specifies the grid will adopt the spanned portion of its parent grid in that axis. Rather than being specified explicitly, the sizes of the grid rows/columns will be taken from the parent grid's definition.</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  grid-template-columns: none;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>More Examples</h2>
+<style type="text/css">
+.livedemogrid {
+  border: 2px dashed #0069FF;
+  display: grid;
+  padding: 10px;
+}
+.livedemogrid > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+<button onclick="livedemo('livedemo1','grid-template-columns','100px 100px auto')" class="lvbtn">100px 100px auto;</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','10% 30% 50% 10%')" class="lvbtn">10% 30% 50% 10%</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','repeat(7, 1fr)')" class="lvbtn">repeat(7, 1fr)</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','1fr minmax(min-content, 3fr)')" class="lvbtn">1fr minmax(min-content, 3fr)</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','min-content min-content')" class="lvbtn">min-content min-content</button>
+<button onclick="livedemo('livedemo1','grid-template-columns','fit-content(10%) fit-content(50%)')" class="lvbtn">fit-content(10%) fit-content(50%)</button>
+<br><br>
+<div id="livedemo1" class="livedemogrid" style="grid-template-columns: 100px 100px auto;">
+<div>1</div>
+<div>2 some text</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: 100px 100px auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template-columns" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>linename</h2>
+<p>The <span class="hilight">grid lines</span> can always be referred to by their numerical index, <span class="hilight">linename</span> can make the grid-placement properties easier to understand and maintain.</p>
+<p>Lines can be explicitly named in the <span class="hilight">grid-template-rows</span> and <span class="hilight">grid-template-columns</span> properties, or implicitly named by creating named grid areas with the <span class="hilight">grid-template-areas</span> property.</p>
+<div class="livedemogrid" style="
+grid-template-columns: 
+  [first nav-start] 150px
+  [main-start] 1fr [last];
+grid-template-rows:
+  [first header-start] 50px
+  [main-start] 1fr
+  [footer-start] 50px [last];">
+<div style="grid-column: first / last;">1</div>
+<div style="  grid-row: main-start / last;">2 some text</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  border: 2px dashed #ddd;
+  padding: 10px;
+  grid-gap: 10px;
+  grid-template-columns: 
+    [first nav-start] 150px
+    [main-start] 1fr [last];
+  grid-template-rows:
+    [first header-start] 50px
+    [main-start] 1fr
+    [footer-start] 50px [last];
+}
+
+.grid-container > div {
+  background-color: #0069FF;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 32px;
+}
+
+.grid-container > div:nth-child(1) {
+  grid-column: first / last;
+}
+.grid-container > div:nth-child(2) {
+ grid-row: main-start / last;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template-columns-linename" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>repeat()</h2>
+<p>The <span class="hilight">repeat()</span> notation represents a repeated fragment of the track list, allowing a large number of columns or rows that exhibit a recurring pattern to be written in a more compact form.</p>
+<button onclick="livedemo('livedemo2','grid-template-columns','repeat(5, 1fr)')" class="lvbtn">repeat(5, 1fr)</button>
+<button onclick="livedemo('livedemo2','grid-template-columns','repeat(3, minmax(75px, 1fr))')" class="lvbtn">repeat(3, minmax(75px, 1fr))</button>
+<button onclick="livedemo('livedemo2','grid-template-columns','repeat(auto-fit, minmax(75px, 1fr))')" class="lvbtn">repeat(auto-fit, minmax(75px, 1fr))</button>
+<br><br>
+<div id="livedemo2" class="livedemogrid" style="grid-template-columns: repeat(5, 1fr);">
+<div>1</div>
+<div>2 some text</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-template-columns-repeat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+
+<div class="btn-container">
+	<a class="btn left" href="grid-template-areas.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="grid-template-rows.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>grid-template-columns</span>",
+"Chrome": "57",
+"Chrome Android": "57",
+"Edge": "16",
+"Firefox": "52",
+"Firefox Android": "52",
+"IE": "No",
+"Opera": "10",
+"Opera Android": "44",
+"Safari": "64",
+"Safari IOS": "10.3",
+"Samsung Internet Android": "6.2",
+"Webview Android": "101",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

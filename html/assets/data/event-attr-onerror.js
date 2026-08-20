@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onerror Event Attribute</h1>',
+'',
+'<img src="dummy.png" onerror="myFunction()">',
+'',
+'<p><b>Note:</b> A function is invoked if an error occurs when loading the image.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'	alert("Unable to load the image.");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onselect Event Attribute</h1>',
+'',
+'Select the text: <input type="text" value="Hello world!" onselect="myFunction()">',
+'',
+'<p>A function will triggered when some text is selected in the input field.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  alert("You have selected the text.");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

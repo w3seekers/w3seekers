@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'a:link {',
+'  background-color: green;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :link Selector</h1>',
+'',
+'<a href="https://www.w3seekers.com" >W3seekers</a>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

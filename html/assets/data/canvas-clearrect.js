@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The canvas clearRect() Method</h1>',
+'',
+'<canvas id="myCanvas" width="150" height="150" style="border:1px dashed black;">',
+'  Your browser does not support the HTML5 canvas tag.',
+'</canvas>',
+'',
+'<script>',
+'let c = document.getElementById("myCanvas");',
+'let ctx = c.getContext("2d");',
+'',
+'ctx.fillStyle = "red";',
+'ctx.fillRect(0, 0, 150, 150);',
+'ctx.clearRect(25, 25, 100, 50);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Library jQuery Selectors - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Library jQuery Selectors</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-jquery-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-jquery-html.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">jQuery</span> supports almost all the selectors wich is used in JavaScript selectors.</p>
+<p>JavaScript is most commonly used to get or modify the content or value of the HTML elements on the page, as well as to apply some effects like show, hide, animations etc.</p>
+<p>But, before you can perform any action you need to find or select the target HTML element.</p>
+<p>Selecting the elements through a typical JavaScript approach could be very painful, but the jQuery works like a magic here.</p>
+<p>The ability of making the DOM elements selection simple and easy is one of the most powerful feature of the jQuery.</p>
+
+<br><hr><br>
+
+<h2>Selecting Elements by ID</h2>
+<p>You can use the <span class="hilight">ID</span> selector to select a single element with the unique ID on the page.</p>
+<p>The following example will select the element having the ID attribute <span class="hilight">id="demo"</span>:</p>
+<h3><span class="hilight">jQuery:</span></h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>$("#demo").text("Hello jQuery!");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">JavaScript:</span></h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = "Hello JavaScript!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors-javascript" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Selecting Elements by Class Name</h2>
+<p>The class selector can be used to select the elements with a specific class.</p>
+<p>The following example will select and highlight the elements having the class attribute <span class="hilight">class="demo"</span>:</p>
+<h3><span class="hilight">jQuery:</span></h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>$(".demo").css("background", "red");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors-css" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">JavaScript:</span></h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementsByClassName("demo")[0].style.background = "red";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors-css-js" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Selecting Elements by Name</h2>
+<p>The element selector can be used to select elements based on the element name.</p>
+<p>The following will select and highlight all the paragraph <span class="hilight">&lt;p&gt;</span> elements:</p>
+<h3><span class="hilight">jQuery:</span></h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>$(document).ready(function() {
+  $("p").css("background", "red");
+});</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors-element" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">JavaScript:</span></h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let elements = document.getElementsByTagName("p");
+
+let x = "";
+let i = 0;
+
+for (i; i < elements.length; i++) {
+  x += elements[i].style.background = "red";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors-element-js" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can accomplish this by using the JavaScript ES2015 (ES6) <span class="hilight">forEach()</span> method.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.querySelectorAll("p").forEach(e => e.style.background = "red");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-selectors-foreach" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>This is the reason nowadays developers prefer to use <span class="hilight">JavaScript</span> over <span class="hilight">jQuery</span>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-jquery-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-jquery-html.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

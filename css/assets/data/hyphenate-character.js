@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  width: 90px;',
+'  border: 1px solid black;',
+'  hyphens: auto;',
+'  -webkit-hyphenate-character: "~";',
+'  hyphenate-character: "~";',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The hyphenate-character Property</h1>',
+'',
+'<p lang="en">Pneumo&shy;noultramicroscopicsilicovolcanoconiosis</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

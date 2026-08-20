@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Class</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'class Person {',
+'  constructor() {',
+'    this.name = "John";',
+'  }',
+'}',
+'',
+'document.getElementById("demo").innerHTML =',
+'Person.prototype.constructor === Person;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript HTML DOM Nodes - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript HTML DOM Nodes</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-navigation.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-window.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript Nodes can add or remove DOM elements dynamically, get their contents, and much more.</p>
+
+<br><hr><br>
+
+<h2>Creating New HTML Nodes</h2>
+<p>The <span class="hilight">document.createElement();</span> method creates a new <span class="hilight">&lt;p&gt;</span> element:</p>
+<p>And <span class="hilight">document.createTextNode();</span> following method add text to the <span class="hilight">&lt;p&gt;</span> element:</p>
+<p>Then <span class="hilight">appendChild();</span> method append the text node to the <span class="hilight">&lt;p&gt;</span> element and appends to <span class="hilight">parent</span> id element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div id="parent"&gt;
+  &lt;p&gt;First paragraph.&lt;/p&gt;
+  &lt;p&gt;Second paragraph.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const para = document.createElement("p");
+const txtNode = document.createTextNode("This is new paragraph.");
+para.appendChild(txtNode);
+
+const element = document.getElementById("parent");
+element.appendChild(para);
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Using insertBefore()</h2>
+<p>The <span class="hilight">appendChild();</span> method append the new element as the last child of the parent.</p>
+<p>By using <span class="hilight">insertBefore();</span> method it will append first:</p>
+
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div id="parent"&gt;
+  &lt;p id="p1"&gt;First paragraph.&lt;/p&gt;
+  &lt;p&gt;Second paragraph.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const para = document.createElement("p");
+const txtNode = document.createTextNode("This is new paragraph.");
+para.appendChild(txtNode);
+
+const element = document.getElementById("parent");
+const child = document.getElementById("p1");
+element.insertBefore(para, child);
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes-insertbefore" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Removing Existing HTML Elements</h2>
+<p>The following methods can be used to remove existing HTML elements:</p>
+<ul>
+<li><span class="hilight">remove()</span></li>
+<li><span class="hilight">removeChild()</span></li>
+</ul>
+<h3><span class="hilight">remove()</span></h3>
+<p>By using <span class="hilight">remove()</span> method it will remove existing HTML elements:</p>
+<p><b>Note</b> - The <span class="hilight">remove()</span> method does not work in older browsers.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div&gt;
+  &lt;p id="p1"&gt;First paragraph.&lt;/p&gt;
+  &lt;p&gt;Second paragraph.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const child = document.getElementById("p1");
+child.remove();
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes-remove" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">removeChild()</span></h3>
+<p>To support older browsers to remove existing elements use <span class="hilight">removeChild()</span> instead of <span class="hilight">remove()</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div id="parent"&gt;
+  &lt;p id="p1"&gt;First paragraph.&lt;/p&gt;
+  &lt;p&gt;Second paragraph.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const parent = document.getElementById("parent");
+const child = document.getElementById("p1");
+parent.removeChild(child);
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes-removechild" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Replacing Existing HTML Elements</h2>
+<p>By using <span class="hilight">replaceChild()</span> methods you can replace existing elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div id="parent"&gt;
+  &lt;p id="p1"&gt;First paragraph.&lt;/p&gt;
+  &lt;p&gt;Second paragraph.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const para = document.createElement("p");
+const node = document.createTextNode("This is new paragraph.");
+para.appendChild(node);
+
+const parent = document.getElementById("parent");
+const child = document.getElementById("p1");
+parent.replaceChild(para, child);
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes-replacechild" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>length Property</h2>
+<p>By using <span class="hilight">length</span> property it allows to know how much elements/nodes exists in page:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementsByTagName("p").length;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes-length" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The index starts from <span class="hilight">0:</span></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = document.getElementsByTagName("p");
+
+x[0].innerHTML;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodes-length-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-navigation.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-window.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

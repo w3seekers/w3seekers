@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Animatable Properties</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Animatable Properties</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-web-safe-fonts.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-pxtoemconversion.html">Next &#10095;</a>
+</div><br>
+
+
+<style type="text/css">
+
+
+.table-filter {
+padding: 8px;
+background: #ddd;
+}
+.table-filter input {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: calc(100% - 8px);
+font-family: monaco
+}
+.html5dep {
+color: #C7254E;
+}
+</style>
+
+<div class="table-filter">
+<input type="search" class="light-table-filter" data-table="order-table" placeholder="Filter" />
+</div>
+
+<div class="overflow">
+<table class="order-table">
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Animatable</th>
+<th>CSS Version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="background.html" >background</a></td>
+<td>see individual properties</td>
+<td>CSS1 + new properties in CSS3</td>
+</tr>
+<tr>
+<td><a href="background-color.html" >background-color</a></td>
+<td>as a color</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="background-position.html" >background-position</a></td>
+<td>as a repeatable list of a simple list of a length, percentage or calc()</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="background-size.html" >background-size</a></td>
+<td>as a repeatable list of a simple list of a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="border.html" >border</a></td>
+<td>see individual properties</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-bottom.html" >border-bottom</a></td>
+<td>see individual properties</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-bottom-color.html" >border-bottom-color</a></td>
+<td>as a color</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-bottom-left-radius.html" >border-bottom-left-radius</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="border-bottom-right-radius.html" >border-bottom-right-radius</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="border-bottom-width.html" >border-bottom-width</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-color.html" >border-color</a></td>
+<td>as a color</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-left.html" >border-left</a></td>
+<td>see individual properties</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-left-color.html" >border-left-color</a></td>
+<td>as a color</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-left-width.html" >border-left-width</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-radius.html" >border-radius</a></td>
+<td>see individual properties</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="border-right.html" >border-right</a></td>
+<td>see individual properties</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-right-color.html" >border-right-color</a></td>
+<td>as a color</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-right-width.html" >border-right-width</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-spacing.html" >border-spacing</a></td>
+<td>as a simple list of length</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="border-top.html" >border-top</a></td>
+<td>see individual properties</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-top-color.html" >border-top-color</a></td>
+<td>as a color</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="border-top-left-radius.html" >border-top-left-radius</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="border-top-right-radius.html" >border-top-right-radius</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="border-top-width.html" >border-top-width</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="bottom.html" >bottom</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="box-shadow.html" >box-shadow</a></td>
+<td>as a shadow list</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="clip.html" >clip</a></td>
+<td>as a rectangle <span class="deprecated">Deprecated: Not Supported in CSS3.</span></td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="color.html" >color</a></td>
+<td>as a color</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="column-count.html" >column-count</a></td>
+<td>as an integer</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="column-gap.html" >column-gap</a></td>
+<td>as a length</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="column-rule.html" >column-rule</a></td>
+<td>see individual properties</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="column-rule-color.html" >column-rule-color</a></td>
+<td>as a color</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="column-rule-width.html" >column-rule-width</a></td>
+<td>as a length</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="column-width.html" >column-width</a></td>
+<td>as a length</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="columns.html" >columns</a></td>
+<td>see individual properties</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="flex.html" >flex</a></td>
+<td>see individual properties</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="flex-basis.html" >flex-basis</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="flex-grow.html" >flex-grow</a></td>
+<td>as a number</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="flex-shrink.html" >flex-shrink</a></td>
+<td>as a number</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="font.html" >font</a></td>
+<td>see individual properties</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="font-size.html" >font-size</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="font-size-adjust.html" >font-size-adjust</a></td>
+<td>as a number</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="font-stretch.html" >font-stretch</a></td>
+<td>as a font stretch</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="font-weight.html" >font-weight</a></td>
+<td>as a font weight</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="height.html" >height</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="left.html" >left</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="letter-spacing.html" >letter-spacing</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="line-height.html" >line-height</a></td>
+<td>as a number or length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="margin.html" >margin</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="margin-bottom.html" >margin-bottom</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="margin-left.html" >margin-left</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="margin-right.html" >margin-right</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="margin-top.html" >margin-top</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="max-height.html" >max-height</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="max-width.html" >max-width</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="min-height.html" >min-height</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="min-width.html" >min-width</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="opacity.html" >opacity</a></td>
+<td>as a number</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="order.html" >order</a></td>
+<td>as an integer</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="outline.html" >outline</a></td>
+<td>see individual properties</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="outline-color.html" >outline-color</a></td>
+<td>as a color</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="outline-offset.html" >outline-offset</a></td>
+<td>as a length</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="outline-width.html" >outline-width</a></td>
+<td>as a length</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="padding.html" >padding</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="padding-bottom.html" >padding-bottom</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="padding-left.html" >padding-left</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="padding-right.html" >padding-right</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="padding-top.html" >padding-top</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="perspective.html" >perspective</a></td>
+<td>as a length</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="perspective-origin.html" >perspective-origin</a></td>
+<td>as a simple list of a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="right.html" >right</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="text-decoration-color.html" >text-decoration-color</a></td>
+<td>as a color</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="text-indent.html" >text-indent</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="text-shadow.html" >text-shadow</a></td>
+<td>as a shadow list</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="top.html" >top</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="transform.html" >transform</a></td>
+<td>as a transform</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="transform-origin.html" >transform-origin</a></td>
+<td>as a simple list of a length, percentage or calc()</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="vertical-align.html" >vertical-align</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="visibility.html" >visibility</a></td>
+<td>as a visibility</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="width.html" >width</a></td>
+<td>as a length, percentage or calc()</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="word-spacing.html" >word-spacing</a></td>
+<td>as a length</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="z-index.html" >z-index</a></td>
+<td>as an integer</td>
+<td>CSS2</td>
+</tr>
+</tbody>
+</table>
+
+<script src="lib/filter.js" type="text/javascript"></script>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-web-safe-fonts.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-pxtoemconversion.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

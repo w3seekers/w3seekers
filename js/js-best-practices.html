@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Best Practices - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Best Practices</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-debugging.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-reserved-words.html">Next &#10095;</a>
+</div><br>
+
+<h2>Avoid Global Variables</h2>
+<p>Global variables and functions can be overwritten by other scripts (includes all data types, objects, and functions). So try to avoid the use of global variables.</p>
+
+<br><hr><br>
+
+<h2>Always Declare Local Variables</h2>
+<p>Local variables must be declared with the <span class="hilight">var</span>, the <span class="hilight">let</span>, or the <span class="hilight">const</span> keyword, otherwise they will become global variables.</p>
+<p class="note"><b>Note:</b> Strict mode does not allow undeclared variables.</p>
+
+<br><hr><br>
+
+<h2>Declarations variables on Top</h2>
+<p>It is a good practice practice to put all declarations at the top of each script or function. otherwise the JavaScript hoisting will make it but it's not recommended.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Declare
+let x, y, z;
+
+// And Use
+x = 2;
+y = 3;
+z = x + y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Initialize Variables</h2>
+<p>It is also good practice to initialize variables when you declare them.</p>
+<p>It avoid undefined values and initializing variables provides an idea of the intended use (and intended data type).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Declare and initialized
+let x = 2;
+let y = 3;
+let z = x + y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>const Declare</h2>
+<p>It is good practice to declaring objects with <span class="hilight">const</span> it will prevent any accidental change of type:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let user = {name:"John", age:24};
+user = "Jane";
+
+typeof user;  // Returns String</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const user = {name:"John", age:24};
+user = "Jane";
+
+typeof user;  // Returns TypeError</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<p>And it is also good practice yo declaring <span class="hilight">arrays</span> with <span class="hilight">const</span> it will prevent any accidential change of type:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let mobiles = ["Apple", "Samsung", "Google"];
+mobiles = "Motorola";
+
+typeof mobiles;  // Returns string</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+mobiles = "Motorola";
+
+typeof mobiles;  // Returns TypeError</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Don't Use new</h2>
+<p>It is good practice to avoid <span class="hilight">new</span> constuctor:</p>
+<ul>
+<li>use <span class="hilight">""</span> avoid <span class="hilight">new String()</span></li>
+<li>Use <span class="hilight">0</span> avoid <span class="hilight">new Number()</span></li>
+<li>Use <span class="hilight">false</span> avoid <span class="hilight">new Boolean()</span></li>
+<li>Use <span class="hilight">{}</span> avoid <span class="hilight">new Object()</span></li>
+<li>Use <span class="hilight">[]</span> avoid <span class="hilight">new Array()</span></li>
+<li>Use <span class="hilight">/()/</span> avoid <span class="hilight">new RegExp()</span></li>
+<li>Use <span class="hilight">function (){}</span> avoid <span class="hilight">new Function()</span></li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let a = "";             // new primitive string
+let b = 0;              // new primitive number
+let c = false;          // new primitive boolean
+const d = {};           // new object
+const e = [];           // new array object
+const f = /()/;         // new regexp object
+const g = function(){}; // new function object</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Automatic Type Conversions</h2>
+<p>JavaScript is loosely typed and variable can contain all data types, variable can change its data type:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "abc";  // typeof x is a string
+x = 2;          // now typeof x to a number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>NaN</h2>
+<p>Sometimes numbers can accidentally be converted to strings or NaN (Not a Number) when doing mathematical operations, JavaScript can convert numbers to strings:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let a = 2 + 3;       // 12, typeof a is a number
+let b = 2 + "3";     // 57, typeof b is a string
+let c = "2" + 3;     // 57, typeof c is a string
+let d = 2 - 3;       // -2, typeof d is a number
+let e = 2 - "3";     // -2, typeof e is a number
+let f = "2" - 3;     // -2, typeof f is a number
+let g = 2 - "x";     // NaN, typeof g is a number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The <span class="hilight">==</span> comparison operator always converts (to matching types) before comparison it forces comparison of values and type:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>a = (0 == ""); // true
+b = (1 == "1");  // true
+c = (1 == true);   // true
+d = (0 === "");  // false
+e = (1 === "1");   // false
+f = (1 === true);  // false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>End Your Switches with Defaults</h2>
+<p>It is good practice to end your switch statements with a default.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let day;
+switch (new Date().getDay()) {
+  case 0:
+    day = "Sunday";
+    break;
+  case 1:
+    day = "Monday";
+    break;
+  case 2:
+    day = "Tuesday";
+    break;
+  case 3:
+    day = "Wednesday";
+    break;
+  case 4:
+    day = "Thursday";
+    break;
+  case 5:
+    day = "Friday";
+    break;
+  case  6:
+    day = "Saturday";
+    break;
+  default:
+     day = "unknown";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Avoid Using eval()</h2>
+<p>The <span class="hilight">eval()</span> function is used to run text as code. In almost all cases, it should not be necessary to use it because it allows arbitrary code to be run, it also represents a security problem.</p>
+
+<br><hr><br>
+
+<h2>Variable Names</h2>
+<p>We recommend you to use <span class="hilight">camelCase</span> for identifier names (variables and functions) and all variables start with a letter.</p>
+<pre class="language-javascript"><code>firstName = "John";
+lastName = "Doe";</code></pre>
+
+<br><hr><br>
+
+<h2>Spaces Around Operators</h2>
+<p>It is good practice to put spaces around operators <span class="hilight">( = + - * / )</span>, and after commas:</p>
+<pre class="language-javascript"><code>let z = x + y;</code></pre>
+
+<br><hr><br>
+
+<h2>Code Indentation</h2>
+<p>It is good practice to indentation of your code we use <span class="hilight">2</span> spaces for indentation of code blocks:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y) {
+  return x * y;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p class="note"><b>Note:</b> Do not use tabs (tabulators) for indentation. Different editors interpret tabs differently.</p>
+
+<br><hr><br>
+
+<h2>Statement Rules</h2>
+<p>Use semicolon <span class="hilight">;</span> end a simple statement with a semicolon:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+
+const mobiles = ["Apple", "Samsung", "Google"];
+
+const person = {
+  fName: "John",
+  lName: "Doe",
+  age: 24
+};</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>Use one space before the opening bracket and place the closing bracket on a new line, without spaces:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y) {
+  return x * y;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p class="note"><b>Note:</b> Do not end a complex statement with a semicolon.</p>
+
+<br><hr><br>
+
+<h2>Notes</h2>
+<p>It is good practice to write variable and function in written as <span class="hilight">camelCase</span>.</p>
+<p>Most web servers (Apache, Unix) are case sensitive about file names.</p>
+<p>Remember <span class="hilight">smile.png</span> cannot be accessed as <span class="hilight">Smile.png</span>. And other web servers (Microsoft, IIS) are not case sensitive.</p>
+<p>You must be extremely consistent if you use a mix of upper and lower case.</p>
+<p>If you move from a case insensitive, to a case sensitive server, even small errors can break your web site, so avoid these problems, always use lower case file names (if possible).</p>
+<p>HTML files should have a <span class="hilight">.html</span> extension (.htm is allowed but not recommended in HTML5), CSS files should have a <span class="hilight">.css</span> extension and JavaScript files should have a <span class="hilight">.js</span> extension.</p>
+
+<br><hr><br>
+
+<p>Use simple syntax for loading external scripts (the type attribute is not necessary):</p>
+<pre class="language-html"><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></pre>
+
+<br><hr><br>
+
+<h2>Reduce DOM Access</h2>
+<p>Accessing the HTML DOM is very slow, compared to other JavaScript statements.</p>
+<p>If you expect to access a DOM element several times, access it once, and use it as a local variable:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const elm = document.getElementById("demo");
+elm.innerHTML = "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-best-practices-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Also reduce the number of elements in the HTML DOM.</p>
+
+<br><hr><br>
+
+<h2>Avoid Unnecessary Variables</h2>
+<p>Always try to create variables if you needed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+document.getElementById("demo").innerHTML = x;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Avoid Using with</h2>
+<p>Try to avoid using the <span class="hilight">with</span> keyword. It has a negative effect on speed. It also clutters up JavaScript scopes.</p>
+<p class="note"><b>Note:</b> The with keyword is not allowed in strict mode.</p>
+
+<br><hr><br>
+
+<h2>Delay JavaScript Loading</h2>
+<p>Placing script at the bottom of the page body lets the browser load the page first.</p>
+<p>While a script is downloading, the browser will not start any other downloads. In addition all parsing and rendering activity might be blocked.</p>
+<p class="note"><b>Note:</b> The HTTP specification defines that browsers should not download more than two components in parallel.</p>
+
+<br><hr><br>
+
+<h2>Delaying Script to load</h2>
+<h3>Option 1:</h3>
+<p>You can use <span class="hilight">defer="true"</span> in the script tag.</p>
+<p>The defer attribute specifies that the script should be executed after the page has finished parsing.</p> 
+<p>It only works for external scripts.</p>
+<h3>Option 2:</h3>
+<p>You can add your script to the page by code, after the page has loaded:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script&gt;
+window.onload = function() {
+  const element = document.createElement("script");
+  element.src = "script.js";
+  document.body.appendChild(element);
+};
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Breaking a JavaScript String</h2>
+<p>JavaScript will allow you to break a statement into two lines:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// This will work
+let x =
+"Hello World!";
+
+// This will not work
+let x = "Hello
+World!";
+
+// This will work
+let x = "Hello \
+World!";</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Addition & Concatenation</h2>
+<p>In JavaScript, <span class="hilight">+</span> sign is used for addition and concatenate, so sometimes if confuses:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 10;
+x = 10 + 5;  // Now x is 15
+
+let y = 10;
+y += "5";    // Now y is "105"</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 10;
+let y = 5;
+let z = x + y;  // Now z is 15
+
+let x = 10;
+let y = "5";
+let z = x + y;  // Now z is "105"</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-debugging.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-reserved-words.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

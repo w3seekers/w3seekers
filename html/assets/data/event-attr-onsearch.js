@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onsearch Event Attribute</h1>',
+'',
+'<label for="myInput">Search: </label><input type="search" id="myInput" onsearch="myFunction()">',
+'',
+'<p>You are searching for: <output id="demo"></output></p>',
+'',
+'<p><b>Note:</b> The onsearch event is not supported by Internet Explorer, Firefox or Opera 12.1 and earlier versions.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  let x = document.getElementById("myInput").value;',
+'  document.getElementById("demo").innerHTML =  x;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

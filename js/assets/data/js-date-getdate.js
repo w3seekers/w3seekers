@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>The getDate() method returns the day of the month (1–31) of to local time.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date();',
+'',
+'document.getElementById("demo").innerHTML = x.getDate();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  caret-color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The caret-color Property</h1>',
+'',
+'<input class="example" value="Red caret color"><br><br>',
+'',
+'<p class="example" contenteditable>This paragraph can be edited. Its caret has a red color.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body ononline="onFunction()" onoffline="offFunction()">',
+'',
+'<h1>The ononline and onoffline Event Attribute</h1>',
+'',
+'<p>Open the File menu and click on <b>Work Offline</b> and toggle between working online and offline.</p>',
+'',
+'<script>',
+'function onFunction() {',
+'  alert ("Browser is working online.");',
+'}',
+'',
+'function offFunction() {',
+'  alert ("Browser is working offline.");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

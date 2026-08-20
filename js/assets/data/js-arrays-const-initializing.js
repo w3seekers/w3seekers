@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<p>JavaScript array declared with <b>const</b> must be initialized when it is declared otherwise it will be <b>syntax error</b>:</p>',
+'',
+'<script>',
+'const mobiles;',
+'mobiles = ["Apple", "Samsung", "Google"];',
+'',
+'document.getElementById("demo").innerHTML = mobiles;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

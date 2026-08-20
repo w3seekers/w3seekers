@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The frame/frameset/noframes Elements</h1>',
+'',
+'<frameset rows="100,*">',
+'  <frame name="contact" src="demo/contact.html">',
+'  <frame name="about" src="demo/about.html">',
+'  <noframes>',
+'    <p>Sorry, this browser does not support frames.</p>',
+'  </noframes>',
+'</frameset>',
+'',
+'<p><b>Deprecated:</b> The frame/frameset/noframes elements not Supported in HTML5.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS font-stretch Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS font-stretch Property</h1>
+
+<div class="btn-container clearfix">
+	<a class="btn-2 left" href="at-font-face.html">&#10094; @font-face</a>
+</div>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>@font-face {
+  font-family: "Open Sans";
+  src: local("Open Sans") format("woff2"), url("/fonts/OpenSans-Regular-webfont.woff")
+      format("woff");
+  font-stretch: 87.5% 112.5%;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<h2>Meaning:</h2>
+<p>The <span class="hilight">font-stretch</span> CSS descriptor allows authors to specify a normal, condensed, or expanded face for the fonts specified in the <span class="hilight">@font-face</span> rule.</p>
+<p>For a particular font family, authors can download various font faces which correspond to the different styles of the same font family, and then use the <mark>font-stretch</mark> descriptor to explicitly specify the font face's stretch. The values for the CSS descriptor is same as that of its corresponding font property.</p>
+<p>If the font does not provide a face that exactly matches the given value, then values less than 100% map to a narrower face, and values greater than or equal to 100% map to a wider face.</p>
+<p>The table below shows the mapping between keyword values and numeric percentages:</p>
+<div class="overflow">
+<table>
+<tr><th>Keyword</th><th>Percentage</th></tr>
+<tr><td>ultra-condensed</td><td>50%</td></tr>
+<tr><td>extra-condensed</td><td>62.5%</td></tr>
+<tr><td>condensed</td><td>75%</td></tr>
+<tr><td>semi-condensed</td><td>87.5%</td></tr>
+<tr><td>normal</td><td>100%</td></tr>
+<tr><td>semi-expanded</td><td>112.5%</td></tr>
+<tr><td>expanded</td><td>125%</td></tr>
+<tr><td>extra-expanded</td><td>150%</td></tr>
+<tr><td>ultra-expanded</td><td>200%</td></tr>
+</table>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Initial value:</b></td><td>normal</td></tr>
+<tr><td><b>Related (<a href="at-rules.html" class="hilight">at-rule</a>):</b></td><td>@font-face</td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>font-stretch: normal|percentage|semi-condensed|condensed|extra-condensed|ultra-condensed|semi-expanded|expanded|extra-expanded|ultra-expanded;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>normal</td>
+<td>Specifies a normal font face.</td>
+</tr>
+<tr>
+<td>percentage</td>
+<td>A percentage value between 50% and 200% (inclusive). Negative values are not allowed for this property.</td>
+</tr>
+<tr>
+<td>semi-condensed, condensed, extra-condensed, ultra-condensed</td>
+<td>Specifies a more condensed font face than normal, with ultra-condensed as the most condensed.</td>
+</tr>
+<tr>
+<td>semi-expanded, expanded, extra-expanded, ultra-expanded</td>
+<td>Specifies a more expanded font face than normal, with ultra-expanded as the most expanded.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Initial Values:</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  font-stretch: normal;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container clearfix">
+	<a class="btn-2 left" href="at-font-face.html">&#10094; @font-face</a>
+</div>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>font-stretch</span>",
+"Chrome": "62",
+"Chrome Android": "62",
+"Edge": "17",
+"Firefox": "62",
+"Firefox Android": "62",
+"IE": "No",
+"Opera": "49",
+"Opera Android": "41",
+"Safari": "10.1",
+"Safari IOS": "10.3",
+"Samsung Internet Android": "6.0",
+"Webview Android": "62",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

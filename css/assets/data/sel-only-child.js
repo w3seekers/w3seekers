@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* sets the p element background to red if the p element is the only child of its parent */',
+'p:only-child {',
+'  background: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :only-child Selector</h1>',
+'',
+'<div><p>This is a paragraph.</p></div>',
+'',
+'<div><span>This is a span.</span><p>This is a paragraph.</p></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

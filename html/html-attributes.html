@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Attributes - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Attributes</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-elements.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-headings.html">Next &#10095;</a>
+</div>
+
+<p>HTML attributes provide additional information about HTML elements.</p>
+<hr>
+<h2>HTML Attributes</h2>
+<p>An attribute is used to define the characteristics of an HTML element and is placed inside the element's opening tag.</p>
+<p>All attributes are made up of attribute name and attribute value:</p>
+<img src="anatomy-of-an-html-element.png" alt="anatomy of an HTML element">
+
+<p>Attribute names and attribute values are case-insensitive. However, the World Wide Web Consortium (W3C) recommends lowercase attributes/attribute values in their HTML 4 recommendation.</p>
+
+<h3>Notes:</h3>
+<ul>
+<li>All HTML elements can have attributes</li>
+<li>Attributes are always specified in the start tag</li>
+<li>Attributes can be Boolean.</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;p style="color: red"&gt;This is a Paragraph.&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-attributes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Core Attributes</h2>
+<p>Thre are four core attributes that can be used on the majority of HTML elements:</p>
+<ul>
+<li><a href="global-attr-id.html" class="hilight">Id</a></li>
+<li><a href="global-attr-title.html" class="hilight">Title</a></li>
+<li><a href="global-attr-class.html" class="hilight">Class</a></li>
+<li><a href="global-attr-style.html" class="hilight">Style</a></li>
+</ul>
+
+<br><hr><br>
+
+<h2>HTML <a href="global-attr-id.html" class="hilight">id</a> Attributes</h2>
+<p>The <span class="hilight">id</span> attribute specifies a unique alphanumeric identifier to be associated with an element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;p id="myDemo"&gt;Hello World!&lt;/p&gt;
+&lt;button onclick="myFunction()"&gt;Change text color&lt;/button&gt;
+
+&lt;script&gt;
+function myFunction() {
+  document.getElementById("myDemo").style.color = "red";
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=global-attr-id" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML <a href="global-attr-title.html" class="hilight">title</a> Attributes</h2>
+<p>The <span class="hilight">title</span> attribute is used to provide advisory text about an element or its contents.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 title="HyperText Markup Language"&gt;HTML&lt;/h2&gt;
+&lt;p&gt;The first version of HTML was written by Tim Berners-Lee in 1993. Since then, there have been many different versions of HTML. The most widely used version throughout the 2000`s was HTML 4.01, which became an official standard in December 1999.&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=global-attr-title" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML <a href="global-attr-class.html" class="hilight">class</a> Attributes</h2>
+<p>The <span class="hilight">class</span> attribute specifies the <span class="hilight">class</span> or <span class="hilight">classes</span> that a particularly belongs to element belongs.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;!DOCTYPE html&gt;
+&lt;/html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+.demo {
+  color: red;
+}
+
+.bg {
+  background: green;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h1 class="demo"&gt;Heading&lt;/h1&gt;
+&lt;p class="demo bg"&gt;Paragraph.&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=global-attr-class" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML <a href="global-attr-style.html" class="hilight">style</a> Attributes</h2>
+<p>The <span class="hilight">style</span> attribute specifies an inline style associated with an element, which determines the rendering of the affected element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;p style="color: tomato;font-family: monaco"&gt;This is a paragraph&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=global-attr-style" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>HTML Attributes are Case Sensitive</h2>
+<p>W3C recommends lowercase attributes in HTML, and demands lowercase attributes for stricter document types like XHTML.</p>
+<h3>Good Practice</h3>
+<pre class="language-html goodPractice"><code>&lt;p class="text"&gt;Text&lt;/p&gt;</code></pre>
+<h3>Bad Practice</h3>
+<pre class="language-html badPractice"><code>&lt;p CLASS="text"&gt;Text&lt;/p&gt;</code></pre>
+
+<hr>
+
+<h2>Always Quote Attribute Values</h2>
+<p>W3C recommends quotes in HTML, and demands quotes for stricter document types like XHTML.</p>
+<h3>Good Practice</h3>
+<pre class="language-html goodPractice"><code>&lt;p class="text"&gt;Text&lt;/p&gt;</code></pre>
+<h3>Bad Practice</h3>
+<pre class="language-html badPractice"><code>&lt;p class=text&gt;Text&lt;/p&gt;</code></pre>
+
+<hr>
+
+<h2>How to Use Single or Double Quotes?</h2>
+<p>The double quotes around attribute values are the most common in HTML, but single quotes can also be used. In some situations, when the attribute value itself contains double quotes, it is necessary to use single quotes.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;p title='My Name is "John Doe".'&gt;
+
+&lt;p title="My Name is 'John Doe'."&gt;
+
+&lt;p title="It's not a big deal!"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-attributes-quotes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p class="note">A complete list of all attributes for each HTML element: <a href="reference-attributes.html" >See HTML Attribute Reference</a>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="html-elements.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-headings.html">Next &#10095;</a>
+</div>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

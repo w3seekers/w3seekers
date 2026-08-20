@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The oncopy Event Attribute</h1>',
+'',
+'<input type="text" oncopy="myFunction()" value="Try to copy this text.">',
+'<br>',
+'<output id="demo"></output>',
+'',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").innerHTML = "Text has been copied!"',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

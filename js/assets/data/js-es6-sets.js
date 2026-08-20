@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES6</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// Create a set',
+'const mobiles = new Set(["Apple","Samsung","Google"]);',
+'',
+'let x = "";',
+'for (const i of mobiles) {',
+'  x += i + "<br>";',
+'}',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

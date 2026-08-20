@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Outline</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Outline</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-box-model.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-fonts.html">Next &#10095;</a>
+</div><br>
+
+<p>An outline is a line that is drawn outside the border edge of the elements.</p>
+<p>Outlines are generally used to indicate <span class="hilight">focus</span> or <span class="hilight">active</span> states of the elements.</p>
+
+<br><hr><br>
+
+<p>The CSS outline properties allow you to define an outline area around an element's box.</p>
+
+<div>
+<h3>Live Demonstration:</h3>
+<label for="livedemooutlinestyle">Choose a outline-style:</label>
+<select id="livedemooutlinestyle">
+<option value="none">none</option>
+<option value="hidden">hidden</option>
+<option value="dotted">dotted</option>
+<option value="dashed" selected>dashed</option>
+<option value="solid">solid</option>
+<option value="double">double</option>
+<option value="groove">groove</option>
+<option value="ridge">ridge</option>
+<option value="inset">inset</option>
+<option value="outset">outset</option>
+<option value="initial">initial</option>
+<option value="inherit">inherit</option>
+</select>
+<br>
+<label for="livedemooutlinewidth">Choose a outline-width:</label>
+<select id="livedemooutlinewidth">
+<option value="1">1</option>
+<option value="2">2px</option>
+<option value="5" selected>5px</option>
+<option value="10">10px</option>
+<option value="25">25px</option>
+</select>
+<br>
+<label for="livedemooutlinecolor">Choose a outline-color:</label>
+<select id="livedemooutlinecolor">
+<option value="red">red</option>
+<option value="green" selected>green</option>
+<option value="yellow">yellow</option>
+</select>
+<br><br><br>
+<div id="livedemo" style="border: 1px solid">content</div>
+<br><br><br>
+<pre class="language-css"><code id="livedemooutput">div {
+  border: 1px solid black;
+  width: 300px;
+  outline: dashed 5px green;
+}</code></pre>
+<script>
+var livedemoOs = document.getElementById("livedemooutlinestyle");
+var livedemoOw = document.getElementById("livedemooutlinewidth");
+var livedemoOc = document.getElementById("livedemooutlinecolor");
+var livedemo = document.getElementById("livedemo");
+var livedemooutput = document.getElementById("livedemooutput");
+
+livedemo.style.outline = livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value;
+livedemoOs.oninput = function() {
+livedemooutput.innerHTML = "<span style=color:#669900>div</span> {\n&nbsp;&nbsp;<span style=color:#990055>border</span>: 1px solid black;\n&nbsp;&nbsp;<span style=color:#990055>width</span>: 300px;\n&nbsp;&nbsp;<span style=color:#990055>outline</span>: " +livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value + ";\n}";
+livedemo.style.outline = livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value;
+}
+livedemoOw.oninput = function() {
+livedemooutput.innerHTML = "<span style=color:#669900>div</span> {\n&nbsp;&nbsp;<span style=color:#990055>border</span>: 1px solid black;\n&nbsp;&nbsp;<span style=color:#990055>width</span>: 300px;\n&nbsp;&nbsp;<span style=color:#990055>outline</span>: " +livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value + ";\n}";
+livedemo.style.outline = livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value;
+}
+livedemoOc.oninput = function() {
+livedemooutput.innerHTML = "<span style=color:#669900>div</span> {\n&nbsp;&nbsp;<span style=color:#990055>border</span>: 1px solid black;\n&nbsp;&nbsp;<span style=color:#990055>width</span>: 300px;\n&nbsp;&nbsp;<span style=color:#990055>outline</span>: " +livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value + ";\n}";
+livedemo.style.outline = livedemoOs.value + " "+ livedemoOw.value+"px"+ " " + livedemoOc.value;
+}
+
+</script>
+</div>
+
+<br><hr><br>
+
+<p>The following are outline properties:</p>
+<ul>
+<li><span class="hilight">outline-style</span></li>
+<li><span class="hilight">outline-color</span></li>
+<li><span class="hilight">outline-width</span></li>
+<li><span class="hilight">outline-offset</span></li>
+<li><span class="hilight">outline</span></li>
+</ul>
+
+
+<h2>CSS Outline Style</h2>
+<p>The <a href="outline-style.html" class="hilight">outline-style</a> property defines a style for an element’s outline.</p>
+<p>The following example Demonstrate how to set the outline style to the element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  outline: 2px black;
+  outline-style: dotted;
+}
+
+p {
+  outline: 5px red;
+  outline-style: dashed;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=outline-style" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> There will have ANY effect unless the outline-style property is set!
+</p>
+
+<br><hr><br>
+
+<h2>Outline Color</h2>
+<p>The <a href="outline-color.html" class="hilight">outline-color</a> property sets the color of an element’s outline.</p>
+<p>The following example Demonstrate how to set the outline color to the element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  outline: 2px dotted;
+  outline-color: black;
+}
+
+p {
+  outline: 5px dashed;
+  outline-color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=outline-color" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Outline Width</h2>
+<p>The <a href="outline-width.html" class="hilight">outline-width</a> property defines a width for an element’s outline.</p>
+<p>The following example Demonstrate how to set the outline width to the element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  outline: dotted black;
+  outline-width: 2px;
+}
+
+p {
+  outline: dashed red;
+  outline-width: thin;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=outline-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Outline Offset</h2>
+<p>The <a href="outline-offset.html" class="hilight">outline-offset</a> property defines a offset for an element’s outline.</p>
+<p>The following example Demonstrate how to set the outline offset to the element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  outline: 2px dotted black;
+  outline-offset: 20px;
+}
+
+p {
+  outline: 5px dashed red;
+  outline-offset: 5px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=outline-offset" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Outline Shorthand</h2>
+<p>The <a href="outline.html" class="hilight">outline</a> property is a shorthand form that sets all outline properties at once.</p>
+<p>The following example Demonstrate how to set the outline style, color, width, and offset to the element using shorthand property:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1 {
+  outline: 2px dotted black;
+}
+
+p {
+  outline: 5px dashed red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=outline" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3>Note:</h3>
+<ul>
+<li>Outline different from borders.</li>
+<li>The outline is drawn outside the element's border, and may overlap other content.</li>
+<li>The outline is NOT a part of the element's dimensions.</li>
+<li>The element's total width and height is not affected by the width of the outline.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>All CSS Outline Properties</h2>
+<div>
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline.html">outline</a></td>
+<td>A shorthand form that sets all outline properties at once.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-color.html">outline-color</a></td>
+<td>Sets the color of an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-offset.html">outline-offset</a></td>
+<td>Defines a offset for an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-style.html">outline-style</a></td>
+<td>Defines a style for an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-width.html">outline-width</a></td>
+<td>Defines a width for an element’s outline.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-box-model.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-fonts.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

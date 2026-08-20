@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES6</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// Create a Map',
+'const mobiles = new Map([',
+'  ["Apple", 200],',
+'  ["Samsung", 300],',
+'  ["Google", 400]',
+']);',
+'',
+'document.getElementById("demo").innerHTML = mobiles.get("Apple");',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

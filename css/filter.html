@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS filter Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS filter Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="fallback.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="flex.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  filter: blur(2px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=filter" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br>
+<style>
+.livedemo {
+
+}
+</style>
+<button onclick="livedemo('livedemo','filter','blur(5px)')" class="lvbtn">blur(5px)</button>
+<button onclick="livedemo('livedemo','filter','brightness(0.4)')" class="lvbtn">brightness(0.4)</button>
+<button onclick="livedemo('livedemo','filter','contrast(200%)')" class="lvbtn">contrast(200%)</button>
+<button onclick="livedemo('livedemo','filter','drop-shadow(16px 16px 20px blue)')" class="lvbtn">drop-shadow(16px 16px 20px blue)</button>
+<button onclick="livedemo('livedemo','filter','grayscale(50%)')" class="lvbtn">grayscale(50%)</button>
+<button onclick="livedemo('livedemo','filter','hue-rotate(90deg)')" class="lvbtn">hue-rotate(90deg)</button>
+<button onclick="livedemo('livedemo','filter','invert(75%)')" class="lvbtn">invert(75%)</button>
+<button onclick="livedemo('livedemo','filter','opacity(25%)')" class="lvbtn">opacity(25%)</button>
+<button onclick="livedemo('livedemo','filter','saturate(30%)')" class="lvbtn">saturate(30%)</button>
+<button onclick="livedemo('livedemo','filter','sepia(60%)')" class="lvbtn">sepia(60%)</button>
+<button onclick="livedemo('livedemo','filter','contrast(175%) brightness(50%)')" class="lvbtn">contrast(175%) brightness(50%)</button>
+<button onclick="livedemo('livedemo','filter','none')" class="lvbtn">none</button>
+<br><br>
+<button onclick="livedemo('livedemo','filter','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','filter','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','filter','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','filter','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','filter','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<img src="flowers.jpg" alt="flowers" id="livedemo" class="livedemo">
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">filter</span> property applies graphical effects like blur or color shift to an element.</p>
+<p>Filters are commonly used to adjust the rendering of images, backgrounds, and borders.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>none</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>Yes</td></tr>
+<tr><td><b>Version:</b></td><td>CSS3</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.filter="none | blur() | brightness() | contrast() | drop-shadow() | grayscale() | hue-rotate() | invert() | opacity() | saturate() | sepia() | url()";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>filter: none | blur() | brightness() | contrast() | drop-shadow() | grayscale() | hue-rotate() | invert() | opacity() | saturate() | sepia() | url();</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>none</td>
+<td>This is default value. Specifies no effects.</td>
+</tr>
+<tr>
+<td>blur(px)</td>
+<td>Specifies a blur effect to the image.</td>
+</tr>
+<tr>
+<td>brightness(%)</td>
+<td>Specifies the brightness of the image.</td>
+</tr>
+<tr>
+<td>contrast(%)</td>
+<td>Specifies the contrast of the image.</td>
+</tr>
+<tr>
+<td>drop-shadow(h-shadow v-shadow blur spread color)</td>
+<td>Specifies a drop shadow effect to the image.</td>
+</tr>
+<tr>
+<td>grayscale(%)</td>
+<td>Specifies a grayscale effect to the image.</td>
+</tr>
+<tr>
+<td>hue-rotate(deg)</td>
+<td>Specifies a hue rotation on the image.</td>
+</tr>
+<tr>
+<td>invert(%)</td>
+<td>Inverts the samples in the image.</td>
+</tr>
+<tr>
+<td>opacity(%)</td>
+<td>Sets the opacity level for the image.</td>
+</tr>
+<tr>
+<td>saturate(%)</td>
+<td>Saturates the image.</td>
+</tr>
+<tr>
+<td>sepia(%)</td>
+<td>Converts the image to sepia.</td>
+</tr>
+<tr>
+<td>url()</td>
+<td>Specifies takes the location of an XML file that specifies an SVG filter, and may include an anchor to a specific filter element.</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  filter: none;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="fallback.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="flex.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>filter</span>",
+"Chrome": "18",
+"Chrome Android": "18",
+"Edge": "12",
+"Firefox": "35",
+"Firefox Android": "35",
+"IE": "No",
+"Opera": "15",
+"Opera Android": "15",
+"Safari": "6",
+"Safari IOS": "6",
+"Samsung Internet Android": "6.2",
+"Webview Android": "4.4",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

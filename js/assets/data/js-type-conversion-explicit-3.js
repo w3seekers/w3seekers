@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>Type Conversion</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = "2";  // y is a string',
+'let y = + x;  // x is a number',
+'',
+'document.getElementById("demo").innerHTML =',
+'typeof x + "<br>" +',
+'typeof y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

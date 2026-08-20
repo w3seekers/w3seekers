@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>The revert-layer CSS keyword</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>The revert-layer CSS keyword</h1>
+
+<div class="btn-container clearfix">
+	<a class="btn-2 left" href="css-reference.html">&#10094; CSS References</a>
+</div>
+
+<p>Experimental: This is an experimental technology.</p>
+<h2>Meaning</h2>
+<p>The <span class="hilight">revert-layer</span> CSS keyword rolls back the value of a property in a cascade layer to the value of the property in a CSS rule matching the element in a previous cascade layer.</p>
+<p>The value of the property with this keyword is recalculated as if no rules were specified on the target element in the current cascade layer.</p>
+<p>If there is no other cascade layer to revert to for the matching CSS rule, the property value rolls back to the computed value derived from the current layer. Furthermore, if there is no matching CSS rule in the current layer, the property value for the element rolls back to the style defined in a previous style origin.</p>
+<p>This keyword can be applied to any CSS property, including the CSS shorthand property <a href="all.html" class="hilight">all</a>.</p>
+
+<br><hr><br>
+
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Revert-layer vs. revert</h2>
+<p>The <span class="hilight">revert-layer</span> keyword lets you rollback styles to the ones specified in previous cascade layers. All cascade layers exist in the author origin.</p>
+<p>The <a href="revert.html" class="hilight">revert</a> keyword, in comparison, lets you remove styles applied in the author origin and roll back to styles in user origin or user-agent origin.</p>
+<p>The <span class="hilight">revert-layer</span> keyword is ideally meant for applying on properties inside a layer. However, if the revert-layer keyword is set on a property outside a layer, the value of the property will roll back to the default value established by the user agent's stylesheet (or by user styles, if any exist).</p>
+<p>So in this scenario, the <span class="hilight">revert-layer</span> keyword behaves like the <a href="revert.html" class="hilight">revert</a> keyword.</p>
+
+<br><hr><br>
+<h2>Example</h2>
+<h3>Default cascade layer behavior</h3>
+<p>In the following example, two cascade layers are defined in the CSS, base and special.</p>
+<p>By default, rules in the special layer will override competing rules in the base layer because special is listed after base in the @layer declaration statement.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>@layer base, special;
+
+@layer special {
+  .item {
+    color: red;
+  }
+}
+
+@layer base {
+  .item {
+    color: blue;
+  }
+  .feature {
+    color: green;
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=revert-layer" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+
+<h3>Revert to style in previous cascade layer</h3>
+<p>Let's examine how the <span class="hilight">revert-layer</span> keyword changes the default cascade layer behavior.</p>
+<p>For this example, the <span class="hilight">special</span> layer contains an additional <span class="hilight">feature</span> rule targeting the first <span class="hilight">&lt;li&gt;</span> element.</p>
+<p>The <a href="color.html" class="hilight">color</a> property in this rule is set to <span class="hilight">revert-layer</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>@layer base, special;
+
+@layer special {
+  .item {
+    color: red;
+  }
+  .feature {
+    color: revert-layer;
+  }
+}
+
+@layer base {
+  .item {
+    color: blue;
+  }
+  .feature {
+    color: green;
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=revert-layer-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3>Revert to style in previous origin</h3>
+<p>This example shows the <span class="hilight">revert-layer</span> keyword behavior when there is no cascade layer to revert to and there is no matching CSS rule in the current layer to inherit the property value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>@layer base {
+  .item {
+    color: revert-layer;
+  }
+  .feature {
+    color: green;
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=revert-layer-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>See also:</h2>
+<ul>
+<li>Use the <a href="initial.html" class="hilight">initial</a> keyword to set a property to its initial value.</li>
+<li>Use the <a href="inherit.html" class="hilight">inherit</a> keyword to make an element's property the same as its parent.</li>
+<li>Use the <a href="revert.html" class="hilight">revert</a> keyword to reset a property to the value established by the user-agent stylesheet (or by user styles, if any exist).</li>
+<li>Use the <a href="unset.html" class="hilight">unset</a> keyword to set a property to its inherited value if it inherits or to its initial value if not.</li>
+<li>The <a href="all.html" class="hilight">all</a> property lets you reset all properties to their initial, inherited, reverted, or unset state at once.</li>
+</ul>
+
+<div class="btn-container clearfix">
+	<a class="btn-2 left" href="css-reference.html">&#10094; CSS References</a>
+</div>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>revert-layer</span>",
+"Chrome": "No",
+"Chrome Android": "No",
+"Edge": "No",
+"Firefox": "97",
+"Firefox Android": "97",
+"Opera": "No",
+"Opera Android": "No",
+"Safari": "No",
+"Safari IOS": "No",
+"Samsung Internet Android": "No",
+"Webview Android": "No",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/tagsappselectors.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

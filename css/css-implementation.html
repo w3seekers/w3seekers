@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Implementation</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Implementation</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-syntax.html">Next &#10095;</a>
+</div><br>
+
+<p>CSS Style information can be included in an (X)HTML document using by these three methods:</p>
+<ol>
+<li>Inline CSS</li>
+<li>External CSS</li>
+<li>Internal CSS</li>
+</ol>
+
+<br><hr><br>
+
+<h2>Inline CSS</h2>
+<p>Set an inline style rule using the <a href="/html/global-attr-style.html" class="hilight">style</a> attribute directly on an element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;body style="background-color: black"&gt;
+
+&lt;h2 style="color: green;"&gt;This is Heading&lt;/h2&gt;
+
+&lt;p style="color: red;"&gt;This is paragraph&lt;/p&gt;
+
+&lt;/body&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-inline" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>External CSS</h2>
+<p>Use an external style sheet, either by importing it or by linking to it.</p>
+<p>An external style sheet is simply a plain text file containing CSS style rules. The common file extension <span class="hilight">.css</span> indicates that the document provides style sheet information.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  background: black;
+}
+
+h1 {
+  color: green;
+}
+
+p {
+  color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-external" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>CSS External file: <a href="demo.css" target="_blank">demo.css</a></p>
+<p class="note"><b>Note:</b> The external style sheet is the best method for defining and applying styles to the HTML documents (less effort is required).</p>
+
+<br><hr><br>
+
+<h2>Internal CSS</h2>
+<p>Directly embed a document-wide style in the head element of the document using <a href="/html/style.html" class="hilight">&lt;style&gt;</a> element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;style type="text/css"&gt;
+body {
+  background: black;
+}
+
+h1 {
+  color: green;
+}
+
+p {
+  color: red;
+}
+&lt;/style&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-internal" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Importing External Style Sheets</h2>
+<p>The <a href="at-import.html" class="hilight">@import</a> rule is another way of loading an external style sheet.</p>
+<p>The @import statement instructs the browser to load an external style sheet and use its styles.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>&lt;style&gt;
+@import url("demo.css");
+p {
+  background-color: yellow;
+}
+&lt;/style&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-importing-external" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> All @import rules must occur at the start of the style sheet.</p>
+
+<br><hr><br>
+
+<h2>Pros and Cons of Methods:</h2>
+<p>Each methods has its own pros and cons some are:</p>
+
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Methods</th>
+<th>Pros</th>
+<th>Cons</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Inline Style Sheets</th>
+<td><ul><li>It can easily control style to a single character instance.</li><li>It can overrides any external or document styles in the absence of <a href="important.html" class="hilight">!important</a> directive.</li></ul></td>
+<td><ul><li>It need to reapply style information throughout the document and outside documents.</li><li>It bound too closely to markup, making it even more difficult to update than other approaches.</li></ul></td>
+<td><pre class="language-html"><code>&lt;h1 style=&quot;color: red;&quot;&gt;I am red!&lt;/h1&gt;</code></pre></td>
+</tr>
+<tr>
+<th>Internal Style Sheets</th>
+<td><ul><li>It can easily control style document by document.</li><li>No additional network requests to retrieve style information.</li></ul></td>
+<td><ul><li>It need to reapply style information for other documents, bulking up the document and making it more difficult to apply updates.</li></ul></td>
+<td><pre class="language-html"><code>&lt;style&gt;
+h1 {color: red;}
+&lt;/style&gt;</code></pre></td>
+</tr>
+<tr>
+<th>External Style Sheets</th>
+<td><ul><li>It Can set and update styles for many documents at once.</li><li>Style information is cached by the browser, so there’s no need to repeat.</li></ul></td>
+<td><ul><li>It requires extra download round-trip for the style sheet, which might delay page rendering, particularly when multiple files are in use.</li><li>In some cases when <a href="at-import.html" class="hilight">@import</a> is used, the browser may cause a rendering “flash” under slow loading conditions.</li></ul></td>
+<td><pre class="language-html"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;demo.css&quot; &gt;</code></pre></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>CSS Order</h2>
+<p>What style will be used when there is more than one style specified for an HTML element?</p>
+<p>First inline style is applied after external and internal style sheets or browser default.</p>
+<p class="note"><b>Note:</b> The inline styles have the highest priority, and the external style sheets have the lowest.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="css-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-syntax.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

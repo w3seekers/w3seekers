@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Elements</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Elements</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="index.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="reference-global-attributes.html">Next &#10095;</a>
+</div>
+
+
+<style type="text/css">
+.order-table td:nth-child(4) span{display: none;}
+
+.table-filter {
+padding: 8px;
+background: #ddd;
+}
+.table-filter input {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: calc(100% - 108px);
+font-family: monaco
+}
+
+.table-filter select {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: 100px;
+text-align: right;
+
+}
+
+.html5dep {
+color: #C7254E;
+}
+</style>
+
+
+<div class="table-filter">
+<input type="search" class="light-table-filter" data-table="order-table" placeholder="Filter" />
+
+<select type="search" class="select-table-filter" data-table="order-table">
+<option value="">All</option>
+<option value="deprecated">Deprecated tags</option>
+<option value="category Basic">HTML basic tags</option>
+<option value="category Formatting">Formatting tags</option>
+<option value="category Image">Image tags</option>
+<option value="category Link">Link tags</option>
+<option value="category List">List tags</option>
+<option value="category Form and Input">Form and input tags</option>
+<option value="category Frames">Frames tags</option>
+<option value="category Table">Table tags</option>
+<option value="category Media">Media tags</option>
+<option value="category Meta">Meta tags</option>
+<option value="category Programming">Programming tags</option>
+<option value="category Style">Style tags</option>
+<option value="category General">General tags</option>
+</select>
+</div>
+
+<div class="overflow">
+<table class="order-table">
+<thead>
+<tr>
+<th>Tags</th>
+<th>Name</th>
+<th style="min-width: 300px">Description</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="comment.html" >&lt;!--  --&gt;</a></td>
+<td>Comment</td>
+<td>This element will not be displayed by the browser. It may be used for informational messages for developers as well as to mask content from user agents that do not support a particular technology.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="conditional-comment.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;!-- [ ] --&gt;</a></td>
+<td>Conditional Comment</td>
+<td>Conditional Comment is Internet Explorer–specific comment style can be used to mask or include content, depending on the browser in play.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="doctype.html" >&lt;!DOCTYPE&gt;</a></td>
+<td>Document Type Definition</td>
+<td>This element specifies the document type definition corresponding to the document.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="a.html" >&lt;a&gt;</a></td>
+<td>Anchor</td>
+<td>This element defines a hyperlink, the named target destination for a hyperlink, or both.</td>
+<td><span>category </span>Link</td>
+</tr>
+<tr>
+<td><a href="abbr.html" >&lt;abbr&gt;</a></td>
+<td>Abbreviation</td>
+<td>Defines a sequence of characters that defines an abbreviation for a word</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="acronym.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;acronym&gt;</a></td>
+<td>Acronym</td>
+<td>Defines a sequence of characters that composes an acronym</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="address.html" >&lt;address&gt;</a></td>
+<td>Address</td>
+<td>Indicating authorship / ownership of information.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="applet.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;applet&gt;</a></td>
+<td>Java Applet</td>
+<td>Identifies the inclusion of a Java applet. </td>
+<td><span>category </span>Programming</td>
+</tr>
+<tr>
+<td><a href="area.html" >&lt;area&gt;</a></td>
+<td>Image Map Area</td>
+<td>Defines a hotspot region on an image and associates it with a hypertext link.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="article.html" >&lt;article&gt;</a></td>
+<td>Article</td>
+<td>Defines a subset of a document’s content that forms an independent part of the document, such as a blog post, article, or other self-contained unit of information, that may be linked to or included in some other content body.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="aside.html" >&lt;aside&gt;</a></td>
+<td>Aside</td>
+<td>This element defines a section of a document that encloses content that is related to the other content the element may be associated with.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="audio.html" >&lt;audio&gt;</a></td>
+<td>Audio</td>
+<td>Defines audio in a document.</td>
+<td><span>category </span>Media</td>
+</tr>
+<tr>
+<td><a href="b.html" >&lt;b&gt;</a></td>
+<td>Bold</td>
+<td>This inline element make text should be displayed in boldface.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="base.html" >&lt;base&gt;</a></td>
+<td>Base URL</td>
+<td>Specifies the base URL to be used for all relative URLs contained within a document.</td>
+<td><span>category </span>Meta</td>
+</tr>
+<tr>
+<td><a href="basefont.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;basefont&gt;</a></td>
+<td>Base Font</td>
+<td>Specifies default font size for a document</td>
+<td><span>category </span>Meta</td>
+</tr>
+<tr>
+<td><a href="bdi.html" >&lt;bdi&gt;</a></td>
+<td>Bi-Directional Isolation</td>
+<td>This element represents a span of text that is isolated from other text for the purposes of formatting in a different direction.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="bdo.html" >&lt;bdo&gt;</a></td>
+<td>Bidirectional Override</td>
+<td>This element is used to override the current directionality of text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="bgsound.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;bgsound&gt;</a></td>
+<td>Background Sound</td>
+<td>Defines a background sound with a page.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="big.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;big&gt;</a></td>
+<td>Big Font</td>
+<td>Defines that the text should be displayed in a larger font relative to the current font.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="blink.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;blink&gt;</a></td>
+<td>Blinking Text</td>
+<td>Defines text to flash slowly.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="blockquote.html" >&lt;blockquote&gt;</a></td>
+<td>Block Quote</td>
+<td>Defines text is an extended quotation.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="body.html" >&lt;body&gt;</a></td>
+<td>Document Body</td>
+<td>Defines the main content of the document.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="br.html" >&lt;br&gt;</a></td>
+<td>Line Break</td>
+<td>Defines a line break.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="button.html" >&lt;button&gt;</a></td>
+<td>Form Button</td>
+<td>Defines a clickable button.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="canvas.html" >&lt;canvas&gt;</a></td>
+<td>Canvas for Drawing</td>
+<td>Defines a region in the document to be used as a bitmap canvas where script code can be used to render graphics interactively.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="caption.html" >&lt;caption&gt;</a></td>
+<td>Table Caption</td>
+<td>Define a caption for table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="center.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;center&gt;</a></td>
+<td>Center Alignment</td>
+<td>Specifies content to be centered within the margins currently in effect.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="cite.html" >&lt;cite&gt;</a></td>
+<td>Citation</td>
+<td>Defines a citation from a book or other published source.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="code.html" >&lt;code&gt;</a></td>
+<td>Code Listing</td>
+<td>Defines that the enclosed text is source code in a programming language.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="col.html" >&lt;col&gt;</a></td>
+<td>Table Column</td>
+<td>Defines a column within a table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="colgroup.html" >&lt;colgroup&gt;</a></td>
+<td>Table Column Group</td>
+<td>Defines an explicit group of table columns containing col elements to provide for table column-level scripting or formatting.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="command.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;command&gt;</a></td>
+<td>Command</td>
+<td>command a user can invoke and is found within a <a href="menu.html" class="hilight">&lt;menu&gt;</a> element.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="comment-information.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;comment&gt;</a></td>
+<td>Comment Information</td>
+<td>This nonstandard Internet Explorer element treats enclosed text as comments. </td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="content.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;content&gt;</a></td>
+<td>The Shadow DOM Content Placeholder</td>
+<td>HTML element—an obsolete part of the Web Components suite of technologies—was used inside of Shadow DOM as an insertion point, and wasn't meant to be used in ordinary HTML.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="data.html" >&lt;data&gt;</a></td>
+<td>Data</td>
+<td>Defines machine-readable translation to a content.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="datagrid.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;datagrid&gt;</a></td>
+<td>List of Prefill Data</td>
+<td>Defined either list wise or tree wise.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="datalist.html" >&lt;datalist&gt;</a></td>
+<td>List of Prefill Data</td>
+<td>Defined options for an <a href="input.html" class="hilight" >&lt;input&gt;</a> element.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="dd.html" >&lt;dd&gt;</a></td>
+<td>Definition Description in a Definition Lis</td>
+<td>Defines the definition of a term within a list of defined terms <a href="dt.html" class="hilight">&lt;dt&gt;</a> enclosed by a definition list <a href="dl.html" class="hilight">&lt;dl&gt;</a>.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="del.html" >&lt;del&gt;</a></td>
+<td>Deleted Text</td>
+<td>Defines that text has been deleted from a document.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="details.html" >&lt;details&gt;</a></td>
+<td>Additional Details</td>
+<td>Defines a disclosure widget in which additional information or interactive elements that can be shown on demand.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="dfn.html" >&lt;dfn&gt;</a></td>
+<td>Definition</td>
+<td>Defines instance of a term.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="dialog.html" >&lt;dialog&gt;</a></td>
+<td>Dialog box</td>
+<td>Defines a dialog box or subwindow, it makes easy to create popup dialogs and modals on a web page.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="dir.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;dir&gt;</a></td>
+<td>Directory List</td>
+<td>Defines a list of brief, unordered items, such as might occur in a menu or directory.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="div.html" >&lt;div&gt;</a></td>
+<td>Division</td>
+<td>Defines a generic block of content that should be treated as a unit for scripting or styling purposes.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="dl.html" >&lt;dl&gt;</a></td>
+<td>Definition List</td>
+<td>Defines contains a list of terms and definitions.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="dt.html" >&lt;dt&gt;</a></td>
+<td>Term in a Definition List or</td>
+<td>Defines a definition list term in a list of terms and definitions.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="em.html" >&lt;em&gt;</a></td>
+<td>Emphasis</td>
+<td>Defines emphasized text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="embed.html" >&lt;embed&gt;</a></td>
+<td>Embedded Object</td>
+<td>Defines an object</td>
+<td><span>category </span>Programming</td>
+</tr>
+<tr>
+<td><a href="fieldset.html" >&lt;fieldset&gt;</a></td>
+<td>Form Field Grouping</td>
+<td>Defines group thematically related controls together.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="figcaption.html" >&lt;figcaption&gt;</a></td>
+<td>Figure Caption</td>
+<td>Defines a caption or legend describing the rest of the contents of its parent <a href="figure.html" class="hilight">&lt;figure&gt;</a>.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="figure.html" >&lt;figure&gt;</a></td>
+<td>Figure</td>
+<td>Defines captions for elements</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="font.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;font&gt;</a></td>
+<td>Font Definition</td>
+<td>Defines the size, color, and font of the text it encloses.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="footer.html" >&lt;footer&gt;</a></td>
+<td>Footer</td>
+<td>Defines a footer section of a document.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="form.html" >&lt;form&gt;</a></td>
+<td>Form for User Input</td>
+<td>Defines a fill-in form that can contain labels and form controls, such as menus and text entry boxes that might be filled in by a user.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="frame.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;frame&gt;</a></td>
+<td>Window Region</td>
+<td>Defines a nameable window region, known as a frame, that can independently display its own content.</td>
+<td><span>category </span>Frames</td>
+</tr>
+<tr>
+<td><a href="frameset.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;frameset&gt;</a></td>
+<td>Frameset Definition</td>
+<td>Define the organization of a set of independent window regions, known as frames, as defined by the frame element.</td>
+<td><span>category </span>Frames</td>
+</tr>
+<tr>
+<td><a href="hn.html" >&lt;h1&gt; - &lt;h6&gt;</a></td>
+<td>through &lt;h&gt;</a></td>
+<td>Defines six levels of headings. </td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="head.html" >&lt;head&gt;</a></td>
+<td>Document Head</td>
+<td>Defines the document head, which contains descriptive information about the HTML document</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="header.html" >&lt;header&gt;</a></td>
+<td>Header</td>
+<td>Defines the header section of a document or a section element it is contained within.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="hgroup.html" >&lt;hgroup&gt;</a></td>
+<td>Header Group</td>
+<td>Defines a grouping of heading elements.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="hr.html" >&lt;hr&gt;</a></td>
+<td>Horizontal Rule</td>
+<td>Defines a horizontal rule to visually or thematically separate document sections.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="html.html" >&lt;html&gt;</a></td>
+<td>HTML Document</td>
+<td>Defines an HTML or XHTML document.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="i.html" >&lt;i&gt;</a></td>
+<td>Italic</td>
+<td>Defines the contained text should be displayed in an italic typeface.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="iframe.html" >&lt;iframe&gt;</a></td>
+<td>Inline Frame</td>
+<td>Defines a floating frame.</td>
+<td><span>category </span>Frames</td>
+</tr>
+<tr>
+<td><a href="ilayer.html" >&lt;ilayer&gt;</a></td>
+<td>Inflow Layer</td>
+<td></td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="img.html" >&lt;img&gt;</a></td>
+<td>Image</td>
+<td>Defines a media object to be included in an HTML or XHTML document.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="input.html" >&lt;input&gt;</a></td>
+<td>Input Form Control</td>
+<td>Defines an input control for a form.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="ins.html" >&lt;ins&gt;</a></td>
+<td>Inserted Text</td>
+<td>Specify that text has been added to the document.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="isindex.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;isindex&gt;</a></td>
+<td>Index Prompt</td>
+<td>Defines a document has an associated searchable keyword index.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="kbd.html" >&lt;kbd&gt;</a></td>
+<td>Keyboard Input</td>
+<td>Defines text as keyboard input.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="keygen.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;keygen&gt;</a></td>
+<td>Key Pair Generation</td>
+<td>Defines the generation of key pairs in secured communications.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="label.html" >&lt;label&gt;</a></td>
+<td>Form Control Label</td>
+<td>Defines descriptions to form controls.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="layer.html" >&lt;layer&gt;</a></td>
+<td>Positioned Layer</td>
+<td>(No standerd support)Definition of overlapping content layers that can be exactly positioned, hidden or shown, rendered transparent or opaque, reordered front to back, and nested.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="legend.html" >&lt;legend&gt;</a></td>
+<td>Descriptive Legend</td>
+<td>Defines a caption to a set of form fields.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="li.html" >&lt;li&gt;</a></td>
+<td>List Item</td>
+<td>specifies a list item as contained in an ordered list <a href="ol.html" class="hilight">&lt;ol&gt;</a>, unordered list <a href="ul.html" class="hilight">&lt;ul&gt;</a>.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="link.html" >&lt;link&gt;</a></td>
+<td>Link to External Files or Set Relationships</td>
+<td>Defines relationships between the current document and other documents.</td>
+<td><span>category </span>Link</td>
+</tr>
+<tr>
+<td><a href="listing.html" >&lt;listing&gt;</a></td>
+<td>Code Listing</td>
+<td>Defines a code listing; it is no longer part of the HTML standard.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="main.html" >&lt;main&gt;</a></td>
+<td>Main content</td>
+<td>Defines the main content of the body of a document or application.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="map.html" >&lt;map&gt;</a></td>
+<td>Client-Side Image Map</td>
+<td>Defines client-side image maps.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="mark.html" >&lt;mark&gt;</a></td>
+<td>Marked Text</td>
+<td>Defines a marked section of text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="marquee.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;marquee&gt;</a></td>
+<td>Marquee Display</td>
+<td>Defines a scrolling, sliding, or bouncing text marquee.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="menu.html" >&lt;menu&gt;</a></td>
+<td>Menu List or Command Menu</td>
+<td>Defines a short list of items</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="menuitem.html" >&lt;menuitem&gt;</a></td>
+<td>Menu List or Command Menu</td>
+<td>Defines a command that a user is able to invoke through a popup menu. </td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="meta.html" >&lt;meta&gt;</a></td>
+<td>Meta-Information</td>
+<td>Defines general information about a document that can be used in document indexing.</td>
+<td><span>category </span>Meta</td>
+</tr>
+<tr>
+<td><a href="meter.html" >&lt;meter&gt;</a></td>
+<td>Scalar Gauge</td>
+<td>defines a scalar measurement within a known range, similar to what might be represented by a gauge.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="multicol.html" >&lt;multicol&gt;</a></td>
+<td>Multiple Column Text</td>
+<td>Defines the enclosed content in multiple columns.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="nav.html" >&lt;nav&gt;</a></td>
+<td>Navigation</td>
+<td>Defines a group of links to other locations either inside or outside of a document.</td>
+<td><span>category </span>Link</td>
+</tr>
+<tr>
+<td><a href="nobr.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;nobr&gt;</a></td>
+<td>No Line Breaks</td>
+<td>Defines text without line breaks.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="noembed.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;noembed&gt;</a></td>
+<td>No Embedded Media Support</td>
+<td>Defines alternative content to be displayed on browsers that cannot support an embedded media object.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="noframes.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;noframes&gt;</a></td>
+<td>No Frame Support Content</td>
+<td>Defines alternative content to be displayed on browsers that do not support frames.</td>
+<td><span>category </span>Frames</td>
+</tr>
+<tr>
+<td><a href="noscript.html" >&lt;noscript&gt;</a></td>
+<td>No Script Support Content</td>
+<td>Defines content that should be rendered on browsers that do not support scripting or that have scripting turned off.</td>
+<td><span>category </span>Programming</td>
+</tr>
+<tr>
+<td><a href="object.html" >&lt;object&gt;</a></td>
+<td>Embedded Object</td>
+<td>Defines an arbitrary object to be included in an HTML document.</td>
+<td><span>category </span>Programming</td>
+</tr>
+<tr>
+<td><a href="ol.html" >&lt;ol&gt;</a></td>
+<td>Ordered List</td>
+<td>Defines an ordered or numbered list of items.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="optgroup.html" >&lt;optgroup&gt;</a></td>
+<td>Option Grouping</td>
+<td>Defines a grouping of items in a selection list.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="option.html" >&lt;option&gt;</a></td>
+<td>Option in Selection List</td>
+<td>Defines an item in a selection list defined by a select element.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="output.html" >&lt;output&gt;</a></td>
+<td>Form Output</td>
+<td>Defines a region that will be used to display output from some calculation or form control.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="p.html" >&lt;p&gt;</a></td>
+<td>Paragraph</td>
+<td>Define a paragraph of text.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="param.html" >&lt;param&gt;</a></td>
+<td>Object Parameter</td>
+<td>Defines a parameter to be passed to an embedded object that is specified with the <a href="object.html" class="hilight">&lt;object&gt;</a> element.</td>
+<td><span>category </span>Programming</td>
+</tr>
+<tr>
+<td><a href="picture.html" >&lt;picture&gt;</a></td>
+<td>Picture</td>
+<td>Defines a control which image resource a user agent presents to a user, based on media query and/or support for a particular image format.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="plaintext.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;plaintext&gt;</a></td>
+<td>Plain Text</td>
+<td>Defines the enclosed text as plain text and forces the browser to ignore any enclosed HTML.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="pre.html" >&lt;pre&gt;</a></td>
+<td>Preformatted Text</td>
+<td>Defines the enclosed text is preformatted, meaning that spaces, returns, tabs, and other formatting characters are preserved.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="progress.html" >&lt;progress&gt;</a></td>
+<td>Progress Indicator</td>
+<td>Defines completion progress for a task.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="q.html" >&lt;q&gt;</a></td>
+<td>Quote</td>
+<td>Defines the enclosed text is a short inline quotation.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="rb.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;rb&gt;</a></td>
+<td>Ruby Base</td>
+<td>Defines the base text component of a <a href="ruby.html" class="hilight">&lt;ruby&gt;</a> annotation.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="rbc.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;rbc&gt;</a></td>
+<td>Ruby Base Container</td>
+<td>Defines semantic annotations of characters that are presented in <a href="rb.html" class="hilight">&lt;rb&gt;</a> elements used inside a <a href="ruby.html" class="hilight">&lt;ruby&gt;</a>.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="rp.html" >&lt;rp&gt;</a></td>
+<td>Ruby Parentheses</td>
+<td>Define parentheses around a ruby text entry defined by an rtelement.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="rt.html" >&lt;rt&gt;</a></td>
+<td>Ruby Text</td>
+<td>Defines pronunciation guides for words and phrases.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="rtc.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;rtc&gt;</a></td>
+<td>Ruby Text Container</td>
+<td>Defines semantic annotations of characters that are presented in <a href="rt.html" class="hilight">&lt;rt&gt;</a> elements used inside a <a href="ruby.html" class="hilight">&lt;ruby&gt;</a>.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="ruby.html" >&lt;ruby&gt;</a></td>
+<td>Ruby Annotation</td>
+<td>Defines annotations or pronunciation guides for words and phrases.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="s.html" >&lt;s&gt;</a></td>
+<td>Strikethrough</td>
+<td>Defines the enclosed text with a line drawn through it and is a synonym for the strike element.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="samp.html" >&lt;samp&gt;</a></td>
+<td>Sample Text</td>
+<td>Defines sample text</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="script.html" >&lt;script&gt;</a></td>
+<td>Scripting</td>
+<td>Defines a scripting language for client-side processing.</td>
+<td><span>category </span>Programming</td>
+</tr>
+<tr>
+<td><a href="section.html" >&lt;section&gt;</a></td>
+<td>Section</td>
+<td>Defines a generic section of a document and it may contain a heading and footer of its own.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="select.html" >&lt;select&gt;</a></td>
+<td>Selection List</td>
+<td>Defines a selection list within a form.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="shadow.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;shadow&gt;</a></td>
+<td>Shadow Root</td>
+<td>It's used as a shadow DOM insertion point.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="slot.html" >&lt;slot&gt;</a></td>
+<td>Slots</td>
+<td>Defines a web component created using the shadow DOM specification, that you can insert your own markup into.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="small.html" >&lt;small&gt;</a></td>
+<td>Small Text</td>
+<td>Defines the smallest size text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="source.html" >&lt;source&gt;</a></td>
+<td>Source</td>
+<td>Defines multiple media resources for media elements like <a href="audio.html" class="hilight">&lt;audio&gt;</a>, <a href="picture.html" class="hilight">&lt;picture&gt;</a> and <a href="video.html" class="hilight">&lt;video&gt;</a>.</td>
+<td><span>category </span>Media</td>
+</tr>
+<tr>
+<td><a href="spacer.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;spacer&gt;</a></td>
+<td>Extra Space</td>
+<td>Defines an invisible region, which is useful for page layout.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="span.html" >&lt;span&gt;</a></td>
+<td>Text Span</td>
+<td>Defines the span text for styling.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="strike.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;strike&gt;</a></td>
+<td>Strikeout Text</td>
+<td>Defines strikethrough text, namely text with a line drawn through it.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="strong.html" >&lt;strong&gt;</a></td>
+<td>Strong Emphasis</td>
+<td>Defines strongly emphasized text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="style.html" >&lt;style&gt;</a></td>
+<td>Style Information</td>
+<td>Defines style sheet rules for a document.</td>
+<td><span>category </span>Style</td>
+</tr>
+<tr>
+<td><a href="sub.html" >&lt;sub&gt;</a></td>
+<td>Subscript</td>
+<td>Defines subscripted text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="summary.html" >&lt;summary&gt;</a></td>
+<td>Disclosure Summary</td>
+<td>Defines a summary for the <a href="details.html" class="hilight">&lt;details&gt;</a> element.</p></td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="sup.html" >&lt;sup&gt;</a></td>
+<td>Superscript</td>
+<td>Defines superscripted text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="svg.html" >&lt;svg&gt;</a></td>
+<td>Scalable Vector Graphics</td>
+<td>Defines SVG graphics in an HTML document.</td>
+<td><span>category </span>Image</td>
+</tr>
+<tr>
+<td><a href="table.html" >&lt;table&gt;</a></td>
+<td>Table</td>
+<td>Defines a table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="tbody.html" >&lt;tbody&gt;</a></td>
+<td>Table Body</td>
+<td>Defines the body content in an HTML table.</td>
+<td><span>category </span>General</td>
+</tr>
+<tr>
+<td><a href="td.html" >&lt;td&gt;</a></td>
+<td>Table Data</td>
+<td>Defines a data cell in a table</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="template.html" >&lt;template&gt;</a></td>
+<td>Content Template</td>
+<td>Defines fragments of markup which are parsed as HTML.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="textarea.html" >&lt;textarea&gt;</a></td>
+<td>Multiline Text Input</td>
+<td>Defines a multiline text input field contained within a form.</td>
+<td><span>category </span>Form and Input</td>
+</tr>
+<tr>
+<td><a href="tfoot.html" >&lt;tfoot&gt;</a></td>
+<td>Table Footer</td>
+<td>Defines group footer content in an HTML table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="th.html" >&lt;th&gt;</a></td>
+<td>Table Header</td>
+<td>Defines a header cell in a table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="thead.html" >&lt;thead&gt;</a></td>
+<td>Table Header</td>
+<td>Defines header rows at the top of a table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="time.html" >&lt;time&gt;</a></td>
+<td>Time</td>
+<td>Defines content that represents a date and/or time.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="title.html" >&lt;title&gt;</a></td>
+<td>Document Title</td>
+<td>Defines the title of an HTML document.</td>
+<td><span>category </span>Basic</td>
+</tr>
+<tr>
+<td><a href="tr.html" >&lt;tr&gt;</a></td>
+<td>Table Row</td>
+<td>Defines a row in a table.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="track.html" >&lt;track&gt;</a></td>
+<td>Track</td>
+<td>Defines a text tracks for media elements <a href="audio.html" class="hilight">&lt;audio&gt;</a> and <a href="video.html" class="hilight">&lt;video&gt;</a>.</td>
+<td><span>category </span>Table</td>
+</tr>
+<tr>
+<td><a href="tt.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;tt&gt;</a></td>
+<td>Teletype Text</td>
+<td>Defines that text should be rendered in a monospaced font similar to teletype text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="u.html" >&lt;u&gt;</a></td>
+<td>Underline</td>
+<td>Defines underlined text.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="ul.html" >&lt;ul&gt;</a></td>
+<td>Unordered List</td>
+<td>Defines unordered list, namely a collection of items that does not have a numerical ordering.</td>
+<td><span>category </span>List</td>
+</tr>
+<tr>
+<td><a href="var.html" >&lt;var&gt;</a></td>
+<td>Variable</td>
+<td>Defines a variable.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="video.html" >&lt;video&gt;</a></td>
+<td>Video</td>
+<td>Defines a video into a document.</td>
+<td><span>category </span>Media</td>
+</tr>
+<tr>
+<td><a href="wbr.html" >&lt;wbr&gt;</a></td>
+<td>Word Break</td>
+<td>Defines a place where a line break can occur if necessary.</td>
+<td><span>category </span>Formatting</td>
+</tr>
+<tr>
+<td><a href="xmp.html" class="html5dep"><p class="deprecated">Deprecated</p>&lt;xmp&gt;</a></td>
+<td>Example</td>
+<td>Defines the enclosed text is an example.</td>
+<td><span>category </span>General</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<script src="lib/filter.js" type="text/javascript"></script>
+<div class="btn-container" >
+	<a class="btn left" href="index.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="reference-global-attributes.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The Global lang Attribute</h1>',
+'',
+'<h2>Catalan</h2>',
+'<p lang="ca"><bdi>Català</bdi></p>',
+'',
+'<h2>German</h2>',
+'<p lang="de"><bdi>Deutsch</bdi></p>',
+'',
+'<h2>Spanish</h2>',
+'<p lang="es"><bdi>Español</bdi></p>',
+'',
+'<h2>French</h2>',
+'<p lang="fr"><bdi>Français</bdi></p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

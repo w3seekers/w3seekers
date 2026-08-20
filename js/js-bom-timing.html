@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM Timing - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Timing Events</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-popup-alert.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-cookies.html">Next &#10095;</a>
+</div><br>
+
+<p>A <span class="hilight">timing event</span> is a function that enables us to execute a function at a particular time.</p>
+
+<br><hr><br>
+
+<h2>Timing Events</h2>
+<p>The window object allows execution of code at specified time intervals, time intervals are called timing events.</p>
+<p>There are four timing event methods:</p>
+<ul>
+<li><span class="hilight">setTimeout()</span></li>
+<li><span class="hilight">clearTimeout()</span></li>
+<li><span class="hilight">setInterval()</span></li>
+<li><span class="hilight">clearInterval()</span></li>
+</ul>
+<p class="note"><b>Note:</b> The <span class="hilight">setTimeout()</span> and <span class="hilight">setInterval()</span> are both methods of the HTML DOM Window object.</p>
+
+<br><hr><br>
+
+<h2>The setTimeout() Method</h2>
+<p>The <span class="hilight">setTimeout()</span> method executes a function, after waiting a specified number of milliseconds.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.setTimeout(function, milliseconds);</code></pre>
+<ul>
+<li><span class="hilight">function</span> - The first parameter is a function to be executed.</li>
+<li><span class="hilight">milliseconds</span> - The second parameter indicates the number of milliseconds before execution.</li>
+</ul>
+<p>The <span class="hilight">window.setTimeout()</span> method can be written without the <span class="hilight">window</span> prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  document.getElementById("demo").innerHTML = "Hello World!";
+}
+
+setTimeout(myFunction, 5000);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-timing-settimeout" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The clearTimeout() Method</h2>
+<p>The <span class="hilight">clearTimeout()</span> method stops the executions of the function specified in the setTimeout() method.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.clearTimeout(timerVariable)</code></pre>
+<p><span class="hilight">timerVariable</span> - The variable returned from setTimeout()</p>
+<p>The <span class="hilight">window.clearTimeout()</span> method can be written without the <span class="hilight">window</span> prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="timeout = setTimeout(myFunction, 3000)"&gt;Set Timeout in 3 seconds&lt;/button&gt;
+
+&lt;button onclick="clearTimeout(timeout)"&gt;Stop Timeout&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-timing-cleartimeout" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The setInterval() Method</h2>
+<p>The <span class="hilight">setInterval()</span> method repeats the execution of the function continuously.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.setInterval(function, milliseconds);</code></pre>
+<ul>
+<li><span class="hilight">function</span> - The first parameter is a function to be executed.</li>
+<li><span class="hilight">milliseconds</span> - The second parameter indicates the length of the time-interval between each execution.</li>
+</ul>
+<p>The <span class="hilight">window.setInterval()</span> method can be written without the <span class="hilight">window</span> prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 1;
+
+function myFunction() {
+  x += x;
+  document.getElementById("demo").innerHTML = x;
+}
+
+setInterval(myFunction, 1000);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-timing-setinterval" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The clearInterval() Method</h2>
+<p>The <span class="hilight">clearInterval()</span> method stops the executions of the function specified in the setInterval() method.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.clearInterval(timerVariable)</code></pre>
+<p><span class="hilight">timerVariable</span> - The variable returned from setInterval()</p>
+<p>The <span class="hilight">window.clearInterval()</span> method can be written without the <span class="hilight">window</span> prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="clearInterval(interval)"&gt;Clear Interval&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-timing-clearinterval" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-popup-alert.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-cookies.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

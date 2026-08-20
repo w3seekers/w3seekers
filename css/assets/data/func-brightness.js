@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  width: 300px;',
+'  filter: brightness(1.75);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The brightness() Function</h1>',
+'',
+'<img src="flowers.jpg">',
+'',
+'</body>',
+'</html>'
+].join('\n');

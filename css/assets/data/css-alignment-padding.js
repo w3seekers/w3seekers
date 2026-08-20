@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+`  padding-top: 50px;`,
+`  padding-bottom: 50px;`,
+'  border: 2px solid #1A73E8;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Vertical Alignment by padding-top and padding-bottom Properties</h1>',
+'',
+'<div>Hello World!</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

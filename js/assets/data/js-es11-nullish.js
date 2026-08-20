@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES2020</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const nonNullishValue = "A non-nullish value";',
+'const nullishValue = null;',
+'',
+'const x = nonNullishValue ?? "Fallback value"; // "A non-nullish value"',
+'const y = nullishValue ?? "Fallback value"; // "Fallback value"',
+'',
+'document.getElementById("demo").innerHTML = x + "<br>" + y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

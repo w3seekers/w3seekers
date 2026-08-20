@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The button Element formenctype Attribute</h1>',
+'',
+'<form action="action.php" method="get" id="formId">',
+'  <label for="fname">First name:</label>',
+'  <input type="text" id="fname" name="fname"><br><br>',
+'  <label for="lname">Last name:</label>',
+'  <input type="text" id="lname" name="lname">',
+'  ',
+'  <button type="submit" form="formId" value="Submit">Submit</button>',
+'  <button type="submit" formenctype="text/plain">Submit without character encoding</button>',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

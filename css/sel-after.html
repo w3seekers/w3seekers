@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS ::after (:after) Selector</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS ::after (:after) Selector</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="sel-active.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-selectors.html">Selectors</a>
+	<a class="btn right" href="sel-any-link.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>a::after {
+  content: " ☞"
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-after" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">::after (:after)</span> selector sets a style to be used immediately following the element. It is inline by default.</p>
+<p>This pseudo-element is used in conjunction with the <a href="content.html" class="hilight">content</a> property, and additional properties can be specified to style it.</p>
+<p><b>Note</b> that the generated content is only rendered it doesn’t become part of the document.</p>
+<p><b>Note</b> <span class="hilight">::after</span> selector is same as <span class="hilight">:after</span> changed under CSS3 to make pseudo-elements obvious.</p>
+
+<p class="Versioninfo"><strong>Version:</strong> :after CSS2, ::after CSS3</p>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>::after (:after) {
+  css declarations;
+}</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h3>More Example:</h3>
+<p>The following example create <span class="hilight">tooltip</span> uses <span class="hilight">::after</span>, in conjunction with the <a href="func-attr.html" class="hilight">attr()</a> CSS expression and a <span class="hilight">data-tooltip</span> custom data attribute, to create tooltips. No JavaScript is required!</p>
+<p>We can also support keyboard users with this technique, by adding a <span class="hilight">tabindex</span> of 0 to make each span keyboard focusable, and using a CSS <a href="sel-focus.html" class="hilight">:focus</a> selector.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>HTML</h4>
+</div>
+<pre class="language-html"><code>&lt;p&gt;The &lt;span tabindex="0" data-tooltip="HyperText Markup Language"&gt;HTML&lt;/span&gt; is the standard markup language for documents designed to be displayed in a web browser.&lt;/p&gt;
+
+&lt;p&gt;The &lt;span tabindex="1" data-tooltip="Cascading Style Sheets"&gt;CSS&lt;/span&gt; is a way to change the look of HTML and XHTML web pages.&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>CSS</h4>
+</div>
+<pre class="language-css"><code>span[data-tooltip] {
+  position: relative;
+  text-decoration: underline;
+  color: #1A73E8;
+  cursor: help;
+}
+
+span[data-tooltip]:hover::after,
+span[data-tooltip]:focus::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 0;
+  top: 24px;
+  min-width: 200px;
+  border: 1px #aaa solid;
+  border-radius: 4px;
+  background-color: #ffc;
+  padding: 12px;
+  color: #000000;
+  font-size: 14px;
+  z-index: 1;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-after-tooltips" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Adding Quotation Marks</h2>
+<p>The following example add quotation marks using <span class="hilight">::after</span> pseudo-elements is to provide quotation marks. Here we use both  <a href="sel-before.html" class="hilight">::before</a> and <span class="hilight">::after</span> to insert quotation characters:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>q::after {
+  content: "»";
+  color: red;
+}
+
+q::before {
+  content: "«";
+  color: blue;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-after-before" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="sel-active.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-selectors.html">Selectors</a>
+	<a class="btn right" href="sel-any-link.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>::after (:after)</span>",
+"Chrome": "4",
+"Chrome Android": "4",
+"Edge": "12",
+"Firefox": "2",
+"Firefox Android": "2",
+"IE": "7",
+"Opera": "9.6",
+"Opera Android": "11",
+"Safari": "3.1",
+"Safari IOS": "3.2",
+"Samsung Internet Android": "4",
+"Webview Android": "2.2.2",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/tagsappselectors.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

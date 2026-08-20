@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Strict Mode</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'myFunction();',
+'',
+'function myFunction() {',
+'  "use strict";',
+'  let x = 2;  // This will not cause an error because x is declared',
+'  document.getElementById("demo").innerHTML = x;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

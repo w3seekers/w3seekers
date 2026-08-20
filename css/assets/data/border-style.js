@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'h1 {',
+'  border-style: dashed;',
+'}',
+'',
+'p {',
+'  border-style: dotted;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The border-style Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

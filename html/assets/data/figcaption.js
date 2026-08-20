@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The figure/figcaption element</h1>',
+'<h2> Figure caption top</h2>',
+'<figure>',
+'  <figcaption>Fig.1 - Demo.</figcaption>',
+'  <img src="img-boy.jpg" alt="demo" style="width:100%">',
+'</figure>',
+'',
+'<h2> Figure caption bottom</h2>',
+'<figure>',
+'  <img src="img-boy.jpg" alt="demo" style="width:100%">',
+'  <figcaption>Fig.1 - Demo.</figcaption>',
+'</figure>',
+'',
+'</body>',
+'</html>'
+].join('\n');

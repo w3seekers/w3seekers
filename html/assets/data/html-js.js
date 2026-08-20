@@ -1,0 +1,12 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<script>',
+'document.write("Hello World");',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

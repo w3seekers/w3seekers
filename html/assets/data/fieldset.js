@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The fieldset Element</h1>',
+'',
+'<form action="action.php">',
+'<fieldset>',
+'  <legend>User Information:</legend>',
+'  <label for="fname">First name:</label>',
+'  <input type="text" id="fname" name="fname"><br><br>',
+'  <label for="lname">Last name:</label>',
+'  <input type="text" id="lname" name="lname"><br><br>',
+'  <input type="submit" value="Submit">',
+'</fieldset>',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

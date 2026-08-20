@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript JSON</h1>',
+'',
+'<p>Click button to send data:</p>',
+'<button onclick="myFunction()">Send data</button>',
+'',
+'<script>',
+'const obj = {name:"John",age: 24,eligible:true};',
+'const jsonObj = JSON.stringify(obj);',
+'',
+'function myFunction() {',
+'  window.location = "demo-json.html?x=" + jsonObj;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

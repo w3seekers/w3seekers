@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The input Element maxlength/minlength Attribute</h1>',
+'',
+'<form action="action.php">',
+'  <label for="username">Username:</label>',
+'  <input type="text" id="username" name="username" minlength="6" maxlength="10"><br><br>',
+'  <label for="pasw">Password:</label>',
+'  <input type="password" id="pasw" name="password" minlength="8" maxlength="16"><br><br>',
+'  <input type="submit" value="Submit">',
+'</form>',
+'',
+'<p><b>Note:</b> Do not enter any sensitive data.<p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

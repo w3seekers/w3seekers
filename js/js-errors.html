@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Errors - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Errors</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-regexp.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-scope.html">Next &#10095;</a>
+</div><br>
+
+<h2>Throw, and Try...Catch...Finally</h2>
+<p>The <span class="hilight">throw</span> block code defines a custom error.</p>
+<p>The <span class="hilight">try</span> block code can be considered the body of the statement. This is where we execute the regular code.</p>
+<p>The <span class="hilight">catch</span> block code defines a code block to handle any error.</p>
+<p>The <span class="hilight">finally</span> block code defines a code block to run regardless of the result.</p>
+
+<br><hr><br>
+
+<h2>Why Errors Happen?</h2>
+<p>In JavaScript, different errors can occur.</p>
+<ul>
+<li>Errors can be happens when coding</li>
+<li>Errors can be made by the programmer</li>
+<li>Errors can be happen due to wrong input</li>
+<li>Errors can be happen due to autocorrections also</li>
+<li>A user might have entered an invalid value in a form field</li>
+<li>Referncing objects or functions that do not exist</li>
+<li>Incorrect data being sent to or received from the web server</li>
+</ul>
+<p>The following example catches <span class="hilight">alter</span> (It should be alert) as an error, and executes the catch code to handle it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  document.getElementById("demo").innerHTML = err.message;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The try statement</h2>
+<p>The maximal version of the try statement looks as follows:
+</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>try {
+  // try statements
+} catch (error) {
+  // catch statements
+} finally {
+  // finally statements
+}
+</code></pre>
+<p>We can combine these clauses as follows:</p>
+
+<ul>
+<li>try...catch</li>
+<li>try...finally</li>
+<li>try...catch...finally
+</li>
+</ul>
+
+<h3 class="hilight">The try...catch Statement</h3>
+<p>JavaScript provides the <span class="hilight">try-catch</span> statement to get the runtime errors, and handle it.</p>
+<p>Any code that might possibly throw an error should be placed in the try block of the statement.</p>
+<p>And the code to handle the error is placed in the catch block.</p>
+
+<pre class="language-javascript"><code>try {
+  // try statements
+} catch(error) {
+  // catch statements
+}</code></pre>
+<p>If an error occurs in the try block, the catch statement will be executed otherwise the catch statement will be ignored:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  document.getElementById("demo").innerHTML = err.message;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">The try...finally and try...catch...finally Statement</h3>
+<p>The code inside the finally clause is always executed at the end of a try statement – no matter what happens in the try block or the catch clause.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>try {
+  // try statements
+} catch(error) {
+  // catch statements
+} finally {
+ // finally statements
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} finally {
+  alert("Finally Statement");
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use try...catch...finally Statement</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  document.getElementById("demo").innerHTML = err.message;
+} finally {
+  alert("Finally Statement");
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+
+<h2>Throwing Errors</h2>
+<p>There are some errors that are automatically thrown by JavaScript parser when an error occurs.</p>
+<p>The <span class="hilight">throw</span> statement allows you to create a custom <span class="hilight">error</span>.</p>
+<p>You can throw an exception, the exception can be a JavaScript String, a Number, a Boolean, a function or an Object:</p>
+<pre class="language-javascript"><code>
+throw "String";  // throw a text
+throw 404;       // throw a number
+throw true;      // throw a boolean
+throw { name: "InvalidParameter", message: "Parameter is not a number!" };  // throw object</code></pre>
+<p class="note"><b>Note:</b> If you use throw together with try and catch, you can control program flow and generate custom error messages.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  const output = document.getElementById("demo");
+  output.innerHTML = "";
+  let x = document.getElementById("input").value;
+  try { 
+    if(x == "")  throw "is empty";
+    if(isNaN(x)) throw "is not a number";
+    x = Number(x);
+    if(x > 10)   throw "is too high";
+    if(x < 5)  throw "is too low";
+    if(x => 5 | x <= 10)  throw "Value excepted";
+  }
+  catch(err) {
+    output.innerHTML = "Input " + err;
+  }
+  finally {
+    document.getElementById("input").value = "";
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-throw" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Error Object Properties</h2>
+<p>There are to built-in JavaScript error object properties:</p>
+<h3 class="hilight">name</h3>
+<p>It will returns an error name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  document.getElementById("demo").innerHTML = err.name;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-name" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3 class="hilight">message</h3>
+<p>It will returns an error message (a string):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  document.getElementById("demo").innerHTML = err.message;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-message" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Error Name Values</h2>
+<p>There are Six different values can be returned by the error name property:</p>
+<p><span class="hilight">EvalError</span> - An error has occurred in the <span class="hilight">eval()</span> function.</p>
+<p class="note"><b>Note:</b> Newer versions of JavaScript do not throw EvalError. Use SyntaxError instead.</p>
+<p><span class="hilight">RangeError</span> - A number "out of range" has occurred:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let num = 2;
+try {
+  num.toFixed(100);
+} catch(err) {
+  err.name;  // Returns RangeError
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-rangeerror" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p><span class="hilight">ReferenceError</span> - An illegal reference has occurred:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  err.name;  // Returns ReferenceError
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-name" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p><span class="hilight">SyntaxError</span> - A syntax error has occurred:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  eval("alert('Hello)");
+}
+catch(err) {
+  err.name;  // Returns SyntaxError
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-syntaxerror" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p><span class="hilight">TypeError</span> - A type error has occurred:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let num = 1;
+try {
+  num.toUpperCase();  // JavaScript cannot convert a number to upper case
+}
+catch(err) {
+  err.name;  // Returns TypeError
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-typeerror" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p><span class="hilight">URIError</span> - An error in encodeURI() has occurred:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  decodeURI("%");   // JavaScript cannot URI decode percent signs
+}
+catch(err) {
+  err.name;  // Returns URIError
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-urierror" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Optional catch binding</h2>
+<p>ES2019 new feature you can omit the catch parameter if you don't need it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>After ES2019</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch {
+  document.getElementById("demo").innerHTML = "Something went wrong";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-es10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-regexp.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-scope.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

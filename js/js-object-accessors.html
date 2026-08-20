@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Object Accessors - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Object Accessors</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-display.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-constructors.html">Next &#10095;</a>
+</div><br>
+
+
+<p>JavaScript ES5 (ES5 2009) introduced Getter and Setters.</p>
+<p>Getters and setters allow you to define Object Accessors (Computed Properties).</p>
+<p>Invoking an accessor looks like accessing a value property:</p>
+<ul>
+<li>Reading the property invokes(calls) the getter.</li>
+<li>Writing to the property invokes(calls) the setter.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>JavaScript Getters</h2>
+<p>In JavaScript, <span class="hilight">getter</span> methods are used to access the properties of an object.</p>
+<p>A getter is created by prefixing a method definition with the modifier <span class="hilight">get</span>:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>// Creating getter
+const objectName = {
+  keyN: valueN,
+  get getName() {
+    // Code
+  }
+}
+
+// Accessing getter
+objectName.getName</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  get fullName() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+
+person.fullName;  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-accessors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you try to access the value as a method, it will returns an error:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>person.fullName();  // Returns TypeError</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-accessors-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Setter</h2>
+<p>In JavaScript, <span class="hilight">setter</span> methods are used to change the values of an object.</p>
+<p>A setter is created by prefixing a method definition with the modifier <span class="hilight">set</span>:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>// Creating setter
+const objectName = {
+  keyN: valueN,
+  set setName() {
+    // Code
+  }
+}
+
+//  setting setter
+objectName.setName = value</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: null,
+  set setAge(x) {
+    return this.age = x;
+  }
+};
+
+// Setting
+person.setAge = 24;
+
+// Accessing
+person.age;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-accessors-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Setter must have exactly one formal parameter.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Function vs Getter</h2>
+<p>The following example show differences between JavaScript <span class="hilight">Function</span> and <span class="hilight">Getter</span>:</p>
+<h3>JavaScript Function Method</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  fullName: function() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+
+person.fullName();  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>JavaScript Getter Method</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  get fullName() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+
+person.fullName;  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-accessors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Object.defineProperty()</h2>
+<p>The <span class="hilight">Object.defineProperty()</span> method can also be used to add <span class="hilight">Getters</span> and <span class="hilight">Setters</span>:</p>
+<p>The syntax for using Object.defineProperty() is:</p>
+<pre class="language-javascript"><code>Object.defineProperty(objectName, propertyName, descriptor)</code></pre>
+<p><span class="hilight">Descriptor</span> - describes the property.</p>
+<p><b>Step 1:</b> Create object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p><b>Step 2:</b> Create getter:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// getting property
+Object.defineProperty(person, "fullName", {
+    get : function () {
+        return this.firstName + " " + this.lastName;;
+    }
+});</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p><b>Step 3:</b> Create setter</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// setting property
+Object.defineProperty(person, "setAge", {
+    set : function (x) {
+        this.age = x;
+    }
+});
+
+// Setting age
+person.setAge = 50;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p><b>Step 4:</b> Displaying:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Displaying
+person.fullName;  // Returns John Doe
+person.age;  // Returns 50</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-accessors-object-defineproperty" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-display.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-constructors.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

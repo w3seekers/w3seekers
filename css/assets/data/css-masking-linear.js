@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  -webkit-mask-image: linear-gradient(white, transparent);',
+'  mask-image: linear-gradient(white, transparent);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Masking Image</h1>',
+'',
+'<img src="flowers.jpg" alt="flowers" width="300" height="200">',
+'',
+'</body>',
+'</html>'
+].join('\n');

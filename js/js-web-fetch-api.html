@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Web Fetch API - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Web Fetch API</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-worker-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-geolocation-api.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">Fetch API</span> provides an interface for fetching resources (including across the network).</p>
+<p>It will seem familiar to anyone who has used XMLHttpRequest, but the new API provides a more powerful and flexible feature set.</p>
+<p>In simple words the <span class="hilight">Fetch API</span> interface allows web browser to make <span class="hilight">HTTP</span> requests to web servers.</p>
+
+<br><hr><br>
+
+<h2>The fetch() Method</h2>
+<p>The global <span class="hilight">fetch()</span> method starts the process of fetching a resource from the network, returning a promise which is fulfilled once the response is available.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let file = "demo-fetch.txt"
+
+fetch (file)
+.then(x => x.text())
+.then(y => document.getElementById("demo").innerHTML = y);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-fetch-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Fetch is based on async and await:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>myFunction("demo-fetch.txt");
+
+async function myFunction(file) {
+  let x = await fetch(file);
+  let y = await x.text();
+  document.getElementById("demo").innerHTML = y;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-fetch-api-await" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Concepts and usage</h2>
+<p>Fetch provides a generic definition of Request and Response objects (and other things involved with network requests).</p>
+<p>This will allow them to be used wherever they are needed in the future, whether it's for service workers, Cache API, and other similar things that handle or modify requests and responses, or any kind of use case that might require you to generate your responses programmatically (that is, the use of computer program or personal programming instructions).</p>
+
+<br><hr><br>
+
+<h2>Fetching Image</h2>
+<p>In our Fetch Request example we create a <span class="hilight">new Request</span> object using the relevant constructor, then fetch it using a <span class="hilight">fetch()</span> call.</p>
+<p>Since we are fetching an image, we run <span class="hilight">Response.blob()</span> on the response to give it the proper MIME type so it will be handled properly, then create an <span class="hilight">Object URL</span> of it and display it in an <span class="hilight">&lt;img&gt;</span> element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const myImage = document.querySelector("img");
+
+const myRequest = new Request("flowers.jpg");
+
+fetch(myRequest)
+.then((response) => {
+  if (!response.ok) {
+    throw new Error(`HTTP error! Status: ${response.status}`);
+  }
+  return response.blob();
+})
+.then((response) => {
+  myImage.src = URL.createObjectURL(response);
+});</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-fetch-api-img" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-worker-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-geolocation-api.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

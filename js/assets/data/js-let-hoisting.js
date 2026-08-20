@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript let</h1>',
+'',
+'<p>Open console it will show (Uncaught ReferenceError: x is not defined)</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'x = 2;',
+'',
+'let x;',
+'',
+'document.getElementById("demo").innerHTML = x; ',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

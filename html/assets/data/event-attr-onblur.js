@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onblur Event Attribute</h1>',
+'',
+'<p>Enter your name: <input type="text" name="fname" id="fname" onblur="myFunction()"></p>',
+'<p id="demo"></p>',
+'<p>Function will run when you leave the input field.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  let x = document.getElementById("fname");',
+'  document.getElementById("demo").innerHTML = x.value;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

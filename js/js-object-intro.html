@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Objects Introduction - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Objects Introduction</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es13.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-properties.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript is object-oriented programming (OOP). If you understand objects, you understand JavaScript.</p>
+<p>In JavaScript, almost "everything" is an object.</p>
+<p>Booleans, Numbers and Strings can be objects if defined with the <span class="hilight">new</span> keyword.</p>
+<p>Dates, Maths, Regular expressions, Arrays, Functions and Object are always objects.</p>
+<p>In simple words all JavaScript values, except <span class="hilight">primitives</span> data type, are objects.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Primitive  Data Types</h2>
+<p>Primitive values are the elements of the types:</p>
+<ul>
+<li><span class="hilight">numbers</span></li>
+<li><span class="hilight">strings</span></li>
+<li><span class="hilight">booleans</span></li>
+<li><span class="hilight">symbols</span></li>
+<li><span class="hilight">bigint</span></li>
+</ul>
+<p>And two special types:</p>
+<ul>
+<li><span class="hilight">undefined</span></li>
+<li><span class="hilight">null</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>Immutable Primitives</h2>
+<p>In JavaScript, primitive values are immutable (they are hardcoded and cannot be changed).</p>
+<p>For example, if <span class="hilight">x = 2</span>, you can change the value of <span class="hilight">x</span>, but you cannot change the value of <span class="hilight">2</span>.</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Data Type</th>
+<th>Example</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>string</td>
+<td>Hello</td>
+<td>Hello is always Hello</td>
+</tr>
+<tr>
+<td>number</td>
+<td>2</td>
+<td>2 is always 2</td>
+</tr>
+<tr>
+<td>boolean</td>
+<td>true</td>
+<td>true is always true</td>
+</tr>
+<tr>
+<td>boolean</td>
+<td>false</td>
+<td>false is always false</td>
+</tr>
+<tr>
+<td>null</td>
+<td>null</td>
+<td>null is always null</td>
+</tr>
+<tr>
+<td>undefined</td>
+<td>undefined</td>
+<td>undefined is always undefined</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+
+<h2>JavaScript Object Declaration</h2>
+<p>The syntax to declare an object is:</p>
+<pre class="language-javascript"><code>const objectName = {
+  key1: value1,
+  key2: value2,
+  keyN: valueN
+}</code></pre>
+<p>The following is the object diagram:</p>
+<img src="js-object.jpg" alt="JavaScript Object image">
+<p>Each member of an object is a contains of <span class="hilight">key/value</span> pair separated by commas and enclosed in curly braces <span class="hilight">{}</span>.</p>
+<p>It is a common practice to declare objects with the <span class="hilight">const</span> keyword.</p>
+<p>The named values, in JavaScript objects, are called <span class="hilight">properties</span>(Some programmers call it <span class="hilight">keys</span>).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// object creation
+const person = { 
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+typeof person;  // Returns object</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">properties (keys)</span> - firstName, lastName and age</p>
+<p><span class="hilight">values</span> - John, Doe, 24</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Object literals</h2>
+<p>Object literals is the way of creating objects.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = { 
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Spaces and line breaks are not important:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {firstName: "John", lastName: "Doe", age: 24};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Creates an empty JavaScript object, and then adds properties(keys):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {};
+person.firstName = "John";
+person.lastName = "Doe";
+person.age = 24;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Using the JavaScript Keyword new</h2>
+<p>By using <span class="hilight">new Object()</span> keyword you also create JavaScript objects:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = new Object();
+person.firstName = "John";
+person.lastName = "Doe";
+person.age = 24;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>It is not recommended to use new Object().</p>
+<p>It is good practice to and execution speed, use the object literal method.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Objects are Mutable</h2>
+<p>JavaScript objects are mutable see the below example x will change both <span class="hilight">x.age</span> and <span class="hilight">person.age</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+}
+
+const x = person;
+x.age = 18;
+
+document.getElementById("demo").innerHTML = 
+x.age;  // Returns 18
+person.age;  // Returns 18</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Object literals: methods</h2>
+<p>A JavaScript method is a property containing a function declaration.</p>
+<p>The following example shows how to create the method <span class="hilight">.myFunction()</span> via an object literal:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  myFunction() {
+    return this.firstName + " " + this.lastName;
+  }
+}
+
+person.myFunction();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Object Getters</h2>
+<p>A getter is created by prefixing a method definition with the modifier <span class="hilight">get</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  get fullName() {
+  return this.firstName + " " + this.lastName;
+  }
+};
+
+person.fullName;  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Object Setters</h2>
+<p>A <span class="hilight">setter</span> is created by prefixing a method definition with the modifier <span class="hilight">set</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: null,
+  set setAge(x) {
+    this.age = x;
+  }
+};
+
+person.setAge = 24;
+person.age;  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-definition-9" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es13.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-properties.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Web APIs</h1>',
+'',
+'<p id="demo">Fetch a file...</p>',
+'',
+'<script>',
+'myFunction("demo-fetch.txt");',
+'',
+'async function myFunction(file) {',
+'  let x = await fetch(file);',
+'  let y = await x.text();',
+'  document.getElementById("demo").innerHTML = y;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

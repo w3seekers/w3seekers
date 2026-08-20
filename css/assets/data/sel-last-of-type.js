@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p:last-of-type {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :last-of-type Selector</h1>',
+'',
+'<h2>Heading</h2>',
+'<p>Paragraph 1</p>',
+'<p>Paragraph 2</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

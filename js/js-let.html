@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Let - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Let</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-variables.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-const.html">Next &#10095;</a>
+</div><br>
+
+<p>Variables defined with let cannot be redeclared and must be declared before use, remember it have block scope.</p>
+<p>The <span class="hilight">let</span> keyword was introduced in ES6 (2015).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-let" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Redeclared</h2>
+<p>The JavaScript <span class="hilight">let</span> Variables can't be redeclared, otherwise it will cause error (SyntaxError: 'x' has already been declared).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+
+let x = 3;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-let-error" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using <span class="hilight">var</span> using will not cause error, JavaScript run top to bottom so <span class="hilight">var x = 3;</span> will be assigned, see the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var x = 2;
+
+var x = 3;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-var-redeclared" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Block Scope</h2>
+<p>The JavaScript <span class="hilight">let</span> is block scope so it can't be used outside the block, see the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+// here x declared 2
+{
+let x = 3;
+// here x declared 3
+}
+
+// here x declared 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-let-block-scope" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The JavaScript <span class="hilight">var</span> is Global Scope and Function Scope:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var x = 2;
+// here x declared 2
+
+{
+var x = 3;
+// here x declared 3
+}
+
+// here x declared 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-var-block-scope" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Redeclaring <span class="hilight">var</span> and <span class="hilight">let</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>
+var x = 2;  // Allowed
+let x = 3;  // Not allowed
+
+{
+let x = 2;  // Allowed
+let x = 3;  // Not allowed
+}
+
+{
+let x = 2;  // Allowed
+var x = 3;  // Not allowed
+}
+
+{
+var x = 2;  // Not allowed
+let x = 3;  // Not allowed
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>Redeclaring a variable <span class="hilight">let</span>, in multiple block:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;  // Allowed
+
+{
+let x = 3;  // Allowed
+}
+
+{
+let x = 4;  // Allowed
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Hoisting</h2>
+<p>The JavaScript Variables declared with <span class="hilight">var</span> are hoisted to the top and can be initialized at any time.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+
+var x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-var-hoisting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Variables defined with <span class="hilight">let</span> are hoisted to the top and can not be initialized at any time.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+
+let x;
+
+// Uncaught ReferenceError: x is not defined</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-let-hoisting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-variables.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-const.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

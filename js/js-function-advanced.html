@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Function Advanced - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Function Advanced</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-intro.html">Next &#10095;</a>
+</div><br>
+
+<p>Never use the Function constructor to create a new function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+var add = new Function("a", "b", "return a * b");
+
+// still bad practice
+var subtract = Function("a", "b", "return a * b");</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>Creating a function in this way evaluates a string similarly to <span class="hilight">eval()</span>, which opens vulnerabilities.</p>
+
+<br><hr><br>
+
+<p>Never name a parameter <span class="hilight">arguments</span>. This will take precedence over the <span class="hilight">arguments</span> object that is given to every function scope.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+function foo(name, options, arguments) {
+  // ...
+}
+
+// good practice
+function foo(name, options, args) {
+  // ...
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Never use <span class="hilight">arguments</span>, opt to use rest syntax <span class="hilight">...</span> instead.</p>
+<p>The reset <span class="hilight">...</span> is explicit about which arguments you want pulled.</p>
+<p>Plus, rest arguments are a real Array, and not merely Array-like like arguments.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+function concatenateAll() {
+  const args = Array.prototype.slice.call(arguments);
+  return args.join('');
+}
+
+// good practice
+function concatenateAll(...args) {
+  return args.join('');
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Use default parameter syntax rather than mutating function arguments.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// very bad practice
+function handleThings(opts) {
+  // No! We shouldn’t mutate function arguments.
+  // Double bad: if opts is falsy it'll be set to an object which may
+  // be what you want but it can introduce subtle bugs.
+  opts = opts || {};
+  // ...
+}
+
+// bad practice
+function handleThings(opts) {
+  if (opts === void 0) {
+    opts = {};
+  }
+  // ...
+}
+
+// good practice
+function handleThings(opts = {}) {
+  // ...
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Avoid side effects with default parameters.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var b = 1;
+// bad practice
+function count(a = b++) {
+  console.log(a);
+}
+count();  // 1
+count();  // 2
+count(3); // 3
+count();  // 3</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Always put default parameters at last.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+function handleThings(opts = {}, name) {
+  // ...
+}
+
+// good practice
+function handleThings(name, opts = {}) {
+  // ...
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<p>Consistency is good, and you shouldn’t have to add or remove a space when adding or removing a name.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+const x = function(){};
+const y = function (){};
+const z = function() {};
+
+// good practice
+const x = function () {};
+const y = function a() {};</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Manipulating objects passed in as parameters can cause unwanted variable side effects in the original caller.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+function f1(obj) {
+  obj.key = 1;
+}
+
+// good practice
+function f2(obj) {
+  const key = Object.prototype.hasOwnProperty.call(obj, 'key') ? obj.key : 1;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Reassigning parameters can lead to unexpected behavior, especially when accessing the arguments object. It can also cause optimization issues:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+function f1(a) {
+  a = 1;
+  // ...
+}
+
+function f2(a) {
+  if (!a) { a = 1; }
+  // ...
+}
+
+// good practice
+function f3(a) {
+  const b = a || 1;
+  // ...
+}
+
+function f4(a = 1) {
+  // ...
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Prefer the use of the spread syntax ... to call variadic functions.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad
+const x = [1, 2, 3, 4, 5];
+console.log.apply(console, x);
+
+// good
+const x = [1, 2, 3, 4, 5];
+console.log(...x);
+
+// bad
+new (Function.prototype.bind.apply(Date, [null, 2016, 8, 5]));
+
+// good
+new Date(...[2016, 8, 5]);</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Functions with multiline signatures, or invocations, should be indented just like every other multiline list in this guide: with each item on a line by itself, with a trailing comma on the last item.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+function foo(bar,
+             baz,
+             quux) {
+  // ...
+}
+
+// good practice
+function foo(
+  bar,
+  baz,
+  quux,
+) {
+  // ...
+}
+
+// bad practice
+console.log(foo,
+  bar,
+  baz);
+
+// good practice
+console.log(
+  foo,
+  bar,
+  baz,
+);</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Enforce the location of arrow function bodies with implicit returns.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+(foo) =>
+  bar;
+
+(foo) =>
+  (bar);
+
+// good practice
+(foo) => bar;
+(foo) => (bar);
+(foo) => (
+   bar
+)</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Avoid confusing arrow function syntax (<span class="hilight">=></span>) with comparison operators (<span class="hilight"><=</span>, <span class="hilight">>=</span>).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+const itemHeight = (item) => item.height <= 100 ? item.largeSize : item.smallSize;
+
+// bad practice
+const itemHeight = (item) => item.height >= 100 ? item.largeSize : item.smallSize;
+
+// good practice
+const itemHeight = (item) => (item.height <= 100 ? item.largeSize : item.smallSize);
+
+// good practice
+const itemHeight = (item) => {
+  const { height, largeSize, smallSize } = item;
+  return height <= 10p ? largeSize : smallSize;
+};</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Always include parentheses around arguments for clarity and consistency.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+[1, 2, 3].map(x => x * x);
+
+// good practice
+[1, 2, 3].map((x) => x * x);
+
+// bad practice
+[1, 2, 3].map(number => (
+  `A long string with the ${number}. It’s so long that we don’t want it to take up space on the .map line!`
+));
+
+// good practice
+[1, 2, 3].map((number) => (
+  `A long string with the ${number}. It’s so long that we don’t want it to take up space on the .map line!`
+));
+
+// bad practice
+[1, 2, 3].map(x => {
+  const y = x + 1;
+  return x * y;
+});
+
+// good practice
+[1, 2, 3].map((x) => {
+  const y = x + 1;
+  return x * y;
+});</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>You must use an anonymous function (as when passing an inline callback), use arrow function notation.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// bad practice
+[1, 2, 3].map(function (x) {
+  const y = x + 1;
+  return x * y;
+});
+
+// good practice
+[1, 2, 3].map((x) => {
+  const y = x + 1;
+  return x * y;
+});</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Anonymous function expressions <span class="hilight">hoist</span> their variable name, but not the function assignment.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function example() {
+  console.log(anonymous);  // Returns undefined
+
+  anonymous();  // Returns TypeError anonymous is not a function
+
+  var anonymous = function () {
+    console.log('anonymous function expression');
+  };
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Named function expressions hoist the variable name, not the function name or the function body.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function example() {
+  console.log(named);  // Returns  undefined
+
+  named();  // Returns  TypeError named is not a function
+
+  myFunction();  // Returns  ReferenceError superPower is not defined
+
+  var named = function myFunction() {
+    console.log("Hello World!");
+  };
+}
+
+// the same is true when the function name
+// is the same as the variable name.
+function example() {
+  console.log(named);  // Returns  undefined
+
+  named();  // Returns TypeError named is not a function
+
+  var named = function named() {
+    console.log("named");
+  };
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-intro.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Modules Named - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Modules Named</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules-ecmascript.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-default.html">Next &#10095;</a>
+</div><br>
+
+
+<h2>Exporting and Importing a Module</h2>
+<p>The <span class="hilight">export</span> keyword is used to export components in a module.</p>
+<p>The <span class="hilight">import</span> keyword is used to import components in a module.</p>
+<p>Modules can be exported and imported by using the following methods:</p>
+<ul>
+<li><span class="hilight">Named Export and Import</span></li>
+<li><span class="hilight">Default Export and Import</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>Named Export and Import</h2>
+<h2>Named Export</h2>
+<p>Each module can have zero or more named <span class="hilight">exports</span>.</p>
+<p>The following module has two named exports: <span class="hilight">fullName</span> and <span class="hilight">myFunction</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>export const fullName = "John Doe";
+
+export function myFunction(a, b) {
+  return a * b;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See <a target="_blank" href="js-modules-named.js" class="hilight">js-modules-named.js</a></p>
+<p>You can use single <span class="hilight">export</span> keyword for exporting multiple Modules:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const fullName = "John Doe";
+
+function myFunction(a, b) {
+  return a * b;
+}
+
+import {fullName, myFunction} from "./js-modules-named-2.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named-export" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See <a target="_blank" href="js-modules-named-2.js" class="hilight">js-modules-named-2.js</a></p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Named Import</h2>
+<p><span class="hilight">import</span> keyword is used to import Modules.</p>
+<p>A module can have multiple import statements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import {fullName} from "./js-modules-named.js";
+import {myFunction} from "./js-modules-named.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using use single <span class="hilight">import</span> keyword for importing multiple modules:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import {fullName,myFunction} from "./js-modules-named.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Renaming components</h2>
+<p>You can also rename components name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import {fullName as name} from "./js-modules-named.js";
+import {myFunction as calculation} from "./js-modules-named.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named-rename" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using use single <span class="hilight">import</span> keyword for importing multiple modules and renaming components:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import {fullName as name, myFunction as calculation} from "./js-modules-named.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named-rename-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also rename components in <span class="hilight">Export</span> module file:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const fullName = "John Doe";
+
+function myFunction(a, b) {
+  return a * b;
+}
+
+export { 
+  fullName as name,
+  myFunction as calculation
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named-rename-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See <a target="_blank" href="js-modules-named-3.js" class="hilight">js-modules-named-3.js</a></p>
+
+<br><hr><br>
+
+<h2>Namespace imports</h2>
+<p>Namespace imports are an alternative to named imports.</p>
+<p>If you namespace-import a module, it becomes an <span class="hilight">object</span> whose properties are the named exported.</p>
+<p>All named exports can be imported onto an <span class="hilight">object</span> by using the asterisk <span class="hilight">*</span> operator:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import {* as myObj} from "./js-modules-named.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-named-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To know how to use <span class="hilight">Objects</span> see <a href="js-object-intro.html" class="hilight">object</a> tutorial.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules-ecmascript.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-default.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

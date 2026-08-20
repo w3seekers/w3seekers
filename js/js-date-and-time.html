@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Date and Time - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Date and Time</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-arrays.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-date-and-time-methods.html">Next &#10095;</a>
+</div><br>
+
+<p class="deprecated"><b>Note:</b> In this tutorial it will show local date and time so all example showing result will be <b>approximate</b>.</p>
+<script>livedemo=new Date();</script>
+<div class="livedemo">
+<style type="text/css">
+.livedemo a {
+display: inline-block;
+text-decoration: none;
+}
+</style>
+<p>By default, JavaScript will use the browser's time zone and display a date as a full text string:</p>
+<p>
+<a href="editor.html?example=js-date-and-time" target="_blank" class="lvbtn"><script>document.write(livedemo)</script></a></p>
+<p>
+<a href="editor.html?example=js-date-getfullyear" target="_blank" class="lvbtn">Year: <script>document.write(livedemo.getFullYear())</script></a>
+<a href="editor.html?example=js-date-getmonth" target="_blank" class="lvbtn" >Month: <script>document.write(livedemo.getMonth()+1)</script></a>
+<a href="editor.html?example=js-date-getdate" target="_blank" class="lvbtn">Day: <script>document.write(livedemo.getDate())</script></a>
+<a href="editor.html?example=js-date-gethours" target="_blank" class="lvbtn">Hours: <script>document.write(livedemo.getHours())</script></a>
+<a href="editor.html?example=js-date-getminutes" target="_blank" class="lvbtn">Minutes: <script>document.write(livedemo.getMinutes())</script></a>
+<a href="editor.html?example=js-date-getseconds" target="_blank" class="lvbtn">Seconds: <script>document.write(livedemo.getSeconds())</script></a>
+</p>
+</div>
+<p>In this tutorial, you will learn about <span class="hilight">date and time</span> in JavaScript:</p>
+<p>In JavaScript, date and time are represented by the Date object.</p>
+<p>The Date object provides the date and time information and also provides various methods also.</p>
+<p>A JavaScript Date object is a Javascript date format, which defines the <span class="hilight">EcmaScript</span> epoch that represents milliseconds since <span class="hilight">1 January 1970 UTC</span>.</p>
+
+<br><hr><br>
+
+<h2>Creating Date Objects</h2>
+<p>The <span class="hilight">new Date()</span> constructor is used to create data objects:</p>
+<p>In JavaScript, There are four ways to create a date object:</p>
+<ul>
+<li><a href="#targetNewDate1" class="hilight">new Date()</a></li>
+<li><a href="#targetNewDate2" class="hilight">new Date(milliseconds)</a></li>
+<li><a href="#targetNewDate3"  class="hilight">new Date(Date string)</a></li>
+<li><a href="#targetNewDate4" class="hilight">new Date(year, month, day, hours, minutes, seconds, milliseconds)</a></li>
+</ul>
+
+<br id="targetNewDate1"><hr><br>
+
+<h2>new Date()</h2>
+<p>To create a date object using the <span class="hilight">new Date()</span> constructor is used it will creates a new date object with the current date and local time.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> It will just returns system date only.</p>
+
+<br id="targetNewDate2"><hr><br>
+
+<h2>new Date(milliseconds)</h2>
+<p>The Date object contains a number that represents milliseconds since <span class="hilight">1 January 1970 UTC</span>.</p>
+<p>The <span class="hilight">new Date(milliseconds)</span> creates a new date object as zero time plus milliseconds:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date(0)</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-milliseconds" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Remember <span class="hilight">1000</span> milliseconds is equal to <span class="hilight">1</span> second.</p>
+<p>10000000000 milliseconds from Jan 1, 1970, will be: <b class="hilight">Sun Apr 26 1970 23:16:40</b>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date(10000000000);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-milliseconds-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>-10000000000 milliseconds from Jan 1, 1970, will be: <b class="hilight">Sun Sep 07 1969 11:43:20</b>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date(-10000000000);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-milliseconds-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>One day (24 hours) is equivalent to <span class="hilight">86 400 000</span> milliseconds:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date(86400000);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-milliseconds-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="targetNewDate3"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>new Date(Date string)</h2>
+<p>The <span class="hilight">new Date(date string)</span> creates a new date object from a date string.</p>
+<p>There are three date input formats:</p>
+<ul>
+<li><span class="hilight">ISO Date Formats</span></li>
+<li><span class="hilight">Short Date Format</span></li>
+<li><span class="hilight">Long Date Format</span></li>
+</ul>
+
+<h3><span class="hilight">ISO Date Formats</span></h3>
+<p>You can create a date object by passing ISO date formats:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// ISO Date(International Standard)
+const x = new Date("2022-08-15");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also create only the year and month or only the year:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Thu Sep 01 2022 05:30:00
+const x = new Date("2022-09");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Sat Jan 01 2022 05:30:00
+const x = new Date("2022");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Thu Sep 01 2022 05:30:00
+const x = new Date("09");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also pass specific time to ISO dates.</p>
+<p>Date and time are separated with capital letter <span class="hilight">T</span>.</p>
+<p>And UTC time is defined with capital <span class="hilight">Z</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Thu Sep 15 2022 17:30:00
+const x = new Date("2022-09-15T12:00:00Z");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">Short Date Format</span></h3>
+<p>You can create date with short date format:</p>
+<pre class="language-javascript"><code>MM/DD/YYYY</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Thu Sep 15 2022 00:00:00
+const x = new Date("09/15/2022");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">Long Date Format.</span></h3>
+<p>You can also create date with long date format:</p>
+<pre class="language-javascript"><code>"MMM DD YYYY"</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 00:00:00
+const x = new Date("aug 15 2022");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Month and day can be in any order:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 00:00:00
+const x = new Date("15 Aug 2022");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 00:00:00
+const x = new Date("15 2022 Aug");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-9" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<p>Month can be full or abbreviated:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 00:00:00
+const x = new Date("15 2022 August");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Month names are insensitive:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 00:00:00
+const x = new Date("15 2022 AuG");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-11" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Comma are ignored:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 00:00:00
+const x = new Date("Aug, 15, 2022");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-date-string-12" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="targetNewDate4"><hr><br>
+
+<h2>new Date(year, month,...)</h2>
+<p>This method creates a new date object by passing specific date and time.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>new Date(year, month, day, hours, minutes, seconds, milliseconds)</code></pre>
+<p>Always passing argument should be in specific order:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 12:15:30
+const x = new Date(2022, 07, 15, 12, 15, 30, 0);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-long" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> In JavaScript, months are counted from <span class="hilight">0</span> to <span class="hilight">11</span>. <span class="hilight">January</span> is <span class="hilight">0</span> and <span class="hilight">December</span> is <span class="hilight">11</span>.</p>
+<p>If you pass four numbers, it will represents year, month, day and hours:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 15 2022 12:00:00
+const x = new Date(2022, 07, 15, 12);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-long-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you pass two arguments, it will represents year and month:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Aug 01 2022 00:00:00
+const x = new Date(2022, 07);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-long-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you pass only one argument, it is treated as milliseconds:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Jan 01 2022 00:00:00
+const x = new Date(2022);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-long-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Tip:</b> You always have to pass two arguments to use this date format.</p>
+
+<br><hr><br>
+
+<h2>Automatically Correction in Date Object</h2>
+<p>If you assign out of range values in the Date object, it auto-corrects itself:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Mon Feb 14 2022 00:00:00
+const x = new Date(2022, 0, 45);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-auto-correct" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Date Formatting</h2>
+<p>JavaScript does not provide a built-in function for formatting a date, unlike other programming languages.</p>
+<p>You can create formatted date as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Date();
+
+const fullDate = x.getDate() + "/" + x.getMonth() + "/" + x.getFullYear();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-date-and-time-formatting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Result:</b> <script>document.write(livedemo.getDate() + "/" + livedemo.getMonth() + "/" + livedemo.getFullYear())</script></p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-arrays.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-date-and-time-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

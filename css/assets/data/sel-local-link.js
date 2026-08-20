@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'a:local-link {',
+'  color: green;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :local-link Selector</h1>',
+'',
+'<a href="#target">This is a link on the current page.</a><br>',
+'<a href="https://example.com">This is an external link</a>',
+'',
+'</body>',
+'</html>'
+].join('\n');

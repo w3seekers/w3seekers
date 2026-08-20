@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Web Storage - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Web Storage</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-geolocation.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-xhtml.html">Next &#10095;</a>
+</div>
+
+<h2>What is HTML Web Storage?</h2>
+<p>The Web storage means web applications can store data locally within the user's browser.</p>
+
+<p>HTML web storage; better than cookies.</p>
+<p>Web Storage can use storage space upto 5MB per domain. (The browser software may prompt the user if the space limit is reached).</p>
+<p>It will not send data to the server side, hence it is faster than cookies storage.</p>
+<p>The data stored by local Storage never expires, but cookies data expires after some time or session.</p>
+<p>Web Storage is more secure than cookies.</p>
+<p>Before HTML5, application data had to be stored in cookies, included in every server request. Web storage is more secure, and large amounts of data can be stored locally, without affecting website performance.</p>
+<h2>Browser support for Web Storage</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script&gt;
+if(typeof(Storage)!=="undefined") {  
+  document.getElementById("demo").innerHTML = "Your browser supports the Web Storage.";  
+}  
+else{  
+  document.getElementById("demo").innerHTML = "Sorry, your browser does not support Web Storage";  
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-web-storage-browser-support" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">typeof(Storage)!=="undefined"</span> is used to check browser support.</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Types of Web Storage</h2>
+<p>There are two types of web storage.</p>
+
+<p><b>Local Storage:</b> Local Storages uses <span class="hilight">Windows.localStaorage</span> object which stores data and available for every page. But data persist even if the browser is closed and reopened (Stores data with no Expiration).</p>
+<p><b>Session Storage:</b> Session Storage uses <span class="hilight">Windows.sessionStorage</span> object which stores data for one session and data will be lost if the window or browser tab will be closed.</p>
+
+<h2>Local Storage</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script&gt;
+// Storing Value
+localStorage.setItem("fullname", "John Doe");
+
+// Getting Value
+document.getElementById("demo").innerHTML = localStorage.getItem("fullname");
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-web-storage" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Session Storage</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script&gt;
+function myFunction() {
+if(sessionStorage.count){
+ sessionStorage.count=Number(sessionStorage.count)+1;
+}
+else{
+ sessionStorage.count=1;
+}
+ //result
+ document.getElementById('output').innerHTML= "You have clicked button for "+ sessionStorage.count +" "+"times";
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-web-storage-session" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Remove Web Storage:</h2>
+<p>The session storage data will automatically be deleted, when you close the browser but the data saved by local storage will remain in the browser even if you close it.</p>
+<p>To delete the local storage data, you need to call two methods:</p>
+<ol>
+<li><span class="hilight">localStorage.removeItem('key')</span> If you want to delete the value on a particular key, then you can use the <span class="hilight">"key,"</span> and that value will be deleted.</li>
+<li><span class="hilight">localStorage.clear()</span> If you want to delete or clear all settings with key/value pair, then you can call this method.</li>
+</ol>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script&gt;
+//Setting Value
+function set(){
+localStorage.setItem("fullname", "John Doe");
+}
+
+//Removing Value
+function remove(){
+localStorage.removeItem("fullname");
+}
+
+document.getElementById("demo").innerHTML = localStorage.getItem("fullname");
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-web-storage-remove" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="html-geolocation.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-xhtml.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

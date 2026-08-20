@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").innerHTML= "Hello World!";',
+'}',
+'</script>',
+'</head>',
+'<body>',
+'',
+'<button onclick="myFunction()">Click me!</button>',
+'',
+'<p id="demo"></p>',
+'',
+'<p>The function is invoked (called) when a button is clicked</p>',
+'</body>',
+'</html>'
+].join('\n');

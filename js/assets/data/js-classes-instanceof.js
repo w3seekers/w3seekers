@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Classes</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const Person = class MyClass {',
+'  constructor(name, age) {',
+'    this.name = name;',
+'    this.age = age;',
+'  }',
+'}',
+'',
+'document.getElementById("demo").innerHTML = new Person("John") instanceof Person;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

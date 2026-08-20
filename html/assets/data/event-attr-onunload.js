@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body onunload="myFunction()">',
+'',
+'<h1>The onunload Event Attribute</h1>',
+'',
+'<p>Hello World!</p>',
+'<p>Try to close this window or press F5 to reload the page.</p>',
+'',
+'<p><b>Note:</b> Due to different browser settings, this event may not always work as expected.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  alert ("You are trying to close window.");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

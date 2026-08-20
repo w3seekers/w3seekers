@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Function Methods - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Function Methods</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-parameters.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-function-advanced.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, functions are objects and have methods.</p>
+<p>We look at three of those methods:</p>
+<ul>
+<li><a href="#target1" class="hilight">.call()</a></li>
+<li><a href="#target2" class="hilight">.apply()</a></li>
+<li><a href="#target3" class="hilight">.bind()</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>JavaScript Function .call() Method</h2>
+<p>The <span class="hilight">.call()</span> method, can be used to write a method that can be used on different objects.</p>
+<p>The <span class="hilight"> call()</span> method is a predefined JavaScript method.</p>
+<p>It can be used to invoke (call) a method with an owner object as an argument (parameter).</p>
+<p>The following code demonstrates the use of <span class="hilight">.call()</span> with argument:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y) {
+  return [this, x, y];
+}
+
+myFunction.call("Hello", "a", "b");  // Returns Hello,a,b</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-methods-call" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using <span class="hilight">.call()</span> method with multiple object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  fullName: function() {
+    return this.firstName + " " + this.lastName;
+  }
+}
+
+const person1 = {
+  firstName:"John",
+  lastName: "Doe"
+}
+
+const person2 = {
+  firstName:"Jane",
+  lastName: "Doe"
+}
+
+person.fullName.call(person1); </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-methods-call-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>person.fullName.call(person2); </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-methods-call-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Function .apply() Method</h2>
+<p>The <span class="hilight">.apply()</span> method is used to write a method that can be used on different objects.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  fullName: function() {
+    return this.firstName + " " + this.lastName;
+  }
+}
+
+const person1 = {
+  firstName:"John",
+  lastName: "Doe"
+}
+
+person.fullName.apply(person1); </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-methods-apply" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">.apply()</span> method is similar to the <span class="hilight">.call()</span> method.</p>
+<p>The difference is the <span class="hilight">.call()</span> method takes arguments separately, but the <span class="hilight">.apply()</span> method takes arguments as an array.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  fullName: function(age, eyeColor) {
+    return this.firstName + " " + this.lastName + "," + age + "," + eyeColor;
+  }
+}
+
+const person1 = {
+  firstName:"John",
+  lastName: "Doe"
+}
+
+person.fullName.apply(person1, [24, "Black"]);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-methods-apply-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>JavaScript Function .bind() Method</h2>
+<p>The <span class="hilight">.bind()</span> method, an object can borrow a method from another object.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName:"John",
+  lastName: "Doe",
+  fullName: function () {
+    return this.firstName + " " + this.lastName;
+  }
+}
+
+const daughter = {
+  firstName:"Jane",
+  lastName: "Doe",
+}
+
+let fullName = person.fullName.bind(daughter);
+
+document.getElementById("demo").innerHTML = fullName();  // Returns Jane Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-methods-bind" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-parameters.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-function-advanced.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

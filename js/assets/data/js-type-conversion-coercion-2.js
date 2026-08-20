@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>Type Conversion</h1>',
+'',
+'<p>The number 123.45 is converted to the string "123.45" before it is parsed. Parsing stops before the first non-digit character, which is why the result is 123.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script> ',
+'let x = Number.parseInt(123.45);',
+'',
+'document.getElementById("demo").innerHTML = x',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

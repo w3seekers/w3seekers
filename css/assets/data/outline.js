@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'h1 {',
+'  outline: 2px dotted black;',
+'}',
+'',
+'p {',
+'  outline: 5px dashed red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The outline Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

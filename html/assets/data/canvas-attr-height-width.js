@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The canvas Element height and width Attributes</h1>',
+'',
+'<canvas id="myCanvas" width="100" height="100" style="border:1px solid black">',
+'  Your browser does not support the HTML5 canvas tag.',
+'</canvas>',
+'',
+'<script type="text/javascript">',
+'  let canvas = document.getElementById("myCanvas");',
+'  let context = canvas.getContext("2d");',
+'  ',
+'  context.fillStyle = "red";',
+'  context.fillRect(25,25,50,50);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

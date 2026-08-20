@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Buttons</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Buttons</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-masking.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-columns.html">Next &#10095;</a>
+</div><br>
+
+<p>In this chapter you will learn how to customize buttons.</p>
+
+<br><hr><br>
+
+<h2>Basic Buttons</h2>
+<p>The following example show how to style buttons:</p>
+<button>Default Button</button>
+<button style="background-color: #0069FF;
+border: none;
+outline: none;
+color: white;
+padding: 8px 16px;
+border-radius: 4px;
+text-decoration: none;
+display: inline-block;
+font-size: 16px;">Styled Button</button><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button {
+  background-color: #0069FF;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Button Colors</h2>
+<p>By using <a href="background-color.html" class="hilight">background-color</a> CSS property you can change Background color of the buttons.</p>
+<style type="text/css">
+.livedemo {
+  background-color: #0069FF;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px;
+  font-size: 16px;
+}
+</style>
+<button style="background-color:red" class="livedemo">Red</button>
+<button style="background-color:green" class="livedemo">Green</button>
+<button style="background-color:blue" class="livedemo">Blue</button>
+<button style="background-color:grey" class="livedemo">Grey</button>
+<button style="background-color:black" class="livedemo">black</button><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button1 {background-color: red;}
+.button2 {background-color: green;}
+.button3 {background-color: blue;}
+.button4 {background-color: gray;}
+.button5 {background-color: black;}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-colors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Button Sizes</h2>
+<p>By using <a href="font-size.html" class="hilight">font-size</a> CSS property you can change size of the buttons.</p>
+<button style="font-size:8px;" class="livedemo">8px</button>
+<button style="font-size:12px;" class="livedemo">12px</button>
+<button style="font-size:16px;" class="livedemo">16px</button>
+<button style="font-size:24px;" class="livedemo">24px</button>
+<button style="font-size:32px;" class="livedemo">32px</button><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button1 {font-size: 8px;}
+.button2 {font-size: 12px;}
+.button3 {font-size: 16px;}
+.button4 {font-size: 24px;}
+.button5 {font-size: 32px;}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-sizes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>By using <a href="padding.html" class="hilight">padding</a> CSS property you can also change size of the buttons.</p>
+<button style="padding:8px;" class="livedemo">8px</button>
+<button style="padding:12px;" class="livedemo">12px</button>
+<button style="padding:16px;" class="livedemo">16px</button>
+<button style="padding:24px;" class="livedemo">24px</button>
+<button style="padding:32px;" class="livedemo">32px</button>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button1 {padding: 8px;}
+.button2 {padding: 12px;}
+.button3 {padding: 16px;}
+.button4 {padding: 24px;}
+.button5 {padding: 32px;}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-padding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Rounded Buttons</h2>
+<p>By using <a href="border-radius.html" class="hilight">border-radius</a> CSS property you can change make buttons rounded.</p>
+<button style="border-radius:4px;" class="livedemo">4px</button>
+<button style="border-radius:12px;" class="livedemo">8px</button>
+<button style="border-radius:16px;" class="livedemo">16px</button>
+<button style="border-radius:24px;" class="livedemo">24px</button>
+<button style="border-radius:32px;" class="livedemo">32px</button>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button1 {border-radius: 4px;}
+.button2 {border-radius: 8px;}
+.button3 {border-radius: 16px;}
+.button4 {border-radius: 24px;}
+.button5 {border-radius: 32px;}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-border-radius" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Buttons Border Color</h2>
+<p>By using <a href="border.html" class="hilight">border</a> CSS property you can change color of the buttons border.</p>
+<style type="text/css">
+.livedemo2 {
+  background-color: white;
+  border: none;
+  outline: none;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px;
+  font-size: 16px;
+}
+</style>
+<button style="border:2px solid red" class="livedemo2">Red</button>
+<button style="border:2px solid green" class="livedemo2">Green</button>
+<button style="border:2px solid blue" class="livedemo2">Blue</button>
+<button style="border:2px solid grey" class="livedemo2">Grey</button>
+<button style="border:2px solid black" class="livedemo2">black</button><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button1 {border: 2px solid red;}
+.button2 {border: 2px solid green;}
+.button3 {border: 2px solid blue;}
+.button4 {border: 2px solid gray;}
+.button5 {border: 2px solid black;}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-border-color" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Hoverable Buttons</h2>
+<p>By using <span class="hilight">:hover</span> selector and <span class="hilight">transition-duration</span> CSS property you can make smooth hoverable effect on buttons.</p>
+<style type="text/css">
+.livedemobtn1 {
+background-color: #0069FF;
+border: 2px solid #0069FF;
+outline: none;
+color: white;
+padding: 8px 16px;
+border-radius: 4px;
+text-decoration: none;
+display: inline-block;
+margin: 8px;
+font-size: 16px;
+transition-duration: 0.5s;
+}
+
+.livedemobtn1:hover{
+background: white;
+color: black;
+}
+
+.livedemobtn2 {
+  background-color: white;
+  border: 2px solid #0069FF;
+  outline: none;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px;
+  font-size: 16px;
+transition-duration: 0.5s;
+}
+
+.livedemobtn2:hover{
+background: #0069FF;
+color: black;
+}
+</style>
+<button class="livedemobtn1">Hover me!</button>
+<button class="livedemobtn2">Hover me!</button>
+<p>You can make your own button by just changing background-color and border color.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.button1 {
+  background-color: #0069FF;
+  border: 2px solid #0069FF;
+  outline: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px;
+  font-size: 16px;
+  transition-duration: 0.5s;
+}
+
+.button1:hover{
+  background: white;
+  color: black;
+}
+
+.button2 {
+  background-color: white;
+  border: 2px solid #0069FF;
+  outline: none;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px;
+  font-size: 16px;
+  transition-duration: 0.5s;
+}
+
+.button2:hover{
+  background: #0069FF;
+  color: black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-hoverable" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Box Shadow Buttons</h2>
+<p>By using <a href="box-shadow.html" class="hilight">box-shadow</a> CSS property you can make button shadow and after hover shadow.</p>
+<style type="text/css">
+.livedemobtn2:hover {
+  box-shadow: 0 8px 24px 0 rgba(0,0,0,0.2), 0 8px 24px 0 rgba(0,0,0,0.2);
+}
+</style>
+<button style="background-color: #0069FF;
+border: none;outline: none;color: white;padding: 8px 16px;border-radius: 4px;text-decoration: none;display: inline-block;margin: 8px;font-size: 16px;transition-duration: 0.5s;  box-shadow: 0 8px 24px 0 rgba(0,0,0,0.2), 0 8px 24px 0 rgba(0,0,0,0.2);">Hover me!</button>
+<button style="background-color: #0069FF;
+border: none;outline: none;color: white;padding: 8px 16px;border-radius: 4px;text-decoration: none;display: inline-block;margin: 8px;font-size: 16px;transition-duration: 0.5s;" class="livedemobtn2">Hover me!</button>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>button {
+  background-color: #0069FF;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px;
+  font-size: 16px;
+  transition-duration: 0.5s;
+}
+
+.button1 {
+  box-shadow: 0 8px 24px 0 rgba(0,0,0,0.2), 0 8px 24px 0 rgba(0,0,0,0.2);
+}
+
+.button2:hover {
+  box-shadow: 0 8px 24px 0 rgba(0,0,0,0.2), 0 8px 24px 0 rgba(0,0,0,0.2);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-box-shadow" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Create Disabled Buttons</h2>
+<p>By using <a href="opacity.html" class="hilight">opacity</a> CSS property you can make look like button disabled.</p>
+<style type="text/css">
+.livedemodisabled {
+  opacity: 0.5;
+  cursor: none;
+}
+</style>
+<button class="livedemo">Enabled Button</button>
+<button class="livedemo2" style="border:2px solid #0069FF">Enabled Button</button>
+<button class="livedemo livedemodisabled">Disabled Button</button>
+<button class="livedemo2 livedemodisabled" style="border:2px solid #0069FF;">Disabled Button</button>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.disabled {
+  opacity: 0.5;
+  cursor: none;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-disabled" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Buttons Width</h2>
+<p>To set width use CSS <a href="width.html" class="hilight">width</a> property.</p>
+<button style="width:100px" class="livedemo">100px</button>
+
+<button style="width:100%" class="livedemo">100%</button>
+
+<button style="width:50%" class="livedemo">50%</button>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.btn1 {
+  width: 100px;
+}
+
+.btn2 {
+  width: 100%;
+}
+
+.btn3 {
+  width: 50%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Centered Button on Image</h2>
+<style type="text/css">
+.livedemoimg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin:auto auto;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  padding: 8px 16px;
+  border: 0;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+}
+.livedemoimg:hover {
+  background-color: black;
+  color: white;
+}
+</style>
+<div style="position:relative;width:100%;max-width:400px;">
+<img src="flowers.jpg" alt="flowers" style="width:100%;height:auto;">
+<button class="livedemoimg" >Button</button>
+</div>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.container img {
+  width: 100%;
+  height: auto;
+}
+
+.container button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin:auto auto;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  padding: 8px 16px;
+  border: 0;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.container button:hover {
+  background-color: black;
+  color: white;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-buttons-image" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="css-masking.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-columns.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The canvas Element</h1>',
+'',
+'<canvas id="myCanvas">',
+'Your browser does not support the canvas tag.',
+'</canvas>',
+'',
+'<script type="text/javascript">',
+'let canvas = document.getElementById("myCanvas");',
+'let context = canvas.getContext("2d");',
+'',
+'context.moveTo(0, 100);',
+'context.lineTo(100, 0);',
+'context.stroke();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

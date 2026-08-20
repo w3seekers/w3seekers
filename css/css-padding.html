@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Padding</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Padding</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-margins.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-width-height.html">Next &#10095;</a>
+</div><br>
+
+<p>The padding property sets the space between an element’s border and its content.</p>
+
+<br><hr><br>
+<p>Each padding value is either a length, percentage, auto, inherit, or inherit value.</p>
+<p>As a shorthand form, it is possible to set the four padding values (<a href="padding-top.html" class="hilight">padding-top</a>, <a href="padding-right.html" class="hilight">padding-right</a>, <a href="padding-bottom.html" class="hilight">padding-bottom</a>, and <a href="padding-left.html" class="hilight">padding-left</a>) independently with this property:</p>
+
+<img style="max-width: 90%;margin-left: 5%;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAImCAMAAACSFogBAAAAkFBMVEXw8PD///9Tkab//nkAAAAODg7U02NnZi2jo0uKsL7Hx8dgYGDc5uqZmZm2zNUkJAv19HRimazq6W7m5uZUVCO8u1ff3mkiIiL3+PmxsbHK2d8/PhlxobKHhz1+qbjS0tKhv8rc3NxPT0+WlUQ6Ojp/f394dzWwr1HIx17A0tpwcHClpaWWt8SMjIy8vLwwMDATBunnAAAgAElEQVR4nO2dh3arOhBFIdGlG9xx792x3///3VMDBIjiFifRnLUSmyLZZiNpZlTQNBAIBAKBQCAQCAQCgUAgEOgdGg7f/Q1A3605QvN3fwfQN6uz2XRKDs+db/smoB+iBmq8+yuAvlsA/Rdo6bAG2nE6yS5HqL95dY13FicWJEJ30odT2YLeJIQ6W4TQaq41Qvx6oTuHG/wWnTr8BBch/GaOX1B4ZkTpHge55BjapLg2EBU5a3ki7zZn/knsI7aA/d1CyD051xVaNcKhg6FQVwy5Z7Jvy064bBonzDxEW8e5oJUIfbU6Oc4JhSJHp+Eit9FwWJKrcw6TjM7OEH/Ut/9IUFq4QOP/HVwESdU9RC7ZSckvcRmnJ6wo0g27H4ZIhM5qBhedU3lG1TtPgjN3aBJq8XdWCHz8N4s73FtW/pYUJteKs6KMrux2IIRF6PR+ONMbJxGHPoySDOlxnlGSE+hd4pSjwhlDXzrnDYdOwV6i0pxu0+ku9jpsEDlJZtsoyRJtkoy0jnhjgd4hKfTriRljTnKCi7jlXgjdje03nlmchJ0dswbo75YMegOFl6HTcW+Dngig/3BJoHe4NZ6Bzs2vS23o2yhJVL2zrTmY7++WBHrEMBShN5jfRUzyutAFQ25LkzjpnEDvkgT6nBZMbJOL0JfczD+jOtAp1g73+jsbtNRi3w8778vX/iRQlWRt+gadrs42XInQSUPfcK7b8FQNfY7CoXONgzPcXcfQV0MSqoHA/Lslgz5f0cBsqk3HZZzEUN15DUMOt/usPqCRW7RyeNYdFsh99U8C3ad5vhdFI70lS3J71KAW98J0aBoqcp9IemdAv0ArdOcICfDUfq0cZuXdIYD++9Sg1bQTouudGQD03yeENq4bYrv8/gye+XVA36F54+S6p/P9IyAa4KqBQCAQCAT6bUKgny+ArqAAuoJ6BfR/oJ+rF0H/9wH6ufoH0NUTQFdQAF1BAXQFBdAVFEBXUABdQQF0BQXQFZR60D2v/rkz7/i6L/I+qQdd1+ufa+s33CG/RwC9THWgT74e+DLvEUAvUw3ov7EyAOhlAuh/Cbptt5I9tj0Tjk/YoRY5JSbaSiWY2UJiAfrMFg6QzcnTvvVTpSR0f6Dr+ohRnIzwe13z6Yan20ddx+RadO/xixHlWzx5y0sqC1unIme1jiTXwbHFM/rSyIHZxw+UitCPmm8vPMZzNtBHXza+C0Zky9OPg+PR/sBcPbJXYzg9fWR/eewUmnwUZTbxR/iG8Rf0JG9Bs21FGdlfI33wEwu7itA1ggVDwqg+NPr/ozUg5RuzGtCiOWKAJwMKfaTTekDTZzS51xKzi6p3ngRn4dP/upjRD5OK0CnmD1p1L6IWeUHp8NLc0gcMrE8OT3SNb/hC8kgc+iRKgt8kGeGcbjAbv00qQmd0KA9eiCOynk6d7q+ofNrsxhglGzy57RMt4r3xSaRCmMQZ0cb9G37TjVIRuvAmYUJ3800/uhUoUV+P5MXJ/XibQ4+TsDzifAH6j9Ad0D3fj0t2tr4G6L8J+ozQGkUtdFS9c+i8rv5i0I+S5JGKqnfOeqC3Pn6cVITOeFCyOUOOHptx0w3fE56wxZOns8sbcuzu8flR7ePnSUXo1OfCDvqEumrMZaPlMy6gGmM2Y812RHDGkqezi7BG9jqrO7jvx/3CnyYloXsLEo5hXFlwRmNwIui2ro9s+zigJZ2fsxjpLHkmP5yRLQZneJTHGyQRoJ8mFaGTOKo+4IbXzKN2OIMdN8U2iaFqX7zuZuewUG0O+mLAw7D5eK6uH39gi64idKKJ2MXSsmUdI7NML0xx50kr7mZJem7I3dOyf6DhTqUm9JfrR3pqsQD6SwTQFRRAV1AAXUEt/J/Yjx4JoCsogK6gALqCAugKCqArKICuoH4A9JsWOgQVCaArKICuoH4f9HevlvrL9Suh//sEPaJ/AF09AXQFBdAVFEBXUABdQQH0+9Uze8JW31zj/8a++aZvc4MA+v2ykCVsGcjE/wO0f9fXqS+Afr9k0HeBUTt9s1d9zksE0O+XDPotQuiZ3+YGAfT7BdD/JnTDiO2ytvCebAjQm+RQFnrTECr6vtHPZy5A7xupVqEtO/15AuhFwkisAH/YlKLujUkvxY5h75v4fbDn0JtTcmh9oNBNZLC0a3IKb7QPJPHYYMeS/KlIBmvyOcGaZo4zpdmPD6/7aQC9SJjjeG/0uqhLt8y9ceiiKXnfD9DUMNZoTKE3u8g8GPtgnII+7R4MCzHKPRRYxmGHzxChW/iwZVksgx79IELdQtNgesC5o9dRB+hFwoWNQMBISHmlZbaNENk1pns+D4hCn7I7oR2koNM7xUI7miqglfUUISPzCZ+fSQY4qUXTMKevh8Yv+2kAvUiIof08CG11l2CLd+wIpSYKWJ2/T0GnxbSPAvx/zZv+ZiCF3o4yaNOzrQh2F9V3/m4UQC8SK9WEKre32saeVtDrKP5C2/QDLc2fkfUet+k8j09Cj1tl9JhhEfXio7hI8wxwDdImma7Z1jrlGzxVAL1IsW1N3xx2zO4yIq6fHHpswhdCjzOixyyajZl8QuL48eOWkPtrBNCLlIJuYeO6ZzTNx6HnPgGg/0DofWyURQ03xbLjjT2rgPfcDPs8FENvs61sKx1V7zyDqHrnrHevM98BepEiWxv7UHHghZpiMWbqsvUjw2taBN3kN0lbbr0LhtyYfhz7KGz2tV/zwwB6sRDzm/vk4nOye4oNw+vzLVIox8yu66Mi6D3m++Gim4NOsZr8JmI1iMW9hmlcATxfAL1IGHq3Z+wDTnZ3MKYBq6AtGmyZBtRlw7UADdUEhSUd7xv3jJ7ZzVbvO7Qz9nFwhrO3UBetDWw3Bq/rmAfoRcIuG4u2ko1+F7/t9rkptidhU7PPm1+DBlkPhYbcZ5OEZNG0mTXk+mMehqVx3DFzBHGmPZr9yyp3gF4swkPo+Eh3mRiGyETanSKK9sjgGyJ7WtyHY8Q50DtJ7Nt5gQB6kZ7e8dmsleMLPbVYAL1IT4du1TLNAPqfgN7v0bp6j4I6zTRA/xPQsXnfNbFNOK41MAKgvxO69bSLf7BM05zWHAVpWC/rXIsF0BUUQFdQAF1BAXQFBdAV1F+GjpQTQAfoAF0FAXQK/d2rd32fAHoE/Z+ujP4BdIAO0BUQQAfoAF0FAXSADtBVEEAH6ABdBQF0gA7QVRBAB+gAXQUBdIAO0FUQQAfoAF0FAXSADtBVEEAH6ABdBQF0gA7QVRBAB+gAXQUBdIAO0FUQQAfoAF0FAXSADtBVEEAH6ABdBQF0gA7QVRBAB+gAXQUBdIAO0FUQQAfoAF0FAXSADtBVEEAH6ABdBQF0gA7QVRBAB+gAXQUBdIAO0FUQQAfoAF0FAXSADtBVEEAH6ABdBQF0gA7QVRBAB+gAXQUBdIAO0FUQQAfoAF0FAXSADtBVkADdRBmZAP1vSoC+NqnGCI3NLkKBuQbof1O56r0XWE322stcGID+V5SF3gyi8t1HB4D+N5WFvkf96K3ZBeh/U1noFmombwH631Qeelyp7wD6H1UWeh91m9G7cRV0289qUgzdEQTQ36qc9b5D417787NtBWhfBd3PZWcXQxcjAAD9rcpBb+4iMtPMhclDnywGGinfo8GguqQ3mE4btG0A9LdKEoY1piQ+szOyFyYPvTUYcfreKHfFC9v0YTgH6G/VQ7H3o97i72x9URu6dtkA9LdKAr3fl14XCXTPi98OckW9GLqD7rXkAPpTlIN+CBAKDrILI4GuxW81L3PBS6CfAfp7lYXeDtDYRKhNzPhMq56HPoqt9Ylev6Q7IVoC9HcqH4bFRruB1hh/1nyX+On6gFFvedVtusu1QehyJ/OHoa/j3mLDTDViakO3SCH/7JKLY1YGZ7Alp3tH4rLpudq9xE+/22N7GLoZ/9Y2sgB6UtIJ9DWK/pVD//jSWDajVu6KF0XkzuGq837oe4CeqI16n7zbZVor9k5CsYtJfn9xm97ZuO+A3jZNM0BsoAgZJALVe6JeYJBG3fjsB9XVe5mKrffhewy5sRgIDlIFXXHofVwaurggdLEJn74uBdBntm3LCnoJ9GuVy9aIE3bSRt9D0PuG0UUGV/qnKQ7dSArDOnNhZNBt1qZ7s1ugb+tD11CqKXhemw7QBTWNgrIghb7Qdc3zvUGqe60AemTIXbcorLDkEuhndKqCPrEjI7KVrXJy0Pv5XwXQSyXpZdMHPn3j64Oc+V7StTosIx6ilK5V0P3khtMyESIBuhmQ/2uz4LcB9NrQj7ofX3n/I6Oi4MypUW7GbUXkq/T9UQU9Ey0QoVOrFKp3Kgn03s5E5i47AFoaex/Eb28Iw1arUdTo56BjK3Kk+zbTKPslBOhT6ooCdKr8IIouL2TjbGdbaS+bd0OHyxOhe+lfk7EsBOi0TyHx07HAT0/UReNe/7N9MFHQroSe9LLl47A56Net26iKxS2d0jPyJX3kabrH5WddR9GQ62dnbaVsOrWhH+KBkfvqDpekObX1YxX0BrnSIW7Pr43ikTMNGrcZFoXsKtr0rMBlk6tkCHQ3qII+GQyYg24P9JynnoHeQajhNNAWl+a0GyaB3ihqF2TQF7IgAUAvUx56/LZGhwv20z3fP+KWNVfQs9AdGls7hRqxzwvr8Ctyl7Whf3mkjCd+ejV08NOpstB7SUdEnQ4X3ss2yDlsEujEOBuiOflXHJFLOWxEqX7YNHRWsd9SvX/S6JNkOJja0JvBNPeuBPrHx8z3felVz1XvjQh96Ri5hkuiM6vIq3dTjnoW+tet0NtkgLdJhvWny7za0D/7wZpacu3uuNJ6L1XWkLtsOhz9pTr2XstlwybF0fe92E/P9fzkoLPBYHSESNpgURt6n3Q1EzcWoS7zZ+MozYPQndVm6Dhoi625sJx5bT99Mcj8mkwrk4M+JbN2KPQeuGyJhF42rriDtXwuW66OvTf2Xqas9T7xSUkfFX2JHPSAzL6m0PswciZR0ssWKa7ky+ey1Y69u5c6A6DnjYZkKN2jfjolTaE3AXotSfx0216wuWxadUm/RfMVYqlP20rodi4QVwJ9F0E/APQ7ocdqeV5l1+oN6oTIbWxI6sy8CBn0EuWg74hDygw5aNNTau8t09pnTPdy6B92dfV+gxrojJsDkrrWcKnJ0cv390ih91HQI9Cx55ZeW0V16GtubU2b6f3l1nt1h0tDUAV0l5j3FLoWVg+XYjb8B+npzVQ3eT+9R35ZQP7SERrFoU8x7r3RWwdxz0utku5VlnTRI6iC7t4AnQzfmfkEeq66kUTk2lOCfLzO/Da1ofejMtCc1hoN2yIxEel9IB8jd2242F2vgH4iwXkKfVk9Ru5IrHcKPTd1VhaGJb8xv0tt6BaKgjHNcfW499aI5SKZ4FKyKEGlnz4knXEU+om07uXQ6fAdBj3bshdAl0h16HHFV93h0vJ03RuN8P9Bvnuz2JA7VY2G1VbIva7Q8uqiTepUKXQthl4yRg6gC5LPZaOq7lod6R71kVtHXfvIqhh6YZQ1Vsfljf8mPd5CXr3PyDf5kMyXFqD3zKxguFQsYTbnuHIV6EFsLo9oh1dN6Fu3elrT9bRCq9MwUyXIDTl853m6bL60AN3KhZfBT0/Ui5ahmFYvSpCUrHp++tI537+GXBF0Muh+pOmy+dJQvcuVK+mWiboW1hjtLKoYvQR6PF6mVQr9TB3zOauzw8rRkTdCjzvbcuYkQJfroV62UVy0vsqq9zkxxrV5iEK3ccHknz4/vfWVWcMOoJcqX9KzKinps2iYVEsSBk2gN+jcpA3aUtjLE9oWUnVy91zJcKlKSaG3rXyEWXHoJZJA93Xvy7bthTdYsKErUugXRIt7HFtbFQ+MdEI3o5LhUvdBN7K2CkC/CbqXy04KnYZZnCTM8qwlxbLrES+y42IBulyPTWD0spJCb5CS7SRxuGctHli6HjFAL1Z+jFyiNRkSG5SMnClVAp3FXcO4Jb88afmR0pXHAXqxyqx3k/S/JOPg74a+RGQJ4Gs01Xwe1lpHriGpDn5dm77cboiXurq+IvO7VVW9G8mU5ftHwzZQeLk6F7S9Oo7TCFe1anfZcnPPgN43v6+XjUzd2Gww923Fidq5KqvqM+rrweFSNu1m83LLRaahs8mLgt4JXarXQHfRvzOdAjQcVpyJUFVe1WfU12PQR1E2VYsHLs8X0Q97NvSZfBLjm6Ff0H/Lmqf+Iuhf+mBBwu4zL78QxcMP7rkFui0fBv1e6No/NM/uul6X6U3+TkCaOkV6xsOqsN7LoXukV5P2tYz0XBD0J0LvCZHGnmjPvQL6BbnpHdf/SNP2H8OIIZ7Ip57peyqye0su20YrOeMJqrDey6HTbi0K/bmjYalcyfiaR6GnV6MIkicTvQL6BqVb8jP6d7peMUdqkiHk/je8YksP3wNb/LLdEmPPRZvh1UX/aYVnPENF1bth5Vb6l0D3I+jlvWxUmUd0Xe/pbHu4pO/QmJTyLjItyxTWR3wF9H9IEzeX6B+t7a/oH0P6H9naopWux5X3GW3Ii4suRWc86ZsVtek5f7aga5VC/6qGnrHew3tWAH8Uej+afn0gQwH7QfwTXwE9g8mN/LYIKa0H5uxz+bkhWrKdm6IznqISQ86srN69qHqfeNVtembce+OeZzbJoM/s1sdEPrUpX73HYz0tEmk04qL+DdDDyKw707Y+Ospe2f8lCoWdsjOeoxLo1c9apXMHbd2rs/zIbTq70Si5yq7VwSD30YXQk/q8Tx81GI8Ie031vhQ3Y2pXXo7F3ez/NakLC8541jcrhN6tHg3rfxHotZYfuUWdVfLrK6HnHxlUAj1eXIONBYyXJngF9BVKBdFqQQ+3XAVnPEeF0JtW9bNWGXnblkZGHprLthlK+2Rk0G+ZqjweRwO8ewx69BNfAf0cVdZMYVTwi6v3OTPddPHId0CP/XS8P2O+P7gSxVBo0yt62dyibjipIedrfsH6UjnoVjRDD9twJAIfvLJ6x5hFR10w5JjnzbZSSFMtwvdBT/z0brXLdhN0FyWq6HFxVwUHZNCTkRxaNhibg97somDdM/ZT9iTZw0sNOdJEu8xruw6pq0YtuTmrALJIl+SFu2e6tiw64ykqWolC0hNVPoiiavFAbc5c9OElPJWvBapp26LncpZDrzGIojnltx2lbZnRYIGXQNfP/9C/1XZ7+o8Wch6c+cfYp5Gu0OqKHTntP7Q5X4enf9eiM56ipw2Xqr8SRWdT1Z9eOLSmyE8vUB46nX2/y8++fw10femSq4D+uUuyNaRL2a/o+wzSecgsdlYf/nO1wjOeITl0yXjRguqdPMLF9jXv64aVKK6oykUfhvI5jk+ALteLoGPNr9ek22V5vWoF50VHNPF86RmPS4DeZHU6m8EdTHPgy5YfkfhNJdZ7VTBuSB7T+KrRsN8M/SdKgM68mD55wK5JuGeX+S8z5Ba3zGWbV0EXx1zUGPfu4xLgSR7hIoN+sHYwgVGAviMTVpsB2pEy3rSC6th7ohqx91idzKTzGySDTuZLawNS02jZqbMy6z0WTGAkMru0uO/4phG/qwPdr7TeIz99G1Y+rekm6L4+mrBegEWl9T7FHlu0Pl5qARJlodP+cysZ/ZpdHL0IunxlpxI/fXNHV0sxdFq+6XeYVK45g4Ls6kmqQx8z6PGFqO5wuQl6VNKvpciXpXEbGXQ6Uot9h2romYWtAbpJVh45JMHXXeWTHW6CXk8hmRhxkyGXQJ9VQg/WAF1PQWcPbelG4eh+vWetPhn6isRlhrdMYBwNJnzgll+yEgXTegzVu57208doZ2ADlwXde9k1/p8DfV7Vnt/2tKYP2p8/o9Dzj4GUWO87OXVloX/2Uw+brjEw8g7o9ca83wKdzGP09AF54Gs2VpCD3rOCwOSjYVPBJ3Whfzb35vh26DP505K+DXr0IBkvF/7PQRdHw4KfXkcPdq3eAL2TGTlbAZ2uQS57iHsOel9Yxx789J8FPb0IySYx4IugFygHvVAAvTb0mZ2oZi9bLehzN0QbbLlvUEj+JSsTAfSnqKBrVbYYz1P60+u16UMenXfISgbLVbzoexr6fYsSAPQC6NKJ+3noC98fkVEzA73GyJkbtIxDMnMSq+lsosc7paHfsvxIk8YfxLlsYL3fBz25/IP8DPWHRsPGAyPpcLl4MVlpSR+RR3+SpzblHqssQDfokhpgvVM9B/qTZ60Kz1q9sJWppNA5+miatJ2788TqfU8mN4D1TvUk6DVmrc4FN6yia7URLU9DwrIU+rUY+ijuRV9k7zxo0+V6EnS/xnPZhKq1Ygj0PLbXh4hU7+eykp6sh5CbOgvQ5ZJDly7G85zJDu4mvFRNdtC2KDyTJ/GSydkaeb7DEqA/UU8NzqSc9cI2/Vww1DVNnYucuoxXGJVB1+JulkUJdFjvXdAzx72PUivPFBtydRYPnF/cMHQvmRNl0H2dPwhwNtCLZ7gAdEEPQT8SF53LJg/WqAfdqRoN23EKOmClETlPH4z8L+y55VY7ylfvu4CO8T10zXQXq9rQxaW/M2Oga1Tv4kYx9EbVaNhG0fOcpNBbR/5bcnPkc9CTEYBdeAJjopsWGirVA3564TLRUugfH5NFzUX+g3iA7yE9J1dt6HwC4349Ng8ZC/650DslzvoyPMkPyKAviiYqFz1KO/dWeeiJpkEN6PTZtrnwpxR6xk/fogKwRPPNqfaiBJKngxVDjysvA6BLFZRV72xloUWUTX7JmRx0cZ3QOWm3i+euzl2XPPCFqvKpyt4N0Hexzb5Lz9oC6Fxlkx3Yc+++sMFsTyb2cXDHQkMlIyTFQRSVD9iVRIALoRsosIjZ3t5lpj0AdKamWTKtyaajjeOn30205y8TKpMM+swfjL7oOI7cV8i7bORR2mMyPRMepV1PInS2uk/y9LtcMKwA+vL+Z7IVQb9pJYqiidhqQ28KnY+kMOyT9VMl0GPSuWlkKehLZqkP6Uphq+og7E3QS9ZAkUAngsd5lPvpfSFcma7eCWQtDoHlZhSloG/oNFUST18RG77Ow/iWUS9squkv8NOLVABdIrWhZyJyTTOZCCRCb+laiwyYiZpRv6xNZ09gbCDW0eK4qHKc3Dzx7yoNOYB+s+6NvR/pU7RHfIJBbhZZCrrDn8AYFVq3as2ZDhkMG4bEcVtVumxEE8lo3DR0eJS2oHuh0/UfyKKwpCnV9EHZwEg2xC0ps5UdLkNSNZBxs51tuimQQ/fpDBfJg2QE6NDLJkgGvW/0aqwj56fXOioZAn1l0JMyW73mzBKbAGQIbGeTei6rDDq//bR8J5sIvc1s0x2akpd1YMIYOXZdWLfagU1nG2fXGZKEYe16kx3mlPcqXgZyXt3LFv1j6Euh+3wS28zLGZO5Nv0QxeHamTm5ykLf0yvSw7x31q6Lcqs23N/hEpK13ePRjdqpas0Z2svG6odT9kEB+aW/NX6/tbTsIuA56OO4Q7WHoE0noitRtBFinrnRza4pdj/0Mzbcl9owpGPjlqfK5f2XpGpYkh6ZeVhV0oUobG496HyHS9zL0oQOFyo6B2QfX4x2kB5n8EjX6iVjRFU9gpHa91tswlcvP2Ins9JzD/XIQ48jy32Azn44W2goDlDuKhcaqvkobY2Ma3VvgU7VIUlOVda7UNKrlxTrxo8LttBePKAsdDqCyEKxVVu9utTRy2Ivgn6flk6NgZFJB0DuQTI56D3UZZ7aHiGYy8ZKdptUe3FL3q33ZAesyUjy2Mvv6mWLx+Ae9ew6KPmI3BSh7tTajbOLoCoLHRcDXMqn43a0ecOTHUY3LQj8VOgtTdeO/sLX9EH2zpOEYXvcIc38NmWhY/N9bBlGl62kOUXTG8bIzW5ZELhanXNsAlTH3lu8jcnXNtLYe9+w8qEndaE3d2kb+4bRsOVdq1QuyqoYuvC0pjodLjMyGFby+B4pdKnUhY5LgTW95QG7iWoMouBj5Dakf7XigdpDtLpKDxRALxJAl+spc9kmfm5GUXH13rlULgjceNnjPPq7IKpCwE+/D7rgsN3y/PTLpnJ+esEBOfQF+R7aKF+/56C3Y+QA/VHoA0m3Zgn0ZdGspUjDog53qfUe33rV05rW5LlsBHcvAJctkThGjikOYjxthkun8oHKq4IRVXI/3SOeA2liKnvZ6GM2aQebAf3picQxcplq8GnQh5XQO2544cvDV60CzQZuEc1yj9rNQzejf5/pvlW1oUdj5Mwg4O+kAyOzkjzwtAj6shFWxt7nm9oumxB7P1bG3mlJn9J17Lsph1Rt6Ek9v+tmVsl+ELrgp2+1cpExctuaJd1OhudV97LtSaVOQ419BNBl1MeVi/y30kOm0kG5IuirU+XA93PRbSFr0wex/bYoWYmC12MEdTMI1usAetmkmlY+zmOUzivttj1n8cBq6H685kxu4XmJn06GxvWI45YONwL0CHpl16o+iOrTG9r0GjqjAkde6qePNFrFTEZajQ4XVuB7VmaWC0BnagbV0OOa9SbohQG3SJ2wYORkGnq2M79GSS+S2tBjPx23epmRkXnoyRNWnwsdW+9y6uXQU2M4iqA3D5a1h162Ij/9Futdoiz0TiPxwxBC8h4Vzlzolqk1w6VAeejR89OhP1389f2oiy27ttTD0LcopTK37aZFCW6C3kVoZ1nrbib0rjj0Ej0IPQyjSr26ei/So9D3qMuiykYAYVipsuNLHoSelO33QTfj4ZAGWgN0iZ68jlwyremN0JOh/AFE5FIlnAt1jVRh/77FA18GfZcM8IXYuyBLGGeArdy/Bb0XV+9tGEQhFHPsqnH7HQX4nzAl4A9Ax/U790N3sKSYUNCTjoj3rQ37MuhtMsC7ZxjWOOixNgygf6bmsv1B6Pn1KAA6lmHG/ustQ6B/CXTDygqgl+sPQC8UQAfof1wAHaADdBUE0AE6QFdBAB2gA3QVBNABOkBXQSSZEhQAAAsXSURBVAAdoAN0FQTQATpAV0EAHaADdBUE0AE6QFdBAB2gA3QVBNABOkBXQQAdoAN0FQTQATpAV0EAHaADdBUE0AE6QFdBAB2gA3QVBNABOkBXQQAdoAN0FQTQATpAV0EAHaADdBUE0AE6QFdBAB2gA3QVBNABOkBXQQAdoAN0FQTQATpAV0EAHaADdBUE0AE6QFdBAB2gA3QVBNABOkBXQQAdoAN0FQTQATpAV0EAHaADdBUE0AE6QFdBAB2gA3QVBNABOkBXQQAdoAN0FQTQATpAV0EAHaADdBUE0AE6QFdBAB2gA3QVBNABusLQ0T9lhAB6BF0tAXSADtBVEEAHFQmgKyiArqAAuoIC6AoKoNdQ22gLW02j/0jyHyCAXkMWsoQtA5n4/y4w7kv+AwTQa0gGPUD7+5L/AAH0GpJBN/bN+5JntB6z1163ds3xsAB6Dcmg3508oyiMZiKADtBfKID+aVmfzb1prrmJ3Zvi95F9buCNfTOi1l6T0xj0ntVmacnOuKrv7cxdjx9LPgAnxxnhA0zN5CMsCyELZ9KzxmhqsWQHnOH0wD7Q6n0aO3Pa/0x/zIMC6Lis9YPAHCNEoYxRYHYRYhd9ipBpovGUQe8h1DWDYE2hs5JJ0uJ9qEtxNLs08S5TajH0KU6J+Fl9/hHrz7hPCOdGhZM1TfqZyCTn4vtrSr+a0WMZPOcXA3R84cfEEMdISUGj9tQeUfNqjbpthoFAPyDqpa1RCnpwoLDpXdFFU4yqH6As9DHNBx/GW21m9/d5mmz1zvJo7pi1iAJyo0zROMB3ZHuMep/PEEDHl31KXy36ymrQAJEaFQWsAI8pnzHHsktBp+QOtAz2eGNv5KDT2+mzGZBXXm189lnuGehRHk36aQZL2WT3Gf+GjwugkyqavvbRON5HEexpDfxJCrdFDvPK9ZCCznBSdDveKODSmoG+Y292pKQi1BQ+IwvdjPKgdoTBP9NkRfxmE7JAAD2+7PxN35qarILepQDEt4CRgi4kDVI4LdpKm5+C9U4turhhZrsz0ONbgn5KRJkfBOhPUwo6bmrR2FzTyjW2xyieGF0h9DgjesywiHqfOegRuALon8KnAPRXQ2+igNTMFilq5uPQE8Up19iEA+g/BDqrUUlbHTXctFVeR7B25M0huuL7IuiRpYfr+Qz09WeS621tOkB/FXTGllhL/LK2aZt+4JZdm57R5EYbZlsAfcqN617OemdegEHz20WRHpZ7Bvo+4jomnwbQXwed2sZTUsib1JRvd1lZZT4z2SKcuNc+DYqgcw/cCHIlnYZlsP9OSnGfndXusjI9xi9N+vFr4i82uZ9ONwH6C6H3sO0WoDHx3NYk6oam7Crz2NmUtb48VtY9FEH/7OFMzDHq5dr0dRdFMThKneQa9PhBZJIij13yLgkMYeo0IkfPBeivg04j4zywfdiZu0MUPScx+amBDXEGkUXW29Qkj2PvVJYYnM8acjg5De5HO5v7nWnuo/B8Dx+hZ+3MKd0nBP/ZR0UfFm8+KoCeGMxP0xg9qWfkRQLoz4duCKG9HymA/jzovHjjVvk5tfDLBNCfB90Yrw+GQXrGn5ThqwTQnwcde2FE4x9ezgH6k2UYP22Mu0wAXUEBdAUF0BUUQFdQvxK6QmtGvUToV0IHPSyArqAAuoL6XdBB3y2ArqAAuoIC6AoKoCsogK6gALqCAugKCqArqL8O3fPqnzvzjlWnHL3ZI9/mh+ivQ9f1+ufaeuUd4un2I9/mhwigJ3oUemuRfv2xAuiJHoUefdYtn/kWAfREAP0vQbftVrLHtkVbbMIOtcgpMfRWKsFM4Eyhz+yJmEF8rgT6JJVTlBLnf+fPeY4UgO4PdF0fsWs/GZFnG2o+3cAEjzqh2KJ7j18MOt/iyVueWHBxki8NH42MeJ9s6KMJPZUqfk0fJXfUzKNfhOY/eGe7//ehHzXfXniM52ygj75sfBeMyJanHwfHo/2BuXpkr0ZPwlsj+8tjp9DkoyQ7msT+GukDSnKE7x+6he8B39d13/fj1/RRAn2Av8hAP3r4wzD3ycfb9Peha6SMY5KkaGn0/0drQJtmj+HAcCjWyYBCH+m0HtD0GU3uidUzTqILSRb8qM9uqUz1nj5q6zRf/DJoJZ/yHv196KwepVX3Imq0F5QZL80thoHTmega3/CF5JF4EpyGgNUisy66Q6LP5DvFo7Y+4BtH9g1uiBo9W38fOgNKKcXFi5H19C+y8cVBMkNuwbeYVceS2z7RIknCLLoJ50gyXnxkoWeORlYit/9reAqv09+HLrxJHC66m2/60a1AQfjxo6y9OLkfb8c5kDcJuKhaED8zcxSgf5/ugO75flyysy43QP9N0GfkIo+iFjqq3jl0Xr1/MehHSfJIMfQBrvej5r+oek8dBejfJ51TomRzhhw9NovojMjheIsnT2fn8VrBpmcJptrko8yQmwD07xT3ubCDPqGuGnPZGKSo2GqM5CxqthnXGUuezo57edwD9GOnjDv1kw/hNX0UoH+fMEhvQcIxjCsLzmiMfQQd+84j2z4OaEnn5yxGOkuezs5jIRYe64nDL4wudt5tP/UqHAXo3ycWR9UH3FajkVDdY7DjBtom4VLti4Ng57BQraRNP9IgLQ/Z0BDvgG/NNBZ+jV5TRwH692oidrG0bFsSAJ1lemFk5wg5pFIKW1H3StzNMntz14pcKkAHZQTQFRRAV1AAXUEBdAUF0BUUQFdQAF1BAXQFBdAVFEBXUABdQb0IOiz2+pOFXgQd9MMF0BUUQFdQz4YOAoFAIBAIBAKBQCAQCAQCgUAgUImGw5KDrvtt3wP0fZojNC8+Cl0Vf1KdzaZTfLQU+vKafgX9DZVBd5CbegX9EQH0X6Clwxpox+kkuxyh/p470c7ixIIo9EwGUUoZ9Hkq3w7fmjvLW34EqL4Q6mwRQqu51gjx64XuHG7IwJFTh5/gUopz/ILCcwM1tIgrcskxtJln82SZbRn2zoVshJcOSUHlRq/po9juRw5JGV61K/kKbonhALpf+MqenOsKrRrhkFxw6ooh90z2bdkJl03jhJmHaOs4F7QSoa9WJ8c5obCTyfOyOTtDnCnZ6qyQO6RbHW3Z2KJNozGMXtNHCXR3dSUZDlHDwbfe9nsvhirCBRr/7+DiRSrVIat0KfklLuP0BIpD27D7YYhE6KxmcNE5kye17TFPkmTL0bk0YbZ6Tx91WUqXfcgSfL/XiDvcW1YqU5d5Re8DxGBfozbYTUGn98OZ3jhinix0Q9Mso3oAv9Fy0DNH+e0z5BlvkMSIAD0sTpm11ILhvXTOGw6dXv9LVJrTbTrdxV6HDSIhidYhZw3jO2KDljnomaMuoxyd5AL0l0gK/XpihpaTnBBf/0LoLk3S0IQ7h7yJcuZZZKBnjgL0b5EMegMb00On494GPZcnQP+pkkDv8HY2A513sVzqQ58TQ2EYm+Dy6j11FKB/iyTQo0seitAbEZ1NHehOkkYw1Tb5NJmjAP1bJIE+p9cf2+Qi9CU388+oDnTq5WHPnsTUXH67nGhd4bDM49f0UYD+LZK16Rt0ujrbcCVCJw19w7luw1Mt6Kuhcw5Znjz8EtENSdgleU0fBejfIhn0+YoGZlNtOi7jJFzqzmsZch0WsmWbNM6LNnxrGLLwa/SaOgrQ36h5vhdFI30oS3J7nCWHckr3wzjCVtSh0kk6YaSfBvo5WkHpU06RAQZSQQ3au+2ECIY5qSNsbLluiMKyYbCgP6Z54+S6pzMMawCBQCAQCAQCgUAgEAgEAoFAIBAI9Gr9Dy8sMYmJTjpZAAAAAElFTkSuQmCC" alt="css padding" />
+
+<p><b>Note:</b> The padding property cannot take negative values.</p>
+
+<br><hr><br>
+
+<h2>Padding - Individual Sides</h2>
+<p>The following are the property for specifying the padding for each side of an element:</p>
+<ul>
+<li><a href="padding-top.html" class="hilight">padding-top</a></li>
+<li><a href="padding-right.html" class="hilight">padding-right</a></li>
+<li><a href="padding-bottom.html" class="hilight">padding-bottom</a></li>
+<li><a href="padding-left.html" class="hilight">padding-left</a></li>
+</ul>
+
+<p>All the padding properties can have the following values:</p>
+
+<ul>
+<li><span class="hilight">length</span> - Default value is 0. Specifies the padding in px, pt, cm, etc.</li>
+<li><span class="hilight">%(percentage)</span> - Specifies the padding in percent of the width of the containing element.</li>
+<li><span class="hilight">initial</span> - Sets this property to its default value.</li>
+<li><span class="hilight">inherit</span> - If specified, the associated element takes the computed value of its parent element animation-delay property.</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  border: 1px solid black;
+  padding-top: 25px;
+  padding-right: 50px;
+  padding-bottom: 75px;
+  padding-left: 100px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-padding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Padding - Shorthand Property</h2>
+<p>It is possible to specify all the padding properties in one property.</p>
+<p>The padding property is a shorthand property for the following individual padding properties:</p>
+<ul>
+<li><a href="padding-top.html" class="hilight">padding-top</a></li>
+<li><a href="padding-right.html" class="hilight">padding-right</a></li>
+<li><a href="padding-bottom.html" class="hilight">padding-bottom</a></li>
+<li><a href="padding-left.html" class="hilight">padding-left</a></li>
+</ul>
+<p>If the padding property has four values:</p>
+<pre class="language-css"><code>padding: 10px 20px 30px 40px;</code></pre>
+
+<ul>
+<li>top padding is 10px</li>
+<li>right padding is 20px</li>
+<li>bottom padding is 30px</li>
+<li>left padding is 40px</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  padding: 10px 20px 30px 40px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-padding-shorthand" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3>If the padding property has three values:</h3>
+<pre class="language-css"><code>padding: 10px 20px 30px;</code></pre>
+<ul>
+<li>top padding is 10px</li>
+<li>right and left paddings are 20px</li>
+<li>bottom padding is 30px</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  padding: 10px 20px 30px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-padding-three" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3>If the padding property has two values:</h3>
+<pre class="language-css"><code>padding: 10px 20px;</code></pre>
+<ul>
+<li>top and bottom paddings are 10px</li>
+<li>right and left paddings are 20px</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  padding: 10px 20px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-padding-two" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3>If the padding property has one value:</h3>
+<p><span class="hilight">padding: 10px;</span></p>
+<ul>
+<li>all four paddings are 10px</li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  padding: 10px 20px 30px 40px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-padding-one" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Padding Properties</h2>
+
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="padding.html">padding</a></td>
+<td>Sets the space between an element’s border and its content.</td>
+</tr>
+<tr>
+<td><a href="padding-bottom.html">padding-bottom</a></td>
+<td>Sets the distance between an element’s bottom border and the bottom of its contained content.</td>
+</tr>
+<tr>
+<td><a href="padding-left.html">padding-left</a></td>
+<td>Sets the distance between an element’s left border and the left edge of its content.</td>
+</tr>
+<tr>
+<td><a href="padding-right.html">padding-right</a></td>
+<td>Sets the distance between an element’s right border and the rightmost edge of its content.</td>
+</tr>
+<tr>
+<td><a href="padding-top.html">padding-top</a></td>
+<td>Sets the distance between an element’s top border and the top of its content.</td>
+</tr>
+</table>
+</div>
+
+<p class="note"><b>Note:</b>Any missing value it defaults to the value defined for the side opposite to it.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="css-margins.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-width-height.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

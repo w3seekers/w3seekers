@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Markdown Lists - W3Seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="You can create an ordered list by add line items with numbers followed by periods.">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>Markdown Lists</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="md-horizontal-rules.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="md-links.html">Next &#10095;</a>
+</div><br>
+
+<p>You can create ordered and unordered lists in <span class="hilight">Markdown</span> just like <span class="hilight">HTML</span>.</p>
+
+<br><hr><br>
+
+<h2>Ordered Lists</h2>
+<p>You can create an ordered list by add line items with numbers followed by periods.</p>
+<p>The numbers do not have to be in numerical order, but the list should start with the number one.</p>
+
+<h3>Syntax</h3>
+<pre><code class="language-markdown">1|a|A|i|I</code></pre>
+
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Markdown</th>
+<th style="min-width:300px;">HTML</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Milk<br>2. Tomato<br>3. Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ol&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+</td>
+<td><ol>
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ol></td>
+</tr>
+<tr>
+<td>a. Milk<br>b. Tomato<br>c. Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ol type="a"&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+</td>
+<td><ol type="a">
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ol></td>
+</tr>
+<tr>
+<td>A. Milk<br>B. Tomato<br>C. Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ol type="A"&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+</td>
+<td><ol type="A">
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ol></td>
+</tr>
+<tr>
+<td>i. Milk<br>ii. Tomato<br>iii. Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ol type="i"&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+</td>
+<td><ol type="i">
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ol></td>
+</tr>
+<tr>
+<td>I. Milk<br>II. Tomato<br>III. Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ol type="I"&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+</td>
+<td><ol type="I">
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ol></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<p>The following example create ordered list:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Numbers
+
+1. Milk
+2. Tomato
+3. Orange
+
+# Lowercase
+
+a. Milk
+b. Tomato
+c. Orange
+
+# Uppercase
+
+A. Milk
+B. Tomato
+C. Orange
+
+# Lower-roman
+
+i. Milk
+ii. Tomato
+iii. Orange
+
+# Upper-roman
+
+I. Milk
+II. Tomato
+III. Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>CommonMark and a few other lightweight markup languages let you use a parenthesis <span class="hilight">)</span> as a delimiter, but not all Markdown applications support this, so it isn’t a great option from a compatibility perspective. For compatibility, use periods only.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">1) Milk
+2) Tomato
+3) Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Creating list using <span class="hilight">&lt;ol&gt;</span> HTML tag:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;ol&gt;
+ &lt;li&gt;Milk&lt;/li&gt;
+ &lt;li&gt;Tomato&lt;/li&gt;
+ &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Unordered Lists</h2>
+<p>You can create an unordered list by adding dashes <span class="hilight">-</span>, asterisks <span class="hilight">*</span>, or plus signs <span class="hilight">+</span> in front of line items.</p>
+<p>Use indent one or more to create a nested list.</p>
+
+<h3>Syntax</h3>
+<pre><code class="language-markdown">-|*|+</code></pre>
+
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Markdown</th>
+<th style="min-width:300px;">HTML</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>- Milk<br>- Tomato<br>- Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ul&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+</td>
+<td><ul>
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ul></td>
+</tr>
+<tr>
+<td>* Milk<br>* Tomato<br>* Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ul&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+</td>
+<td><ul>
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ul></td>
+</tr>
+<tr>
+<td>+ Milk<br>+ Tomato<br>+ Orange</td>
+<td>
+<pre><code class="language-markdown">&lt;ul&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Tomato&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+</td>
+<td><ul>
+  <li>Milk</li>
+  <li>Tomato</li>
+  <li>Orange</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<p>The following example create unordered list by adding dashes <span class="hilight">-</span>, asterisks <span class="hilight">*</span>, or plus signs <span class="hilight">+</span> in front of list:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Dashes
+
+- Milk
+- Tomato
+- Orange
+
+# Asterisks
+ 
+* Milk
+* Tomato
+* Orange
+
+# Plus
+
++ Milk
++ Tomato
++ Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The Markdown applications do not understand on how to handle different delimiters in the same list. For compatibility, do not mix and match delimiters in the same list — pick one and stick with it.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">- Milk
+* Tomato
++ Orange
+* Mango</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Creating list using <span class="hilight">&lt;ul&gt;</span> HTML tag:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;ul&gt;
+ &lt;li&gt;Milk&lt;/li&gt;
+ &lt;li&gt;Tomato&lt;/li&gt;
+ &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="5928176575"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<p>How to handle if unordered list start with numbers</p>
+<p>If you need to start an unordered list item with a number followed by a period, you can use a backslash <span class="hilight">\</span> to escape the period.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># With Backslash
+
+- 2004\ John Gruber created Markdown language.
+- 1991\ Tim Berner-Lee create HTML language
+
+# Without Backslash
+
+- 2004 John Gruber created Markdown language.
+- 1991 Tim Berner-Lee create HTML language</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Adding Elements in Lists</h2>
+<p>You can add single or multiple element in a list while preserving the continuity of the list.</p>
+<p>To add elements in list indent the element <span class="hilight">four spaces</span> or <span class="hilight">one tab</span>, as shown in the following examples:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Ordered List
+1. Milk
+2. Tomato
+    1kg only
+3. Orange
+
+# Unordered List
+
+* Milk
+* Tomato
+    1kg only
+* Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you unable to adding elements in lists , double check that you've <span class="hilight">indented</span> the elements in the list <span class="hilight">four spaces</span> or <span class="hilight">one tab</span>.</p>
+
+<br><hr><br>
+
+<h2>Blockquotes</h2>
+<p>You can add single or multiple blockquote element in a list while preserving the continuity of the list.</p>
+<p>To add blockquote elements in list indent the element <span class="hilight">four spaces</span> or <span class="hilight">one tab</span>, as shown in the following examples:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Ordered List
+1. Milk
+2. Tomato
+    > 1kg only
+3. Orange
+
+# Unordered List
+
+* Milk
+* Tomato
+    > 1kg only
+* Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-9" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Code Blocks</h2>
+<p>The <span class="hilight">Code blocks</span> are normally indented <span class="hilight">four spaces</span> or <span class="hilight">one tab</span>. When code blocks are in a list, indent them <span class="hilight">eight spaces</span> or <span class="hilight">two tabs</span>.</p>
+<p>Make sure you leave black line space before after code blocks, as shown in the following examples:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Ordered List
+1. Milk
+2. Tomato
+
+        &lt;p&gt;1kg only&lt;/p&gt;
+
+3. Orange
+
+# Unordered List
+
+* Milk
+* Tomato
+
+        &lt;p&gt;1kg only&lt;/p&gt;
+
+* Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Adding Images in lists</h2>
+<p>The <span class="hilight">Image</span> are normally indented <span class="hilight">four spaces</span> or <span class="hilight">one tab</span>.</p>
+<p>See <a href="md-images.html" class="hilight">markdown images chapter</a> for detail information about images.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Ordered List
+1. Milk
+2. Tomato
+
+    ![tomato](tomato.png)
+
+3. Orange
+
+# Unordered List
+
+* Milk
+
+    ![milk](milk.png)
+
+* Tomato
+
+    ![tomato](tomato.png)
+
+* Orange</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-11" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Nested Lists</h2>
+<p>You can nest lists and nest an unordered list in an ordered list, or vice versa.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown"># Ordered List
+
+1. Groceries
+
+    1. Tomato
+    2. Orange
+
+2. Dairy Products
+
+    1. Milk
+    2. Butter
+    3. Gee
+
+# Unordered List
+
+* Groceries
+
+    + Tomato
+    + Orange
+
+* Dairy Products
+
+    + Milk
+    + Butter
+    + Gee
+
+# Mixed Ordered List
+
+1. Groceries
+
+    * Tomato
+    * Orange
+
+2. Dairy Products
+
+    * Milk
+    * Butter
+    * Gee</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-12" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Definition Lists</h2>
+<p>There are some Markdown processors allow you to create definition lists of terms and their corresponding definitions.</p>
+<p>To create a definition list, type the term on the first line. On the next line, type a colon followed by a space and the definition.</p>
+<h3>Syntax:</h3>
+<pre><code class="language-markdown">Description Term
+: Description Details
+: Description Details</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">Apple
+: A hard, round fruit with a smooth green, red or yellow skin
+
+Banana
+: A curved fruit with yellow skin that grows in hot countries
+
+Manogo
+: A tropical fruit that has a yellow and red skin and is yellow inside</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-13" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>If you markdown editor support HTML that use this:</p>
+<h3>Syntax:</h3>
+<pre><code class="language-markdown">&lt;dl&gt;
+  &lt;dt&gt;Description Term&lt;/dt&gt;
+  &lt;dd&gt;Description Details&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;dl&gt;
+  &lt;dt&gt;Apple&lt;/dt&gt;
+  &lt;dd&gt;A hard, round fruit with a smooth green, red or yellow skin&lt;/dd&gt;
+  &lt;dt&gt;Banana&lt;/dt&gt;
+  &lt;dd&gt;A curved fruit with yellow skin that grows in hot countries&lt;/dd&gt;
+  &lt;dt&gt;Manogo&lt;/dt&gt;
+  &lt;dd&gt;A tropical fruit that has a yellow and red skin and is yellow inside&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=lists-14" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Related pages</h2>
+<p>HTML reference: <a href="/html/ol.html" class="hilight">HTML &lt;ol&gt; tag</a></p>
+<p>HTML reference: <a href="/html/ul.html" class="hilight">HTML &lt;ul&gt; tag</a></p>
+<p>HTML reference: <a href="/html/li.html" class="hilight">HTML &lt;li&gt; tag</a></p>
+<p>HTML reference: <a href="/html/dt.html" class="hilight">HTML &lt;dt&gt; tag</a></p>
+<p>HTML reference: <a href="/html/dd.html" class="hilight">HTML &lt;dd&gt; tag</a></p>
+<p>HTML reference: <a href="/html/dl.html" class="hilight">HTML &lt;dl&gt; tag</a></p>
+
+<div class="btn-container">
+	<a class="btn left" href="md-horizontal-rules.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="md-links.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="3299526690"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

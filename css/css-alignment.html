@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Alignment</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Alignment</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-float.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-combinators.html">Next &#10095;</a>
+</div><br>
+
+<p>CSS has several properties that can be used to align elements on web pages.</p>
+
+<br><hr><br>
+
+<h2>Center Alignment of Elements</h2>
+<p>Using <span class="hilight">margin: auto;</span> property allow you to align horizontally center a block element.</p>
+<p>Defining the width of the element will prevent it from stretching out to the edges of its container.</p>
+<p>And the element will then take up the defined width, and the remaining space will be split equally between the two margins like below.</p>
+<div style="margin:auto;width:50%;border: 2px solid #1A73E8;padding:16px;">Hello World!</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  margin: auto;
+  width: 50%;
+  border: 3px solid #1A73E8;
+  padding: 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> If the width property is not defined (or set to 100%) than center aligning has no effect.</p>
+
+<br><hr><br>
+
+<h2>Text Alignment</h2>
+<p>By using <span class="hilight">text-align: center;</span> it align text to center inside the block-level elements.</p>
+<div style="text-align:center;border: 2px solid #1A73E8;"><p>Hello World!</p></div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  text-align: center;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-text" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See tutorial on <a href="css-text.html" class="hilight">CSS Text</a> to learn more about text formatting.</p>
+
+<br><hr><br>
+
+<h2>Image Alignment</h2>
+<p>To center an image, set <span class="hilight">margin</span> to auto and make <span class="hilight">&lt;img&gt;</span> into a block element:</p>
+<img src="flowers.jpg" style="display:block;margin:auto;width:50%;"><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-image" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Left and Right Alignment by Using position Property</h2>
+<p>The CSS <span class="hilight">position:absolute;</span> property work with <span class="hilight">left</span>, <span class="hilight">right</span>, <span class="hilight">top</span>, and <span class="hilight">bottom</span> property to align elements with respect to the document's viewport or containing parent element.</p>
+<div style="position: absolute;right: 25px;width: 100px;border: 2px solid #1A73E8;padding: 16px;">Hello World!</div>
+<br><br><br><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  position: absolute;
+  right: 25px;
+  width: 100px;
+  border: 2px solid #1A73E8;
+  padding: 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-position" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Left and Right Alignment by Using float Property</h2>
+<p>The <span class="hilight">float</span> CSS property can be used to align an element to the <span class="hilight">left</span> or <span class="hilight">right</span> of its containing block in such a way that other content may flow along its side.</p>
+<div style="float: right;width: 100px;border: 2px solid #1A73E8;padding: 16px;">Hello World!</div>
+<br><br><br><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  float: right;
+  width: 100px;
+  border: 2px solid #1A73E8;
+  padding: 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-float" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> If an element is floated to the left, content will flow along its right side. Conversely, if the element is floated to the right, content will flow along its left side.</p>
+
+<br><hr><br>
+
+<h2>Clear Floats</h2>
+<p>In float property parent element will collapsing parent so the parent element doesn't stretch up automatically to accommodate the floated elements.</p>
+<p>If the parent doesn't contain any visually noticeable background or borders it doesn't noticable.</p>
+<div style="border: 1px solid #CCCCCC;padding:8px;border-radius:4px">
+<h2>Without Clearfix</h2>
+<div style="border: 3px solid #1A73E8;padding:5px;">
+  <img src="fox.png" style="height:100px;float: right;border:0">
+  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+</div>
+
+<h2>With Clearfix</h2>
+<div style="border: 3px solid #1A73E8;padding:5px;overflow:auto;">
+  <img src="fox.png" style="height:100px;float:right;border:0">
+  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-float-clearfix-new" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Alignment Vertically by Using padding</h2>
+<p>In CSS many ways to center an element vertically.</p>
+<p>A simple solution is to use <a href="padding-top.html" class="hilight">padding-top</a> and <a href="padding-bottom.html" class="hilight">padding-bottom</a> CSS properties:</p>
+<div style="border: 2px solid #1A73E8;padding: 50px 0;">Hello World!</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-padding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To center both vertically and horizontally use <span class="hilight">text-align: center;</span> property also.</p>
+<div style="text-align: center;border: 2px solid #1A73E8;padding: 50px 0;">Hello World!</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  text-align: center;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-padding-text-align" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Alignment Vertically by Using Flexbox</h2>
+<p>You can also use flexbox to center elements.</p>
+<div style="display: flex;justify-content: center;align-items: center;height: 100px;border: 2px solid #1A73E8;">Hello World!</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  border: 2px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-flex" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Alignment Vertically by Using position & transform</h2>
+<p>By using transform property you can align vertical elements.</p>
+<div style="height:200px;position:relative;border:2px solid #1A73E8;">
+<p style="margin:0;position:absolute;top:50%;left:50%;transform:translate(-50%, -50%);">Hello World!</p>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div { 
+  height: 200px;
+  position: relative;
+  border: 2px solid #1A73E8; 
+}
+
+div p {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-alignment-transform" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Alignment Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="align-items.html">align-items</a></td>
+<td>Sets the align-self value on all direct children as a group.</td>
+</tr>
+<tr>
+<td><a href="clear.html">clear</a></td>
+<td>Specifies the placement of an element in relation to floating objects.</td>
+</tr>
+<tr>
+<td><a href="justify-content.html">justify-content</a></td>
+<td>Specifies the alignment between the items inside a flexible container when the items do not use all available space.</td>
+</tr>
+<tr>
+<td><a href="display.html">display</a></td>
+<td>Specifies an element’s display type and can override an element’s defined presentation.</td>
+</tr>
+<tr>
+<td><a href="float.html">float</a></td>
+<td>Sets whether an element should float to the left, right, or not at all.</td>
+</tr>
+<tr>
+<td><a href="margin.html">margin</a></td>
+<td>Sets a consistent margin on all four sides of the affected element.</td>
+</tr>
+<tr>
+<td><a href="margin-bottom.html">margin-bottom</a></td>
+<td>Sets an element’s bottom margin.</td>
+</tr>
+<tr>
+<td><a href="margin-left.html">margin-left</a></td>
+<td>Sets an element’s left margin.</td>
+</tr>
+<tr>
+<td><a href="margin-right.html">margin-right</a></td>
+<td>Sets an element’s right margin.</td>
+</tr>
+<tr>
+<td><a href="margin-top.html">margin-top</a></td>
+<td>Sets an element’s top margin.</td>
+</tr>
+<tr>
+<td><a href="padding.html">padding</a></td>
+<td>Sets the space between an element’s border and its content.</td>
+</tr>
+<tr>
+<td><a href="padding-bottom.html">padding-bottom</a></td>
+<td>Sets the distance between an element’s bottom border and the bottom of its contained content.</td>
+</tr>
+<tr>
+<td><a href="padding-left.html">padding-left</a></td>
+<td>Sets the distance between an element’s left border and the left edge of its content.</td>
+</tr>
+<tr>
+<td><a href="padding-right.html">padding-right</a></td>
+<td>Sets the distance between an element’s right border and the rightmost edge of its content.</td>
+</tr>
+<tr>
+<td><a href="padding-top.html">padding-top</a></td>
+<td>Sets the distance between an element’s top border and the top of its content.</td>
+</tr>
+<tr>
+<td><a href="position.html">position</a></td>
+<td>Defines how an element is positioned relative to other elements.</td>
+</tr>
+<tr>
+<td><a href="text-align.html">text-align</a></td>
+<td>Sets the horizontal alignment of text.</td>
+</tr>
+<tr>
+<td><a href="transform.html">transform</a></td>
+<td>Lets you rotate, scale, skew, or translate an element.
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-float.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-combinators.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

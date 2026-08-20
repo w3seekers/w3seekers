@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript JSON</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const xmlhttp = new XMLHttpRequest();',
+'xmlhttp.onload = function() {',
+'  const myObj = JSON.parse(this.responseText);',
+'  document.getElementById("demo").innerHTML = myObj.name;',
+'}',
+'xmlhttp.open("GET", "demo-json.txt");',
+'xmlhttp.send();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

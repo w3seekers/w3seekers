@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Web Forms API - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Web Forms API</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-api-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-history-api.html">Next &#10095;</a>
+</div><br>
+
+<p>You can also <span class="hilight">validate</span> form with browser APIs built-in methods and properties.</p> 
+
+<br><hr><br>
+
+<p>The following are the form validation DOM methods:</p>
+<ul>
+<li><span class="hilight">checkValidity()</span></li>
+<li><span class="hilight">setCustomValidity()</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>checkValidity()</h2>
+<p>Returns <span class="hilight">true</span> if an input element contains valid data otherwise returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;input id="num" type="number" min="5" max="10" required&gt;
+
+&lt;button onclick="myFunction()"&gt;Check&lt;/button&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function myFunction() {
+  const inpObj = document.getElementById("num");
+  if (!inpObj.checkValidity()) {
+    document.getElementById("demo").innerHTML = inpObj.validationMessage;
+  }
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-form-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>setCustomValidity()</h2>
+<p>The <span class="hilight">setCustomValidity()</span> method of the HTMLObjectElement interface sets a custom validity message for the element.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>setCustomValidity(errorMessage);</code></pre>
+<p><span class="hilight">errorMessage</span> - The message to use for validity errors.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;input id="num" type="number" min="5" max="10" required&gt;
+
+&lt;button onclick="validate()"&gt;OK&lt;/button&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function validate() {
+  const input = document.getElementById("num");
+  const validityState = input.validity;
+
+  if (validityState.valueMissing) {
+    input.setCustomValidity("Input field is empty!");
+  } else if (validityState.rangeUnderflow) {
+    input.setCustomValidity("Enter higher number!");
+  } else if (validityState.rangeOverflow) {
+    input.setCustomValidity("Thats toooo high!");
+  } else {
+    input.setCustomValidity('');
+  }
+  
+  let result = input.reportValidity();
+  document.getElementById("demo").innerHTML = result;
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-form-api-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<p>The following are the form validation DOM properties:</p>
+<ul>
+<li><span class="hilight">validity</span> - Returns <span class="hilight">true</span> if value is correct otherwise <span class="hilight">false</span>.</li>
+<li><span class="hilight">validationMessage</span> - Returns the message a browser will display when the validity is <span class="hilight">false</span>.</li>
+<li><span class="hilight">willValidate</span> - Indicates if an input element will be validated.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Validity Properties</h2>
+<p>The following are <span class="hilight">validity</span> property of an input element contains a number of properties related to the validity of data:</p>
+
+
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>customError</td>
+<td>Returns to true, if a custom validity message is set.</td>
+</tr>
+<tr>
+<td>patternMismatch</td>
+<td>Returns to true, if an element&#39;s value does not match its pattern attribute.</td>
+</tr>
+<tr>
+<td>rangeOverflow</td>
+<td>Returns to true, if an element&#39;s value is greater than its max attribute.</td>
+</tr>
+<tr>
+<td>rangeUnderflow</td>
+<td>Returns to true, if an element&#39;s value is less than its min attribute.</td>
+</tr>
+<tr>
+<td>stepMismatch</td>
+<td>Returns to true, if an element&#39;s value is invalid per its step attribute.</td>
+</tr>
+<tr>
+<td>tooLong</td>
+<td>Returns to true, if an element&#39;s value exceeds its maxLength attribute.</td>
+</tr>
+<tr>
+<td>typeMismatch</td>
+<td>Returns to true, if an element&#39;s value is invalid per its type attribute.</td>
+</tr>
+<tr>
+<td>valueMissing</td>
+<td>Returns to true, if an element (with a required attribute) has no value.</td>
+</tr>
+<tr>
+<td>valid</td>
+<td>Returns to true, if an element&#39;s value is valid.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>The following example validate <span class="hilight">minimum</span> value and <span class="hilight">maximum</span> value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  let text;
+  let v = document.getElementById("num").validity
+  if (v.rangeUnderflow) {
+    text = "Value too small";
+  } else if (v.rangeOverflow) {
+    text = "Value too high";
+  } else {
+    text = "Value is accepted";
+  }
+  
+  document.getElementById("demo").innerHTML = text;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-form-api-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-api-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-history-api.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

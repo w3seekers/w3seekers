@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  width: 300px;',
+'  height: 300px;',
+'  background: repeating-radial-gradient(black, black 5px, white 5px, white 10px);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The repeating-radial-gradient() Function</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

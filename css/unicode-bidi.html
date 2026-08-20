@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS unicode-bidi Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS unicode-bidi Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="translate.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="user-select.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  direction: rtl;
+  unicode-bidi: bidi-override;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=unicode-bidi" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">unicode-bidi</span> property allows the text direction to be overridden to support multiple languages and text flow directions in the same document.</p>
+<p><b>Note:</b> That the <span class="hilight">unicode-bidi</span> and <a href="direction.html" class="hilight">direction</a> properties are the only properties that are not affected by the <a href="all.html" class="hilight">all</a> shorthand.</p>
+<p class="warning">Warning: This property is intended for Document Type Definition (DTD) designers. Web designers and similar authors should not override it.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>normal</td></tr>
+<tr><td><b>Inherited:</b></td><td>Yes</td></tr>
+<tr><td><b>Animatable:</b></td><td>No</td></tr>
+<tr><td><b>Version:</b></td><td>CSS2</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.unicodeBidi="normal|embed|bidi-override|isolate|isolate-override|plaintext|initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>unicode-bidi: normal|embed|bidi-override|isolate|isolate-override|plaintext|initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>normal</td>
+<td>This is default value. Specifies the standard direction and rendering.</td>
+</tr>
+<tr>
+<td>embed</td>
+<td>This allows a new level of embedding to change direction.</td>
+</tr>
+<tr>
+<td>bidi-override</td>
+<td>This allows the direction property to override any predefined direction.</td>
+</tr>
+<tr>
+<td>isolate</td>
+<td>This keyword indicates that the element's container directionality should be calculated without considering the content of this element. The element is therefore isolated from its siblings. When applying its bidirectional-resolution algorithm, its container element treats it as one or several U+FFFC Object Replacement Character, i.e. like an image.</td>
+</tr>
+<tr>
+<td>isolate-override</td>
+<td>This keyword applies the isolation behavior of the isolate keyword to the surrounding content and the override behavior of the bidi-override keyword to the inner content.</td>
+</tr>
+<tr>
+<td>plaintext</td>
+<td>This keyword makes the elements directionality calculated without considering its parent bidirectional state or the value of the direction property. The directionality is calculated using the P2 and P3 rules of the Unicode Bidirectional Algorithm. This value allows the display of data that is already formatted using a tool following the Unicode Bidirectional Algorithm.</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  unicode-bidi: normal;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="translate.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="user-select.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>unicode-bidi</span>",
+"Chrome": "4",
+"Chrome Android": "4",
+"Edge": "12",
+"Firefox": "2",
+"Firefox Android": "2",
+"IE": "6",
+"Opera": "10",
+"Opera Android": "11",
+"Safari": "3.1",
+"Safari IOS": "3.2",
+"Samsung Internet Android": "4",
+"Webview Android": "2.1",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

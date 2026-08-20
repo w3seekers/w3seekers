@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const user1 = ["John", "Doe", 24];',
+'const user2 = ["Jane", "Doe", 21];',
+'',
+'// Concatenating Arrays',
+'const allUser = user1.concat(user2);',
+'',
+'// Displaying Arrays',
+'document.getElementById("demo").innerHTML = allUser;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

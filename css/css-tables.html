@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Tables</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Tables</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-lists.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-display.html">Next &#10095;</a>
+</div><br>
+
+<p>The tables are typically used to display tabular data.</p>
+
+<div class="overflow">
+<table>
+<tr style="background: black; color: white;">
+<th>First Name</th>
+<th>Last Name</th>
+<th>Date of Birth</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+<td>1998</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+<td>1997</td>
+</tr>
+<tr>
+<td>Maureen</td>
+<td>Biologist</td>
+<td>1980</td>
+</tr>
+<tr>
+<td>Teri</td>
+<td>Dactyl</td>
+<td>2000</td>
+</tr>
+<tr>
+<td>Peg</td>
+<td>Legge</td>
+<td>1947</td>
+</tr>
+<tr>
+<td>Allie</td>
+<td>Grater</td>
+<td>1999</td>
+</tr>
+</table>
+</div>
+<br><br>
+<a href="editor.html?example=css-tables" target="_blank" class="try-btn" >Try this code &#10095;</a>
+<br><br>
+
+<br><hr><br>
+
+<h2>Styling Tables with CSS</h2>
+<p>Creating an HTML table without any styles or attributes, browsers display them without any border.</p>
+<p>With CSS you can greatly improve the appearance your tables.</p>
+<p>CSS provides several properties that allow you to control the layout and presentation of the table elements.</p>
+
+<br><hr><br>
+
+<h2>Table Borders</h2>
+<p>Using <a href="border.html" class="hilight">border</a> property you can specify table borders in CSS.</p>
+<p>The below example specifies a solid border for <a href="/html/table.html" class="hilight">&lt;table&gt;</a>, <a href="/html/th.html" class="hilight">&lt;th&gt;</a>, and <a href="/html/td.html" class="hilight">&lt;td&gt;</a> elements:</p>
+
+<style type="text/css">
+
+
+table.resettable {
+	all: unset;
+	display: table;
+	border-collapse: separate;
+	border-spacing: 2px;
+	border-color: gray;
+
+}
+.resettable tr {
+	all: unset;
+	display: table-row;
+	vertical-align: inherit;
+	border-color: inherit;
+
+}
+.resettable th {
+	all: unset;
+	display: table-cell;
+	vertical-align: inherit;
+	font-weight: bold;
+	text-align: center;
+
+}
+.resettable td {
+	all: unset;
+	display: table-cell;
+	vertical-align: inherit;
+}
+.resettable tr:nth-child(even){background-color: initial;}
+
+table.livedemo, .livedemo th, .livedemo td {
+  border: 1px solid;
+}
+</style>
+<table class="resettable livedemo">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>table, th, td {
+  border: 1px solid black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-border" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Making Full Width Table</h2>
+<p>If the table has less characters in some cases. If you need a table that should span the entire screen, use <a href="width.html" class="hilight">width</a> property to the <a href="/html/table.html" class="hilight">&lt;table&gt;</a> element:</p>
+<table class="resettable livedemo" style="width:100%">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>table {
+  width: 100%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Collapse Table Borders</h2>
+<p>The <a href="/html/table.html" class="hilight">&lt;table&gt;</a> and the <a href="/html/th.html" class="hilight">&lt;th&gt;</a> and <a href="/html/td.html" class="hilight">&lt;td&gt;</a> elements have separate borders. To remove double borders you can use <a href="border-collapse.html" class="hilight">border-collapse</a> property.</p>
+<table class="resettable livedemo" style="border-collapse: collapse">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>table {
+  border-collapse: collapse;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-border-collapse" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> You can also remove the space between the table cell borders through setting the value of CSS <a href="border-spacing.html" class="hilight">border-spacing</a> property and setting value to 0(it only removes the space but do not the borders).</p>
+
+<br><hr><br>
+
+<h2>Table Width and Height</h2>
+<p>You can set width and height of a table by using the <a href="width.html" class="hilight">width</a> and <a href="height.html" class="hilight">height</a> properties.</p>
+<table class="resettable livedemo" style="border-collapse: collapse">
+<tr>
+<th style="height: 100px;width:10px;">First Name</th>
+<th style="height: 100px;width:10px;">Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>th {
+  height: 100px;
+  width:10px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-border-collapse" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Table Alignment</h2>
+<h3>Horizontal Alignment:</h3>
+<p>To set horizontal alignment of text inside the table cells you can use the <a href="text-align.html" class="hilight">text-align</a> property value can either be left, right, center or justify.</p>
+<table class="resettable livedemo" style="border-collapse:collapse;width:100%;">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td style="text-align: center;">Olive</td>
+<td style="text-align: center;">Yew</td>
+</tr>
+<tr>
+<td style="text-align: center;">Aida</td>
+<td style="text-align: center;">Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>td {
+  text-align: center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-horizontal-alignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> The <a href="/html/td.html" class="hilight">&lt;td&gt;</a> elements text are left-aligned by default, whereas the <a href="/html/th.html" class="hilight">&lt;th&gt;</a> elements text are center aligned and rendered in bold font by default.</p>
+
+<h2>Vertical Alignment:</h2>
+<p>To set vertically align the text inside the <a href="/html/th.html" class="hilight">&lt;th&gt;</a> and <a href="/html/td.html" class="hilight">&lt;td&gt;</a> elements to top, bottom, or middle using the CSS <a href="vertical-align.html" class="hilight">vertical-align</a> property.</p>
+<p>The default vertical alignment is middle.</p>
+<table class="resettable livedemo" style="border-collapse:collapse;width:100%;height: 100px;">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td style="vertical-align: bottom;">Olive</td>
+<td style="vertical-align: bottom;">Yew</td>
+</tr>
+<tr>
+<td style="vertical-align: bottom;">Aida</td>
+<td style="vertical-align: bottom;">Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>td {
+  vertical-align: bottom;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-vertical-alignment" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Table Padding</h2>
+<p>The <a href="padding.html" class="hilight">padding</a> property is used to control the space between the border and the content in a table.</p>
+<p>Adding 15px padding to <a href="/html/td.html" class="hilight">&lt;td&gt;</a> element only:</p>
+<table class="resettable livedemo" style="border-collapse:collapse;">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td style="padding: 15px;">Olive</td>
+<td style="padding: 15px;">Yew</td>
+</tr>
+<tr>
+<td style="padding: 15px;">Aida</td>
+<td style="padding: 15px;">Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>td {
+  padding: 15px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-padding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Zebra Striped Tables</h2>
+<p>Use the <span class="hilight">nth-child()</span> selector and add a <a href="background-color.html" class="hilight">background-color</a> to all even (or odd) table rows for zebra-striped tables.</p>
+<table>
+<tr>
+<th style="font-weight: bold">First Name</th>
+<th style="font-weight: bold">Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>td {
+  background-color: #f2f2f2;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-zebra-striped" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Hoverable Table</h2>
+<p>Use the <a href="sel-hover.html" class="hilight">:hover</a> selector on <a href="/html/tr.html" class="hilight">&lt;tr&gt;</a> to highlight table rows on mouse over:</p>
+<style type="text/css">
+table.livedemo-hoverable tr:hover {
+  background-color: black;
+  color: white;
+}
+</style>
+<table class="livedemo-hoverable">
+<tr>
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>table tr:hover {
+  background-color: black;
+  color: white;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-hoverable" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Table Color</h2>
+<p>Use <a href="background-color.html" class="hilight">background-color</a> and <a href="color.html" class="hilight">color</a> property to specifies the background color and text color of <a href="/html/th.html" class="hilight">&lt;th&gt;</a> elements</p>
+<table>
+<tr style="background-color: black; color: white">
+<th>First Name</th>
+<th>Last Name</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+</tr>
+</table>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>th {
+  background-color: black;
+  color: white;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-color" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Responsive Table</h2>
+<p>If the screen is too small to display the full content a responsive table will display a horizontal scroll bar.</p>
+<div class="overflow">
+<table>
+<tr>
+<th style="font-weight: bold">First Name</th>
+<th style="font-weight: bold">Last Name</th>
+<th style="font-weight: bold">Date of Birth</th>
+<th style="font-weight: bold">Science</th>
+<th style="font-weight: bold">History</th>
+<th style="font-weight: bold">Math</th>
+<th style="font-weight: bold">English</th>
+<th style="font-weight: bold">Economics</th>
+</tr>
+<tr>
+<td>Olive</td>
+<td>Yew</td>
+<td>1998</td>
+<td>69</td>
+<td>48</td>
+<td>76</td>
+<td>80</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Aida</td>
+<td>Bugg</td>
+<td>1997</td>
+<td>65</td>
+<td>44</td>
+<td>70</td>
+<td>80</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Maureen</td>
+<td>Biologist</td>
+<td>1980</td>
+<td>70</td>
+<td>70</td>
+<td>70</td>
+<td>80</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Teri</td>
+<td>Dactyl</td>
+<td>2000</td>
+<td>40</td>
+<td>80</td>
+<td>70</td>
+<td>80</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Peg</td>
+<td>Legge</td>
+<td>1947</td>
+<td>70</td>
+<td>60</td>
+<td>70</td>
+<td>60</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Allie</td>
+<td>Grater</td>
+<td>1999</td>
+<td>60</td>
+<td>40</td>
+<td>70</td>
+<td>80</td>
+<td>90</td>
+</tr>
+</table>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div style="overflow-x:auto;"&gt;
+
+&lt;table&gt;
+  -- table content --
+&lt;/table&gt;
+
+&lt;/div&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-tables-responsive" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Margin Properties</h2>
+<div>
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="border.html">border</a></td>
+<td>Defines in a shorthand form the border-color, border-style and border-width for all four sides of an element’s border.</td>
+</tr>
+<tr>
+<td><a href="border-spacing.html">border-spacing</a></td>
+<td>Defines the space between cells in a table.</td>
+</tr>
+<tr>
+<td><a href="border-collapse.html">border-collapse</a></td>
+<td>sets whether cells inside a <a href="/html/table.html" class="hilight">&lt;table&gt;</a> have shared or separate borders.</td>
+</tr>
+<tr>
+<td><a href="caption-side.html">caption-side</a></td>
+<td>Specifies the position of a caption element within a <a href="/html/table.html" class="hilight">&lt;table&gt;</a> tag.</td>
+</tr>
+<tr>
+<td><a href="empty-cells.html">empty-cells</a></td>
+<td>sets whether borders and backgrounds appear around <a href="/html/table.html" class="hilight">&lt;table&gt;</a> cells that have no visible content.</td>
+</tr>
+<tr>
+<td><a href="padding.html">padding</a></td>
+<td>Sets the space between an element’s border and its content.</td>
+</tr>
+<tr>
+<td><a href="overflow-x.html">overflow-x</a></td>
+<td>Sets what shows when content overflows a block-level element's left and right edges.</td>
+</tr>
+<tr>
+<td><a href="text-align.html">text-align</a></td>
+<td>Sets the horizontal alignment of text.</td>
+</tr>
+<tr>
+<td><a href="vertical-align.html">vertical-align</a></td>
+<td>Sets the vertical positioning of text and images with respect to the baseline setting.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-lists.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-display.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

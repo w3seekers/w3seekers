@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style type="text/css">',
+'.red {color: red;}',
+'.blue {color: blue;}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>JavaScript HTML DOM</h1>',
+'',
+'<p id="demo" class="red">Hello World!</p>',
+'',
+'<script>',
+'document.getElementById("demo").setAttribute("class", "blue");',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

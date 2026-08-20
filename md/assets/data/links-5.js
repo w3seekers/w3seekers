@@ -1,0 +1,17 @@
+var content = [
+'### Italicized link',
+'',
+'*[Google](https://www.google.com)*',
+'',
+'### Bold link',
+'',
+'**[Google](https://www.google.com)**',
+'',
+'### Italicized and bold link',
+'',
+'***[Google](https://www.google.com)***',
+'',
+'### Code link',
+'',
+'[`Google`](https://www.google.com)',
+].join('\n');

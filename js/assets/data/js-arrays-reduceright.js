@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const numbers = [2, 4, 1, 10, 7];',
+'',
+'function myFunction(total, value, index, array) {',
+'  return total + value;',
+'}',
+'',
+'document.getElementById("demo").innerHTML = numbers.reduceRight(myFunction);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

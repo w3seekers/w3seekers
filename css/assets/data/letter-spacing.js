@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'h1 {',
+'  letter-spacing: 3px;',
+'}',
+'',
+'p {',
+'  letter-spacing: -2px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The letter-spacing Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

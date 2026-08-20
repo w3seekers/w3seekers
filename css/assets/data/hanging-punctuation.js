@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  hanging-punctuation: last;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The hanging-punctuation Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'<p><b>Note:</b> Only safari 10+ supports.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Events - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Events</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-objects.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-strings.html">Next &#10095;</a>
+</div><br>
+
+<p>An <span class="hilight">event</span> is that happens when user interact with the web page.</p>
+<p>If user clicked a link or button, entered text into an input box or textarea, made selection in a select box, pressed key on the keyboard, moved the mouse pointer, submits a form, etc.</p>
+<p>In some cases, the Browser itself can trigger the events, such as the page <span class="hilight">load</span> and <span class="hilight">unload</span> events.</p>
+
+<br><hr><br>
+
+<p>There are several ways to assign an event handler.</p>
+<p>The simplest way is to add them directly to the start tag of the HTML elements using the special <span class="hilight">event-handler</span> attributes.</p>
+
+<h3><span class="hilight">Syntax:</span></h3>
+<p>single quotes:</p>
+<pre class="language-html"><code>&lt;element event='JavaScript code'&gt;</code></pre>
+<p>With double quotes:</p>
+<pre class="language-html"><code>&lt;element event="JavaScript code"&gt;</code></pre>
+
+<p>You can use <span class="hilight">onclick</span> attribute with JavaScript code, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;button onclick="document.getElementById('demo').innerHTML = 'Hello World!'"&gt;Click me!&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-events" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>By using <span class="hilight">this</span> you can change existing content, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="this.innerHTML = 'Hello World!'"&gt;Click me!&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-events-this" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<p>JavaScript code often consists of more than one line; It is more common to see event attributes calling functions.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="myFunction()"&gt;Click me!&lt;/button&gt;
+
+&lt;script&gt;
+function myFunction() {
+  document.getElementById("demo").innerHTML = "Hello World!";
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-events-attribute" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> HTML attributes are not case-insensitive so <span class="hilight">onclick</span> may also be written as <span class="hilight">onClick</span>, <span class="hilight">OnClick</span> or <span class="hilight">ONCLICK</span>. But its value is case-sensitive.</p>
+<p>The following are some common HTML events:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Event</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="/html/event-attr-onclick.html">onclick</a></td>
+<td>Specifies the script to be run on a mouse click on the element.</td>
+</tr>
+<tr>
+<td><a href="/html/event-attr-ondblclick.html">ondblclick</a></td>
+<td>Specifies the script to be run on a mouse double-click on the element.</td>
+</tr>
+<tr>
+<td><a href="/html/event-attr-onchange.html">onchange</a></td>
+<td>Specifies the script to be run the moment when the value of the element is changed.</td>
+</tr>
+<tr>
+<td><a href="/html/event-attr-onmouseover.html">onmouseover</a></td>
+<td>Specifies the script to be run when the mouse pointer moves over an element.</td>
+</tr>
+<tr>
+<td><a href="/html/event-attr-onload.html">onload</a></td>
+<td>Specifies the script to be run after the page is finished loading.</td>
+</tr>
+<tr>
+<td><a href="/html/event-attr-onresize.html">onresize</a></td>
+<td>Specifies the script to be run when the browser window is resized.</td>
+</tr>
+</table>
+</div>
+<p>See complete list <a href="/html/reference-event-attributes.html" class="hilight">HTML Event Attributes</a>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-objects.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-strings.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

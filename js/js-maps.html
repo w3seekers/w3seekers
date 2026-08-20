@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Maps - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Maps</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-sets.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-typeof.html">Next &#10095;</a>
+</div><br>
+
+<p>The JavaScript <span class="hilight">ES6</span> has introduced two new data structures:</p>
+<ul>
+<li><span class="hilight">Map</span></li>
+<li><span class="hilight">WeakMap</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>The JavaScript Maps()</h2>
+
+<p>Map is similar to objects in JavaScript that allows us to store elements in a <span class="hilight">key/value</span> pair.</p>
+<p>The elements in a Map are inserted in an insertion order.</p>
+<p>Map can contain objects, functions and other data types as key.</p>
+<p>A Map holds key-value pairs where the keys can be any datatype.</p>
+<p>A Map remembers the original insertion order of the keys.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>const x = new Map();</code></pre>
+
+<br><hr><br>
+
+<h2>Creating JavaScript Map</h2>
+<p>You can create a <span class="hilight">Map</span> by using <span class="hilight">new Map()</span> constructor:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// create a Map
+const map = new Map(); // an empty map</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Creating Map with keys/values:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The set() Method</h2>
+<p>You can add elements to a Map with the <span class="hilight">set()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map();
+
+// Set Map Values
+mobiles.set("Apple", 200);
+mobiles.set("Samsung", 300);
+mobiles.set("Google", 400);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-set" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">Set()</span> method can change existing <span class="hilight">Map</span> value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);
+
+mobiles.set("Apple", 400);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-set-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Accessing Map() Elements</h2>
+<p>The <span class="hilight">get()</span> method gets the value of a key in a Map:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);
+
+mobiles.get("Apple");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-get" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Check Map Elements</h2>
+<p>You can use the <span class="hilight">has()</span> method to check if the element is in a Map:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);
+
+mobiles.has("Apple");  // returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-has" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Removing Map Elements</h2>
+<p>The <span class="hilight">delete()</span> method returns <span class="hilight">true</span> if a specified key/value pair exists and has been removed or else returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);
+
+// Deleting
+mobiles.delete("Apple")</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-delete" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">clear()</span> method removes all key/value pairs from a Map object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);
+
+// Deleting
+mobiles.clear()</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-clear" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The size Property</h2>
+<p>You can get the number of elements in a Map using the built-in JavaScript size property:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Map
+const mobiles = new Map([
+  ["Apple", 200],
+  ["Samsung", 300],
+  ["Google", 400]
+]);
+
+mobiles.size;  // returns 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-size" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Iterate Through a Map</h2>
+<p>You can iterate through the Map elements using the <span class="hilight">for...of</span> loop or <span class="hilight">forEach()</span> method.</p>
+<p class="note"><b>Note:</b> The elements are accessed in the insertion order.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+
+for (let [key, value] of mobiles) {
+    x += key + " - " + value + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-iterate" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You will also get the same results as the above example using the <span class="hilight">forEach()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+
+mobiles.forEach(function(value, key) {
+  x += key + " - " + value + "&lt;br&gt;";
+})</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-iterate-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can iterate over the <span class="hilight">Map</span> and get the key using the <span class="hilight">keys()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+
+for (let i of mobiles.keys()) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-iterate-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can iterate over the Map and get the values using the <span class="hilight">values()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+
+for (let i of mobiles.values()) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-iterate-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">entries()</span> method returns an iterator object with the [key, values] in a Map:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+
+for (let i of mobiles.entries()) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-iterate-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The following are the differences between JavaScript Maps and Objects:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Map</th>
+<th>Object</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maps can contain objects and other data types as keys.</td>
+<td>Objects can only contain strings and symbols as keys.</td>
+</tr>
+<tr>
+<td>Do not have default keys</td>
+<td>Have default keys</td>
+</tr>
+<tr>
+<td>Maps can be directly iterated and their value can be accessed.</td>
+<td>Objects can be iterated by accessing its keys.</td>
+</tr>
+<tr>
+<td>It can Directly iterable</td>
+<td>It Can't iterable directly</td>
+</tr>
+<tr>
+<td>The number of elements of a Map can be determined by size property.</td>
+<td>The number of elements of an object needs to be determined manually.</td>
+</tr>
+<tr>
+<td>It has a size property</td>
+<td>It Do not have a size property</td>
+</tr>
+<tr>
+<td>Keys are ordered by insertion</td>
+<td>Keys are not well ordered</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript WeakMap</h2>
+<p>The WeakMap is similar to a Map.</p>
+<p>WeakMap can only contain objects as keys:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = new WeakMap();
+const obj = {}
+
+mobiles.set(obj , "Apple")</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-weakmap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>WeakMaps have methods <span class="hilight">get()</span>, <span class="hilight">set()</span>, <span class="hilight">delete()</span>, and <span class="hilight">has()</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>mobiles.get(obj);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-weakmap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>mobiles.set(obj , "Apple")</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-weakmap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>mobiles.has(obj);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-weakmap-has" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>mobiles.delete(obj);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-weakmap-delete" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>WeakMaps are not iterable, like Maps:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+for (let i of mobiles) {
+  x += i + "&lt;br&gt;";  // TypeError
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-maps-weakmap-iterable" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The following are Maps methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>new Map()</td>
+<td>Creates a new Map.</td>
+</tr>
+<tr>
+<td>set()</td>
+<td>Sets the value for a key in a Map.</td>
+</tr>
+<tr>
+<td>get()</td>
+<td>Gets the value for a key in a Map.</td>
+</tr>
+<tr>
+<td>delete()</td>
+<td>deletes a Map element specified by the key.</td>
+</tr>
+<tr>
+<td>clear()</td>
+<td>Removes all key/value pairs from a Map object.</td>
+</tr>
+<tr>
+<td>has()</td>
+<td>Returns true if a key exists in a Map otherwise false</td>
+</tr>
+<tr>
+<td>forEach()</td>
+<td>Involves (calls) a function for each key/value pair in a Map.</td>
+</tr>
+<tr>
+<td>keys()</td>
+<td>Iterate over the Map and returns the keys.</td>
+</tr>
+<tr>
+<td>values()</td>
+<td>Iterate over the Map and returns the values.</td>
+</tr>
+<tr>
+<td>entries()</td>
+<td>Returns an iterator with the [key, value] pairs in a Map.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>The following is Maps property:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tr>
+<td>size</td>
+<td>Returns the number of elements in a Map</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-sets.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-typeof.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

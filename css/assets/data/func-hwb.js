@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  height: 100px;',
+'  background: hwb(240 0% 0%);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The hwb() Function</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

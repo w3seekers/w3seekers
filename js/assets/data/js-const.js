@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Const</h1>',
+'',
+'<p>You must always declare value immediately.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = 2; // must declare value',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

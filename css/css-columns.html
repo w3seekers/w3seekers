@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Columns</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Columns</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-buttons.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-variables.html">Next &#10095;</a>
+</div><br>
+
+<p>You can create multi-column layout allows easy definition of multiple columns of text.</p>
+
+<br><hr><br>
+
+<h2>The CSS colums</h2>
+<p>The <span class="hilight">columns</span> property is a shorthand definition of the number of columns and their widths in a multicolumn text flow.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>columns: auto|column-width column-count;</code></pre>
+<ul>
+<li><span class="hilight">auto</span> - This is default value. Sets both the column-width and column-count to "auto".</li>
+<li><span class="hilight">column-width</span> - Specifies the minimum width for each column.</li>
+<li><span class="hilight">column-count</span> - Specifies the maximum number of columns.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<p style="columns:100px 3;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  columns: 100px 3;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=columns" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS column-width</h2>
+<p>The <span class="hilight">column-width</span> property defines the width of each column in a multicolumn text flow.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>column-width: auto|length;</code></pre>
+<ul>
+<li><span class="hilight">auto</span> - This is default value. The column width is determined by the other property values of the multi-column element, such as column-Count.</li>
+<li><span class="hilight">length</span> - A length in absolute or relative units that specifies the width of the column.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<p style="column-width:50px;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  column-width: 50px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=column-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS column-span</h2>
+<p>The <span class="hilight">column-span</span> property makes it possible for an element to span across all columns when its value is set to all.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>column-span: none|all;</code></pre>
+<ul>
+<li><span class="hilight">none</span> - This is default value. The element does not span multiple columns.</li>
+<li><span class="hilight">all</span> - The element spans across all the columns on a page.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<div style="border:1px solid #eee;padding:8px 16px;column-count: 3;">
+  <h2 style="column-span: all;">This is Heading</h2>
+  <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  column-count: 3;
+}
+
+h2 {
+  column-span: all;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=column-span" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS column-rule</h2>
+<p>The <span class="hilight">column-rule</span> shorthand property defines the style, width, and color of the rule divider between columns in a multicolumn text flow.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>column-rule: column-rule-width column-rule-style column-rule-color;</code></pre>
+<ul>
+<li><a href="column-rule-width.html" class="hilight">column-rule-width</a> - Default value is medium. Specifies the width of the rule between columns. Negative values are not allowed.</li>
+<li><a href="column-rule-style.html" class="hilight">column-rule-style</a> - Default value is none. Sets the style of the rule between columns.</li>
+<li><a href="column-rule-color.html" class="hilight">column-rule-color</a> - Default value is the color of the element. Sets the color of the rule between columns.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<p style="column-count: 3;column-rule: 5px dashed red;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  column-count: 3;
+  column-rule: 5px dashed red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=column-rule" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The CSS column-gap</h2>
+<p>The <span class="hilight">column-gap</span> property defines the gap between columns in a multicolumn text flow.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>column-gap: length|normal;</code></pre>
+<ul>
+<li><span class="hilight">length</span> - Specified length that will set the gap between the columns.</li>
+<li><span class="hilight">normal</span> - This is default value. Specifies a normal gap between the columns. W3C suggests a value in 1em.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<p style="column-count: 3;column-gap: 100px;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  column-count: 3;
+  column-gap: 100px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=column-gap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+
+<h2>The CSS column-fill</h2>
+<p>The <span class="hilight">column-fill</span> property controls how an element's contents are balanced when broken into columns.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>column-fill: balance|auto;</code></pre>
+<ul>
+<li><span class="hilight">balance</span> -bThis is default value. Columns are filled sequentially such that the column heights are as balanced as possible, depending on other column property values.</li>
+<li><span class="hilight">auto</span> - Columns are filled sequentially such that the columns may differ in length, depending on other column property values.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<p>example1:</p>
+<p style="column-count: 3;column-fill: balance;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<p>example2:</p>
+<p style="column-count: 3;column-fill: balance;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  column-fill: auto;
+}
+
+.example2 {
+  column-fill: balance;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=column-fill" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS column-count</h2>
+
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>column-count: auto|number;</code></pre>
+<ul>
+<li><span class="hilight">auto</span> - This is default value. The number of columns is determined by other CSS properties, like column-width.</li>
+<li><span class="hilight">number</span> - Specifies the number of columns in the multi-column element. If the column-width is also set to a non auto value, it may indicates the maximum allowed number of columns.</li>
+</ul>
+<h3>Try to resize browser window:</h3>
+<p style="column-count: 3;border:1px solid #eee;padding:8px 16px;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  column-count: 3;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=column-count" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Styling Columns</h2>
+<div style="border:1px solid #eee;">
+ <h1 style="background-color:#eee;padding:16px 32px;text-align:center;">Newspaper</h1>
+ <div style="columns:100px 3;column-rule:1px solid #eee;padding:8px 16px;">
+  <img src="flowers.jpg" style="width:100px">
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <img src="flowers.jpg" style="width:100px">
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+  <img src="flowers.jpg" style="width:100px">
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+</div>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.container {
+  border: 1px solid #eee;
+}
+
+.container h1 {
+  background-color: #eee;
+  padding: 16px 32px;
+  text-align: center;
+}
+
+.container .content {
+  columns: 100px 3;
+  column-rule: 1px solid #eee;
+  padding: 8px 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-columns" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Colums Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="color.html">color</a></td>
+<td>Sets the foreground color of an element’s text content.</td>
+</tr>
+<tr>
+<td><a href="column-count.html">column-count</a></td>
+<td>Defines the number of columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="column-fill.html">column-fill</a></td>
+<td>Specifies how to fill columns, balanced or not.</td>
+</tr>
+<tr>
+<td><a href="column-gap.html">column-gap</a></td>
+<td>Defines the gap between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="column-rule.html">column-rule</a></td>
+<td>A shorthand property for all the column-rule-* properties</td>
+</tr>
+<tr>
+<td><a href="column-rule-color.html">column-rule-color</a></td>
+<td>Defines the color of any rules between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="column-rule-style.html">column-rule-style</a></td>
+<td>Defines the style of the divider rule between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="column-rule-width.html">column-rule-width</a></td>
+<td>Defines the width of a rule between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="column-span.html">column-span</a></td>
+<td>Specifies how many columns an element should span across.</td>
+</tr>
+<tr>
+<td><a href="column-width.html">column-width</a></td>
+<td>Defines the width of each column in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="columns.html">columns</a></td>
+<td>A shorthand property for column-width and column-count.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-buttons.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-variables.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

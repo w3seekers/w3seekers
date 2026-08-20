@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Debugging - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Debugging</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-json.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-best-practices.html">Next &#10095;</a>
+</div><br>
+
+<p>Error can (will) encounter errors while writing programs.</p>
+<p>Errors are not necessarily bad. In fact, most of the time, they help us identify issues of your code.</p>
+<p>It is essential that you know how to debug your code and fix errors.</p>
+<p>In JavaScript, programming code might contain syntax errors, or logical errors.</p>
+<p>Many of these errors are difficult to diagnose.</p>
+<p>Often, when programming code contains errors, nothing will happen. There are no error messages, and you will get no indications where to search for errors.</p>
+<p>Searching for (and fixing, examining) errors in programming code is called code <span class="hilight">debugging</span>.</p>
+
+<br><hr><br>
+
+<p>Debugging is not easy. But fortunately, all modern browsers have a built-in JavaScript debugger.</p>
+<p>Built-in debuggers can be turned on and off, forcing errors to be reported to the user.</p>
+<p>With a debugger, you can also set breakpoints (places where code execution can be stopped), and examine variables while the code is executing.</p>
+<p>You activate debugging in your browser by following this steps:</p>
+<ul>
+<li>Step 1 press the F12 key</li>
+<li>Step 2 select <span class="hilight">Console</span> in the debugger menu.</li>
+</ul>
+
+<br><hr><br>
+
+<p>There are different ways you can debug your JavaScript program:</p>
+
+<h2>The console.log() Method</h2>
+<p>You can use the console.log() method to debug the code. If your browser supports debugging.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>console.log(message);</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+y = 3;
+z = x + y;
+console.log(z);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-debugging" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Setting Breakpoints</h2>
+<p>In the debugger, you can set breakpoints in the JavaScript code.</p>
+<p>You can set breakpoints through the Developers tool anywhere in the code.</p>
+<p>By clicking on the line number of the source code instead of manually calling the <span class="hilight">debugger</span> function.</p>
+<p>You can set breakpoints for JavaScript code in the debugger window.</p>
+<p>JavaScript will stop executing at each breakpoint and lets you examine the values. Then, you can resume the execution of code.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Using debugger</h2>
+<p>The debugger keyword stops the execution of the code and calls the debugging function.</p>
+<p>The debugger is available in almost all JavaScript engines.</p>
+<p>This has the same function as setting a breakpoint in the debugger.</p>
+<p>If no debugging is available, the debugger statement has no effect.</p>
+<p>With the debugger turned on, this code will stop executing before it executes the third line.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+y = 3;
+z = x + y;
+console.log(z);
+
+debugger;
+
+console.log(z);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-debugging-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Almost all Browsers Debugging Tools activate debugging by pressing <span class="hilight">F12</span>, and select <span class="hilight">Console</span> in the debugger menu.</p>
+<p>If unable to open debugger than follow these steps:</p>
+
+<h3 class="hilight">Chrome</h3>
+<ul>
+<li>Open the browser</li>
+<li>Select <span class="hilight">More tools</span> from the menu section</li>
+<li>Select <span class="hilight">Developer tools</span> from tools</li>
+<li>Select Console</li>
+</ul>
+<h3 class="hilight">Firefox</h3>
+<ul>
+<li>Open the browser</li>
+<li>Select <span class="hilight">Web Developer</span> from the menu section</li>
+<li>Select <span class="hilight">Web Console</span></li>
+</ul>
+<h3 class="hilight">Edge</h3>
+<ul>
+<li>Open the browser</li>
+<li>Select <span class="hilight">Developer Tools</span> from menu section</li>
+<li>Select <span class="hilight">Console</span></li>
+</ul>
+
+<h3 class="hilight">Opera</h3>
+<ul>
+<li>Open the browser</li>
+<li>Select <span class="hilight">Developer</span> from the menu section</li>
+<li>Select <span class="hilight">Developer tools</span> from the developer</li>
+<li>Select <span class="hilight">Console</span></li>
+</ul>
+<h3 class="hilight">Safari</h3>
+<ul>
+<li>Open the browser</li>
+<li>select preferences, Advanced in the main menu</li>
+<li>Check <span class="hilight">Enable Show Develop menu in menu bar</span></li>
+<li>new option <span class="hilight">Develop</span> appears in the menu</li>
+<li>Select <span class="hilight">Show Error Console</span></li>
+</ul>
+
+<div class="btn-container">
+	<a class="btn left" href="js-json.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-best-practices.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

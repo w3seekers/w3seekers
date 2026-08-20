@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Object Constructors Function - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Object Constructors Function</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-accessors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-prototypes.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, a constructor function is used to create objects.</p>
+<p>Object Literal is generally used to create a single object. The constructor function is useful if you want to create multiple objects.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Constructor function for objects
+function Person(first, last, age) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+}
+
+// Creating object
+const obj = new Person("John", "Doe", 24);
+
+// Displaying object
+document.getElementById("demo").innerHTML = obj.age; </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>In a constructor function <span class="hilight">this</span> does not have a value.</p>
+<p><span class="hilight">this</span> is a substitute for the new object.</p>
+<p>And the value of <span class="hilight">this</span> will become the new object when a new object is created.</p>
+<p><b>Note:</b> It is considered a good practice to capitalize the first letter of your constructor function.</p>
+<p>In the above example, function <span class="hilight">Person()</span> is an object constructor function.</p>
+<p>To create an object from a constructor function, you should use the <span class="hilight">new</span> keyword.</p>
+
+<br><hr><br>
+
+<h2>Create Multiple Objects with Constructor Function</h2>
+<p>In JavaScript, you can create multiple objects from a <span class="hilight">constructor</span> function.</p>
+<p>In the below example, two objects are created using the same constructor function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Constructor function for objects
+function Person(first, last, age) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+}
+
+// Creating object
+const person1 = new Person("John", "Doe", 24);
+const person2 = new Person("Jane", "Doe", 35);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript this Keyword</h2>
+<p><span class="hilight">this</span> is not a variable. It is a keyword. You cannot change the value of this.</p>
+<p>When <span class="hilight">this</span> keyword is used in a constructor function, this refers to the object when the object is created.</p>
+
+<p>Learn more about <span class="hilight">this</span> keyword in <a href="js-this-keyword.html" class="hilight">JavaScript this Keyword</a> chapter.</p>
+
+<br><hr><br>
+
+<h2>Adding a Property to an Object</h2>
+<p>You can add a <span class="hilight">new</span> property to an existing object, by using <span class="hilight">dot</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Constructor function for objects
+function Person(first, last, age) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+}
+
+// Creating object
+const obj = new Person("John", "Doe", 24);
+
+// Adding Property
+obj.eyeColor = "black"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-adding-property" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Object properties can have default values.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function Person(first, last, age) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.eyeColor = "black";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-default-value" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can <span class="hilight">not</span> add a new property to an existing object constructor:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function Person(first, last, age) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+}
+
+Person.eyeColor = "black";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-constructor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Adding a Method to a Constructor</h2>
+<p>You can can also define methods to your constructor function:</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Constructor function for objects
+function Person(first, last, age, eye) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.fullName = function() {
+    return this.firstName + " " + this.lastName
+  };
+}
+
+// Create object
+const obj = new Person("John", "Doe", 24);
+
+// Display full name
+obj.fullName();  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also take value to method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Constructor function for objects
+function Person(first, last, age, eye) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.eyeColor = function(x) {
+    return this.eyeColor = x;
+  };
+}
+
+// Create object
+const obj = new Person("John", "Doe", 24);
+
+// Setting property value
+obj.eyeColor = "black";
+
+// Display full name
+obj.eyeColor;  // Returns black</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-methods-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Object Prototype</h2>
+<p>You can also add properties and methods to a constructor function using a <span class="hilight">prototype</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Constructor function for objects
+function Person(first, last, age, eye) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+}
+
+// Create object
+const obj = new Person("John", "Doe", 24);
+
+// Adding property
+Person.prototype.eyeColor = "black";
+
+// Display full name
+obj.eyeColor;  // Returns black</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-constructors-prototype" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Built-in Constructors</h2>
+<p>JavaScript also has <span class="hilight">built-in</span> constructors for native objects:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>new String()    // A new String object
+new Number()    // A new Number object
+new Boolean()   // A new Boolean object
+new Object()    // A new Object object
+new Array()     // A new Array object
+new RegExp()    // A new RegExp object
+new Function()  // A new Function object
+new Date()      // A new Date object</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>The <span class="hilight">Math()</span> object is a global object. The <span class="hilight">new</span> keyword cannot be used on <span class="hilight">Math</span>.</p>
+<p>You should not declare object using <span class="hilight">new</span> keyword because they slow down the program.</p>
+
+<br><hr><br>
+
+<h2>Related pages:</h2>
+<p>In JavaScript, the keyword class was introduced in ES6 (ES2015) that also allows to create objects. Classes are similar to constructor functions in JavaScript. To learn more, visit <a href="js-classes.html" class="hilight">JavaScript Classes</a>.</p>
+<p>See: <a href="js-strings.html" class="hilight">JavaScript Strings</a>.</p>
+<p>See: <a href="js-numbers.html" class="hilight">JavaScript Numbers</a>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-accessors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-prototypes.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

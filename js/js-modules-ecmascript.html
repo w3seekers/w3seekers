@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript modules - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript modules</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-named.html">Next &#10095;</a>
+</div><br>
+
+<p>Before <span class="hilight">ECMAScript 6</span>, JavaScript did not have built-in modules.</p>
+<p>Therefore, the flexible syntax of the language was used to implement custom module systems within the language.</p>
+<p>The following are two popular ones:</p>
+<ul>
+<li>CommonJS (targeting the server side)</li>
+<li>AMD (Asynchronous Module Definition, targeting the client side)</li>
+</ul>
+<p class="note"><b>Note:</b> After <span class="hilight">ES6</span> you can use built-in ECMAScript modules.</p>
+
+<br><hr><br>
+
+<h2>ECMAScript modules</h2>
+<p>The <span class="hilight">ECMAScript modules</span> (ES modules or ESM) were introduced in <span class="hilight">ES6</span>.</p>
+<p>The following are advantage of using ECMAScript modules:</p>
+<ul>
+<li>ES modules share the compact syntax.</li>
+<li>ES modules share being designed for asynchronous loading.</li>
+<li>Modules have static structures (which can’t be changed at runtime).</li>
+<li>Support for cyclic imports is completely transparent.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Example</h2>
+<p>The following example <span class="hilight">export</span> name and age variables:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>export const name = "John";
+export const age = 24;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>The following example <span class="hilight">import</span> name and age variable:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import { name, age } from "./user.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-ecmascript" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Modules only work with the HTTP(s) protocol.</p>
+<p>A web-page opened via the <span class="hilight">file://</span> protocol cannot use <span class="hilight">import</span> / <span class="hilight">export</span>.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>ES6 Modules FAQS</h2>
+<p>The following are some es6 modules frequently asked questions:</p>
+<h3 class="hilight">1. What can we actually export?</h3>
+<ul>
+<li>A variable</li>
+<li>An object literal</li>
+<li>A class</li>
+<li>A function</li>
+<li>++</li>
+</ul>
+<h3 class="hilight">2. What is the difference between a module and a component?</h3>
+<p>A module is a collection of small independent units (components) that we can reuse in our application.</p>
+<p>Everything that can be exported by the export statement is a component (or you can call it a block, a unit etc).</p>
+<h3 class="hilight">3. Purpose of using ES6 modules?</h3>
+<ul>
+<li>Encapsulate behaviour</li>
+<li>Easy to work with</li>
+<li>Easy to maintain</li>
+<li>Easy to scale</li>
+</ul>
+<h3 class="hilight">4. What is a module?</h3>
+<p>A module is a collection of components.</p>
+
+<br><hr><br>
+
+<h2>Conclusion:</h2>
+<p>With <span class="hilight">ES6</span> modules we can easily reuse, maintain, separate and encapsulate components from being changed by external behavior</p>
+<p>A module is a collection of components.</p>
+<p>A component is an individual block.</p>
+<p>Don’t try to make every everything reusable as it requires time and resources, and most often we don’t reuse it.</p>
+<p>Create an architectural diagram before diving into the code</p>
+<p>In order to make components available in other files, we must first <span class="hilight">export</span> and then <span class="hilight">import</span>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-named.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

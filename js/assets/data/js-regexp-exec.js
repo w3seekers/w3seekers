@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Regular Expression</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let obj = /e/.exec("Hello World!");',
+'',
+'document.getElementById("demo").innerHTML = ',
+'obj[0] + "<br>" +',
+'obj.index + "<br>" +',
+'obj.input;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Expressions</h1>',
+'',
+'<p>You will learn more about comments in a <a href="js-comments.html">JavaScript Comments</a> chapter.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;',
+'// let x = 3;',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

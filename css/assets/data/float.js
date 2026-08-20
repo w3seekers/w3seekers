@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  float: right;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The float Property</h1>',
+'',
+'<img src="fox.png" alt="fox" >',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

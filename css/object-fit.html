@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS object-fit Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS object-fit Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="mix-blend-mode.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="object-position.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  width: 200px;
+  height: 100px;
+  object-fit: cover;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=object-fit" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+width: 200px;
+height: 100px;
+object-fit: cover;
+}
+</style>
+<button onclick="livedemo('livedemo','object-fit','none')" class="lvbtn">none</button>
+<button onclick="livedemo('livedemo','object-fit','contain')" class="lvbtn">contain</button>
+<button onclick="livedemo('livedemo','object-fit','cover')" class="lvbtn">cover</button>
+<button onclick="livedemo('livedemo','object-fit','fill')" class="lvbtn">fill</button>
+<button onclick="livedemo('livedemo','object-fit','scale-down')" class="lvbtn">scale-down</button>
+<br><br>
+<button onclick="livedemo('livedemo','object-fit','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','object-fit','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','object-fit','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','object-fit','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','object-fit','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<img 
+  id="livedemo"
+  class="livedemo" 
+  src="flowers.jpg"
+  alt="flowers">
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">object-fit</span> property sets how the content of a replaced element, such as an <a href="/html/img.html" class="hilight">&lt;img&gt;</a> or <a href="/html/video.html" class="hilight">&lt;video&gt;</a>, should be resized to fit its container.</p>
+<p><b>Note:</b> You can alter the alignment of the replaced element's content object within the element's box using the <a href="object-position.html" class="hilight">object-position</a> property.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>fill</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>No</td></tr>
+<tr><td><b>Version:</b></td><td>CSS3</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.objectFit="none|fill|contain|cover|scale-down|initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>object-fit: none|fill|contain|cover|scale-down|initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>none</td>
+<td>Sets the replaced content is not resized.</td>
+</tr>
+<tr>
+<td>fill</td>
+<td>This is default value. Sets the replaced content is sized to fill the element's content box.</td>
+</tr>
+<tr>
+<td>contain</td>
+<td>Sets the replaced content is scaled to maintain its aspect ratio while fitting within the element's content box.</td>
+</tr>
+<tr>
+<td>cover</td>
+<td>Sets the replaced content is sized to maintain its aspect ratio while filling the element's entire content box. The object will be clipped to fit.</td>
+</tr>
+<tr>
+<td>scale-down</td>
+<td>The content is sized as if none or contain were specified (would result in a smaller concrete object size).</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  object-fit: fill;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>More Examples</h2>
+<p>This image is 600×400 pixels look without object-fill:</p>
+<img style="max-width:100%;" src="flowers.jpg" alt="flowers" width="400" height="300">
+
+<h2>The CSS object-fit: none;</h2>
+<p>This value specifies the replaced content is not resized.</p>
+<img style="width: 200px;height: 300px;object-fit: none;" src="flowers.jpg" alt="flowers" width="600" height="400">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: 200px;
+  height: 300px;
+  object-fit: none;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-object-fit-position-none" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS object-fit: fill;</h2>
+<p>This is default value. and it sets the replaced content is sized to fill the element's content box.</p>
+<img style="width: 200px;height: 300px;object-fit: fill;" src="flowers.jpg" alt="flowers" width="600" height="400">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-object-fit-position-fill" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+
+<h2>The CSS object-fit: contain;</h2>
+<p>It sets the replaced content is scaled to maintain its aspect ratio while fitting within the element's content box.</p>
+<img style="width: 200px;height: 300px;object-fit: contain;" src="flowers.jpg" alt="flowers" width="600" height="400">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: 200px;
+  height: 300px;
+  object-fit: contain;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-object-fit-position-contain" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS object-fit: cover;</h2>
+<p>It sets the replaced content is sized to maintain its aspect ratio while filling the element's entire content box. The object will be clipped to fit.</p>
+<img style="width: 200px;height: 300px;object-fit: cover;" src="flowers.jpg" alt="flowers" width="600" height="400">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-object-fit-position-cover" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS object-fit: scale-down;</h2>
+<p>The content is sized as if none or contain were specified (would result in a smaller concrete object size).</p>
+<img style="width: 200px;height: 300px;object-fit: scale-down;" src="flowers.jpg" alt="flowers" width="600" height="400">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: 200px;
+  height: 300px;
+  object-fit: scale-down;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-object-fit-position-scale-down" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="mix-blend-mode.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="object-position.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>object-fit</span>",
+"Chrome": "31",
+"Chrome Android": "31",
+"Edge": "16",
+"Firefox": "36",
+"Firefox Android": "36",
+"IE": "No",
+"Opera": "19",
+"Opera Android": "64",
+"Safari": "7.1",
+"Safari IOS": "7.2",
+"Samsung Internet Android": "7",
+"Webview Android": "4.4.4",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

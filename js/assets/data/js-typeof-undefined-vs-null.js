@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Typeof</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'document.getElementById("demo").innerHTML =',
+'typeof undefined + "<br>" +',
+'typeof null + "<br><br>" +',
+'(null === undefined) + "<br>" +',
+'(null == undefined);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

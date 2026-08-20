@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  aspect-ratio: auto;',
+'  max-width: 100%;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The aspect-ratio Property</h1>',
+'',
+'<img src="flowers.jpg">',
+'',
+'</body>',
+'</html>'
+].join('\n');

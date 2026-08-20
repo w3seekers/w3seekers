@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Numbers</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;',
+'let y = 3;',
+'let z = "5";',
+'',
+'document.getElementById("demo").innerHTML = x + y + z;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

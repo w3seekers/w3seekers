@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Class Subclassing - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Class Subclassing</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-slots.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-prototype.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, Existing classes can be extend by using <span class="hilight">extends</span> keyword.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>class ClassName {
+  constructor() { ... }
+  Method() { ... }
+}
+
+class ClassName2 extends ClassName {
+  constructor() { ... }
+  Method() { ... }
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name) {
+    this.name = name;
+  }
+
+  hello() {
+    return `Hello ${this.name}`;
+  }
+}
+
+class Person1 extends Person {
+  constructor(name) {
+    super(name);
+  }
+
+  hello() {
+    return `Hello ${this.name}`;
+  }
+}
+
+const x = new Person1("John");
+
+x.hello();  // Hello John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-subclassing" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Terminology related to extending:</p>
+<ul>
+<li>subclassing is another word for extending.</li>
+<li>Person is the superclass of Person1.</li>
+<li>Person1 is the subclass of Person.</li>
+<li>A base class is a class that has no superclasses.</li>
+<li>A derived class is a class that has a superclass.</li>
+</ul>
+<p>In the <span class="hilight">Person1</span> class <span class="hilight">.constructor()</span> is derived class from <span class="hilight">Person</span> by using <span class="hilight">super()</span> before we can access <span class="hilight">this</span>.</p>
+<p class="note"><b>Note:</b> The static public slots are inherited</p>
+
+<br><hr><br>
+
+<h2>instanceof</h2>
+<p>Above example is continuing.</p>
+<p>The <span class="hilight">instanceof</span> always returns <span class="hilight">false</span> if its self-hand side is a primitive value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = new Person1("John");
+
+x instanceof Person; // true
+x instanceof Person1; // true
+x instanceof Object; // true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-subclassing-instanceof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Mixin classes</h2>
+<p>In JavaScript, class system only supports single inheritance.</p>
+<p>That is, each class can have at most one superclass.</p>
+<p>One way around this limitation is via a technique called <span class="hilight">mixin classes</span>(mixins).</p>
+<p><span class="hilight">Mixin classes</span> allow the same class can extend a single superclass and zero or more mixins.</p>
+<p><span class="hilight">Mixin classes</span> allow the same mixin can be used by multiple classes.</p>
+<p>For Example if we want a class <span class="hilight">C</span> to inherit from two superclasses <span class="hilight">A</span> and <span class="hilight">B</span>.</p>
+<p>This would be multiple inheritance, which JavaScript doesn’t support.</p>
+<p>Our workaround is to turn <span class="hilight">A</span> and <span class="hilight">B</span> into mixins, factories for subclasses:</p>
+<pre class="language-javascript"><code>const A = (Sup) => class extends Sup { /*···*/ };
+const B = (Sup) => class extends Sup { /*···*/ };</code></pre>
+<p>Now you can create class <span class="hilight">C</span> as follows:
+<pre class="language-javascript"><code>class C extends B(A(Object)) {
+  /*···*/
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const Named = (Sup) => class extends Sup {
+  hello() {
+    return `Hello ${this.name}`;
+  }
+};
+
+// mixin to implement
+class Person extends Named(Object) {
+  constructor(name) {
+    super();
+    this.name = name;
+  }
+}
+
+const person1 = new Person("John");
+
+person1.name; // John
+person1.hello(); // Hello John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-subclassing-mixin" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-slots.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-prototype.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

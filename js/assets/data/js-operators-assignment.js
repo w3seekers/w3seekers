@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Operators</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2; // x assigned value is 2',
+'let y = 3; // y assigned value is 3',
+'',
+'let sum = x + y;',
+'',
+'',
+'document.getElementById("demo").innerHTML = sum;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

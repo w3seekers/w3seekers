@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  color: red;',
+'}',
+'',
+'p {',
+'  color: green;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Specificity</h1>',
+'',
+'<p class="example">Hello World!</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

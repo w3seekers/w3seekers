@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Convert Binary to Decimal</h1>',
+'',
+'<input onkeyup="bin2dec(this.value)" placeholder="Enter the binary value" type="number">',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'function bin2dec(bin){',
+'  let x = parseInt(bin, 2).toString(10);',
+'  document.getElementById("demo").innerHTML = x;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

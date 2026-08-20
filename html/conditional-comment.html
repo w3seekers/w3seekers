@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;!-- .[ ].. --&gt; (Conditional Comment) tag</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML &lt;!-- .[ ].. --&gt; (Conditional Comment) Tag</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="wbr.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="acronym.html">Next &#10095;</a>
+</div><br>
+
+<p class="deprecated">Conditional comments are not supported in Internet Explorer 10 and 11.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;!--[if IE 5]&gt;
+&lt;link rel="stylesheet" href="ie5.css" type="text/css" media="screen"&gt;
+&lt;![endif]--&gt;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>Conditional Comment is <span class="hilight">Internet Explorer–specific</span> comment style can be used to mask or include content, depending on the browser in play.</p>
+<p>Conditional comments are often used to link special Internet Explorer–specific style sheets or to include scripts solely for these browsers.</p>
+<p><strong>Note:</strong> Conditional comments are only supported in Internet Explorer <span class="hilight">versions 5 through 9</span>.</p>
+
+<hr>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>Hide content if not supported:
+&lt;!--[if expression]&gt; HTML &lt;![endif]--&gt;
+
+Show content if not supported:
+&lt;![if expression]&gt; HTML &lt;![endif]&gt;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<p>Type of conditional comment.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Comment type</th>
+<th>Syntax or possible value</th>
+</tr>
+<tr>
+<td>standard HTML comment</td>
+<td>&lt;!-- Comment content  --&gt;</td>
+</tr>
+<tr>
+<td>downlevel-hidden</td>
+<td>&lt;!--[if expression]&gt; HTML &lt;![endif]--&gt;</td>
+</tr>
+<tr>
+<td>downlevel-revealed</td>
+<td>&lt;![if expression]&gt; HTML &lt;![endif]&gt;</td>
+</tr>
+</table>
+</div>
+
+<br><hr>
+<p>The following table shows the supported features and describes the values each feature supports.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Item</th>
+<th>Example</th>
+<th>Comment</th>
+</tr>
+<tr>
+<td>IE</td>
+<td>[if IE]</td>
+<td>The string &quot;IE&quot; is a feature corresponding to the version of Internet Explorer used to view the Web page.</td>
+</tr>
+<tr>
+<td>value</td>
+<td>[if IE 7]</td>
+<td>An integer or floating point numeral corresponding to the version of the browser. Returns a Boolean value of true if the version number matches the browser version. For more information, see Version vectors.</td>
+</tr>
+<tr>
+<td>WindowsEdition</td>
+<td>[if WindowsEdition]</td>
+<td>Internet Explorer 8 on Windows 7. The string &quot;WindowsEdition&quot; is a feature corresponding to the edition of Microsoft Windows used to view the Web page.</td>
+</tr>
+<tr>
+<td>value</td>
+<td>[if WindowsEdition 1]</td>
+<td>An integer corresponding to the edition of Windows used to view the Web page. Returns a Boolean value of true if the value matches the edition being used. For information about supported values and the editions they describe, see the pdwReturnedProductType parameter of the GetProductInfo function.</td>
+</tr>
+<tr>
+<td>true</td>
+<td>[if true]</td>
+<td>Always evaluates to true.</td>
+</tr>
+<tr>
+<td>false</td>
+<td>[if false]</td>
+<td>Always evaluates to false.</td>
+</tr>
+</table>
+</div>
+
+<br><hr>
+<p>The following table describes the operators that can be used to create conditional expressions.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Item</th>
+<th>Example</th>
+<th>Comment</th>
+</tr>
+<tr>
+<td>!</td>
+<td>[if !IE]</td>
+<td>The NOT operator. This is placed immediately in front of the feature, operator, or subexpression to reverse the Boolean meaning of the expression.</td>
+</tr>
+<tr>
+<td>lt</td>
+<td>[if lt IE 5.5]</td>
+<td>The less-than operator. Returns true if the first argument is less than the second argument.</td>
+</tr>
+<tr>
+<td>lte</td>
+<td>[if lte IE 6]</td>
+<td>The less-than or equal operator. Returns true if the first argument is less than or equal to the second argument.</td>
+</tr>
+<tr>
+<td>gt</td>
+<td>[if gt IE 5]</td>
+<td>The greater-than operator. Returns true if the first argument is greater than the second argument.</td>
+</tr>
+<tr>
+<td>gte</td>
+<td>[if gte IE 7]</td>
+<td>The greater-than or equal operator. Returns true if the first argument is greater than or equal to the second argument.</td>
+</tr>
+<tr>
+<td>( )</td>
+<td>[if !(IE 7)]</td>
+<td>Subexpression operators. Used in conjunction with boolean operators to create more complex expressions.</td>
+</tr>
+<tr>
+<td>&amp;</td>
+<td>[if (gt IE 5)&amp;(lt IE 7)]</td>
+<td>The AND operator. Returns true if all subexpressions evaluate to true</td>
+</tr>
+<tr>
+<td>|</td>
+<td>[if (IE 6)|(IE 7)]</td>
+<td>The OR operator. Returns true if any of the subexpressions evaluates to true.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container" >
+	<a class="btn left" href="wbr.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="acronym.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{
+"Browsers": "<span class='hilight'>&lt;!--[ ]--&gt;</span>",
+"Chrome": "No",
+"Chrome Android": "No",
+"Edge": "No",
+"Firefox": "No",
+"Firefox Android": "No",
+"IE": "5+<br>-9",
+"Opera": "No",
+"Opera Android": "No",
+"Safari": "No",
+"Safari IOS": "No",
+"Samsung Internet Android": "No",
+"Webview Android": "No",
+}]
+var showbrsst = [{
+"Experimental": "N/A",
+"Standard track": "N/A",
+"Deprecated": "N/A"
+}]
+</script>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

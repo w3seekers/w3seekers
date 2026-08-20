@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  width: 200px;',
+'  background-color: red;',
+'  padding: 25px;',
+'  box-shadow: 10px 10px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Box Shadow</h1>',
+'',
+'<div>Hello World!</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

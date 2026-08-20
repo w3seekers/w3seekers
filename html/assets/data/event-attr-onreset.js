@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onreset Event Attribute</h1>',
+'',
+'<p>The form reset by you a function will be triggered which is alert box.</p>',
+'',
+'<form onreset="myFunction()">',
+'  Enter name: <input type="text" value="John">',
+'  <input type="reset">',
+'</form>',
+'',
+'<script>',
+'function myFunction() {',
+'  alert("The form has been reset");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

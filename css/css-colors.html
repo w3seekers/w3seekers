@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Colors</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Colors</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-comments.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-backgrounds.html">Next &#10095;</a>
+</div><br>
+
+<p>The color CSS data type represents a color.</p>
+<p>A color may also include an alpha-channel transparency value, indicating how the color should composite with its background.</p>
+
+<br><hr><br>
+
+<p>A color can be defined in any of the following ways:</p>
+
+<ul>
+<li>Color keyword(name) model</li>
+<li>Hexadecimal color model</li>
+<li>rgb() color model and rgba() color model</li>
+<li>hsl() color model and hsla() color model</li>
+<li>hwb() color model</li>
+</ul>
+
+<br><hr><br>
+
+
+<h2>Color keyword(name) model</h2>
+<p>These basic color keywords are: aqua, black, blue, fuchsia, gray, green, lime, maroon, navy, olive, purple, red, silver, teal, white, yellow etc... <a href="css-color-names.html" class="hilight">see all color keyword</a>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p {
+  color: red;
+  background-color: yellow;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-colors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> The color names are case-insensitive.</p>
+
+<br><hr><br>
+
+<h2>Hexadecimal color model</h2>
+<p>r (red), g (green), b (blue), and A (alpha) are hexadecimal characters (0–9, A–F). A is optional.</p>
+
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>property: #rgb | #rgba | #rrggbb | #rrggbbaa;</code></pre>
+
+<p>The <span class="hilight">#ff0000</span> is equivalent to <span class="hilight">#ff0000ff</span>.</p>
+<p>The three-digit notation (#RGB) is a shorter version of the six-digit form (#RRGGBB).</p>
+<p>The <span class="hilight">#f09</span> is the same color as <span class="hilight">#ff0099</span>. Likewise, the four-digit RGB notation (#RGBA) is a shorter version of the eight-digit form (#RRGGBBAA).</p>
+<p>The <span class="hilight">#0f38</span> is the same color as <span class="hilight">#00ff3388</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  color: #f09;
+}
+
+.example2 {
+  color: #ff0099
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-colors-hex" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Alpha value is not supported in early Chrome 62, Edge 79, Firefox 49 and not supported in Internet Explorer.</p>
+</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>rgb() color model and rgba() color model</h2>
+
+<p>The RGB color model defines a color like red, green, and blue components. An optional alpha component represents the color's transparency.</p>
+<p>RGB colors can be expressed through both hexadecimal (prefixed with #) and functional (<a href="func-rgb.html" class="hilight">rgb()</a>, <a href="func-rgba.html" class="hilight">rgba()</a>) notations.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  color: rgb(255, 0, 0);
+}
+
+.example2 {
+  color: rgba(255, 0, 0, 0.5);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-colors-rgb" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>hsl() color model and hsla() color model</h2>
+<p><span class="hilight">HSL</span> colors are expressed through the functional <a href="func-hsl.html" class="hilight">hsl()</a> and <a href="func-hsla.html" class="hilight">hsla()</a> notations.</p>
+<p><span class="hilight">H</span> (hue) is an angle of the color circle given in degs, rads, grads, or turns in the CSS Color specification.</p>
+<p>By definition, red=0deg=360deg, with the other colors spread around the circle, so green=120deg, blue=240deg, etc.</p>
+<p><span class="hilight">S</span> (saturation) and <span class="hilight">L</span> (lightness) are percentages. 100% saturation is completely saturated, while 0% is completely unsaturated (gray). 100% lightness is white, 0% lightness is black, and 50% lightness is "normal".</p>
+<p><span class="hilight">A</span> (alpha) can be a number between 0 and 1, or a percentage, where the number 1 corresponds to 100% (full opacity).</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  color: hsl(120,60%,70%);
+}
+
+.example2 {
+  color: hsl(120deg, 60%, 70%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-colors-hsl" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>hwb() color model</h2>
+<p><span class="hilight">H</span> (hue) is an angle of the color circle given in degs, rads, grads, or turns in the CSS Color specification. By definition, red=0deg=360deg, with the other colors spread around the circle, so green=120deg, blue=240deg, etc.</p>
+<p><span class="hilight">W</span> (whiteness) and <span class="hilight">B</span> (blackness) are percentages. These two colors mix, so you would need 0% whiteness and 100% blackness to produce the color black. And vice versa 100% whiteness and 0% blackness for the color white. 50% of both values renders a mid grey and any other variations a shade of the hue specified.</p>
+<p><span class="hilight">A</span> (alpha), optional, it can be a number between 0 and 1, or a percentage, where the number 1 corresponds to 100% (full opacity).</p>
+<p><b>Note:</b> When specifying an alpha value it must be preceded with a forward slash <span class="hilight">(/)</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  color: hwb(90 10% 10%);
+}
+
+.example2 {
+  color: hwb(90deg 10% 10%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-colors-hwb" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> hwb() (HWB color model) is full support in Chrome and Edge 101+, Firefox 96+, not support in Internet Explorer.</p>
+<p><b>Note:</b> There is no separate <span class="hilight">hwba()</span> function as there is with <span class="hilight">HSL</span> and <span class="hilight">RGB</span>, the alpha value is an optional parameter, if it is not specified an alpha value of 1 (or 100%) is used. To specify this value a forward slash (<span class="hilight">/</span>) must follow the blackness value before the alpha value is specified.</p>
+<p><b>Also see:</b> <a href="func-hwb.html" class="hilight">hwb()</a> color model.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="css-comments.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-backgrounds.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Typeof</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'document.getElementById("demo").innerHTML = ',
+'typeof {name:"John", age:24} + "<br>" +',
+'typeof [1,2,3,4] + "<br>" +',
+'typeof null + "<br>" +',
+'typeof TypeError + "<br>" +',
+'typeof Map + "<br>" +',
+'typeof function myFunc(){};',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

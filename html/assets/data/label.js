@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The Label Element</h1>',
+'',
+'<form action="action.php">',
+'  <input type="radio" id="html" name="language" value="HTML">',
+'  <label for="html">HTML</label><br>',
+'  <input type="radio" id="css" name="language" value="CSS">',
+'  <label for="css">CSS</label><br>',
+'  <input type="radio" id="javascript" name="language" value="JavaScript">',
+'  <label for="javascript">JavaScript</label><br><br>',
+'  <input type="submit" value="Submit">',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Variables</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Variables</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-columns.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-box-sizing.html">Next &#10095;</a>
+</div><br>
+
+<p>The CSS variables allow a value to be stored in one place, then referenced in multiple other places.</p>
+<p>The CSS Variables make it possible to change CSS dynamically at runtime.</p>
+<p>The CSS variables make it easier than ever to override components to match a theme(s).</p>
+
+<br><hr><br>
+
+<h2>Declaration</h2>
+<p>By using a custom property name that begins with a double hyphen (<span class="hilight">--</span>), and a property value that can be any valid CSS value.</p>
+<h3>Syntax:</h3>
+<pre class="language-css"><code>element {
+  --customPropertyName: red;
+}</code></pre>
+<p>A common best practice is to define custom properties on the <span class="hilight">:root</span> pseudo-class, so that it can be applied globally across your HTML document.</p>
+<p class="note"><b>Note:</b> Custom property names are case sensitive like <span class="hilight">--color</span> will be treated as a separate custom property to <span class="hilight">--Color</span>.</p>
+
+<br><hr><br>
+
+<h2>Global Variables</h2>
+<p>The CSS variables can be set globally by using the <span class="hilight">:root</span> selector.</p>
+<p style="background-color:yellow;color:red">Hello World!</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>:root {
+  --color: red;
+  --bg-color: yellow;
+}
+
+p {
+  color: var(--color);
+  background-color: var(--bg-color);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-variables" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Local Variables</h2>
+<p>The CSS variables can be set local also.</p>
+<h3>Example 1:</h3>
+<p style="font-size:32px;background-color:yellow;color:red">Hello World!</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>:root {
+  --color: red;
+  --bg-color: yellow;
+}
+
+p {
+  --size: 32px;
+  color: var(--color);
+  background-color: var(--bg-color);
+  font-size: var(--size)
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-variables-local" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Example 2:</h3>
+<p style="font-size:32px;">Hello World!</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  --color: red;
+  --bg-color: yellow;
+}
+
+p {
+  --size: 32px;
+  color: var(--color);
+  background-color: var(--bg-color);
+  font-size: var(--size)
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-variables-local-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3>Example 1:</h3>
+<p style="font-size:32px;background-color:yellow;color:red">Hello World!</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;style&gt;
+p {
+  --color: red;
+  --bg-color: yellow;
+}
+
+.example {
+  --size: 32px;
+  color: var(--color);
+  background-color: var(--bg-color);
+  font-size: var(--size)
+}
+&lt;/style&gt;
+
+&lt;p class="example"&gt;Hello World!&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-variables-local-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The CSS Variables Fallback Values</h2>
+<p>You can define multiple fallback values when the given variable is not yet defined; this can be useful when working with Custom Elements and Shadow DOM.</p>
+<p>If the browser doesn't support CSS custom properties, the fallback value won't help.</p>
+<p style="background-color:red">Hello World!</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>:root {
+  --color: red;
+  --bg-color: yellow;
+}
+
+p {
+  background-color: var(--bg-clor, red);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-variables-fallback" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS Variables in Media Queries</h2>
+<p>The following is a simple example to demonstrate how you can use variable function in media queries:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>:root {
+  --color: white;
+  --bg-color: black; 
+}
+
+body {
+  background-color: var(--bg-color);
+}
+
+h1, h2, p {
+  color: var(--color)
+}
+
+@media screen and (min-width: 500px) {
+:root {
+  --color: black;
+  --bg-color: white; 
+}
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-variables-media-queries" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>CSS var() Function</h2>
+<div class="overflow">
+<table class="order-table">
+<tr>
+<th>Functions</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="func-var.html" >var()</a></td>
+<td>Specifies the value of a custom property (CSS variable) instead of any part of a value of another property.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-columns.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-box-sizing.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

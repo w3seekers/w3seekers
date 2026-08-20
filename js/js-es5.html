@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 5 (ES5) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 5 (ES5)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-versions.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es6.html">Next &#10095;</a>
+</div><br>
+
+
+
+<p>Official name <span class="hilight">ECMAScript 5</span> released on 2009, also known as ES5, was the first major revision to JavaScript.</p>
+<p>The following are the most important features of ES5:</p>
+
+<ul>
+<li><a href="#target1" >"use strict"</a></li>
+<li><a href="#target2" >String[number] access</a></li>
+<li><a href="#target3" >Multiline strings</a></li>
+<li><a href="#target4" >String.trim()</a></li>
+<li><a href="#target5" >Array.isArray()</a></li>
+<li><a href="#target6" >Array forEach()</a></li>
+<li><a href="#target7" >Array map()</a></li>
+<li><a href="#target8" >Array filter()</a></li>
+<li><a href="#target9" >Array reduce()</a></li>
+<li><a href="#target10" >Array reduceRight()</a></li>
+<li><a href="#target11" >Array every()</a></li>
+<li><a href="#target12" >Array some()</a></li>
+<li><a href="#target13" >Array indexOf()</a></li>
+<li><a href="#target14" >Array lastIndexOf()</a></li>
+<li><a href="#target15" >JSON.parse()</a></li>
+<li><a href="#target16" >JSON.stringify()</a></li>
+<li><a href="#target17" >Date.now()</a></li>
+<li><a href="#target18" >Date toISOString()</a></li>
+<li><a href="#target19" >Date toJSON()</a></li>
+<li><a href="#target20" >Property getters and setters</a></li>
+<li><a href="#target21" >Reserved words as property names</a></li>
+<li><a href="#target22" >Object methods</a></li>
+<li><a href="#target23" >Object defineProperty()</a></li>
+<li><a href="#target24" >Function bind()</a></li>
+<li><a href="#target25" >Trailing commas</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>"use strict"</h2>
+<p>In JavaScript, <span class="hilight">"use strict"</span> mode defines that the JavaScript code should be executed in "strict mode".</p>
+You can use strict mode in all your programs. It helps you to write cleaner code, like preventing you from using undeclared variables.
+
+<p>"use strict" is a string expression, so old browsers will not throw an error if they don't supported.</p>
+<p>To know more about JavaScript <span class="hilight">Strict mode</span> see <a href="js-strict-mode.html" class="hilight">JavaScript Strict Mode</a> chapter.</p>
+
+<br id="target2"><hr><br>
+
+<h2>String[number] access</h2>
+<p>The JavaScript <span class="hilight">charAt()</span> method returns the character at a specified index (position) in a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.charAt(1);  // Returns e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-charat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">ES5</span> allows property access on strings:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x[1];  // Returns e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-strings" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>Multiline strings</h2>
+<p>JavaScript <span class="hilight">ES5</span> allows string literals over multiple lines if escaped with a backslash <span class="hilight">\</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello \
+World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-multiline" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">\</span> method might not supported by older browsers, to avoid error good to use string addition:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello " +
+"World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-multiline-plus" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target4"><hr><br>
+
+<h2>String.trim()</h2>
+<p>The JavaScript <span class="hilight">trim()</span> method removes whitespace from both sides of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "       Hello World!        ";
+
+x.trim();  // Returns Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-trim" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To know more about JavaScript <span class="hilight">String Methods</span> see <a href="js-string-methods.html" class="hilight">JavaScript String Methods</a> chapter.</p>
+
+<br id="target5"><hr><br>
+
+<h2>Array.isArray()</h2>
+<p>The <span class="hilight">isArray()</span> JavaScript method returns <span class="hilight">true</span> is an object is an array otherwise returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let mobiles = ["Apple", "Samsung", "Google"];
+
+Array.isArray(mobiles);  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-isarray" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To know more about JavaScript <span class="hilight">Arrays</span> see <a href="js-arrays.html" class="hilight">JavaScript Arrays</a> chapter.</p>
+
+<br id="target6"><hr><br>
+
+<h2>Array forEach()</h2>
+<p>The <span class="hilight">forEach()</span> JavaScript method calls a function once for each array element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let mobiles = ["Apple", "Samsung", "Google"];
+
+let x = "";
+mobiles.forEach(myFunction);
+
+function myFunction(value) {
+  x = x + value + "&lt;br&gt;"; 
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-foreach" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To know more about JavaScript <span class="hilight">Array Iteration</span> see <a href="js-array-iteration.html" class="hilight">JavaScript Array Iteration</a> chapter.</p>
+
+<br id="target7"><hr><br>
+
+<h2>Array map() Method</h2>
+<p>The JavaScript <span class="hilight">map()</span> method creates a new array with the results of calling a function for every array element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+// function to return the square of a number
+function myFunction(number) {
+  return number * number;
+}
+
+// apply myFunction() function to each item of the numbers list
+numbers.map(myFunction);
+// Result: [ 4, 16, 1, 100, 49 ]</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-map" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Returns a new array with elements as the return values from the callback function for each element.</p>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target8"><hr><br>
+
+<h2>Array filter()</h2>
+<p>The JavaScript <span class="hilight">filter()</span> method returns a new array with all elements that pass the test defined by the given function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+// function to return the greater than 4 of a number
+function myFunction(number) {
+  return number > 4;
+}
+
+// apply myFunction() function to each item of the numbers list
+document.getElementById("demo").innerHTML = numbers.filter(myFunction);
+// Result: [ 10, 7 ]</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-filter" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target9"><hr><br>
+
+<h2>Array reduce()</h2>
+<p>The JavaScript <span class="hilight">reduce()</span> method executes a reducer function on each element of the array and returns a single output value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+
+numbers.reduce(myFunction);  // Result: 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reduce" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can set initial value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+
+numbers.reduce(myFunction, 100);  // Result: 124</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reduce-initial" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target10"><hr><br>
+
+<h2>Array reduceRight()</h2>
+<p>The JavaScript <span class="hilight">reduceRight()</span> method reduces the array to a single value by executing a callback function on two values of the array (The reduceRight() works from right-to-left in the array).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+
+numbers.reduceRight(myFunction);  // Result: 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reduceright" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target11"><hr><br>
+
+<h2>Array every()</h2>
+<p>The JavaScript <span class="hilight">every()</span> method checks if all the array elements pass the given test function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(value, index, array) {
+  return value > 2;
+}
+
+numbers.every(myFunction);  // Result: false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-every" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target12"><hr><br>
+
+<h2>Array some()</h2>
+<p>The JavaScript <span class="hilight">some()</span> method tests whether any of the array elements pass the given test function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(value, index, array) {
+  return value > 2;
+}
+
+numbers.some(myFunction);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-some" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target13"><hr><br>
+
+<h2>Array indexOf()</h2>
+<p>The JavaScript <span class="hilight">indexOf()</span> method returns the first index of occurance of an array element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+
+mobiles.indexOf("Google");  // Result: 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-indexof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target14"><hr><br>
+
+<h2>Array lastIndexOf()</h2>
+<p>The JavaScript <span class="hilight">lastIndexOf()</span> method returns the index of the last occurrence of a specified element in the array.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Google"];
+
+mobiles.lastIndexOf("Google");  // Result: 4</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-lastindexof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-array-iteration.html" class="hilight">JS Array Iteration Methods</a>.</p>
+
+<br id="target15"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JSON.parse()</h2>
+<p>The <span class="hilight">JSON.parse()</span> JavaScript function is used to convert the text into a JavaScript object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = '{"name":"John", "age":24}'
+const obj = JSON.parse(x);
+
+obj.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-parse" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target16"><hr><br>
+
+<h2>JSON.stringify()</h2>
+<p>The <span class="hilight">JSON.stringify()</span> JavaScript function is used to convert object into a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = {name:"John", age:24};
+
+JSON.stringify(x);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-stringify" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target17"><hr><br>
+
+<h2>Date.now()</h2>
+<p>The <span class="hilight">Date.now()</span> returns the number of milliseconds since zero date (January 1. 1970 00:00:00 UTC).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Date.now();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-date" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Learn more in <a href="js-date-and-time.html" class="hilight">JS Date and Time</a>.</p>
+
+<br id="target18"><hr><br>
+
+<h2>Date toISOString()</h2>
+<p>The <span class="hilight">toISOString()</span> method converts a Date object to a string, using the ISO standard format:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const d = new Date();
+
+d.toISOString();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-date-toisostring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target19"><hr><br>
+
+<h2>Date toJSON()</h2>
+<p>The <span class="hilight">toJSON()</span> converts a Date object into a string, formatted as a JSON date:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const d = new Date();
+
+d.toJSON();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-date-tojson" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target20"><hr><br>
+
+<h2>Property getters and setters</h2>
+<p>The JavaScript <span class="hilight">ES5</span> lets you define object methods with a syntax that looks like <span class="hilight">getting</span> or <span class="hilight">setting</span> a property:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName : "Doe",
+  get myFunction() {
+    return this.age;
+  },
+  set myFunction(value) {
+    this.age = value;
+  }
+};
+
+// Set an object property using a setter:
+person.myFunction = 24;
+
+// Display data from the object using a getter:
+document.getElementById("demo").innerHTML = person.age;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-getters-setters" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target21"><hr><br>
+
+<h2>Reserved words as property names</h2>
+<p>The JavaScript <span class="hilight">ES5</span> allow you to reserved words as property names:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let obj = {name: "John", let: "Doe"};
+
+obj.let;  // Returns Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-reserved" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br id="target22"><hr><br>
+
+<h2>Object methods</h2>
+<p>The JavaScript <span class="hilight">ES5</span> added a lots of new Object Methods:</p>
+<h2>Object defineProperty()</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Managing Objects</h4>
+</div>
+<pre class="language-javascript"><code>// Create object with an existing object as prototype
+Object.create(parent, donor)
+
+// Adding or changing an object property
+Object.defineProperty(object, property, descriptor)
+
+// Adding or changing object properties
+Object.defineProperties(object, descriptors)
+
+// Accessing Properties
+Object.getOwnPropertyDescriptor(object, property)
+
+// Returns all properties as an array
+Object.getOwnPropertyNames(object)
+
+// Accessing the prototype
+Object.getPrototypeOf(object)
+
+// Returns enumerable properties as an array
+Object.keys(object)</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Protecting Objects</h4>
+</div>
+<pre class="language-javascript"><code>// Prevents adding properties to an object
+Object.preventExtensions(object)
+
+// Returns true if properties can be added to an object
+Object.isExtensible(object)
+
+// Prevents changes of object properties (not values)
+Object.seal(object)
+
+// Returns true if object is sealed
+Object.isSealed(object)
+
+// Prevents any changes to an object
+Object.freeze(object)
+
+// Returns true if object is frozen
+Object.isFrozen(object)</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br id="target23"><hr><br>
+
+<h2>Object defineProperty()</h2>
+<p>The JavaScript <span class="hilight">Object.defineProperty()</span> method helps you to define an object property and/or change a property's value and/or metadata:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an Object:
+var person = {
+  firstName: "John",
+  lastName : "Doe",
+  age : null, 
+};
+
+// Change a Property:
+Object.defineProperty(person, "age", {
+  value: 24,
+  writable : true,
+  enumerable : true,
+  configurable : true
+});
+
+// Enumerate Properties
+x = "";
+for (let i in person) {
+  x += person[i] + "&lt;br&gt;";
+}
+
+// Displaying Properties
+document.getElementById("demo").innerHTML = x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-defineproperty" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target24"><hr><br>
+
+<h2>Function bind()</h2>
+<p>The JavaScript <span class="hilight">bind()</span> method allows an object to borrow a method from another object without copying.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName:"John",
+  lastName: "Doe",
+  fullName: function () {
+    return this.firstName + " " + this.lastName;
+  }
+}
+
+const user = {
+  firstName:"Jane",
+  lastName: "Doe",
+}
+
+let fullName = person.fullName.bind(user);
+
+fullName();  // Returns Jane Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es5-bind" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target25"><hr><br>
+
+<h2>Trailing commas</h2>
+<p>The JavaScript <span class="hilight">ES5</span> allow you to trailing commas in object and array definitions:</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Object Example
+person = {
+  firstName: "John",
+  lastName: " Doe",
+  age: 24,
+}
+
+// Array Example
+points = [
+  "Apple",
+  "Samsung",
+  "Google",
+  "Motorola",
+  "Nokia"
+];</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p class="note"><b>Note:</b> JSON does not allow trailing commas.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-versions.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es6.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

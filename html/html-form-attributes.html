@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Form Attributes - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Form Attributes</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-forms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-form-elements.html">Next &#10095;</a>
+</div>
+
+<p>The different attributes for the HTML <a href="form.html" class="hilight">&lt;form&gt;</a> element.</p>
+
+<br><hr><br>
+
+<p>The Action Attribute</p>
+<p>The <span class="hilight">action</span> attribute contains the URL of the server program that will process the contents of the form.</p>
+<p>Some browsers also might support a mailto URL, which can mail the results to the specified address.</p>
+<p>Otherwise, the delivery of the data in the form is defined by the method attribute.</p>
+<p>This example shows how to use action attribute:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=form-attr-action" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Target Attribute</h2>
+<p>The <a href="form-attr-target.html" class="hilight">target</a> attribute specifies the target frame that will display the results of a form submission.</p>
+<p>In addition to named frames, several special values exist.</p>
+<p>The <span class="hilight">_blank</span> value indicates a new window.</p>
+<p>The <span class="hilight">_parent</span> value indicates the parent frame set containing the source link.</p>
+<p>The <span class="hilight">_self</span> value indicates the frame containing the source link.</p>
+<p>The <span class="hilight">_top</span> value indicates the full browser window.</p>
+<p>The <span class="hilight">frameName</span> value indicates the a iframe.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form target="_blank" action="action.php"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=form-attr-target" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The Method Attribute</h2>
+<p>The <a href="form-attr-method.html" class="hilight">method</a> attribute specifies how form information should be transferred to the server using a particular HTTP method.</p>
+<p>A get value in the attribute specifies that form data should be appended to the URL specified by the action attribute, thus creating a query string. But it imposes a size limitation variation between browser.</p>
+<p>A value of post for this attribute transfers the data of the form in the message body using the HTTP POST method which imposes no data size limitation.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php" method="get"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=form-attr-method" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">POST</span> method must be used when file attachments are used in a form.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>get</td>
+<td>The GET method form data appended to the action URL with a ? separator. Use this method when the form has no side-effects.</td>
+</tr>
+<tr>
+<td>post</td>
+<td>The POST method form data sent as the request body.</td>
+</tr>
+<tr>
+<td>dialog (new)</td>
+<td>When the form is inside a <a href="dialog.html" class="hilight">&lt;dialog&gt;</a>, closes the dialog on submission.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>All &lt;form&gt; Attributes</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+<th style="min-width:300px">Description</th>
+</tr>
+<tr>
+<td><a href="form-attr-accept-charset.html" >accept-charset</a></td>
+<td>characterSet</td>
+<td>Specifies the list of character encodings for input data that must be accepted by the server processing the form.</td>
+</tr>
+<tr>
+<td><a href="form-attr-action.html" >action</a></td>
+<td>URL</td>
+<td><span class="hilight">action</span> attribute contains the URL of the server program that will process the contents of the form.</td>
+</tr>
+<tr>
+<td><a href="form-attr-autocomplete.html" >autocomplete</a></td>
+<td>on<br>off</td>
+<td><span class="hilight">autocomplete</span> attribute, will automatically finish filling in information that the user has previously input into an input field.</td>
+</tr>
+<tr>
+<td><a href="form-attr-enctype.html" >enctype</a></td>
+<td>application/x-www-form-urlencoded<br>multipart/form-data<br>text/plain</td>
+<td><span class="hilight">enctype</span> attribute specifies how form data should be encoded before being sent to the server.</p>
+</tr>
+<tr>
+<td><a href="form-attr-method.html" >method</a></td>
+<td>get<br>post</td>
+<td><span class="hilight">method</span> attribute specifies how form information should be transferred to the server using a particular HTTP method.</td>
+</tr>
+<tr>
+<td><a href="form-attr-name.html" >name</a></td>
+<td>text</td>
+<td><span class="hilight">name</span> attribute specifies a name for the form and was traditionally used by JavaScript or other client-side programming technologies to reference forms and their contained elements.</td>
+</tr>
+<tr>
+<td><a href="form-attr-novalidate.html" >novalidate</a></td>
+<td>novalidate</td>
+<td><span class="hilight">novalidate</span> is Boolean attribute determines whether or not form validation should be applied on the elements within.</td>
+</tr>
+<tr>
+<td><a href="form-attr-rel.html" >rel</a></td>
+<td>external<br>help<br>license<br>next<br>nofollow<br>noopener<br>noreferrer<br>opener<br>prev<br>search</td>
+<td>Specifies the relationship between a linked resource and the current document</td>
+</tr>
+<tr>
+<td><a href="form-attr-target.html" >target</a></td>
+<td>_blank<br>_self<br>_parent<br>_top</td>
+<td><span class="hilight">target</span> attribute specifies the target frame that will 
+display the results of a form submission.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="html-forms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-form-elements.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

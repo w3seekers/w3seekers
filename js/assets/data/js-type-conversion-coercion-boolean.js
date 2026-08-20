@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>Type Conversion</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script> ',
+'document.getElementById("demo").innerHTML = ',
+'("2" - true) + "<br>" +',
+'(2 + true) + "<br>" +',
+'(2 - false) + "<br>" +',
+'(2 + false);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Library jQuery Introduction - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Library jQuery Introduction</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-geolocation-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-jquery-selectors.html">Next &#10095;</a>
+</div><br>
+
+<p><span class="hilight">jQuery</span> is a classic JavaScript library that’s fast, light-weight, and feature-rich.</p>
+<p>It was built in <span class="hilight">2006</span> by <span class="hilight">John Resig</span> at BarCamp NYC.</p>
+<p><span class="hilight">jQuery</span> is free and open-source software with a license from <span class="hilight">MIT</span> (<b>M</b>assachusetts <b>I</b>nstitute of <b>T</b>echnology).</p>
+<p>It makes things simpler for HTML document manipulation and traversal, animation, event handling, and Ajax.</p>
+<p>Some estimation say almost 3/4 th sites use jQuery.</p>
+<p>For more than 10 years, jQuery has been the most popular JavaScript library in the world, but after JavaScript <a href="js-es5.html" class="hilight">ES5</a> (2009), most of the jQuery utilities can be solved with a few lines of standard JavaScript:</p>
+
+<br><hr><br>
+
+<h2>Standard jQuery Syntax</h2>
+<p>A <span class="hilight">jQuery</span> statement typically starts with the dollar sign <span class="hilight">$</span> and ends with a semicolon <span class="hilight">;</span>:</p>
+<pre class="language-javascript"><code>$(document).ready(function() {
+  // jQuery code
+});</code></pre>
+<p>The following example show how to use jQuery:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>$(document).ready(function() {
+  $("#demo").text("Hello jQuery!");
+});</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-intro" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<ul>
+<li>The dollar sign <span class="hilight">$</span> is just an alias for jQuery.</li>
+<li>The <span class="hilight">$(document).ready(handler);</span> — This statement is typically known as ready event.</li>
+<li><span class="hilight">handler</span> (function()) - Where the handler is basically a function that is passed to the <span class="hilight">ready()</span> method to be executed safely as soon as the document is ready to be manipulated.</li>
+</ul>
+<p class="note"><b>Note:</b> The <span class="hilight">jQuery</span> code will be executed after document is loaded.</p>
+
+<h3>Shorthand Syntax:</h3>
+<p>The following example load jQuery code like JavaScript (top to bottom):</p>
+<pre class="language-javascript"><code>$(function(){
+  // jQuery code
+});</code></pre>
+<p>The following example show how to use shorthand jQuery syntax:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>$(function() {
+  $("#demo").text("Hello jQuery!");
+});</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-intro-shorthand" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>How to Use?</h2>
+<p>The jQuery library is typically distributed as a single JavaScript file that defines all its interfaces, including DOM, Events, and Ajax functions.</p>
+<p>jQuery has a content delivery network (CDN).</p>
+<p>Using the library locally (from the same server that hosts the Web page):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>&lt;script src="jquery-3.6.1.min.js"&gt;&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-intro" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using the library from jQuery's public CDN:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script src="https://code.jquery.com/jquery-3.6.1.min.js"&gt;&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-jquery-intro-jquery" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>The following are the <span class="hilight">jQuery</span> released versions:
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Initial release</th>
+<th>Latest update</th>
+<th>Minified size (in KB)</th>
+<th>Additional notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>August 26, 2006</td>
+<td> </td>
+<td> </td>
+<td>First stable release</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>January 14, 2007</td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>September 10, 2007</td>
+<td>1.2.6</td>
+<td>54.5</td>
+<td> </td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>January 14, 2009</td>
+<td>1.3.2</td>
+<td>55.9</td>
+<td>Sizzle Selector Engine introduced into core</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td>January 14, 2010</td>
+<td>1.4.4</td>
+<td>76.7</td>
+<td> </td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>January 31, 2011</td>
+<td>1.5.2</td>
+<td>83.9</td>
+<td>Deferred callback management, ajax module rewrite</td>
+</tr>
+<tr>
+<td>1.6</td>
+<td>May 3, 2011</td>
+<td>1.6.4 (September 12, 2011)</td>
+<td>89.5</td>
+<td>Significant performance improvements to the attr() and val() functions</td>
+</tr>
+<tr>
+<td>1.7</td>
+<td>November 3, 2011</td>
+<td>1.7.2 (March 21, 2012)</td>
+<td>92.6</td>
+<td>New Event APIs: .on() and .off(), while the old APIs are still supported.</td>
+</tr>
+<tr>
+<td>1.8</td>
+<td>August 9, 2012</td>
+<td>1.8.3 (November 13, 2012)</td>
+<td>91.4</td>
+<td>Sizzle Selector Engine rewritten, improved animations and $(html, props) flexibility.</td>
+</tr>
+<tr>
+<td>1.9</td>
+<td>January 15, 2013</td>
+<td>1.9.1 (February 4, 2013)</td>
+<td>90.5</td>
+<td>Removal of deprecated interfaces and code cleanup</td>
+</tr>
+<tr>
+<td>1.10</td>
+<td>May 24, 2013</td>
+<td>1.10.2 (July 3, 2013)</td>
+<td>90.9</td>
+<td>Incorporated bug fixes and differences reported from both the 1.9 and 2.0 beta cycles</td>
+</tr>
+<tr>
+<td>1.11</td>
+<td>January 24, 2014</td>
+<td>1.11.3 (April 28, 2015)</td>
+<td>93.7</td>
+<td> </td>
+</tr>
+<tr>
+<td>1.12</td>
+<td>January 8, 2016</td>
+<td>1.12.4 (May 20, 2016)</td>
+<td>94.9</td>
+<td> </td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>April 18, 2013</td>
+<td>2.0.3 (July 3, 2013)</td>
+<td>81.7</td>
+<td>Dropped IE 6–8 support for performance improvements and reduction in filesize</td>
+</tr>
+<tr>
+<td>2.1</td>
+<td>January 24, 2014</td>
+<td>2.1.4 (April 28, 2015)</td>
+<td>82.4</td>
+<td> </td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>January 8, 2016</td>
+<td>2.2.4 (May 20, 2016)</td>
+<td>83.6</td>
+<td> </td>
+</tr>
+<tr>
+<td>3.0</td>
+<td>June 9, 2016</td>
+<td>3.0.0 (June 9, 2016)</td>
+<td>84.3</td>
+<td>Promises/A+ support for Deferreds, $.ajax and $.when, .data() HTML5-compatible</td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>July 7, 2016</td>
+<td>3.1.1 (September 23, 2016)</td>
+<td>84.7</td>
+<td>jQuery.readyException added, ready handler errors are now not silenced</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>March 16, 2017</td>
+<td>3.2.1 (March 20, 2017)</td>
+<td>84.6</td>
+<td>Added support for retrieving contents of &lt;template&gt; elements, and deprecation of various old methods.</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>January 19, 2018</td>
+<td>3.3.1 (January 20, 2018)</td>
+<td>84.9</td>
+<td>Deprecation of old functions, functions that accept classes now also support them in array format.</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>April 10, 2019</td>
+<td>3.4.1 (May 1, 2019)</td>
+<td>86.1</td>
+<td>Performance improvements, nonce and nomodule support, fixes for radio elements, a minor security fix.</td>
+</tr>
+<tr>
+<td>3.5</td>
+<td>April 10, 2020</td>
+<td>3.5.1 (May 4, 2020)</td>
+<td>87.4</td>
+<td>Security fixes, .even() &amp; .odd() methods, jQuery.trim deprecated</td>
+</tr>
+<tr>
+<td>3.6</td>
+<td>March 2, 2021</td>
+<td>3.6.1 (August 26, 2022)</td>
+<td>87.6</td>
+<td>Bug fixes, return JSON when there is a JSONP error</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="note"><b>Note:</b> In this tutorial we are using <span class="hilight">3.6.1</span> version.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-geolocation-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-jquery-selectors.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

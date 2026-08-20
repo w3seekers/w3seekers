@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;canvas&gt; (Canvas for Drawing) tag</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+
+<h1>HTML &lt;canvas&gt; (Canvas for Drawing) Tag</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="button.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="caption.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;canvas id="myCanvas"&gt;
+Your browser does not support the canvas tag.
+&lt;/canvas&gt;
+
+&lt;script&gt;
+let canvas = document.getElementById("myCanvas");
+let context = canvas.getContext("2d");
+context.fillStyle = "red";
+context.fillRect(0, 0, 100, 100);
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=canvas" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">&lt;canvas&gt;</span> (Canvas for Drawing) element defines a region in the document to be used as a bitmap canvas where script (usually <span class="hilight">JavaScript</span>) code can be used to render graphics interactively.</p>
+<h2>Note:</h2>
+<ul>
+<li>Before Firefox 5, the canvas width and height were signed integers instead of unsigned integers.
+</li>
+<li>Prior to Firefox 6, a <span class="hilight">&lt;canvas&gt;</span> element with a zero width or height would be rendered as if it had default dimensions.
+</li>
+<li>Before Firefox 12, if JavaScript is disabled, the <span class="hilight">&lt;canvas&gt;</span> element was being rendered instead of showing the fallback content as per the specification. Since then, the fallback content is rendered instead.
+</li>
+<li>Although early versions of Apple's Safari browser don't require the closing tag, the specification indicates that it is required, so you should be sure to include it for broadest compatibility. Versions of Safari prior to version 2 will render the content of the fallback in addition to the canvas itself unless you use CSS tricks to mask it.
+</li>
+</ul>
+
+<h2>Maximum canvas size:</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Browser</th>
+<th>Maximum height</th>
+<th>Maximum width</th>
+<th>Maximum area</th>
+</tr>
+<tr>
+<td>Chrome</td>
+<td>32,767 pixels</td>
+<td>32,767 pixels</td>
+<td>268,435,456 pixels (i.e., 16,384 x 16,384)</td>
+</tr>
+<tr>
+<td>Edge</td>
+<td>32,767 pixels</td>
+<td>32,767 pixels</td>
+<td>268,435,456 pixels (i.e., 16,384 x 16,384)</td>
+</tr>
+<tr>
+<td>Firefox</td>
+<td>32,767 pixels</td>
+<td>32,767 pixels</td>
+<td>472,907,776 pixels (i.e., 22,528 x 20,992)</td>
+</tr>
+<tr>
+<td>IE</td>
+<td>8,192 pixels</td>
+<td>8,192 pixels</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Safari</td>
+<td>32,767 pixels</td>
+<td>32,767 pixels</td>
+<td>268,435,456 pixels (i.e., 16,384 x 16,384)</td>
+</tr>
+</table>
+</div>
+
+<p class="Versioninfo"><strong>Version:</strong> HTML5</p>
+<hr>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>&lt;canvas&gt; &lt;/canvas&gt;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Attributes</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="canvas-attr-height.html" >height</a></td>
+<td>pixels</td>
+<td>Sets the height of the canvas. (Default value is 150)
+</td>
+</tr>
+<tr>
+<td><a href="canvas-attr-width.html" >width</a></td>
+<td>pixels</td>
+<td>Sets the width of the canvas. (Default value is 300)</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Global Attributes</h2>
+<p><span class="hilight">&lt;canvas&gt;</span> element also supports the <a href="reference-global-attributes.html" >Global Attributes in HTML</a>.</p>
+<hr>
+<h2>Event Attributes</h2>
+<p><span class="hilight">&lt;canvas&gt;</span> element also supports the <a href="reference-event-attributes.html" >Event Attributes in HTML</a>.</p>
+<hr>
+<h2>More Examples</h2>
+<p>Create transparency</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;canvas id="myCanvas"&gt;
+  Your browser does not support the canvas tag.
+&lt;/canvas&gt;
+
+&lt;script&gt;
+let c = document.getElementById("myCanvas");
+let context = c.getContext("2d");
+context.fillStyle = "red";
+context.fillRect(40, 40, 100, 50);
+
+/*Transparency*/
+context.globalAlpha = 0.2;
+context.fillStyle = "green";
+context.fillRect(70, 70, 100, 50);
+context.fillStyle = "yellow";
+context.fillRect(100, 100, 100, 50);
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=canvas2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Create stroke</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;canvas id="myCanvas"&gt;
+  Your browser does not support the canvas tag.
+&lt;/canvas&gt;
+
+&lt;script type="text/javascript"&gt;
+let canvas = document.getElementById("myCanvas");
+let context = canvas.getContext("2d");
+
+context.moveTo(0, 100);
+context.lineTo(100, 0);
+context.stroke();
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=canvas3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><hr><br>
+
+<h2>By Default CSS Value(s)</h2>
+<p>Most of the browsers will display the <span class="hilight">&lt;canvas&gt;</span> element with the following by default value(s)</a>
+<div class="codebox">
+<div class="codebox-header">
+<!--h4>Example</h4-->
+</div>
+<pre class="language-css"><code>canvas {
+	height: 150px;
+	width: 300px;
+}</code></pre>
+<div class="codebox-footer">
+<!--a href="editor.html?example=comment" target="_blank" class="try-btn" >Try this code &#10095;</a-->
+</div>
+</div>
+<br><hr><br>
+<div class="relatedTags">
+<h2>Related Tags:</h2>
+<a href="noscript.html" >&lt;noscript&gt;</a> and
+<a href="script.html" >&lt;script&gt;</a>
+<p>See <a href="reference-canvas.html" class="hilight">Canvas Reference</a>.</p>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="button.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="caption.html">Next &#10095;</a>
+</div>
+<script type="text/javascript">
+var browsersup = [{
+"Browsers": "<span class='hilight'>&lt;canvas&gt;</span>",
+"Chrome": "1",
+"Chrome Android": "18",
+"Edge": "12",
+"Firefox": "1.5",
+"Firefox Android": "4",
+"IE": "9",
+"Opera": "9",
+"Opera Android": "10.1",
+"Safari": "2",
+"Safari IOS": "1",
+"Samsung Internet Android": "1.0",
+"Webview Android": "37",
+}]
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}]
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

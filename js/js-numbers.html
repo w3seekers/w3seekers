@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Numbers - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Numbers</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-string-search.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-number-methods.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript supports <span class="hilight">integer</span> and <span class="hilight">floating</span> numbers that can be represented in decimal, hexadecimal or octal notation.</p>
+<p>JavaScript numbers are always <span class="hilight">64-bit</span> floating point.</p>
+<p>JavaScript numbers are always stored as double precision floating point numbers, following the international IEEE 754 standard.</p>
+<p>Unlike in some other programming languages, you don't have to specifically declare for integer or floating values using <span class="hilight">int</span>, <span class="hilight">float</span>, etc.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 5;     // without decimals
+let y = 5.25;  // with decimals</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use exponential notation e to include too large or too small numbers:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 6e9;   //6000000000
+let y = 6e-5;  // 0.00006</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-exponential-notation" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Number Accuracy</h2>
+<p>The <span class="hilight">Integers</span> are accurate up to 15 digits.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 999999999999999;   // x will be 999999999999999
+let y = 9999999999999999;  // y will be 10000000000000000</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-integer-accuracy" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The maximum number of decimals is <span class="hilight">17</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 0.9999999999999999;   // x will be 0.9999999999999999
+let y = 0.99999999999999999;  // y will be 1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-integer-accuracy-decimals" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Number with Operators</h2>
+<p>When operators is used with numbers, it is used to add the numbers:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2 + 3;  // result: 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you use a number and a string, the result will be a string concatenation:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "2" + 3;  // result: 23
+
+// typeof x will be string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-single-number" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you use two strings, the result will be a string concatenation:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "2" + "3";  // result: 23
+
+// typeof x will be string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-double-number" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>What if 3 values is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+let z = "5";
+
+x + y + z;  // Result: 55
+
+// typeof x will be string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-three-number" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>What if you concatenate numbers with string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+let z = "Result: " + x + y;
+
+z;  // Result: Result: 23
+
+// typeof x will be string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-mistake" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 3;
+let z = x + y + " :Result";
+
+z;  // Result: 5 :Result 
+
+// typeof x will be string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-mistake-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>When a numeric string is used with <span class="hilight">/</span> and <span class="hilight">*</span> numeric operations, the numeric string is converted to a number.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "10";
+let y = "2";
+let z = x / y;
+
+z;  // Result: 5
+
+// typeof x will be number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-divide" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "10";
+let y = "2";
+let z = x * y;
+
+z;  // Result: 20
+
+// typeof x will be number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-operators-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript NaN</h2>
+<p>In JavaScript, <span class="hilight">NaN</span>(Not a Number) is a keyword that indicates that the value is not a number, performing arithmetic operations (except + ) to numeric value with string results in NaN:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 10;
+let y = "Hello";
+let z = x - y;
+
+z;  // Result: NaN
+
+z;  // typeof is number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-nan" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript built-in function <span class="hilight">isNaN()</span> can be used to find if a value is a number.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 10;
+let y = "Hello";
+let z = x - y;
+
+isNaN(z);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-isnan" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you use NaN in a mathematical operation, the result will also be NaN:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = NaN;
+let y = 10;
+let z = x - y;
+
+z;  // Result: NaN</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-nan-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Infinity</h2>
+<p>If calculation is done that exceeds the largest (or smallest) possible number it will return Infinity/-Infinity:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2 / 0;
+
+x;  // Result: Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-infinity" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = -2 / 0;
+
+x;  // Result: -Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-infinity-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = -2 / 0;
+
+x;  // Result: -Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-infinity-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<p>Infinity values data type:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = -2 / 0;
+
+typeof x;  // number</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-infinity-typeof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript BigInt</h2>
+<p>The <span class="hilight">BigInt</span> was introduced in the ECMAScript 2020 version of JavaScript.</p>
+<p>Number type can only represent numbers less than (253 - 1) and more than -(253 - 1).</p>
+<p>If you need to use a larger number than that, you can use the <span class="hilight">BigInt</span> data type.</p>
+<p>A BigInt number is created by appending <span class="hilight">n</span> to the end of an integer:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// BigInt value
+let x = 87747590n;
+
+// Adding big integers
+let y = x + 5n;
+
+y;  // Result: 87747595</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-bigint" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Precision Problems</h2>
+<p>The JavaScript operations on floating-point numbers results in some unexpected results.</p>
+<p>If mathematical operation is <span class="hilight">0.2 + 0.7</span> answer should be <span class="hilight">0.9</span> instead of <span class="hilight">0.8999999999999999</span>.</p>
+<p>This error occurs because in JavaScript, numbers are stored in binary form to represent decimal digits internally.</p>
+<p>And decimal numbers can't be represented in binary form exactly:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 0.2 + 0.7;
+
+x;  // Result: 0.8999999999999999</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-precision" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To solve the above problem, you can do something like this:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = (0.2 * 10 + 0.7 * 10) / 10;
+
+x; // Result: 0.9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-precision-solution" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Or you can also use the <span class="hilight">toFixed()</span> JavaScript inbuilt method, <span class="hilight">toFixed(1)</span> - rounds up the decimal number to one decimal values:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 0.2 + 0.7;
+
+x.toFixed(1);  // Result 0.9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-precision-solution-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Number Objects</h2>
+<p>You can also create numbers using the <span class="hilight">new</span> keyword.</p>
+<p>It is recommended to avoid using number objects. Using number objects slows down the program.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// creating a number object
+let x = new Number(3);
+
+typeof x; // Result: object</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-objects" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-string-search.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-number-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

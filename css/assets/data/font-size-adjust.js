@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  font-family: Arial, sans-serif;',
+'  font-size-adjust: 0.6;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The font-size-adjust Property</h1>',
+'',
+'<p class="example">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Loops</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let i = 5;',
+'for (let i = 0; i < 10; i++) {',
+'  // loop statements',
+'}',
+'document.getElementById("demo").innerHTML = i;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

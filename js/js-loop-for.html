@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Loop For - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Loop For</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-switch.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-loop-for-in.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, Loops are used to repeat a block of code.</p>
+<p>Loop are used to automate the repetitive tasks within a program to save the time and effort.</p>
+<p>If you want to display list of array then you can use a loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Nokia"];
+
+let x = "";
+let i = 0;
+for (i; i &lt; mobiles.length; i++) {
+  x += mobiles[i] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loops" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>JavaScript now supports five different types of loops:</p>
+<ul>
+<li><span class="hilight">for</span> — loops through a block of code until the counter reaches a specified number.</li>
+<li><span class="hilight">for/in</span> — loops through the properties of an object.</li>
+<li><span class="hilight">for/of</span> — loops over iterable objects such as arrays, strings, etc.</li>
+<li><span class="hilight">while</span> — loops through a block of code as long as the condition specified evaluates to true.</li>
+<li><span class="hilight">do/while</span> — loops through a block of code once; then the condition is evaluated. If the condition is true, the statement is repeated as long as the specified condition is true.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>The For Loop</h2>
+<p>JavaScript <span class="hilight">for</span> loop statement create with 3 optional expressions:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>for (initialization; condition; postIteration) {
+  // statements
+}</code></pre>
+<ul>
+<li><span class="hilight">initialization</span> - Initializes and/or declares variables and executes only once.</li>
+<li><span class="hilight">condition</span> - defines the condition for executing the code block.
+<ul>
+<li>If the condition is <span class="hilight">true</span>, the block of code inside of the for loop is executed.</li>
+<li>If the condition is <span class="hilight">false</span>, the for loop is terminated.</li>
+</ul></li>
+<li><span class="hilight">postIteration</span> - updates the value of initialization when the condition is true.</li>
+</ul>
+<p>The following is the JavaScript for loop flow diagram:</p>
+<img src="js-loop-for.png" alt="Flowchart of JavaScript for loop diagram">
+<p></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let i = 1;
+
+for (i; i <= 5; i++) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>From the example above, how program works:</p>
+<ul>
+<li><span class="hilight">initialization</span> sets a variable before the loop starts (let i = 1).</li>
+<li><span class="hilight">condition</span> defines the condition for the loop to run (i must be less and equal to 5).</li>
+<li><span class="hilight">postIteration</span> increases a value (i++) each time the code block in the loop has been executed.</li>
+</ul>
+
+<div class="overflow">
+<table>
+<tr>
+<th>Iteration</th>
+<th>Variable</th>
+<th>Condition: i <= i</th>
+<td>Output</td>
+</tr>
+<tr>
+<td>1</td>
+<td>i <= 1</td>
+<td>true</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>i <= 2</td>
+<td>true</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>i <= 3</td>
+<td>true</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>i <= 4</td>
+<td>true</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>i <= 5</td>
+<td>true</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>i <= 5</td>
+<td>false</td>
+<td>terminated</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h3 class="hilight">initialization</h3>
+<p>The initialization is used to initialize the variable used in the loop (let i = 0).</p>
+<p>initialization is optional, JavaScript code still works.</p>
+<p>You can initiate many values in initialization separated by comma (<span class="hilight">,</span>):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>for (let i = 0, len = mobiles.length; i &lt; len; i++) { 
+  x += mobiles[i] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also initial value initialization when your values are set before the loop starts:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = ""
+let i = 0;
+len = mobiles.length;
+
+for (i; i &lt; len; i++) { 
+  x += mobiles[i] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also omit initialization when your values are set before the loop starts:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = ""
+let i = 0;
+len = mobiles.length;
+
+for (; i &lt; len; i++) { 
+  x += mobiles[i] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> Don't forgot to add semicolon <span class="hilight">;</span>.</p>
+
+<br><hr><br>
+
+<h3 class="hilight">condition</h3>
+<p>The condition is used to evaluate the condition of the initial variable, and condition is also optional.</p>
+<p>If condition returns <span class="hilight">true</span>, the loop will start over again and again. If it returns <span class="hilight">false</span>, the loop will be terminated.</p>
+<p>If condition is omited, than you must provide a break inside the loop. Otherwise the loop will be infinite and browser will crash.</p>
+<p>You will learn more breaks in a <a href="js-break.html" class="hilight">JavaScript Break</a> chapter of this tutorial.</p>
+
+<br><hr><br>
+
+<h3 class="hilight">postIteration</h3>
+<p>The postIteration increments the value of the initial variable and postIteration is also optional.</p>
+<p>The postIteration can do anything like negative increment (i--), positive increment (i = i + 15), or anything else.</p>
+<p>If postIteration is omitted than you increment your values inside the loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>for (i; i &lt; len;) { 
+  x += mobiles[i] + "&lt;br&gt;";
+  i++;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-for-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> Don't forgot to add semicolon <span class="hilight">;</span>.</p>
+
+<br><hr><br>
+
+<h2>Loop Scope</h2>
+<p>Using var, the variable declared in the loop redeclares the variable outside the loop.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var i = 5;
+for (var i = 0; i &lt; 10; i++) {
+  // loop statements
+}
+
+// Here i is 10;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-scope-var" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using <span class="hilight">let</span>, the variable declared in the loop does not redeclare the variable outside the loop.</p>
+<p>If let variable is used the declared value will only be within the loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let i = 5;
+for (let i = 0; i &lt; 10; i++) {
+  // loop statements
+}
+
+// Here i is 5;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-scope-let" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Infinite Loops</h2>
+<p>If the condition is always true which will then run the code for infinite times.</p>
+<p>If the for loop is infinite than it runs forever until memory is full / browser crash.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let i = 1;
+
+for (i; i > 0; i++) {
+  x += i + "<br>";
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<h2>For In</h2>
+<p>You will learn more about <span class="hilight">for in</span> loop in <a href="js-loop-for-in.html" class="hilight">JavaScript Loop For In</a> chapter (next chapter) of this tutorial.</p>
+
+<h2>For Of</h2>
+<p>You will learn more about <span class="hilight">for of</span> loop in <a href="js-loop-for-of.html" class="hilight">JavaScript Loop For Of</a> chapter (next chapter) of this tutorial.</p>
+
+<h2>While and Do While</h2>
+<p>You will learn more about <span class="hilight">while</span> loop and <span class="hilight">do while</span> loop in <a href="js-loop-while.html" class="hilight">JavaScript Loop while</a> chapter (next chapter) of this tutorial.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-switch.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-loop-for-in.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

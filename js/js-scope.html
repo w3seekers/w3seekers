@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Scope - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Scope</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-errors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-hoisting.html">Next &#10095;</a>
+</div><br>
+
+<p>Scope means that the availability of variables (<span class="hilight">var</span>, <span class="hilight">let</span> or <span class="hilight">const</span>) and functions in certain parts of the code.</p>
+<p>In JavaScript, a variable has two types of scope:</p>
+<ul>
+<li><span class="hilight">Global Scope</span></li>
+<li><span class="hilight">Local Scope</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>Global Scope</h2>
+<p>A variable declared outside the block or outside of a function is considered a global scope variable.</p>
+<p>The following are some examples of global variable scope:</p>
+<h3><span class="hilight">var</span> scope:</h3>
+<pre class="language-javascript"><code>var x = 1;
+// x can be used here
+{
+  // x can be used here
+}
+// x can be used here</code></pre>
+<h3><span class="hilight">let</span> scope:</h3>
+<pre class="language-javascript"><code>let x = 1;
+// x can be used here
+{
+  // x can be used here
+}
+// x can be used here</code></pre>
+<h3><span class="hilight">const</span> scope:</h3>
+<pre class="language-javascript"><code>const x = 1;
+// x can be used here
+{
+  // x can be used here
+}
+// x can be used here</code></pre>
+<p></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+function myFunction() {
+  x; // Here x is Hello World!
+}
+
+myFunction();
+
+x; // Here also x is Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-scope" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The value of a global variable can be changed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+function myFunction() {
+  let x = "Hello Earth!";
+  x;  // Here x is Hello Earth!
+}
+myFunction();
+
+x;  // Here also x is Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-scope-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>JavaScript work(executed) from top to bottom so value can be different, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+function myFunction() {
+  let x = "Hello Earth!";
+  x;  // Here x is Hello Earth!
+}
+
+x;// Here x is Hello World!
+
+myFunction();
+
+x;  // Here x is Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-scope-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Local Scope</h2>
+<p>If variables declared inside the <span class="hilight">block</span> or <span class="hilight">function</span> are local scopes.</p>
+<p>The following are some examples of local variable scope:</p>
+<h3><span class="hilight">var</span> scope:</h3>
+<pre class="language-javascript"><code>// x can not be used here (JavaScript executed from to to bottom)
+{
+  var x = 1;
+  // x can be used here
+}
+// x can be used here</code></pre>
+<h3><span class="hilight">let</span> scope:</h3>
+<pre class="language-javascript"><code>// x can not be used here
+{
+  let x = 1;
+  // x can be used here
+}
+// x can not be used here</code></pre>
+<h3><span class="hilight">const</span> scope:</h3>
+<pre class="language-javascript"><code>// x can not be used here
+{
+  const x = 1;
+  // x can be used here
+}
+// x can not be used here</code></pre>
+<p></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+x; // Here x is Hello World!
+
+function myFunction() {
+  let x = "Hello Earth!";
+  x; // Here x is Hello Earth!
+}
+
+x; // Here x is Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-scope-local" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Function Scope</h2>
+<p>In JavaScript, each function creates a new scope.</p>
+<p><b>Note:</b> Variables defined inside a function are not accessible (visible) from outside the function.</p>
+<p>Variables declared with var, let and const are quite similar when declared inside a function.</p>
+<p>The following are some examples of function scopes:</p>
+<h3><span class="hilight">var</span> scope:</h3>
+<pre class="language-javascript"><code>// Here x can not be accessed
+function myFunction() {
+  var x = "Hello World!";
+  // Here x can be accessed
+}
+// Here x can not be accessed</code></pre>
+
+<h3><span class="hilight">let</span> scope:</h3>
+<pre class="language-javascript"><code>// Here x can not be accessed
+function myFunction() {
+  let x = "Hello World!";
+  // Here x can be accessed
+}
+// Here x can not be accessed</code></pre>
+<h3><span class="hilight">const</span> scope:</h3>
+<pre class="language-javascript"><code>// Here x can not be accessed
+function myFunction() {
+  const x = "Hello World!";
+  // Here x can be accessed
+}
+// Here x can not be accessed</code></pre>
+
+<br><hr><br>
+
+<h2>Automatically Global</h2>
+<p>If value assigned without variables it will automatically become a <span class="hilight">GLOBAL</span> variable.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>myFunction()
+// Here x can be accessed
+
+function myFunction() {
+  x = "Hello Earth!";
+  x;  // Here x can be accessed
+}
+
+x;  // Here x can be accessed</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-scope-automatically" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> Do NOT create global variables unless you intend to.</p>
+
+<br><hr><br>
+
+<h2>Strict Mode</h2>
+<p>In JavaScript, using <span class="hilight">Strict Mode</span> will prevent undeclared variables not become automatically global, and all modern browsers support running JavaScript in <span class="hilight">Strict Mode</span>.</p>
+<p>You will learn more about how to use strict mode in a later chapter of this tutorial.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-errors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-hoisting.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

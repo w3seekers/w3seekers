@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Forms</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Forms</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-attribute-selectors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-counters.html">Next &#10095;</a>
+</div><br>
+
+<p>Properly coded HTML and CSS can transform the boring look of an HTML form into a professional one.</p>
+
+<style>
+.livedemo input[type=text], .submit {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.livedemo .submit {
+  text-decoration:none;
+  width: 100%;
+  background-color: #1A73E8;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  text-align: center;
+}
+
+.livedemo .submit:hover {
+  background-color: black;
+}
+
+.livedemo {
+  border-radius: 5px;
+  background-color: #f1f1f1;
+  padding: 16px 32px;
+}
+</style>
+<div class="livedemo">
+  <label for="fname">First Name:</label>
+  <input type="text" id="fname" name="firstname" placeholder="First Name">
+  
+  <label for="lname">Last Name:</label>
+  <input type="text" id="lname" name="lastname" placeholder="Last Name">
+  
+  <a target="_blank" href="editor.html?example=css-forms" class="submit" >Try this code ❯</a>
+</div>
+
+<br><hr><br>
+
+<h2>Input Field</h2>
+<p>Setting <span class="hilight">width</span> property to 100%:</p>
+<label for="fname">First Name:</label>
+<input style="width: 100%" placeholder="First Name">
+<label for="lname">Last Name:</label>
+<input style="width: 100%" placeholder="Last Name">
+<input type="submit" style="width: 100%" value="Submit">
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input {
+  width: 100%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>For more information see all <a class="hilight" href="/html/input-attr-type.html" >input types</a>.</p>
+
+<br><hr><br>
+
+<h2>Padding Input</h2>
+<p>The padding property is used to add space inside the text field.</p>
+<p>The <span class="hilight">box-sizing: border-box;</span> the padding and borders are included in the total width and height of the elements.</p>
+<label for="fname">First Name:</label>
+<input style="width:100%;padding:16px" placeholder="First Name">
+<label for="lname">Last Name:</label>
+<input style="width:100%;padding:16px" placeholder="Last Name">
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=text] {
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-padding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Border and Border Radius Input</h2>
+<p>The <span class="hilight">border</span> property is used to change the border size and color, and the <span class="hilight">border-radius</span> property is used to create rounded corners:</p>
+<label for="fname">First Name:</label>
+<input style="width:100%;padding:16px;border:4px solid red;border-radius:8px;" placeholder="First Name">
+<label for="lname">Last Name:</label>
+<input style="width:100%;padding:16px;border:4px solid red;border-radius:8px;" placeholder="Last Name">
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=text] {
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  border: 4px solid red;
+  border-radius: 8px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-border" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Background Color Input</h2>
+<p>The <span class="hilight">background-color</span> property is used to add a background color to the input, and the <span class="hilight">color</span> property is used to change the text color:</p>
+<label for="fname">First Name:</label>
+<input style="width:100%;padding:16px;border:none;background-color:#1A73E8;color:white;" placeholder="First Name" value="John">
+<label for="lname">Last Name:</label>
+<input style="width:100%;padding:16px;border:none;background-color:#1A73E8;color:white;" placeholder="Last Name" value="Doe">
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=text] {
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  border: none;
+  background-color: #1A73E8;
+  color: white;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-background-color" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>:focus Input Selector</h2>
+<p>By using the <span class="hilight">:focus</span> selector you can change input field look it element is focused:</p>
+<style type="text/css">
+.livedemo2:focus {background-color:#1A73E8;color:white;}
+</style>
+<label for="fname">First Name:</label>
+<input class="livedemo2" style="width:100%;padding:16px;" placeholder="First Name" value="John">
+<label for="lname">Last Name:</label>
+<input class="livedemo2" style="width:100%;padding:16px;" placeholder="Last Name" value="Doe">
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=text]:focus {
+  background-color: #1A73E8;
+  color: white;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-focus" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><br>
+<style type="text/css">
+.livedemo3 {border: 3px solid #eee;}
+.livedemo3:focus {border: 3px solid #1A73E8;}
+</style>
+<label for="fname">First Name:</label>
+<input class="livedemo3" style="width:100%;padding:16px;outline:none" placeholder="First Name" value="John">
+<label for="lname">Last Name:</label>
+<input class="livedemo3" style="width:100%;padding:16px;outline:none" placeholder="Last Name" value="Doe">
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=text]:focus {
+  border: 3px solid #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-focus-border" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Styling Input Buttons</h2>
+<p>You can customize input buttons using CSS:</p>
+<div class="livedemo">
+<a target="_blank" href="Javascript:void(0)" class="submit" >Submit</a>
+</div><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=submit] {
+  width: 100%;
+  background-color: #1A73E8;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+}
+
+input[type=submit]:hover {
+  background-color: black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Styling Textarea</h2>
+<p>You can customize textarea using CSS and the <span class="hilight">resize</span> property to prevent textareas from being resized.</p>
+<p><span class="hilight">outline</span> property is used to remove browser default outline on focus.</p>
+<style>
+.livedemo4 textarea {
+  width: 100%;
+  height: 150px;
+  padding: 16px;
+  box-sizing: border-box;
+  border: 2px solid #eee;
+  border-radius: 4px;
+  background-color: #f1f1f1;
+  resize: none;
+  outline: none;
+}
+
+.livedemo4 textarea:focus {
+  border: 2px solid #1A73E8
+}
+</style>
+<div class="livedemo4">
+<textarea placeholder="Text here"></textarea>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>textarea {
+  width: 100%;
+  height: 150px;
+  padding: 16px;
+  box-sizing: border-box;
+  border: 2px solid #eee;
+  border-radius: 4px;
+  background-color: #f1f1f1;
+  resize: none;
+  outline: none;
+}
+
+textarea:focus {
+  border: 2px solid #1A73E8
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-textarea" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Setting icon/image to Input</h2>
+<p>You can set icon inside the input by using the <span class="hilight">background-image</span> property and <span class="hilight">position</span> it with the <span class="hilight">background-position</span> property.</p>
+
+<input style="width: 100%;
+box-sizing: border-box;
+border: 2px solid #eee;
+border-radius: 4px;
+font-size: 16px;
+background-color: white;
+background-image: url('search.jpg');
+background-position: 10px 10px; 
+background-repeat: no-repeat;
+padding: 12px 20px 12px 40px;" type="text" placeholder="Search">
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>input[type=text] {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #eee;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  background-image: url('search.jpg');
+  background-position: 10px 10px; 
+  background-repeat: no-repeat;
+  padding: 12px 20px 12px 40px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-forms-icon" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-attribute-selectors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-counters.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

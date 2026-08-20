@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'input:valid {',
+'  border: 4px solid green;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :valid Selector</h1>',
+'',
+'<input type="email" value="support@example.com">',
+'',
+'<p>Try to remove @ character to see changes.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

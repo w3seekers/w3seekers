@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Sets - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Sets</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-iterables.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-maps.html">Next &#10095;</a>
+</div><br>
+
+<p>The JavaScript <span class="hilight">ES6</span> has introduced two new data structures.</p>
+<ul>
+<li><span class="hilight">Set</span></li>
+<li><span class="hilight">WeakSet</span></li>
+</ul>
+<p>A JavaScript Set is a collection of unique values, each value can only occur once in a Set.</p>
+<p>JavaScript Set are similar to an array that allows us to store multiple items like numbers, strings, objects, etc.</p>
+<p>However, unlike an array, a set cannot contain duplicate values.</p>
+
+<br><hr><br>
+
+<h2>Create JavaScript Set</h2>
+<p>To create a Set, you need to use the <span class="hilight">new Set()</span> constructor.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>
+const x = new Set(); // an empty set
+
+const x = new Set(["value1", "value2", ..., "valueN");</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Access Set Elements</h2>
+<p>You can use <span class="hilight">for of</span> loop to access <span class="hilight">Set</span> elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+let x = "";
+for (const i of mobiles) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>The <span class="hilight">values()</span> Method</h3>
+<p>You can access <span class="hilight">Set</span> elements using the <span class="hilight">values()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+mobiles.values();  // returns [object Set Iterator]</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-values" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use the Iterator object to access the elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+let x = "";
+for (const i of mobiles.values()) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-values-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>The <span class="hilight">set()</span> Method</h3>
+<p>You can check if there is an element inside <span class="hilight">Set</span> using <span class="hilight">has()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+mobiles.has("Apple");  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-has" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> It return boolean value, if value exists returns <span class="hilight">true</span> or otherwise it will returns <span class="hilight">false</span>.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Adding New Set Elements</h2>
+<p>You can add elements to a Set using the <span class="hilight">add()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+// Adding set element
+mobiles.add("Motorola");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-add" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Removing Set Elements</h2>
+<p>You can use <span class="hilight">delete()</span> method to remove a specific element from a Set:</p>
+<p class="note"><b>Note:</b> It takes value not index number.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+// Removing all set element
+mobiles.delete("Apple");
+
+// returns Samsung, Google</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-delete" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use <span class="hilight">clear()</span> method to remove all set elements at once:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+// Removing all set element
+mobiles.clear();
+
+mobiles.size;  // returns 0</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-clear" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Iterating Sets</h2>
+<p>You can iterate through the <span class="hilight">Set</span> elements using the <span class="hilight">for...of</span> loop or <span class="hilight">forEach()</span> method.</p>
+<h3>The <span class="hilight">for...of</span> Loop</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+let x = "";
+for (const i of mobiles) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>The <span class="hilight">forEach()</span> Method</h3>
+<p>The <span class="hilight">forEach()</span> method invokes (calls) a function for each <span class="hilight">Set</span> element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = new Set(["Apple","Samsung","Google"]);
+
+let x = "";
+mobiles.forEach (function(i) {
+  x += i + "&lt;br&gt;";
+});</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-foreach" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Getting Size of Set Elements</h2>
+<p>You can use built-in JavaScript <span class="hilight">size</span> property it will returns the number of elements in a Set:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+mobiles.size;  // returns 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-size" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Duplicate values</h2>
+<p>If you insert duplicate values to a <span class="hilight">Set</span> object, the duplicate values are excluded:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+mobiles.add("Motorola");
+mobiles.add("Apple");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-duplicate" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+
+<h2>The keys() Method</h2>
+<p>The <span class="hilight">keys()</span> will returns an Iterator with all the values in a Set (as same values():</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Set
+const mySets = new Set([1, 2, 3]);
+
+// List all entries
+let text = "";
+for (const x of mySets.keys()) {
+  text += x + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-keys" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The JavaScript WeakSet</h2>
+<p>The <span class="hilight">WeakSet</span> is similar to a Set.</p>
+<p><span class="hilight">WeakSet</span> can only contain objects whereas a <span class="hilight">Set</span> can contain any data types such as strings, numbers, objects, etc:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating new set
+const mobiles = new WeakSet();
+
+let obj = {
+  Apple: 200,
+  Samsung: 400,
+  Google: 50
+}
+
+// adding object (element) to WeakSet
+mobiles.add(obj);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-weakset" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use has() method on WeakSets:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating new set
+const mobiles = new WeakSet();
+
+let obj = {
+  Apple: 200,
+  Samsung: 400,
+  Google: 50
+}
+
+// adding object (element) to WeakSet
+mobiles.add(obj);
+
+mobiles.has(obj);  // returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-weakset-has" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Unlike Sets, WeakSets can't be iterated:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating new set
+const weakSet = new WeakSet({Apple:200});
+
+let x = "";
+// looping through WeakSet
+for (let i of weakSet) {
+  x += i + "&lt;br&gt;";
+}
+// returns: TypeError</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-sets-weakset-iterated" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use delete() method also.</p>
+
+<br><hr><br>
+
+<p>The following are the Set elements related mothods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>new Set()</td>
+<td>Creates a new Set.</td>
+</tr>
+<tr>
+<td>add()</td>
+<td>Adds a new element to the Set.</td>
+</tr>
+<tr>
+<td>delete()</td>
+<td>Removes an element from a Set.</td>
+</tr>
+<tr>
+<td>has()</td>
+<td>Returns true if a value exists otherwise false in the Set.</td>
+</tr>
+<tr>
+<td>forEach()</td>
+<td>Invokes(calls) a callback for each element in the Set.</td>
+</tr>
+<tr>
+<td>values()</td>
+<td>Returns an iterator with all the values in a Set.</td>
+</tr>
+<tr>
+<td>keys()</td>
+<td>It returns an Iterator with all the values in a Set (as same values())</td>
+</tr>
+<tr>
+<td>new WeakSet()</td>
+<td>Creates a new WeakSet.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>The following are the Set elements related property:</p>
+<div class="overflow">
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>size</td>
+<td>Returns the number of elements in a Set.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-iterables.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-maps.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

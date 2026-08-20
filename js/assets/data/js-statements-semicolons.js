@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Semicolons</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x, y, z;  // Declare 3 variables',
+'x = 2;        // Assign the value 2',
+'y = 3;        // Assign the value 3',
+'z = x + y;    // Assign the calculate x and y',
+'',
+'document.getElementById("demo").innerHTML = z;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

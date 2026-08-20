@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Window BOM</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 1;',
+'',
+'function myFunction() {',
+'  x += x;',
+'  document.getElementById("demo").innerHTML = x;',
+'}',
+'',
+'setInterval(myFunction, 1000);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

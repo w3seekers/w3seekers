@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Data Types - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Data Types</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript variables do not have any type attached.</p>
+<p>JavaScript <span class="hilight">data types</span> basically specify what kind of <span class="hilight">data</span> can be stored and manipulated within a program.</p>
+
+<br><hr><br>
+
+<p>Once you assign a value with some type to a variable, you can later reassign the variable to host a value of any other type without any issues.</p>
+<p>Remember <span class="hilight">data types</span> and <span class="hilight">types</span> both are same.</p>
+<p>In JavaScript mainly have 2 data types:</p>
+<ul>
+<li><a href="#PrimitiveDataTypes" class="hilight">primitive data types</a></li>
+<li><a href="#ObjectDataTypes" class="hilight">object data types</a></li>
+</ul>
+<p class="note"><b>Note:</b> The <span class="hilight">Object</span> data type (non-primitive type) can store collections of data, whereas <span class="hilight">primitive</span> data type can only store a single data.</p>
+
+<br id="PrimitiveDataTypes"><hr><br>
+
+<h2>Primitive Data Types</h2>
+<p>Primitive values are the elements of the types:</p>
+<ul>
+<li><a href="#PrimitiveDataNumbers" class="hilight">numbers</a></li>
+<li><a href="#PrimitiveDataStrings" class="hilight">strings</a></li>
+<li><a href="#PrimitiveDataBooleans" class="hilight">booleans</a></li>
+<li><a href="#PrimitiveDataSymbols" class="hilight">symbols</a></li>
+<li><a href="#PrimitiveDataBigint" class="hilight">bigint</a></li>
+
+</ul>
+<p>And two special types:</p>
+<ul>
+<li><a href="#PrimitiveDataUndefined" class="hilight">undefined</a></li>
+<li><a href="#PrimitiveDataNull" class="hilight">null</a></li>
+</ul>
+
+<br id="PrimitiveDataNumbers"><hr><br>
+
+<h3><span class="hilight">JavaScript numbers</span></h3>
+<p>JavaScript <span class="hilight">number data type</span> has numbers and it can be written with, or without decimals:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 5;    // without decimals
+let y = 5.5;  // with decimals</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-numbers" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You use large or extra small numbers can be written with scientific (exponential) notation:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 12e5;   // 1200000
+let y = 12e-5;  // 0.0012</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-numbers-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="PrimitiveDataStrings"><hr><br>
+
+<h3><span class="hilight">JavaScript Strings</span></h3>
+<p>The <span class="hilight">string</span> data type is used to represent textual data (i.e. a series of characters).</p>
+<p>Strings are created using backticks, single or double quotes surrounding one or more characters, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let fname = "John";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-string" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>How to concatenate strings:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let fname = "John";
+let lname = "Doe";
+
+let fullname = fname + lname;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-string-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>How to concatenate strings with white space between:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let fname = "John";
+let lname = "Doe";
+
+let fullname = fname + " " + lname;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-string-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>How to use single or double quotes:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// single Quotes:
+let x = "Don't rush anything. When the time is right it'll happen.";
+
+// Double Quotes:
+let y = 'Don"t rush anything. When the time is right it"ll happen.';</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-string-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="PrimitiveDataBooleans"><hr><br>
+
+<h3><span class="hilight">JavaScript booleans</span></h3>
+<p>JavaScript <span class="hilight">booleans</span> data type can only have two values:</p>
+<ul>
+<li><span class="hilight">true</span></li>
+<li><span class="hilight">false</span></li>
+</ul>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = 2;
+let z = 3;
+
+(x == y)  // Returns true
+(x == z)  // Returns false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-booleans" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br id="PrimitiveDataSymbols"><hr><br>
+
+<h3><span class="hilight">JavaScript Symbols</span></h3>
+<p>JavaScript <span class="hilight">symbols</span> data type was introduced in a newer version of JavaScript from <span class="hilight">ES2015</span>.</p>
+<p>A value having the data type Symbol can be referred to as a symbol value.</p>
+<p>Symbol is an immutable primitive value that is unique.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Symbol("Hello World!");
+
+x.description; // To access value</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-symbols" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="PrimitiveDataBigint"><hr><br>
+
+<h3><span class="hilight">JavaScript BigInt</span></h3>
+<p><span class="hilight">BigInt</span> was introduced in the newer version of JavaScript.</p>
+<p>Number type can only represent numbers less than <span class="hilight">253 - 1</span> and more than <span class="hilight">253 - 1</span>.</p>
+<p>However, if you need to use a larger number than that, you can use the <span class="hilight">BigInt</span> data type.</p>
+<p>A BigInt number is created by appending <span class="hilight">n</span> to the end of an integer.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// BigInt value
+let x = 8000992n;
+
+// Adding BigInt
+let y = x + 1n;
+
+// Result: 8000993</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-bigint" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="PrimitiveDataUndefined"><hr><br>
+
+<h3><span class="hilight">JavaScript undefined</span></h3>
+<p>JavaScript variable is declared but the value is not assigned, then the value of that variable will be <span class="hilight">undefined</span>.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x;  // undefined</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-undefined" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="PrimitiveDataNull"><hr><br>
+
+<h3><span class="hilight">JavaScript null</span></h3>
+<p>The <span class="hilight">null</span> is a special value that represents an <span class="hilight">empty</span> or <span class="hilight">unknown</span> value.</p>
+<p><span class="hilight">null</span> data type is used to assign 'unknown' or 'empty' value to a variable. Hence, you can assign null to a variable.</p>
+<p><span class="hilight">undefined</span> and <span class="hilight">null</span> are treated as <span class="hilight" >false</span> values in JavaScript.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = null;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-null" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> null is not the same as NULL or Null.</p>
+
+<br id="ObjectDataTypes"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Object Data Types</h2>
+<p>An object data type that allows us to store collections of data.</p>
+<p>Any value that's not of a primitive type (a string, a number, a boolean, null or undefined) is an object.</p>
+<p>Object types have properties and also have methods that can act on those properties.</p>
+<p>The following are object types:</p>
+<ul>
+<li><a href="ObjectDataTypesArray" class="hilight">Array</a></li>
+<li><a href="ObjectDataTypesObject" class="hilight">Object</a></li>
+<li><span href="ObjectDataTypesMap"class="hilight">Map</span></li>
+<li><span href="ObjectDataTypesSet" class="hilight">Set</span></li>
+<li><span href="ObjectDataTypesFunction" class="hilight">Function</span></li>
+<li><span href="ObjectDataTypesRegExp" class="hilight">RegExp</span></li>
+<li><span href="ObjectDataTypesDate" class="hilight">Date</span></li>
+</ul>
+
+<br id="ObjectDataTypesArray"><hr><br>
+
+<h3><span class="hilight">JavaScript Array</span></h3>
+<p>JavaScript arrays are written with square brackets and separated by commas.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple","Samsung","Google"];
+
+mobiles[1];  // Returns Samsung</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-array" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> You will learn more about arrays in <a href="js-arrays.html" class="hilight">JavaScript Arrays</a> chapter.</p>
+
+<br id="ObjectDataTypesObject"><hr><br>
+<h3><span class="hilight">JavaScript  Objects</span></h3>
+<p>JavaScript object is a non-primitive data-type that allows you to store multiple collections of data.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const user = {fname:"John", lname:"Doe", age:24};
+
+// Accessing User first name
+user.fname;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The typeof Operator</h2>
+<p>You can use the JavaScript typeof operator to find the type of a JavaScript variable this operator returns the type of a variable or an expression.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>
+typeof ""      // Returns "string"
+typeof "John"  // Returns "string"
+typeof "12"    // Returns "string"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-typeof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>typeof 2;    //Returns "number"
+typeof 2.2;  // Returns "number"
+typeof (2);  // Returns "number"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-typeof-number" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>typeof {fname:"John", lname:"Doe", age:24};  // Returns "object"
+
+typeof ["dog","cat","cow"];  // Returns "object"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-data-types-typeof-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Conclusion:</h2>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Data Types</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>String</td>
+<td>represents textual data</td>
+<td>"john Doe"</td>
+</tr>
+<tr>
+<td>Number</td>
+<td>an integer or a floating-point number</td>
+<td>1, 5.5, 123e0</td>
+</tr>
+<tr>
+<td>BigInt</td>
+<td>an integer with arbitrary precision</td>
+<td>800361529251247377999n , 1n etc.</td>
+</tr>
+<tr>
+<td>Boolean</td>
+<td>Any of two values: true or false</td>
+<td>true or false</td>
+</tr>
+<tr>
+<td>Symbol</td>
+<td>a data type whose instances are unique and immutable</td>
+<td>let x = Symbol('hello');</td>
+</tr>
+<tr>
+<td>undefined</td>
+<td>a data type whose variable is not initialized</td>
+<td>let x;</td>
+</tr>
+<tr>
+<td>null</td>
+<td>special keyword denoting a null value</td>
+<td>let x = null;</td>
+</tr>
+<tr>
+<td>Array</td>
+<td>key-value pairs of collection of data</td>
+<td>let x = [item1,item2]</td>
+</tr>
+<tr>
+<td>Object</td>
+<td>key-value pairs of collection of data</td>
+<td>let x = {key:value}</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

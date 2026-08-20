@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'kbd.key {',
+'  border-radius: 3px;',
+'  padding: 1px 2px 0;',
+'  border: 1px solid black;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The kbd Element</h1>',
+'',
+'<p>To copy the selected item press <kbd class="key">Ctrl</kbd> + <kbd class="key">C</kbd>.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

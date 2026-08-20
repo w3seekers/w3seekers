@@ -1,0 +1,32 @@
+<user>
+<person>
+  <firstname>John</firstname>
+  <lastname>Doe</lastname>
+  <age>34</age>
+  <dateofbirth>1995</dateofbirth>
+</person>
+<person>
+  <firstname>Jane</firstname>
+  <lastname>Doe</lastname>
+  <age>24</age>
+  <dateofbirth>1997</dateofbirth>
+</person>
+<person>
+  <firstname>Mike</firstname>
+  <lastname>Carnegie</lastname>
+  <age>21</age>
+  <dateofbirth>1985</dateofbirth>
+</person>
+<person>
+  <firstname>Tony</firstname>
+  <lastname>Stark</lastname>
+  <age>17</age>
+  <dateofbirth>1990</dateofbirth>
+</person>
+<person>
+  <firstname>Tom</firstname>
+  <lastname>Cruise</lastname>
+  <age>34</age>
+  <dateofbirth>1992</dateofbirth>
+</person>
+</user>

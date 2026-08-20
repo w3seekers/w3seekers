@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Object Properties - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Object Properties</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-methods.html">Next &#10095;</a>
+</div><br>
+
+<p>A JavaScript object are <span class="hilight">collection</span> of unordered properties. Properties are the values associated with a JavaScript object.</p>
+<p>In JavaScript object properties can usually be <span class="hilight">changed</span>, <span class="hilight">added</span>, and <span class="hilight">deleted</span>, but some are <span class="hilight">read-only</span>.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Explained:</h3>
+<ul>
+<li>Here <span class="hilight">user</span> is <span class="hilight">objectName</span>.</li>
+<li><span class="hilight">firstName</span> is <span class="hilight">property</span> (some programmers call it <span class="hilight">key</span> or <span class="hilight">propertyName</span>).</li>
+<li><span class="hilight">John</span> is <span class="hilight">value</span> (some programmers call it <span class="hilight">propertyValue</span>).</li>
+</ul>
+<br><hr><br>
+
+<h2>Accessing JavaScript Properties</h2>
+<p>In JavaScript, there are mainly 3 ways to access object properties:</p>
+<ul>
+<li>dot method</li>
+<li>Square bracket method</li>
+<li>Expression Method</li>
+</ul>
+<h3>dot method</h3>
+<p>The syntax for accessing the property of an object by dot method:</p>
+<pre class="language-javascript"><code>objectName.propertyName;</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+person.age;  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Square bracket method</h3>
+<p>The syntax for accessing the property of an object by square bracket method:</p>
+<pre class="language-javascript"><code>objectName["propertyName"];</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+person["age"];  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Expression Method</h3>
+<p>The syntax for accessing the property of an object by expression method:</p>
+<pre class="language-javascript"><code>objectName[expression];</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+let x = "age";
+
+person[x];  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript for...in Loop</h2>
+<p>The JavaScript <span class="hilight">for...in</span> statement loops through the properties of an object.</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>for (let variable in object) {
+  // code
+}</code></pre>
+<p>The following example create for in loops through the object properties:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+let x = "";
+for (let i in person) {
+  x += person[i];
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-forin" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Adding New Properties</h2>
+<p>You can <span class="hilight">add</span> new properties to an existing object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe"
+};
+
+person.age = 24;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-adding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Updating (Changing) Properties</h2>
+<p>You can also <span class="hilight">update</span> value of existing properties:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+person.age = 28;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-updating" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Deleting Properties</h2>
+<p>By using <span class="hilight">delete</span> keyword you can delete a property from object:</p>
+<p>The <span class="hilight">delete</span> keyword deletes both the <span class="hilight">property value</span> and the <span class="hilight">property name</span> (key).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+delete person.age;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-deleting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also use square brackets to delete properties:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+delete person["age"];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-deleting-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Nested Objects</h2>
+<p>JavaScript object can also contain another object.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating Nested Object
+const person = {
+    fname: "John",
+    lname: "Doe",
+    marks: {
+        history: 65,
+        science: 75,
+        math: 85
+    }
+};
+
+// Accessing object (math marks)
+person.marks.math;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-objects-nested" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also acces object through bracket, see the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating Nested Object
+const person = {
+    fname: "John",
+    lname: "Doe",
+    marks: {
+        history: 65,
+        science: 75,
+        math: 85
+    }
+};
+
+// Accessing object (math marks)
+person.marks["math"];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-objects-nested-bracket" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating Nested Object
+const person = {
+    fname: "John",
+    lname: "Doe",
+    marks: {
+        history: 65,
+        science: 75,
+        math: 85
+    }
+};
+
+// Accessing object (math marks)
+person["marks"]["math"];;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-bracket" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Nested Arrays and Objects</h2>
+<p>In JavaScript, values in objects can be arrays, and values in arrays can be objects:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+const myObj = {
+  fname: "John",
+  lname: "Doe",
+  age: 24,
+  mobiles: [
+    {name:"Apple", models:["iPhone 10", "iPhone 11", "iPhone 12"]},
+    {name:"Samsung", models:["S20", "S21", "S22"]},
+    {name:"Google", models:["Pixel 5", "Pixel 6", "Pixel 7"]}
+  ]
+}
+
+// To access arrays inside arrays, using for-in loop for each array:
+
+for (let i in myObj.mobiles) {
+  x += "&lt;h2&gt;" + myObj.mobiles[i].name + "&lt;/h2&gt;";
+  for (let j in myObj.mobiles[i].models) {
+    x += myObj.mobiles[i].models[j] + "&lt;br&gt;";
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-properties-nested" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

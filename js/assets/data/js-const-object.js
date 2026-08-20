@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript const</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// creating object',
+'const user = {fname:"john", lname:"Doe", age:"25"};',
+'',
+'// You can change a property:',
+'user.age = "30";',
+'',
+'// Display the object:',
+'document.getElementById("demo").innerHTML = user.age; ',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

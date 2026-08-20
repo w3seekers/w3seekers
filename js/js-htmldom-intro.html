@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript HTML DOM Introduction - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript HTML DOM Introduction</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-prototype.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-document.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">Document Object Model</span> (DOM) is the data representation of the objects that comprise the structure and content of a document on the web page.</p>
+
+<br><hr><br>
+
+<h2>What is the DOM?</h2>
+<p>The <span class="hilight">Document Object Model</span> (DOM) is a programming interface for web documents.</p>
+<p>It represents the page so that programs can change the document structure, style, and content.</p>
+<p>The DOM represents the document as nodes and objects; that way, programming languages can interact with the page.</p>
+<p>When a web page is loaded, the browser creates a Document Object Model of the page.</p>
+<p>The HTML DOM model is constructed as a tree of Objects:</p>
+<img alt="The HTML DOM Tree of Objects" src="js-htmldom-intro.png">
+<p>A web page is a document that can be either displayed in the browser window or as the HTML source.</p>
+<p>In both cases, it is the same document but the Document Object Model (DOM) representation allows it to be manipulated.</p>
+<p>As an object-oriented representation of the web page, it can be modified with a scripting language such as JavaScript.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Accessing Element (methods)</h2>
+<p>There are several ways to access elements, most popular are:</p>
+<ul>
+<li>By id name</li>
+<li>By class name</li>
+<li>By tag name</li>
+<li>By query selector</li>
+</ul>
+<h3>By id name:</h3>
+<p>The most common way to access an HTML element is to use the <span class="hilight">id</span> of the element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-intro" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>By class name:</h3>
+<p>In web page there are class can be added to several element so <span class="hilight">square bracket</span> is used like array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementsByClassName("demo")[0].innerHTML = "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-intro-class" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>By tag name:</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementsByTagName("p")[0].innerHTML = "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-intro-tag" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>By query selector:</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.querySelectorAll("p")[0].innerHTML = "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-intro-queryselector" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You will learn more about <span class="hilight">JavaScript HTML DOM Methods</span> is next tutorial.</p>
+
+<br><hr><br>
+
+<h2>Changing Content</h2>
+<p>To change element content <span class="hilight">innerHTML</span> property is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = "Hello World!";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-intro" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-prototype.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-document.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

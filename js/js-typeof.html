@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Typeof - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Typeof</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-maps.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-type-conversion.html">Next &#10095;</a>
+</div><br>
+
+<p>The two operators <span class="hilight">typeof</span> and <span class="hilight">instanceof</span> let you determine what type a given value is.</p>
+<p>In JavaScript, <span class="hilight">typeof</span> operator is used to find the <span class="hilight">data type</span> of a JavaScript variable.</p>
+<p>JavaScript have two kinds of values: primitive values and objects:</p>
+
+<h3><span class="hilight">Primitive Values</span></h3>
+<p>The following are <span class="hilight">primitive values</span>:</p>
+<ul>
+<li><span class="hilight">boolean</span></li>
+<li><span class="hilight">number</span></li>
+<li><span class="hilight">bigint</span></li>
+<li><span class="hilight">string</span></li>
+<li><span class="hilight">symbol</span></li>
+<li><span class="hilight">undefined</span></li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>
+typeof "John"      // Returns "string" 
+typeof "John Doe"  // Returns "string"
+typeof 2.12        // Returns "number"
+typeof true        // Returns "boolean"
+typeof false       // Returns "boolean"
+typeof x;          // Returns "undefined"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">Objects</span></h3>
+<p>All other than primitive values are objects.</p>
+<p>The following are <span class="hilight">objects</span>:</p>
+<ul>
+<li><span class="hilight">Object</span></li>
+<li><span class="hilight">Array</span></li>
+<li><span class="hilight">null</span></li>
+<li><span class="hilight">Map</span></li>
+<li><span class="hilight">Set</span></li>
+<li><span class="hilight">Date</span></li>
+<li><span class="hilight">Function</span></li>
+<li><span class="hilight">RegExp</span></li>
+</ul>
+<p class="note"><b>Note:</b> The <span class="hilight">typeof</span> operator does not return "object" for functions.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>
+typeof {name:"John", age:24}// object
+typeof [1,2,3,4]            // object
+typeof null                 // object
+typeof TypeError            // function
+typeof Map                  // function
+typeof function myFunc(){}  // function</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p class="note"><b>Note:</b> JavaScript Operators ( + - * / ) do not have any data type.</p>
+
+<br><hr><br>
+
+<h2>The Constructor Property</h2>
+<p>In JavaScript, all JavaScript variables returns the constructor function for constructor property:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>
+"John".constructor
+// Returns function String() { [native code] }
+
+(2.12).constructor
+// Returns function Number() { [native code] }
+
+false.constructor
+// Returns function Boolean() { [native code] }
+
+true.constructor
+// Returns function Boolean() { [native code] }
+
+[1,2,3,4,5].constructor
+// Returns function Array() { [native code] }
+
+{name:"John", age:24}.constructor
+// Returns function Object() { [native code] }
+
+new Date().constructor
+// Returns function Date() { [native code] }
+
+function () {}.constructor;
+// Returns  function Function() { [native code] }</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-constructor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can check is the object is an Array function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function isArray(x) {
+  return x.constructor === Array;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-check" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can check if the object is a Date function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function isDate(x) {
+  return x.constructor === Date;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-check-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Undefined</h2>
+<p>If variable without a value, will be called undefined.</p>
+<p>The type is also known as <span class="hilight">undefined</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x;  // Returns undefined</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-undefined" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can set the value to <span class="hilight">undefined</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = undefined;  // Returns undefined</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-undefined-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Empty Values</h2>
+<p>An empty value is also a <span class="hilight">string</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-empty" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Null</h2>
+<p>In JavaScript <span class="hilight">null</span> means <span class="hilight">nothing</span>.</p>
+<p>The data type of null is an object it a bug in JavaScript that <span class="hilight">typeof</span> null is an object (it should be null).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = null;  // Returns null</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-null" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can <span class="hilight">empty</span> an object by setting it to <span class="hilight">null</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = {name:"John", age:24};
+x = null;  // Returns null</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-null-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Undefined Vs Null</h2>
+<p>Both values are very similar and often used interchangeably.</p>
+<p>undefined means <span class="hilight">not initialized</span> (e.g., a variable) or <span class="hilight">not existing</span> (e.g., a property of an object).</p>
+<p>null means <span class="hilight">the intentional absence of any object value</span> (a quote from the language specification).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>typeof undefined    // undefined
+typeof null         // object
+
+null === undefined  // false
+null == undefined   // true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-undefined-vs-null" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The instanceof Operator</h2>
+<p>The instanceof operator returns <span class="hilight">true</span> if an object is an instance of the specified object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+(mobiles instanceof Array);
+(mobiles instanceof Object);
+(mobiles instanceof String);
+(mobiles instanceof Number);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-instanceof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The void Operator</h2>
+<p>The void operator evaluates an expression and returns undefined.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="javascript:void(0);"&gt;Click me!&lt;/a&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+&lt;button onclick="javascript:void(document.body.style.backgroundColor='red');"&gt;
+Click me to change the background color!
+&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-typeof-void" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-maps.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-type-conversion.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

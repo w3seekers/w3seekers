@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Bitwise Operators</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// 00000000000000000000000000001111    15',
+'// 11111111111111111111111111110000    -16',
+'',
+'let x = ~15;',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

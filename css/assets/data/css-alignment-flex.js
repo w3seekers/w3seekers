@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  display: flex;',
+'  justify-content: center;',
+'  align-items: center;',
+'  height: 100px;',
+'  border: 2px solid #1A73E8;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>Alignment Vertically by Using Flexbox</h1>',
+'',
+'<div>Hello World!</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,18 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The form Element name Attribute</h1>',
+'',
+'<form name="myForm" action="action.html" method="get">',
+'	<label for="fname">First name:</label>',
+'	<input type="text" id="fname" name="fname"><br>',
+'	<label for="lname">Last name:</label>',
+'	<input type="text" id="lname" name="lname"><br>',
+'	<input type="submit" value="Submit">',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

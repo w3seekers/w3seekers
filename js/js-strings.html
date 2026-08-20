@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Strings - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Strings</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-events.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-string-methods.html">Next &#10095;</a>
+</div><br>
+
+<p>In this tutorial, you will learn about JavaScript string.</p>
+<p>JavaScript <span class="hilight">string</span> is a primitive data type that is used to work with texts.</p>
+<p>A string is a sequence of letters, numbers, special characters and arithmetic values or combination of all.</p>
+
+<br><hr><br>
+
+<p>The <span class="hilight">strings</span> can be created by single quote <span class="hilight">'</span>, double quote <span class="hilight">"</span> or backticks <span class="hilight">`</span>, as shown in the following example:</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>
+Single quotes: 'Strings'
+Double quotes: "Strings"
+Backticks: `Strings`</code></pre>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+let y = 'Hello World!';
+let z = `Hello World!`;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>It's good practice to Use <span class="hilight">single quote</span> and <span class="hilight">double quote</span>.</p>
+
+<br><hr><br>
+
+<p>You can also write a quote inside another quote.</p>
+<p>The quote should not match the surrounding quotes, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "I'm John Doe";
+let y = 'I"m John Doe';
+let z = "I`m John Doe";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-quote-inside" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Backticks are generally used when you need to include variables or expressions into a string.</p>
+
+<br><hr><br>
+
+<h2>Length of the Characters</h2>
+<p>You can also get length of a string by using the built-in <span class="hilight">length</span> property:</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+x.length;
+
+// Result: 26</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-length" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript is Case-Sensitive</h2>
+<p>JavaScript is case-sensitive so lowercase and uppercase letters are treated as different values, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "a";
+let y = "A";
+
+x === y;
+
+// Result: false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-case-sensitive" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Access String Characters</h2>
+<p>There are two ways to to access the characters in a string:</p>
+<ol>
+<li>By Array</li>
+<li>By charAt() method</li>
+<li>By charCodeAt() method</li>
+</ol>
+<p>Remember that counting start from <span class="hilight">0</span>, for example if you want to access <span class="hilight">H</span> than <span class="hilight">x[0];</span> is used.</p>
+<h3>Array</h3>
+<p>By treating strings as an array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x[1];
+
+// Result: e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-array" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3>charAt()</h3>
+<p>By use the method <span class="hilight">charAt()</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.charAt(1)
+
+// Result: e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-charat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">charCodeAt()</span></h3>
+<p>The <span class="hilight">charCodeAt()</span> method returns the unicode of the character at a specified index in a string, and returns a UTF-16 code (an integer between 0 and 65535).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.charCodeAt(0)
+
+// Result: 72 (H)</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-charcodeat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Strings are immutable</h2>
+<p>JavaScript strings are immutable, that means the characters of a string cannot be changed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+x[0] = "h";
+
+// Result: Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-immutable" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can assign the variable name to a new string.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+x = "hello world!";
+
+// Result: hello world!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-assign" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Multiline Strings</h2>
+<p>You create a multiline string, by use the <span class="hilight">+</span> operator or the <span class="hilight">\</span> operator:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// using the + operator
+let x = "Lorem Ipsum is simply dummy" +
+        "text of the printing and" +
+        "typesetting industry.";
+
+// using the \ operator
+let y = "Lorem Ipsum is simply dummy \
+        text of the printing and \
+        typesetting industry.";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-multiline" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript String Objects</h2>
+<p>You can also create strings using the <span class="hilight">new</span> keyword:</p>
+<p>It is recommended to avoid using string objects.</p>
+<p>Using string objects slows down the program.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+let y = new String("Hello World!");
+
+x; //  Hello World!
+y; // Hello World!
+
+typeof x;  // "string"
+typeof y; // "object"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Escape Character</h2>
+<p>You can use the backslash escape character <span class="hilight">\</span> to include special characters in a string.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 'I\'m John Doe';
+
+x;
+
+// Result: I'm John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-escape" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Following are the valid JavaScript Escape characters:</p>
+<div class="overflow">
+<table style="max-width:300px">
+<thead>
+<tr>
+<th>Code</th>
+<th>Result
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\'</td>
+<td>'</td>
+<td>Include single quote</td>
+</tr>
+<tr>
+<td>\&quot;</td>
+<td>"</td>
+<td>Include double quote</td>
+</tr>
+<tr>
+<td>\\</td>
+<td>\</td>
+<td>Include backslash</td>
+</tr>
+<tr>
+<td>\n</td>
+<td>-</td>
+<td>New line</td>
+</tr>
+<tr>
+<td>\r</td>
+<td>-</td>
+<td>Carriage return</td>
+</tr>
+<tr>
+<td>\v</td>
+<td>-</td>
+<td>Vertical tab</td>
+</tr>
+<tr>
+<td>\t</td>
+<td>-</td>
+<td>Horizontal tab</td>
+</tr>
+<tr>
+<td>\b</td>
+<td>-</td>
+<td>Backspace</td>
+</tr>
+<tr>
+<td>\f</td>
+<td>-</td>
+<td>Form feed</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+<div class="btn-container">
+	<a class="btn left" href="js-events.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-string-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Modules Default - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Modules Default</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules-named.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<!--a class="btn right" href="js-.html">Next &#10095;</a-->
+</div><br>
+
+<h2>Default exports and imports</h2>
+<p>A module can have both named exports and a default export, but it’s usually better to stick to one export style per module.</p>
+<p>It is good practice to avoid mixing named exports and default exports.</p>
+<p class="note"><b>Note:</b> There can be only one default export in per module.</p>
+
+<br><hr><br>
+
+<h2>Export Default</h2>
+<p>Each module can have maximum one <span class="hilight">default</span> Export.</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>export default componentName</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const fullName = "John Doe";
+
+export default fullName;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-default" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See <a target="_blank" href="js-modules-default.js" class="hilight">js-modules-default.js</a></p>
+
+<br><hr><br>
+
+<h2>Import Default</h2>
+<p>A <span class="hilight">default export</span> can be imported with any name.</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>import variableName from moduleURL</code></pre>
+<p><span class="hilight">variableName</span> - It can be same or renamed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import name from "./js-modules-default.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-default" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>See <a target="_blank" href="js-modules-default.js" class="hilight">js-modules-default.js</a></p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Styles of Default Exporting</h2>
+<p>There are two styles of default exporting:</p>
+<ul>
+<li>You can label existing declarations with export default.</li>
+<li>You can directly default-export values.</li>
+</ul>
+<h3>In simple way you can use:</h3>
+<p>Exporting function:</p>
+<pre class="language-javascript"><code>export default function myFunction() {} // no semicolon!
+
+or
+
+function myFunction() {}
+export default myFunc;</code></pre>
+<p>Exporting class:</p>
+<pre class="language-javascript"><code>export default class MyClass {} // no semicolon!
+
+or
+
+class MyClass {}
+export default MyClass;</code></pre>
+<p>Exporting variable:</p>
+<pre class="language-javascript"><code>export default "John Doe";
+
+or
+
+let fullName = "John Doe"
+export default fullName;</code></pre>
+<p>Exporting Object:</p>
+
+<pre class="language-javascript"><code>export default { "fullName": "John Doe", "age": 24 };
+
+or
+
+const myObj = { "fullName": "John Doe", "age": 24 };
+export default myObj;</code></pre>
+
+<br><hr><br>
+
+<p><span class="hilight">default</span> can’t be a variable name, but it can be an export name and it can be a <span class="hilight">property</span> name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const obj = {
+  default: 123,
+};
+
+export default obj;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>See <a target="_blank" href="js-modules-default-2.js" class="hilight">js-modules-default-2.js</a></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import x from "./js-modules-default-2.js";
+
+x.default;  // Returns 123</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-default-name" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules-named.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<!--a class="btn right" href="js-.html">Next &#10095;</a-->
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

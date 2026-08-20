@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  border-radius: 10px;',
+'  max-width: 100%;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Styling Images</h1>',
+'',
+'<img src="flowers.jpg" alt="flowers">',
+'',
+'<p>By using border-radius CSS property you make image rounded.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

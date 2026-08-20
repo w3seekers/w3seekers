@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Operators</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;',
+'let y = 3;',
+'',
+'let ans = x == y;',
+'',
+'// x is not equal so results will be false',
+'',
+'document.getElementById("demo").innerHTML = ans;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Window BOM</h1>',
+'',
+'<p>Click "Set Timeout 3s" button, if you want prevent function click "Stop Timeout" button before 3 seconds</p>',
+'',
+'<button onclick="timeout = setTimeout(myFunction, 3000)">Set Timeout in 3 seconds</button>',
+'<button onclick="clearTimeout(timeout)">Stop Timeout</button>',
+'',
+'<script>',
+'function myFunction() {',
+'  alert("Hello World!");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

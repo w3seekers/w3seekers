@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Break and Continue - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Break and Continue</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-loop-while.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-iterables.html">Next &#10095;</a>
+</div><br>
+
+<h2>Break Statement</h2>
+<p>The break statement works inside the following statements: while, do-while, for, for-of, for-await-of, for-in and switch.</p>
+<p>It was used to "jump out" of a switch() statement.</p>
+<p>The break statement can also be used to jump out of a loop</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>break;</code></pre>
+<p><b>Note:</b> label is optional.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+let i = 1;
+
+for (i; i &lt; 5; i++) {
+  if (i === 3) { break; }
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-break" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>break on while:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+let i = 1;
+
+while (i <= 5) {
+  if (i === 3) { break; }
+  x += i + "&lt;br&gt;";
+  i++;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-break-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>To label JavaScript statements you precede the statements with a label name and a colon:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>my_label: { // label
+  if (condition) break my_label; // labeled break
+// statements
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+let x = "";
+
+list: {
+  x += mobiles[0] + "&lt;br&gt;"; 
+  x += mobiles[1] + "&lt;br&gt;"; 
+  break list;
+  x += mobiles[2] + "&lt;br&gt;"; 
+  x += mobiles[3] + "&lt;br&gt;"; 
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-break-label" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Continue Statement</h2>
+<p>The <span class="hilight">continue</span> only works inside while, do-while, for, for-of, for-await-of, and for-in.</p>
+<p>It immediately leaves the current loop iteration and continues with the next one.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "";
+let i = 1;
+
+for (i; i &lt; 10; i++) {
+  if (i === 5) { 
+     continue; 
+  }
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-break-continue" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-iterables.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

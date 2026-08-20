@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript HTML DOM  - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript HTML DOM </h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-html.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-navigation.html">Next &#10095;</a>
+</div><br>
+
+<p>A JavaScript can be executed when an event occurs, like:</p>
+<ul>
+<li>User clicks on an HTML element</li>
+<li>User double clicks on an HTML element</li>
+<li>User mouse over on an HTML element, etc...</li>
+</ul>
+<h3>Syntax:</h3>
+<pre class="language-html"><code>&lt;element event="JavaScript code" &gt;</code></pre>
+
+<br><hr><br>
+
+<h2>HTML Event Attributes</h2>
+<p>To assign events to HTML elements you can use event attributes.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="document.getElementById('demo').innerHTML = 'Hello World!'"&gt;Click me!&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>A function is called from the event handler:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="myFunction()"&gt;Click me!&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-handler" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Assign Events Using the HTML DOM</h2>
+<p>JavaScript HTML DOM allows you to assign events to HTML elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("btn").onclick = function() {
+  document.getElementById("demo").innerHTML = "Hello World!";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-dom" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The ononline and onoffline Events</h2>
+<p>The <span class="hilight">ononline</span> and <span class="hilight">onoffline</span> JavaScript events trigger whenever user is disconnected/connected from internet:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;body ononline="online()" onoffline="offline()"&gt;
+
+&lt;script&gt;
+function online() {
+  document.getElementById("demo").innerHTML = "online";
+}
+
+function offline() {
+  document.getElementById("demo").innerHTML = "offline";
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-line" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The onload and onunload Events</h2>
+<p>The <span class="hilight">onload</span> and <span class="hilight">onunload</span> events are triggered when the user enters or leaves the page:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;body onload="onload()"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-load" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The onkeyup and onchange Events</h2>
+<p>The <span class="hilight">onkeyup</span> and <span class="hilight">onchange</span> events trigger whenever user enter some characters in input fields:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2&gt;onchange&lt;/h2&gt;
+&lt;input onchange="myFunction(this)" placeholder="onchange"&gt;
+
+&lt;h2&gt;onkeyup&lt;/h2&gt;
+&lt;input onkeyup="myFunction(this)" placeholder="onkeyup"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-input" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The addEventListener() method</h2>
+<p>The <span class="hilight">addEventListener()</span> method attaches an event handler to the specified element.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>element.addEventListener(event, function, useCapture);</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("btn").addEventListener("click", function() {
+  document.getElementById("demo").innerHTML = "Hello World!";
+});</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-addeventlistener" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also use existing function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("btn").addEventListener("click", myFunction);
+
+function myFunction() {
+  document.getElementById("demo").innerHTML = "Hello World!";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-addeventlistener-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can easily remove an event listener by using the <span class="hilight">removeEventListener()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("btn").addEventListener("click", myFunction);
+
+function myFunction() {
+  document.getElementById("demo").innerHTML = Math.random();
+}
+
+function removeHandler() {
+  document.getElementById("btn").removeEventListener("click", myFunction);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-events-removeeventlistener" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-html.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-navigation.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

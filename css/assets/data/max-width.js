@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  max-width: 100px;',
+'  border: 1px solid;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The max-width Property</h1>',
+'',
+'<p class="example">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

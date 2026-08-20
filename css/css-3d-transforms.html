@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS 3D Transforms</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS 3D Transforms</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-2d-transforms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-transitions.html">Next &#10095;</a>
+</div><br>
+
+<p>You can use CSS 3D transform feature you can perform basic transform manipulations such as <span class="hilight">move</span>, <span class="hilight">rotate</span>, <span class="hilight">scale</span> and <span class="hilight">skew</span> on elements in a three-dimensional.</p>
+<p>The transformed element does not affect the surrounding elements, but can overlap them, just like the <span class="hilight">absolutely</span> positioned elements.</p>
+<p>The following are the CSS 3D transformation functions:</p>
+<ul>
+<li><span class="hilight">rotate3d</span></li>
+<li><span class="hilight">scale3d</span></li>
+<li><span class="hilight">matrix3d</span></li>
+<li><span class="hilight">translate3d</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>The CSS rotate3d Function</h2>
+<p>The <span class="hilight">rotate3d()</span> css function defines a transformation that rotates an element around a fixed axis in 3D space, without deforming it.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>rotate3d(x, y, z, angle)</code></pre>
+<ul>
+<li><span class="hilight">x</span> - Describing the x-coordinate of the vector denoting the axis of rotation which could be between 0 and 1.</li>
+<li><span class="hilight">y</span> - Describing the y-coordinate of the vector denoting the axis of rotation which could be between 0 and 1.</li>
+<li><span class="hilight">z</span> - Describing the z-coordinate of the vector denoting the axis of rotation which could be between 0 and 1.</li>
+<li><span class="hilight">angle</span> - Defines the rotation of the element. A positive angle denotes a clockwise rotation, a negative angle a counter-clockwise one.</li>
+</ul>
+<div style="border:1px solid">
+  <div style="width:100px;height:100px;background-color:red;">Normal</div>
+  <div style="width:100px;height:100px;background-color:red;transform:rotate3d(1, 2, -1, 192deg);">transform: rotate3d(1, 2, -1, 192deg);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: rotate3d(1, 2, -1, 192deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-rotate3d" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS scale3d Function</h2>
+<p>The <span class="hilight">scale3d()</span> css function defines a transformation that resizes an element in 3D space.</p>
+<p>Because the amount of scaling is defined by a vector, it can resize different dimensions at different scales.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>scale3d(sx, sy, sz)</code></pre>
+<ul>
+<li><span class="hilight">sx</span> - Defines the abscissa of the scaling vector.</li>
+<li><span class="hilight">sy</span> - Defines the ordinate of the scaling vector.</li>
+<li><span class="hilight">sz</span> - Defines the z-component of the scaling vector.</li>
+</ul>
+<div style="border:1px solid">
+  <div style="width:100px;height:100px;background-color:red;">Normal</div>
+  <div style="width:100px;height:100px;background-color:red;transform:scale3d(2, 0.5, 0.2);">transform: scale3d(2, 0.5, 0.2);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: scale3d(2, 0.5, 0.2);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-scale3d" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The CSS matrix3d Function</h2>
+<p>The <span class="hilight">matrix3d()</span> css function defines a 3D transformation as a 4x4 homogeneous matrix.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>matrix3d(a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4)</code></pre>
+<ul>
+<li><span class="hilight">a1 b1 c1 d1 a2 b2 c2 d2 a3 b3 c3 d3</span> - numbers describing the linear transformation.</li>
+<li><span class="hilight">a4 b4 c4 d4</span> - numbers describing the translation to apply.</li>
+</ul>
+<div style="border:1px solid">
+  <div style="width:100px;height:100px;background-color:red;">Normal</div>
+  <div style="width:100px;height:100px;background-color:red;transform:matrix3d(0.5, 0, -0.866025, 0, 0.595877, 1.2, -1.03209, 0, 0.866025, 0, 0.5, 0, 25.9808, 0, 15, 1);">transform: matrix3d();</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img:hover {
+  transform: matrix3d(0.5, 0, -0.866025, 0, 0.595877, 1.2, -1.03209, 0, 0.866025, 0, 0.5, 0, 25.9808, 0, 15, 1);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-matrix3d" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The CSS translate3d Function</h2>
+<p>The <span class="hilight">translate3d()</span> css function repositions an element in 3D space.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>translate3d(translateX, translateY, translateZ)</code></pre>
+<ul>
+<li><span class="hilight">translateX</span> - Specifies the length or percentage representing the abscissa of the translating vector.</li>
+<li><span class="hilight">translateY</span> - Specifies the length or percentage representing the ordinate of the translating vector.</li>
+<li><span class="hilight">translateZ</span> - Specifies the length representing the z component of the translating vector.</li>
+</ul>
+<div style="border:1px solid">
+  <div style="width:100px;height:100px;background-color:red;">Normal</div>
+  <div style="width:100px;height:100px;background-color:red;transform:translate3d(10px, 10px, 10px);">transform: translate3d(10px, 10px, 10px);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: translate3d(10px, 10px, 10px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-translate3d" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS 3D Transform Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="backface-visibility.html">backface-visibility</a></td>
+<td>Sets whether or not the back face of an element should be visible when facing the user.</td>
+</tr>
+<tr>
+<td><a href="perspective.html">perspective</a></td>
+<td>Determines the distance between the z=0 plane and the user in order to give a 3D-positioned element some perspective.</td>
+</tr>
+<tr>
+<td><a href="perspective-origin.html">perspective-origin</a></td>
+<td>Determines the position at which the viewer is looking.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transform.html">transform</a></td>
+<td>Lets you rotate, scale, skew, or translate an element.
+</tr>
+<tr>
+<td><a href="transform-origin.html">transform-origin</a></td>
+<td>Sets the origin for an element's transformations.</td>
+</tr>
+<tr>
+<td><a href="transform-style.html">transform-style</a></td>
+<td>Sets whether children of an element are positioned in the 3D space or are flattened in the plane of the element.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS 2D Transform Functions</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Function</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="func-rotate3d.html" >rotate3d()</a></td>
+<td>Defines a transformation that rotates an element around a fixed axis in 3D space, without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-scale3d.html" >scale3d()</a></td>
+<td>Defines a transformation that resizes an element in 3D space.</td>
+</tr>
+<tr>
+<td><a href="func-matrix3d.html" >matrix3d()</a></td>
+<td>Defines a 3D transformation as a 4x4 homogeneous matrix.</td>
+</tr>
+<tr>
+<td><a href="func-translate3d.html" >translate3d()</a></td>
+<td>Repositions an element in 3D space.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-2d-transforms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-transitions.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Function</h1>',
+'',
+'<p>Function will be run automatically through alert prompt:</p>',
+'',
+'<script>',
+'// Creating return function',
+'function myFunction(value1, value2) {',
+'  let sum = value1 + value2;',
+'  return sum;',
+'};',
+'',
+'// calling return function',
+'alert(myFunction(2, 3))',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

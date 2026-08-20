@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Sprites</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Sprites</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-opacity.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-navigation-bar.html">Next &#10095;</a>
+</div><br>
+
+<p>Sprites are images that contain multiple states or frames in a single image.</p>
+<p>Sprites are two-dimensional images that are created by combining several small images into one larger image.</p>
+<p>It is more efficient to load a sungle sprite once than to load a separate image for each state.</p>
+<p>We can use the <a href="background-position.html" class="hilight">background-position</a> property to reposition the image on hover in order to create a rollover.</p>
+
+<br><hr><br>
+
+<h2>Advantages and Disadvantages of CSS Sprite</h2>
+<h3><span class="hilight">Advantages</span></h3>
+<p>The following are some advantages of CSS Sprite:</p>
+<ul>
+<li>CSS sprites reduce HTTP requests.</li>
+<li>A web page with many images can take a long time to load and generates multiple server requests. Using image sprites will reduce the number of server requests and save bandwidth.</li>
+<li>CSS sprites are commonly used, particularly for navigation (such as for hover effects), icons and buttons</li>
+</ul>
+
+<h3><span class="hilight">Disadvantages</span></h3>
+<p>The following are some disadvantages of CSS Sprite:</p>
+<ul>
+<li><span class="hilight">Maintenance</span> - Changing the size of an icon in a sprite, also need to adjust the CSS to fix the positioning, padding, or dimensions of the element.</li>
+<li><span class="hilight">Accessibility</span> - While using background images we remove the image tag from the markup, which could reduce the meaningfulness of the content.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>How To Use CSS Sprites</h2>
+<p>This single image which can be used in many places.</p>
+<p>The is original image is - <a href="css-sprites.jpg" class="hilight">css-sprites.jpg</a></p>
+<img alt="CSS Sprites" src="css-sprites.png">
+<h3>Example 1</h3>
+<p><span class="hilight">Background-position: -100px -100px;</span> positioning will move horizontally -100px and -100px vertically to select Twitter logo.</p>
+<div style="width: 100px;
+height: 100px;
+background: url('css-sprites.jpg');
+background-size: 700px 200px;
+background-position: -100px -100px;"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: url('css-sprites.jpg');
+  background-size: 700px 200px;
+  background-position: -100px -100px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-sprites-twitter" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Example 1</h3>
+<p><span class="hilight">Background-position: -400px 0px;</span> positioning will move horizontally -400px and 0px vertically to select LinkedIn logo.</p>
+<div style="width: 100px;
+height: 100px;
+background: url('css-sprites.jpg');
+background-size: 700px 200px;
+background-position: -400px 0;"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: url('css-sprites.jpg');
+  background-size: 700px 200px;
+  background-position: -400px 0;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-sprites-linkedin" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Use all icons same size, and place them closely to each other for easy offset calculation.</p>
+<p>Use <a href="background-position.html" class="hilight">background-position</a> property it makes easy to calculate sprites.</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Add hover Effect</h2>
+<style type="text/css">
+.livedemo, .livedemo2 {
+  width: 100px;
+  height: 100px;
+  background: url('css-sprites.jpg');
+  background-size: 700px 200px;
+  background-position: -400px 0;
+}
+.livedemo:hover {
+  background-position: -400px -100px;
+}
+.livedemo2:hover {
+  background-position: -398px 3px;
+}
+</style>
+<p>Add zoom hover effect:</p>
+<div class="livedemo2"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: url('css-sprites.jpg');
+  background-size: 700px 200px;
+  background-position: -400px 0;
+}
+
+div:hover {
+  background-position: -398px 3px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-sprites-hover-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Add dynamic hover effect like below:</p>
+<div class="livedemo"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  width: 100px;
+  height: 100px;
+  background: url('css-sprites.jpg');
+  background-size: 700px 200px;
+  background-position: -400px 0;
+}
+
+div:hover {
+  background-position: -400px -100px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-sprites-hover" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Create Social Media Links</h2>
+<p>To create social media links you have to use <a href="/html/a.html" class="hilight">&lt;a&gt;</a> element and make <span class="hilight">display: inline-block;</span> as following:</p>
+<style type="text/css">
+.livedemo3 a {
+  width: 50px;
+  display: inline-block;
+  height: 50px;
+  background: url('css-sprites.jpg');
+  background-size: 350px 100px;
+}
+
+.livedemo3 .facebook {
+  background-position: 0 0;
+}
+
+.livedemo3 .twitter {
+  background-position: -50px 0;
+}
+
+.livedemo3 .instagram {
+  background-position: -150px 0;
+}
+
+.livedemo3 .linkedin {
+  background-position: -200px 0;
+}
+
+.livedemo3 .tumblr {
+  background-position: -250px 0;
+}
+
+</style>
+
+<div class="livedemo3">
+<a href="https://www.facebook.com/W3seekers/" target="_blank" class="facebook"></a>
+<a href="https://www.twitter.com/w3seekers" target="_blank" class="twitter"></a>
+<a href="https://www.instagram.com/w3seekers" target="_blank" class="instagram"></a>
+<a href="https://www.linkedin.com/mwlite/company/w3seekers" target="_blank" class="linkedin"></a>
+<a href="https://w3seekers.tumblr.com/" target="_blank" class="tumblr"></a>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>a {
+  width: 50px;
+  display: inline-block;
+  height: 50px;
+  background: url('css-sprites.jpg');
+  background-size: 350px 100px;
+}
+
+.facebook {
+  background-position: 0 0;
+}
+
+.twitter {
+  background-position: -50px 0;
+}
+
+.instagram {
+  background-position: -150px 0;
+}
+
+.linkedin {
+  background-position: -200px 0;
+}
+
+.tumblr {
+  background-position: -250px 0;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-sprites" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-opacity.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-navigation-bar.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

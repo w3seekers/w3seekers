@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Math Object - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Math Object</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-date-and-time-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-if-else.html">Next &#10095;</a>
+</div><br>
+
+<p>In this tutorial you will learn JavaScript <span class="hilight">math</span> object:</p>
+<p>The JavaScript Math object used to perform perform <span class="hilight">mathematical</span> tasks on numbers. Unlike other objects, the Math object has no constructor.</p>
+<p>Math is not a constructor function. It's a property of the implicit global object.</p>
+<p>The <span class="hilight">Math</span> object is static and all methods and properties can be used without creating a Math object first.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Math Properties</h2>
+<p>JavaScript <span class="hilight">Math Properties</span> also known as Constants, JavaScript provides 8 mathematical constants that can be accessed as Math properties.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.property</code></pre>
+<p>The JavaScript <span class="hilight">Math.E</span> property returns Euler's number:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.E;
+
+// Result: 2.718281828459045</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-e" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.PI</span> property returns the ratio of a circle's circumference to its diameter:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.PI;
+
+// Result: 3.141592653589793</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.SQRT2</span> property returns the square root of 2:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.SQRT2;
+
+// Result: 1.4142135623730951</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sqrt2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.SQRT1_2</span> property returns the square root of 1/2:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.SQRT1_2;
+
+// Result: 0.7071067811865476</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sqrt1_2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.LN2</span> property returns the natural logarithm of 2:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.LN2;
+
+// Result: 0.6931471805599453</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-ln2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.LN10</span> property returns the natural logarithm of 10:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.LN10;
+
+// Result: 2.302585092994046</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-ln10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.LOG2E</span> property returns base 2 logarithm of E:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.LOG2E;
+
+// Result: 1.4426950408889634</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-log2e" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript <span class="hilight">Math.LOG10E</span> property returns base 10 logarithm of E:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.LOG10E;
+
+// Result: 0.4342944819032518</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-log10e" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math Methods</h2>
+<p>The following are methods of Math object. You can access methods of the Math object directly.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.method(number)</code></pre>
+
+<br><hr><br>
+
+<h2>Math.round()</h2>
+<p>The JavaScript <span class="hilight">Math.round(x)</span> method returns the number rounded to the nearest integer.</p>
+<h2>Syntax:</h2>
+<pre class="language-javascript"><code>Math.round(x)</code></pre>
+<p><span class="hilight">x</span> - Number</p>
+<p>3.7 is rounded to 4:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.round(3.7);
+
+// Result: 4</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-round" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>And 3.4 is rounded to 3:</p>
+ <div class="codebox">
+ <div class="codebox-header">
+ <h4>Example</h4>
+ </div>
+<pre class="language-javascript"><code>let x = Math.round(3.4);
+
+// Result: 3</code></pre>
+ <div class="codebox-footer">
+ <a href="editor.html?example=js-math-round-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+ </div>
+ </div>
+ 
+<br><hr><br>
+
+<h2>Math.ceil(x)</h2>
+<p>The JavaScript <span class="hilight">Math.ceil()</span> method rounds a decimal number up to the next largest integer and returns it.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.ceil(x)</code></pre>
+<p><span class="hilight">x</span> - value that is rounded off to its nearest largest integer.</p>
+<p>3.4 will be rounded to 4 (next largest integer):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.ceil(3.4);
+
+// Result: 4</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-ceil" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.floor(x)</h2>
+<p>The JavaScript <span class="hilight">Math.floor()</span> method rounds down a number to the next smallest integer.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.floor(x)</code></pre>
+<p><span class="hilight">x</span> - Number</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.floor(3.4);
+
+// Result: 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-floor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.trunc(x)</h2>
+<p>The JavaScript <span class="hilight">Math.trunc()</span> method truncates (shortens) a number and returns its integer portion.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.trunc(x)</code></pre>
+<p><span class="hilight">x</span> - value that needs to be truncated (shortened to integer).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<!--{js-es6.html}-->
+<pre class="language-javascript"><code>let x = Math.trunc(3.4);
+
+// Result: 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-trunc" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.sign()</h2>
+<p>The JavaScript <span class="hilight">Math.sign()</span> method computes the sign of the specified number and returns <span class="hilight">1</span> if the number is positive and <span class="hilight">-1</span> if it's negative.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.sign(x)</code></pre>
+<p><span class="hilight">x</span> - value whose sign is to be determined.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.sign(3);
+
+// Result: 1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sign" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.sign(-3);
+
+// Result: -1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sign-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.pow()</h2>
+<p>The JavaScript <span class="hilight">Math.pow()</span> method computes the power of a number by raising the second argument to the power of the first argument.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.pow(x, p)</code></pre>
+<ul>
+<li><span class="hilight">x</span> - Base value that is raised to a certain power.</li>
+<li><span class="hilight">p</span> - Exponent value that raises number.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.pow(5, 2);
+
+// Result: 25 (5²)</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-pow" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.sqrt()</h2>
+<p>The JavaScript <span class="hilight">Math.sqrt()</span> method computes the square root of a specified number and returns it.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.sqrt(x)</code></pre>
+<p><span class="hilight">x</span> - value whose square root is to be calculated.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.pow(25);
+
+// Result: 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sqrt" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.abs()</h2>
+<p>The JavaScript <span class="hilight">Math.abs()</span> method Returns the absolute value of a number.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.abs(x)</code></pre>
+<p><span class="hilight">x</span> - whose absolute value is to be returned.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.abs(-2);
+
+// Result: </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-abs" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.sin()</h2>
+<p>The JavaScript <span class="hilight">Math.sin()</span> method computes the trigonometric sine of the specified angle and returns it.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.sin(angle)</code></pre>
+<p><span class="hilight">angle</span> - in radians whose sine value is to be calculated.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.sin(2);
+
+// Result: 0.9092974268256817</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sin" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you want to use degrees instead of radians, you have to convert degrees to radians:</p>
+<h3>Formula</h3>
+<pre class="language-javascript"><code>Angle in radians = Angle in degrees x Math.PI / 180.</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.sin(90 * Math.PI / 180);
+
+// Result: 1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-sin-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.cos()</h2>
+<p>The JavaScript <span class="hilight">Math.cos()</span> method computes the trigonometric cosine of the specified angle and returns it.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.cos(angle)</code></pre>
+<p><span class="hilight">angle</span> - in radians whose cosine value is to be calculated.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.cos(2);
+
+// Result: -0.4161468365471424</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-cos" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.min()</h2>
+<p>The JavaScript <span class="hilight">Math.min()</span> method finds the minimum value among the specified values and returns it.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.min(n, n, ...,N)</code></pre>
+<p><span class="hilight">n, n, ...,N</span> - values among which the minimum number is to be computed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.min(10, 5, 2, -2, 3, 7);
+
+// Result: -2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-min" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.max()</h2>
+<p>The JavaScript <span class="hilight">Math.max()</span> method finds the maximum value among the specified values and returns it.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.max(n, n, ...,N)</code></pre>
+<p><span class="hilight">n, n, ...,N</span> - values among which the maximum number is to be computed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.max(10, 5, 2, -2, 3, 7);
+
+// Result: 10</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-max" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.random()</h2>
+<p>The JavaScript <span class="hilight">Math.random()</span> method returns a floating-point, pseudo-random number between 0 (inclusive) and 1 (exclusive).</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.random()</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.random();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-random" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> <span class="hilight">Math.random()</span> always returns a number lower than 1.</p>
+<p>You can use <span class="hilight">Math.random()</span> with <span class="hilight">Math.floor()</span> to return random integers:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.floor(Math.random() * 10);
+
+// It will Returns a random integer from 0 to 9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-random-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you want to get a random integer from 0 to 10:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.floor(Math.random() * 11);
+
+// It will Returns a random integer from 0 to 11</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-random-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also create a <span class="hilight">function</span> to get a random integer from 0 to 10:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  Math.floor(Math.random() * 11);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-random-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.log()</h2>
+<p>The JavaScript <span class="hilight">Math.log()</span> returns the natural logarithm (base e) of a number.</p>
+<p>It is equivalent to <span class="hilight">ln(x)</span> in mathematics.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.log(x)</code></pre>
+<p><span class="hilight">x</span> - Number</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.log(2);
+
+// Result: 0.6931471805599453</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-log" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.log2()</h2>
+<p>The JavaScript <span class="hilight">Math.log2()</span> method it is equivalent to log2(x) in mathematics.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.log2(x)</code></pre>
+<p><span class="hilight">x</span> - Number</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.log2(2);
+
+// Result: 1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-log2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.log10()</h2>
+<p>The JavaScript <span class="hilight">Math.log2()</span> method it is equivalent to log10(x) in mathematics.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Math.log10(x)</code></pre>
+<p><span class="hilight">x</span> - Number</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Math.log10(1000);
+
+// Result: 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-log10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Math.cbrt()</h2>
+<p>The <span class="hilight">cbrt()</span> Math method computes the cube root of a specified number and returns:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Math.cbrt(8);    // Returns 2
+Math.cbrt(27);   // Returns 3
+Math.cbrt(64);   // Returns 4
+Math.cbrt(125);  // Returns 5</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-math-cbrt" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Math Methods</h2>
+<p>The following are the JavaScript Math Methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>abs()</td>
+<td>Returns the absolute value of a number.</td>
+</tr>
+<tr>
+<td>acos()</td>
+<td>Returns the arccosine of a number in radians.</td>
+</tr>
+<tr>
+<td>acosh()</td>
+<td>Returns the hyperbolic arc-cosine of a number.</td>
+</tr>
+<tr>
+<td>asin()</td>
+<td>Returns the arcsine of a number in radians.</td>
+</tr>
+<tr>
+<td>asinh()</td>
+<td>Returns the hyperbolic arcsine of a number.</td>
+</tr>
+<tr>
+<td>atan()</td>
+<td>Returns the arctangent of a number in radians.</td>
+</tr>
+<tr>
+<td>atan2()</td>
+<td>Returns arctangent of the quotient of arguments.</td>
+</tr>
+<tr>
+<td>atanh()</td>
+<td>Returns the hyperbolic arctangent of a number.</td>
+</tr>
+<tr>
+<td>cbrt()</td>
+<td>Returns the cube root of a specified number.</td>
+</tr>
+<tr>
+<td>ceil()</td>
+<td>Rounds a number up to the next largest integer.</td>
+</tr>
+<tr>
+<td>clz32()</td>
+<td>Returns num of leading zeros in binary of a number.</td>
+</tr>
+<tr>
+<td>cos()</td>
+<td>Returns the cosine of an angle.</td>
+</tr>
+<tr>
+<td>cosh()</td>
+<td>Returns the hyperbolic cosine of a number.</td>
+</tr>
+<tr>
+<td>exp()</td>
+<td>Returns e (Euler&#39;s number) raised to given power.</td>
+</tr>
+<tr>
+<td>expm1()</td>
+<td>Returns e raised to given power minus 1.</td>
+</tr>
+<tr>
+<td>floor()</td>
+<td>Rounds down a number to the next smallest integer.</td>
+</tr>
+<tr>
+<td>fround()</td>
+<td>Returns the 32-bit float representation of number.</td>
+</tr>
+<tr>
+<td>hypot()</td>
+<td>Returns sqrt of the sum of squares of arguments.</td>
+</tr>
+<tr>
+<td>log()</td>
+<td>Returns the natural logarithm of a number.</td>
+</tr>
+<tr>
+<td>log10()</td>
+<td>Returns the base 10 logarithm of a number.</td>
+</tr>
+<tr>
+<td>log1p()</td>
+<td>Returns the natural logarithm of 1 plus number.</td>
+</tr>
+<tr>
+<td>log2()</td>
+<td>Returns the base 2 logarithm of a number.</td>
+</tr>
+<tr>
+<td>max()</td>
+<td>Returns the number with the highest value.</td>
+</tr>
+<tr>
+<td>min()</td>
+<td>Returns the number with the lowest value.</td>
+</tr>
+<tr>
+<td>pow()</td>
+<td>Returns a number raised to a certain power.</td>
+</tr>
+<tr>
+<td>random()</td>
+<td>Returns pseudo-random float number between 0 and 1.</td>
+</tr>
+<tr>
+<td>round()</td>
+<td>Returns the number rounded to the nearest integer.</td>
+</tr>
+<tr>
+<td>sign()</td>
+<td>Returns the sign of a number.</td>
+</tr>
+<tr>
+<td>sin()</td>
+<td>Returns the sine of an angle.</td>
+</tr>
+<tr>
+<td>sinh()</td>
+<td>Returns the hyperbolic sine of a number.</td>
+</tr>
+<tr>
+<td>sqrt()</td>
+<td>Returns the square root of a specified number.</td>
+</tr>
+<tr>
+<td>tan()</td>
+<td>Returns the tangent of an angle.</td>
+</tr>
+<tr>
+<td>tanh()</td>
+<td>Returns the hyperbolic tangent of a number.</td>
+</tr>
+<tr>
+<td>trunc()</td>
+<td>Returns the integer part of a number</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-date-and-time-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-if-else.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

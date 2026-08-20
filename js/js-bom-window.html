@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM Window - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript BOM Window</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-nodes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-screen.html">Next &#10095;</a>
+</div><br>
+
+<p><span class="hilight">BOM</span> standards for <b>B</b>rowser <b>O</b>bject <b>M</b>odel.</p>
+<p>The Browser Object Model (BOM) allows JavaScript to <span class="hilight">interact</span> with the browser.</p>
+<p>Modern browsers have implemented (almost) the same methods and properties for JavaScript interactivity, it is often referred to, as methods and properties of the BOM.</p>
+
+<br><hr><br>
+
+<h2>The Window Object</h2>
+<p>The <span class="hilight">window</span> object represents a window containing a DOM document.</p>
+<p>A window can be the main window, a frame set or individual frame, or even a new window created with JavaScript.</p>
+<p>All global JavaScript objects, functions, and variables automatically become members of the window object.</p>
+<p>Global variables are properties of the window object.</p>
+<p>Global functions are methods of the window object</p>
+<p>The <span class="hilight">alert()</span> method show popup messages this is a method of the window object.</p>
+<p>The document object (of the HTML DOM) is a property of the window object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// both are same
+window.document.getElementById("demo").innerHTML = "I am BOM"
+
+document.getElementById("demo").innerHTML = "I am DOM"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-window" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Window Size</h2>
+<p>The <span class="hilight">innerHeight</span> and <span class="hilight">innerWidth</span> properties can be used to determine the size of the browser window.</p>
+<ul>
+<li><span class="hilight">window.innerHeight</span> - the inner height of the browser window (in pixels)</li>
+<li><span class="hilight">window.innerWidth</span> - the inner width of the browser window (in pixels)</li>
+</ul>
+<p><b>Note</b> - Both properties return the sizes in pixels.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>window.innerWidth;
+
+window.innerHeight;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-window-size" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you want to find out the width and height of the window excluding the <span class="hilight">scrollbars</span> you can use the <span class="hilight">clientWidth</span> and <span class="hilight">clientHeight</span> property of any DOM element.</p>
+<p>The document.documentElement object represents the root element of the document, which is the <span class="hilight">&lt;html&gt;</span> element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.documentElement.clientWidth;
+
+document.documentElement.clientHeight;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-window-size-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The document.body object represents the <span class="hilight">&lt;body&gt;</span> element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.body.clientWidth;
+
+document.body.clientHeight;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-window-size-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Open and Close New Window</h2>
+<p><span class="hilight">window.open()</span> - open a new window.</p>
+<p><span class="hilight">window.close()</span> - closes the new created window.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function openWin() {
+  myWindow = window.open();
+  myWindow.document.write("&lt;p&gt;Hello World!&lt;/p&gt;");
+}
+
+function closeWin() {
+  myWindow.close();
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-window-create" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-nodes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-screen.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

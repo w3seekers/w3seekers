@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onchange Event Attribute</h1>',
+'',
+'Enter your name: <input type="text" name="fname" id="fname" onchange="myFunction()">',
+'<p id="demo"></p>',
+'',
+'<p>Function will run when the input field is change its value.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  var x = document.getElementById("fname");',
+'  document.getElementById("demo").innerHTML = x.value;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

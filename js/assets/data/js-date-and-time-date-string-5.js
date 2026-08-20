@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>Date and time are separated with capital letter <b>T</b>. And UTC time is defined with capital <b>Z</b>:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// Thu Sep 15 2022 17:30:00',
+'const x = new Date("2022-09-15T12:00:00Z");',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

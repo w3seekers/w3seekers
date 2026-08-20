@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Typeof</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'document.getElementById("demo").innerHTML = isArray(mobiles);',
+'',
+'function isArray(x) {',
+'  return x.constructor === Array;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

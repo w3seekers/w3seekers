@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  width: 300px;',
+'  filter: sepia(2.5);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The sepia() Function</h1>',
+'',
+'<img src="flowers.jpg">',
+'',
+'</body>',
+'</html>'
+].join('\n');

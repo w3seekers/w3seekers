@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Modules Introduction  - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Modules Introduction</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-ajax-xml.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-ecmascript.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript may contain many lines of code. Instead of putting everything in a single file, you can use modules to separate codes in separate files as per their functionality.</p>
+<p>JavaScript modules allow you to break up your code into separate files.</p>
+<p>This makes your code organized and easier to maintain.</p>
+<p>Module is a file that contains code to perform a specific task. A module may contain variables, functions, classes etc.</p>
+<p>JavaScript modules rely on the <span class="hilight">import</span> and <span class="hilight">export</span> statements.</p>
+
+<br><hr><br>
+
+<h2>Exporting and Importing Modules</h2>
+<p>First lets create <span class="hilight">user.js</span> file.</p>
+<p>You can export modules individually:</p>
+<pre class="language-javascript"><code>export const name = "John";
+export const age = 24;</code></pre>
+<p>You can also export modules all at once at the bottom:</p>
+<pre class="language-javascript"><code>const name = "John";
+const age = 24;
+
+export {name, age};</code></pre>
+<p>Now you can import module from above creted file:</p>
+<pre class="language-javascript"><code>import {name, age} from "./user.js";</code></pre>
+<p class="note">The thumb rule is, in order to <span class="hilight">import</span> something, you first need to <span class="hilight">export</span> it.</p>
+
+<br><hr><br>
+
+<h2>Default Export</h2>
+<p>You can also perform default export of the module.</p>
+<p>In the file user-default.js:</p>
+<pre class="language-javascript"><code>const user = () => {
+  const name = "John";
+  const age = 24;
+  return name + " " + age ;
+};
+
+export default user;</code></pre>
+<p>You can directly use the default export without enclosing curly brackets <span class="hilight">{}</span>.</p>
+<p class="note"><b>Note:</b> You can only have one default export in a file.</p>
+
+<br><hr><br>
+
+<p>Import from named exports from the file <a href="user.js" target="_blank" class="hilight">user.js</a>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import { name, age } from "./user.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Import a default export from the file <a href="user-default.js" target="_blank" class="hilight">user-default.js</a>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import user from "./user-default.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Modules only work with the HTTP(s) protocol.</p>
+<p>A web-page opened via the <span class="hilight">file://</span> protocol cannot use <span class="hilight">import</span> / <span class="hilight">export</span>.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Before JavaScript Modules</h2>
+<p>Initially, browsers had scripts tag is used to execute piece of code in global scope.</p>
+<p>The following example loads script files via the following HTML:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script src="script1.js"&gt;&lt;/script&gt;
+&lt;script src="script2.js"&gt;&lt;/script&gt;
+&lt;script src="script3.js"&gt;&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Characteristics of JavaScript modules</h2>
+<p>The following are the JavaScript modules characteristics:</p>
+<ul>
+<li>There is one module per file.</li>
+<li>Code that is executed:</li>
+<ul>
+<li><span class="hilight">Local scope:</span> The code is executed in a local “module scope”.</li>
+<li><span class="hilight">Exports:</span> If we want any declared entity to be exported, we must explicitly mark it as an export.</li>
+<li><span class="hilight">Imports:</span> Each module can import exported entities from other modules.</li>
+</ul>
+<li>Even if a module is imported multiple times, only once “instance” of it exists.</li>
+<li>No global variables are used. Instead, module specifiers serve as global IDs.</li>
+</ul>
+<br><hr><br>
+
+
+<h2>JavaScript source code formats(extension)</h2>
+<p>The current landscape of JavaScript modules is quite diverse: <span class="hilight">ES6</span> brought built-in modules, but the source code formats that came before them, are still around, too.</p>
+<p>Understanding the latter helps understand the former, so let’s investigate.</p>
+<p>The following are the delivering JavaScript source code:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Method</th>
+<th>Runs on</th>
+<th>Loaded</th>
+<th>File extension</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Script</td>
+<td>browsers</td>
+<td>async</td>
+<td>.js</td>
+<td>Scripts are code fragments that browsers run in global scope. They are precursors of modules.</td>
+</tr>
+<tr>
+<td>CommonJS module</td>
+<td>servers</td>
+<td>sync</td>
+<td>.js .cjs</td>
+<td>CommonJS modules are a module format that is mainly used on servers (e.g., via Node.js).</td></tr>
+<tr>
+<td>AMD module</td>
+<td>browsers</td>
+<td>async</td>
+<td>.js</td>
+<td>AMD(Asynchronous Module Definition) modules are a module format that is mainly used in browsers.</td>
+</tr>
+<tr>
+<td>ECMAScript module</td>
+<td>browsers and servers</td>
+<td>async</td>
+<td>.js .mjs</td>
+<td>ECMAScript modules are JavaScript’s built-in module format. It supersedes all previous formats.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<p class="note"><b>Note:</b> You should use the attribute <span class="hilight">type="module"</span> in the script tag.</p>
+<script src="index.js" type="module" ></script>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>// Loading external file
+&lt;script src="module.js" type="module"&gt;&lt;/script&gt;
+
+or
+
+// loading internal script
+&lt;script type="module"&gt;
+  // code
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-ajax-xml.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-modules-ecmascript.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

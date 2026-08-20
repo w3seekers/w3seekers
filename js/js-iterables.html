@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Iterables - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Iterables</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-break.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-sets.html">Next &#10095;</a>
+</div><br>
+
+<p>Iterators are pointers for pass through an elements of data structure, called <span class="hilight">Iterable</span>. A pointer for producing a sequence of values.</p>
+<p>In simply works iterating means looping over a sequence of elements. For example: iterating over a String or iterating over an Array.</p>
+
+<br><hr><br>
+
+<h2>The For Of Loop</h2>
+<p>The JavaScript <span class="hilight">for...of</span> statement loops through the elements of an iterable object.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>for (variable of iterable) {
+  // statements
+}</code></pre>
+
+<h2>Iterating Over a String</h2>
+<p>You can use <span class="hilight">for...of</span> loop to iterate over the elements of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a String
+const language = "JavaScript";
+
+// Iterating
+let x = "";
+for (const i of language) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-iterables" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Iterating Over a Array</h2>
+<p>You can use <span class="hilight">for...of</span> loop to iterate over the elements of an Array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create array
+const mobiles = ["Apple","Samsung","Google"];
+
+// Iterating
+let x = "";
+for (const i of mobiles) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-iterables-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Iterating Over a Set</h2>
+<p>You can use a <span class="hilight">for...of</span> loop to iterate over the elements of a Set:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a set
+const mobiles = new Set(["Apple","Samsung","Google"]);
+
+// Iterating
+let x = "";
+for (const i of mobiles) {
+  x += i + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-iterables-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You will learn more about sets in in the <a href="js-sets.html" class="hilight">JavaScript Sets</a> chapter (next chapters) of this tutorial.</p>
+
+<br><hr><br>
+
+<h2>Iterating Over a Map</h2>
+<p>You can use <span class="hilight">for...of</span> loop to iterate over the elements of a Map:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a map
+const user = new Map([
+  ["fname", "John"],
+  ["lname", "Doe"],
+  ["age", 24]
+]);
+
+// Iterating
+let x = "";
+for (const i of user) {
+  x += i + "<br>";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-iterables-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You will learn more about maps in in the <a href="js-maps.html" class="hilight">JavaScript Maps</a> chapter (next chapters) of this tutorial.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-break.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-sets.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

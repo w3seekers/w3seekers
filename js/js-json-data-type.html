@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript JSON DataTypes - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript JSON DataTypes</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-json-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-json-methods.html">Next &#10095;</a>
+</div><br>
+
+<p><span class="hilight">JSON</span> can represent four primitive data types:</p>
+<ul>
+<li><span class="hilight">strings</span></li>
+<li><span class="hilight">numbers</span></li>
+<li><span class="hilight">booleans</span></li>
+<li><span class="hilight">null</span></li>
+</ul>
+<p>Two structured data types:</p>
+<ul>
+<li><span class="hilight">objects</span></li>
+<li><span class="hilight">arrays</span></li>
+</ul>
+<p>And two other data types:</p>
+<ul>
+<li><span class="hilight">Whitespace</span></li>
+<li><span class="hilight">null</span></li>
+</ul>
+
+<p class="note"><b>Note:</b> The terms "object" and "array" come from the conventions of JavaScript.</p>
+
+<div class="deprecated">
+<p><span class="hilight">JSON</span> values cannot be one of the following data types:</p>
+<ul>
+<li><span class="hilight">function</span></li>
+<li><span class="hilight">date</span></li>
+<li><span class="hilight">undefined</span></li>
+</ul>
+</div>
+
+<br><hr><br>
+
+<p>JSON format supports the following data types:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Number</td>
+<td>double-precision floating-point format allowed in JavaScript
+</td>
+</tr>
+<tr>
+<td>String</td>
+<td>double-quoted Unicode with backslash escaping are</td>
+</tr>
+<tr>
+<td>Boolean</td>
+<td>true or false</td>
+</tr>
+<tr>
+<td>Array</td>
+<td>an ordered sequence of values</td>
+</tr>
+<tr>
+<td>Object</td>
+<td>an unordered collection of key:value pairs</td>
+</tr>
+<tr>
+<td>Whitespace</td>
+<td>can be used between any pair of tokens</td>
+</tr>
+<tr>
+<td>null</td>
+<td>empty</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Number</h2>
+<p>The <span class="hilight">Number</span> datatype is a double precision floating-point format in JavaScript and it depends on implementation.</p>
+<ul>
+<li>Octal and hexadecimal formats are not used.</li>
+<li><span class="hilight">NaN</span> or <span class="hilight">Infinity</span> are not used in Number.</li>
+</ul>
+<p>The following table shows the number types:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Integer</td>
+<td>Digits 1-9, 0 and positive or negative</td>
+</tr>
+<tr>
+<td>Fraction</td>
+<td>.2, .3, .9</td>
+</tr>
+<tr>
+<td>Exponent</td>
+<td>e, e+, e-, E, E+, E-</td>
+</tr>
+</table>
+</div>
+<p>The following example show Number Datatype, value should not be quoted:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{"age":24}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>String</h2>
+<p>A string is a sequence of zero or more Unicode characters.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{"name":"John"}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Boolean</h2>
+<p>If value is <span class="hilight">true/false</span> in JSON it is Boolean DataType:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{"Eligible":true}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Array</h2>
+<p>An array is an ordered sequence of zero or more values.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{
+"employee":{"name":"John", "age":24}
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Object</h2>
+<p>An object is an unordered collection of zero or more name/value pairs, where a name is a string and a value is a string, number, boolean, null, object, or array.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{
+"employee":{"name":"John", "age":24}
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Whitespace</h2>
+<p>It can be inserted between any pair of tokens. It can be added to make a code more readable.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{"John":" "}
+{"fullName":"John Doe"}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>null</h2>
+<p>It means empty type.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>{"name":null}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-json-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-json-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

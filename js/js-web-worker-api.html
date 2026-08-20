@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Web Worker API - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Web Worker API</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-storage-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-fetch-api.html">Next &#10095;</a>
+</div><br>
+
+<p><span class="hilight">Web Workers</span> makes it possible to run a script operation in a background thread separate from the main execution thread of a web application.</p>
+<p>The advantage of this is that laborious processing can be performed in a separate thread, allowing the main (usually the UI) thread to run without being blocked/slowed down.</p>
+<p>When executing scripts in an HTML page, the page becomes unresponsive until the script is finished so <span class="hilight">Web Workers</span> is used.</p>
+<p>When <span class="hilight">Web Workers</span> is executing you can continue to do whatever you want: clicking, selecting things, etc., the web worker runs in the background.</p>
+
+<br><hr><br>
+
+<p>The following example creates a simple web worker that count numbers in the background:</p>
+<div>
+<p>Count numbers: <output id="result"></output></p>
+<button class="lvbtn" onclick="startWorker()">Start Worker</button> 
+<button class="lvbtn" onclick="stopWorker()">Stop Worker</button>
+<script>
+let w;
+function startWorker() {
+
+  if(typeof(w) == "undefined") {
+    w = new Worker("demo-workers.js");
+  }
+  w.onmessage = function(event) {
+    document.getElementById("result").innerHTML = event.data;
+  };
+}
+function stopWorker() { 
+  w.terminate();
+  w = undefined;
+}
+</script>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let w;
+
+function startWorker() {
+  if(typeof(w) == "undefined") {
+    w = new Worker("demo-workers.js");
+  }
+  w.onmessage = function(event) {
+    document.getElementById("result").innerHTML = event.data;
+  };
+}
+
+function stopWorker() { 
+  w.terminate();
+  w = undefined;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-worker-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Steps to Create Web Worker</h2>
+<h3>Step 1:</h3>
+<p>Before creating a web worker, check whether the visitors browser supports web worker:</p>
+<pre class="language-javascript"><code>if (typeof(Worker) !== "undefined") {
+  // Web worker supported! (code...)
+} else {
+  // Web Worker Not supported (code...)
+}</code></pre>
+
+<h3>Step 2:</h3>
+<p>Create web worker in an external JavaScript.</p>
+<p>The above example uses "<span class="hilight">demo-workers.js</span>" file:</p>
+<pre class="language-javascript"><code>let i=0;
+
+function timedCount() {
+  i = i + 1;
+  postMessage(i);
+  setTimeout("timedCount()", 500);
+}
+
+timedCount();</code></pre>
+<p><span class="hilight">postMessage()</span> method is used to post a message back to the HTML page.</p>
+<p><b>Note:</b> Normally web workers are used for CPU intensive tasks.</p>
+
+<h3>Step 3:</h3>
+<p>Now you need to call it from an HTML page.</p>
+<p>The following lines checks if the worker already exists, if not - it creates a new web worker object and runs the code in "<span class="hilight">demo-workers.js</span>":</p>
+<pre class="language-javascript"><code>if (typeof(w) == "undefined") {
+  w = new Worker("demo-workers.js");
+}</code></pre>
+<p>Now you can send and receive messages from the web worker.</p>
+<h3>Step 4:</h3>
+<p>Add <span class="hilight">onmessage</span> event listener to the web worker.</p>
+<p>When the web worker posts a message, the code within the event listener is executed.</p>
+<pre class="language-javascript"><code>w.onmessage = function(event){
+  document.getElementById("result").innerHTML = event.data;
+};</code></pre>
+<p>The data from the web worker is stored in <span class="hilight">event.data</span>.</p>
+<h3>Step 5:</h3>
+<p>When a web worker object is created, it will continue to listen for messages (even after the external script is finished) until it is terminated.</p>
+<p>By using the <span class="hilight">terminate()</span> method web worker will be terminated.</p>
+<pre class="language-javascript"><code>w.terminate();</code></pre>
+<h3>Step 6:</h3>
+<p>If you want to reuse the <span class="hilight">Web Worker</span> you have to set the worker variable to <span class="hilight">undefined</span>:</p>
+<pre class="language-javascript"><code>w = undefined;</code></pre>
+
+<p class="note"><b>Note:</b> <span class="hilight">Web Workers</span> are in external files, so it cannot access the window, document and parent objects.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-storage-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-fetch-api.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

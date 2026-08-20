@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  border: 1px solid black;',
+'  padding: 10px',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>If the padding property has one values:</h1>',
+'',
+'<div>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

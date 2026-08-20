@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Const</h1>',
+'',
+'<p>This will cause an error: TypeError: Assignment to constant variable..</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = 2;',
+'x = 3;',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* set color to red for visited links */',
+'a:visited {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :visited Selector</h1>',
+'',
+'<p>Click the link to see changes <a href="https://www.w3seekers.com" target="_blank">W3SEEKERS</a></p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

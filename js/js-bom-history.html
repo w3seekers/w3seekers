@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM History - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript BOM History</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-location.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-navigator.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">window.history</span> property of the Window object refers to the History object.</p>
+<p>It contains the browser session history, a list of all the pages visited in the current <span class="hilight">window</span>.</p>
+<p><span class="hilight">Window</span> is a global object and it is at the top of the scope chain so <span class="hilight">window.history</span> can be accessed without <span class="hilight">window</span> prefix.</p>
+
+<br><hr><br>
+
+<h2>Window History Back</h2>
+<p>The <span class="hilight">history.back()</span> method loads the previous URL in the history list:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function goBack() {
+  window.history.back()
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-history" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>
+<button class="lvbtn" onclick="window.history.back()">Go Back</button>
+</p>
+
+<br><hr><br>
+
+<h2>Window History Forward</h2>
+<p>The <span class="hilight">history.forward()</span> method loads the next URL in the history list:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function goForward() {
+  window.history.forward()
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-history" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>
+<button class="lvbtn" onclick="window.history.forward()">Go Forward</button>
+</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Getting the Number of Pages Visited</h2>
+<p>The <span class="hilight">window.history.length</span> property can be used to get the number of pages in the session history of the browser for the current window.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>window.history.length;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-history-length" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<button class="lvbtn" onclick="this.innerHTML=window.history.length;">Get the number of page visited</button>
+<p class="note"><b>Note:</b> It also includes the currently loaded page.</p>
+
+<br><hr><br>
+
+<h2>Going to a Specific Page</h2>
+<p>You can also load specific page from the session history using the <span class="hilight">history.go()</span> method of the History object.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.history.go(integer);</code></pre>
+<p><span class="hilight">integer</span> - A negative integer moves backward in the history, and a positive integer moves forward in the history.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>window.history.go(-2);  // Go back two pages
+window.history.go(-1); // Go back one page
+window.history.go(0);  // Reload the current page
+window.history.go(1);  // Go forward one page
+window.history.go(2);  // Go forward two pages</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p class="note"><b>Note:</b> If you try to access the page that does not exist in the window's history then the methods <span class="hilight">back()</span>, <span class="hilight">forward()</span> and <span class="hilight">go()</span> it will do nothing.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-location.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-navigator.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

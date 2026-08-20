@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p:last-child {',
+'  background: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :last-child Selector</h1>',
+'',
+'<p>First</p>',
+'<p>Second</p>',
+'<p>Last</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript JSON - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript JSON</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-debugging.html">Next &#10095;</a>
+</div><br>
+
+<p><span class="hilight">JSON</span> stands for <b>J</b>ava<b>S</b>cript <b>O</b>bject <b>N</b>otation.</p>
+<p><span class="hilight">JSON</span> is a data format for storing and transporting data.</p>
+<p>JavaScript Objects and JSON are not the same.</p>
+
+<br><hr><br>
+
+<h2>Benefits of JSON</h2>
+<p>Following are some benefits of using JSON:</p>
+<ul>
+<li>JSON is the most commonly used format for transmitting data (data interchange) from a server to a client and vice-versa</li>
+<li>JSON data are very easy to parse and use</li>
+<li>JSON is fast to access and manipulate JSON data as they only contain texts</li>
+<li>JSON can be used in other programming languages also</li>
+<li>JSON is a lightweight data interchange format</li>
+<li>JSON is language independent *</li>
+<li>JSON is "self-describing" and easy to understand</li>
+</ul>
+<p class="note"><b>Note:</b> The JSON syntax is derived from JavaScript object notation syntax, but the JSON format is text only. Code for reading and generating JSON data can be written in any programming language.</p>
+
+<br><hr><br>
+
+<h2>Syntax</h2>
+<p>The following is the syntax of <span class="hilight">JSON</span> syntax defines an users object:</p>
+<pre class="language-javascript"><code>{
+ "users":[
+   {"fName":"John", "lName":"Doe", "age": 24},
+   {"fName":"Jane", "lName":"Doe", "age": 21},
+   {"fName":"Tony", "lName":"Stark", "age": 55}
+ ]
+}</code></pre>
+<h3>Explained:</h3>
+<ul>
+<li>Data is in name(key)/value pairs</li>
+<li>Data is separated by commas</li>
+<li>Curly braces hold objects <span class="hilight">{}</span></li>
+<li>Square brackets hold arrays <span class="hilight">[]</span></li>
+</ul>
+<p>JavaScript and JSON are similar, a JavaScript program can easily convert JSON data into native JavaScript objects.</p>
+
+<br><hr><br>
+
+<h2>JSON Data</h2>
+<p>JSON data is name(key)/value pairs, just like JavaScript object properties.</p>
+<p>The key and values are written in double quotes separated by a colon <span class="hilight">:</span>.</p>
+<pre class="language-javascript"><code>"fName":"John"</code></pre>
+<p>JSON names(keys) require double quotes. JavaScript names(keys) do not.</p>
+
+<br><hr><br>
+
+<h2>JSON Object</h2>
+<p>The JSON object is inside curly braces <span class="hilight">{ }</span>.</p>
+<p>JSON objects can contain multiple names(key)/value pairs.</p>
+<pre class="language-javascript"><code>{ "fName": "John", "lName": "Jane", "age": 24 }</code></pre>
+
+<br><hr><br>
+
+<h2>JSON Arrays</h2>
+<p>JSON arrays are inside square brackets <span class="hilight">[ ]</span>.</p>
+<p>Just like in JavaScript, an array can contain objects:</p>
+<pre class="language-javascript"><code>// JSON array
+[ "Apple", "Samsung", "Google"]
+
+// JSON array containing objects
+"users":[
+   {"fName":"John", "lName":"Doe", "age": 24},
+   {"fName":"Jane", "lName":"Doe", "age": 21},
+   {"fName":"Tony", "lName":"Stark", "age": 55}
+]</code></pre>
+<p class="note"><b>Note:</b> JSON data can contain objects and arrays. However, unlike JavaScript objects, JSON data cannot contain functions as values.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Converting a JSON Text to a JavaScript Object</h2>
+<p>Most time <span class="hilight">JSON</span> is used to read data from a web server, and display the data in a web page.</p>
+<p>For simplicity, this can be demonstrated using a string as input.</p>
+<p>First, create a JavaScript string containing JSON syntax:</p>
+<pre class="language-javascript"><code>let x = '{ "users":[' +
+   '{"fName":"John", "lName":"Doe", "age": 24},' +
+   '{"fName":"Jane", "lName":"Doe", "age": 21},' +
+   '{"fName":"Tony", "lName":"Stark", "age": 55} ]}';</code></pre>
+<p>And than use the JavaScript built-in function <span class="hilight">JSON.parse()</span> to convert the string into a JavaScript object:</p>
+<pre class="language-javascript"><code>const obj = JSON.parse(x);</code></pre>
+<p>Finally, you can access JSON data using the <span class="hilight">dot</span> notation:</p> 
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating JSON
+let x = '{ "users":[' +
+   '{"fName":"John", "lName":"Doe", "age": 24},' +
+   '{"fName":"Jane", "lName":"Doe", "age": 21},' +
+   '{"fName":"Tony", "lName":"Stark", "age": 55} ]}';
+
+// Converting JSON
+const obj = JSON.parse(x);
+
+// Displaying JSON
+document.getElementById("demo").innerHTML =
+obj.users[0].fName + " " + 
+obj.users[0].lName + " " + 
+obj.users[0].age;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Converting JavaScript Object to JSON</h2>
+<p>You can also convert JavaScript objects to JSON format using the JavaScript built-in <span class="hilight">JSON.stringify()</span> function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// JavaScript object
+const jsonData = { "fname": "John", "lname": "Doe", "age": 24 };
+
+// converting to JSON
+const obj = JSON.stringify(jsonData);
+
+// accessing the data
+obj;  // Returns { "fname": "John", "lname": "Doe", "age": 24 }
+
+// typeof the data
+typeof obj;  // Returns String</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-json-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-modules.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-debugging.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

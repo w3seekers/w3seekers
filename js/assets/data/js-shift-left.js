@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Shift Operators</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// 00101  5',
+'// 01010  10',
+'let x = 5 << 1;',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

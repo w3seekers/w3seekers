@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.demo {',
+'  background-color: tomato;',
+'  color: white;',
+'  border: 1px solid black;',
+'  margin: 8px;',
+'  padding: 8px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1 class="demo">Heading of the Page</h1>',
+'',
+'<p class="demo">Paragraph of the page.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

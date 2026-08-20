@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Web APIs</h1>',
+'',
+'<p id="demo">Fetch a file...</p>',
+'',
+'<script>',
+'let file = "demo-fetch.txt"',
+'',
+'fetch (file)',
+'.then(x => x.text())',
+'.then(y => document.getElementById("demo").innerHTML = y);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

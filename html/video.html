@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;video&gt; (Video) tag</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML &lt;video&gt; (Video) Tag</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="var.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="wbr.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;video width="340" height="260" controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  &lt;source src="video.webm" type="video/webm"&gt;
+  Your browser does not support the video tag.
+&lt;/video&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=video" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">&lt;video&gt;</span> element embeds a video into a document.</p>
+
+<p>The attributes (<a href="video-attr-controls.html" class="hilight">controls</a>, <a href="video-attr-preload.html" class="hilight">preload</a>, <a href="video-attr-loop.html" class="hilight">loop</a>) go inside <span class="hilight">&lt;video&gt;</span> tag to change the behavior of the embedded video.</p>
+
+<p>Browsers that support HTML5 video will play the media without the need for external plugins.</p>
+<p>The video formats is made up by a video stream + audio stream.</p>
+<p>The three common formats for HTML5 video are: MP4, WebM and OGG Vorbis.</p>
+<pre class="language-markdown">
+.mp4 = H.264 + AAC
+.ogg = Theora + Vorbis
+.webm = VP8 + Vorbis
+</pre>
+
+<h3>MIME Types:</h3>
+<p>Addition to declaring multiple encodings, the web server also needs to be instructed.</p>
+<p>See MIME types to find more information about MIME types and Setting up MIME types on your server for more information regarding server setup to deliver HTML5 audio and video content.</p>
+
+<h3>What about old browsers?</h3>
+<p>There are several techniques to ensure that people will be able to access the content we’ve created. Two of them are covered here: <span class="hilight">Chrome Frame</span> and <span class="hilight">Flash Fallback</span>.</p>
+<h4>Chrome Frame:</h4>
+<p>ChromeFrame is a plugin for <span class="hilight">Internet Explorer</span> (up to version 8) that will allow the older browsers to work with HTML5 content (not just video and audio) as if it supported the features natively.</p>
+<h4>Flash fallback:</h4>
+<p>You can also use <span class="hilight">flash</span> as a fallback for when the browser does not support any of the provided formats.</p>
+<p>Flash supports <span class="hilight">H264</span> and Adobe has committed to support the <span class="hilight">WebM</span> format in their flash player although that time <span class="hilight">timeline</span> is still not clear.</p>
+<p><b>Note:</b> The biggest drawback using Flash as opposed to the <span class="hilight">Chrome Frame plugin</span> is that you will get the <span class="hilight">flash player</span> interface instead of whatever <span class="hilight">UI</span> you built for your video tag.</p>
+<h3>Fallback Tip:</h3>
+<pre class="language-html"><code>&lt;video width="320" height="240" controls="controls" preload="none"&gt;
+  &lt;source src="movie.mp4" type="video/mp4"/&gt;
+  &lt;source src="movie.ogg" type="video/ogg"/&gt;
+  &lt;source src="movie.webm" type="video/webm"/&gt;
+  &lt;object data="movie.mp4" width="320" height="240"&gt;
+    &lt;embed src="movie.swf" width="320" height="240"/&gt;
+  &lt;/object&gt;
+&lt;/video&gt;</code></pre>
+
+<p><b>Tip:</b> Use <a href="source.html" class="hilight">&lt;source&gt;</a> element for cross browser support</p>
+
+<h3>Browser Compatibility</h3>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Chrome</th>
+<th>Edge</th>
+<th>Firefox</th>
+<th>Safari</th>
+<th>Android</th>
+<th>AndroidTV</th>
+<th>Kodi</th>
+<th>Roku</th>
+</tr></thead>
+<tbody><tr>
+<td>MP41</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>MKV2, 3</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>N/A</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>WebM3, 5</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>TS4</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>OGG5</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+</tbody></table>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<p class="Versioninfo"><strong>Version:</strong> HTML5</p>
+<hr>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>&lt;video&gt;...&lt;/video&gt;</code></pre>
+<hr>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Attributes</h2>
+<div class="overflow">
+<table >
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+<th style="min-width:300px">Description</th>
+</tr>
+<tr>
+<td><a href="video-attr-autobuffer.html">autobuffer</a></td>
+<td>autobuffer</td>
+<td>autobuffer attribute specifies the browser should begin buffering a video right away. This attribute should be used if it is assumed the user will play the video.</td>
+</tr>
+<td><a href="video-attr-autobuffer.html">autoplay</a></td>
+<tr>
+<td><a href="video-attr-autoplay.html">autoplay</a></td>
+<td>autoplay</td>
+<td>This Boolean attribute specifies that the video will automatically start playing as soon as it can do so without stopping to finish loading the data.</td>
+</tr>
+<tr>
+<td><a href="video-attr-autopictureinpicture.html">autopictureinpicture</a> <p class="experimental">Experimental</p></td>
+<td>autopictureinpicture </td>
+<td>Specifies that the element should automatically toggle picture-in-picture mode when the user switches back and forth between this document and another document or application.</td>
+</tr>
+<tr>
+<td><a href="video-attr-controlslist.html">controlslist</a> <p class="experimental">Experimental</p></td>
+<td>nodownload<br>nofullscreen<br>noremoteplayback.</td>
+<td>Specified the browser select what controls to show on the media element whenever the browser shows its own set of controls.</td>
+</tr>
+<tr>
+<td><a href="video-attr-controls.html">controls</a></td>
+<td>controls</td>
+<td>Specifies the browsers will display controls to allow the user to control video playback, such as play/pause, volume, etc.</td>
+</tr>
+<tr>
+<td><a href="video-attr-crossorigin.html">crossorigin</a></td>
+<td>anonymous<br>use-credentials</td>
+<td>Specifies whether to use CORS to fetch the related video. CORS-enabled resources can be reused in the <a href="canvas.html" class="hilight">&lt;canvas&gt;</a> element without being tainted.</td>
+</tr>
+<tr>
+<td>disablepictureinpicture <p class="experimental">Experimental</p></td>
+<td>disablepictureinpicture</td>
+<td>Specifies prevents the browser from suggesting a Picture-in-Picture context menu or to request Picture-in-Picture automatically in some cases.</td>
+</tr>
+<tr>
+<td>disableremoteplayback <p class="experimental">Experimental</p></td>
+<td>disableremoteplayback </td>
+<td>Specifies to disable the capability of remote playback in devices that are attached using wired (HDMI, DVI, etc.) and wireless technologies (Miracast, Chromecast, DLNA, AirPlay, etc).In Safari, you can use <span class="hilight">x-webkit-airplay="deny"</span> as a fallback.</td>
+</tr>
+<tr>
+<td><a href="video-attr-height.html">height</a></td>
+<td>pixels</td>
+<td>Sets the height of the video display area.</td>
+</tr>
+<tr>
+<td><a href="video-attr-loop.html">loop</a></td>
+<td>loop</td>
+<td>Specifies that the video will automatically start over again, upon reaching the end.</td>
+</tr>
+<tr>
+<td><a href="video-attr-muted.html">muted</a></td>
+<td>muted</td>
+<td>Specifies whether the video will be initially silenced. The default value is false, meaning that the audio will be played when the video is played.</td>
+</tr>
+<tr>
+<td><a href="video-attr-playsinline.html">playsinline</a></td>
+<td>playsinline</td>
+<td>Specifies that the video is to be played <span class="hilight">"inline"</span>, that is within the element's playback area.</td>
+</tr>
+<tr>
+<td><a href="video-attr-poster.html">poster</a></td>
+<td>URL</td>
+<td>Specifies an image to be shown while the video is downloading, or until the user hits the play button. If this attribute isn&#39;t specified, nothing is displayed until the first frame of the video is available; then the first frame is displayed as the poster.</td>
+</tr>
+<tr>
+<td><a href="video-attr-preload.html">preload</a></td>
+<td>emptyString<br>auto<br>metadata<br>none</td>
+<td>Specifies a hint to the browser about whether to download of the video itself or its metadata. The <a href="video-attr-autoplay.html" class="hilight">autoplay</a> attribute can override this attribute, because if you want to automatically play a video, the browser will obviously need to download it.</td>
+</tr>
+<tr>
+<td><a href="video-attr-src.html">src</a></td>
+<td>URL</td>
+<td>Specifies the location of the video file to embed. Alternatively, you can use the preferred <span class="hilight">&lt;source&gt; </span>tag as it allows for multiple options.</td>
+</tr>
+<tr>
+<td><a href="video-attr-width.html">width</a></td>
+<td>pixels</td>
+<td>specifies the width of the video display area.</td>
+</tr>
+</table>
+
+</div>
+
+<h2>Global Attributes</h2>
+<p><span class="hilight">&lt;video&gt;</span> element also supports the <a href="reference-global-attributes.html" >Global Attributes in HTML</a>.</p>
+<hr>
+<h2>Event Attributes</h2>
+<p><span class="hilight">&lt;video&gt;</span> element also supports the <a href="reference-event-attributes.html" >Event Attributes in HTML</a>.</p>
+<hr>
+<h2>By Default CSS Value(s)</h2>
+<p>None.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="var.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="wbr.html">Next &#10095;</a>
+</div>
+<script type="text/javascript">
+var browsersup = [
+{
+"Browsers": "<span class='hilight'>&lt;video&gt;</span>",
+"Chrome": "Yes",
+"Chrome Android": "Yes",
+"Edge": "Yes",
+"Firefox": "Yes",
+"Firefox Android": "Yes",
+"IE": "Yes",
+"Opera": "Yes",
+"Opera Android": "Yes",
+"Safari": "Yes",
+"Safari IOS": "Yes",
+"Samsung Internet Android": "Yes",
+"Webview Android": "Yes",
+}
+]
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}
+]
+
+</script>
+
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

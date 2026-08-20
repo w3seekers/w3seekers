@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The oncontextmenu Event Attribute</h1>',
+'',
+'<a href="https://www.google.com" oncontextmenu="myFunction()">Right click me!</a>',
+'',
+'<p>If you are using mobile than long press.</p>',
+'',
+'<script>',
+'function myFunction(){',
+'  alert("You right-clicked!");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

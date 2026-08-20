@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Window BOM</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'if (confirm("Press a button!")) {',
+'  txt = "You pressed OK!";',
+'} else {',
+'  txt = "You pressed Cancel!";',
+'}',
+'',
+'document.getElementById("demo").innerHTML = txt;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Window BOM</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<p>Wait 5 second to see changes.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").innerHTML = "Hello World!";',
+'}',
+'',
+'setTimeout(myFunction, 5000);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Array Iteration - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Array Iteration</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-array-sort.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-array-spreading.html">Next &#10095;</a>
+</div><br>
+
+<h2>The forEach() Method</h2>
+<p>The JavaScript <span class="hilight">forEach()</span> method executes a provided function for each array element.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.forEach(callback(currentValue), thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - The function to execute on every array element.</li>
+   <ul>
+   <li><span class="hilight">currentValue</span> - The current element being passed from the array.</li>
+   </ul>
+<li><span class="hilight">thisArg</span> Optional. Default value is undefined. Value to use as this when executing callback.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+let x = "";
+
+function myFunction(value, index) {
+  x += value + "<br>"; 
+}
+
+numbers.forEach(myFunction);
+document.getElementById("demo").innerHTML = x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-foreach" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The map() Method</h2>
+<p>The JavaScript <span class="hilight">map()</span> method creates a new array with the results of calling a function for every array element.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.map(callback(currentValue), thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - The function called for every array element. Its return values are added to the new array.</li>
+   <ul>
+   <li><span class="hilight">currentValue</span> - The current element being passed from the array.</li>
+   </ul>
+<li><span class="hilight">thisArg</span> - Optional. Default value is undefined. Value to use as this when executing callback.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+// function to return the square of a number
+function myFunction(number) {
+  return number * number;
+}
+
+// apply myFunction() function to each item of the numbers list
+numbers.map(myFunction);
+// Result: [ 4, 16, 1, 100, 49 ]</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-map" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Returns a new array with elements as the return values from the callback function for each element.</p>
+
+<br><hr><br>
+
+<h2>The filter() Method</h2>
+<p>The JavaScript <span class="hilight">filter()</span> method returns a new array with all elements that pass the test defined by the given function.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.filter(callback(element), thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - The test function to execute on each array element, returns true if element passes the test, else false.</li>
+<ul>
+<li><span class="hilight">element</span> - The current element being passed from the array.</li>
+</ul>
+<li><span class="hilight">thisArg</span> - Optional. Default value is undefined. The value to use as this when executing callback.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+// function to return the greater than 4 of a number
+function myFunction(number) {
+  return number > 4;
+}
+
+// apply myFunction() function to each item of the numbers list
+document.getElementById("demo").innerHTML = numbers.filter(myFunction);
+// Result: [ 10, 7 ]</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-filter" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The reduce() Method</h2>
+<p>The JavaScript <span class="hilight">reduce()</span> method executes a reducer function on each element of the array and returns a single output value.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.reduce(callback(accumulator, currentValue), initialValue)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - The function to execute on each array element [except the first element if no initialValue is provided].</li>
+<ul>
+<li><span class="hilight">accumulator</span> - This accumulates the callback's return values.</li>
+<li><span class="hilight">currentValue</span> - The current element being passed from the array.</li>
+</ul>
+<li><span class="hilight">initialValue</span> - Optional. A value that will be passed to callback() on first call.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+
+numbers.reduce(myFunction);  // Result: 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reduce" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can set initial value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+
+numbers.reduce(myFunction, 100);  // Result: 124</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reduce-initial" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The reduceRight() Method</h2>
+<p>The JavaScript <span class="hilight">reduceRight()</span> method reduces the array to a single value by executing a callback function on two values of the array (The reduceRight() works from right-to-left in the array).</p>
+<p>This method does not reduce the original array.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.reduceRight(callback(accumulator, currentValue), initialValue)</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+
+numbers.reduceRight(myFunction);  // Result: 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reduceright" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The every() Method</h2>
+<p>The JavaScript <span class="hilight">every()</span> method checks if all the array elements pass the given test function.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.every(callback(currentValue), thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - The function to test for each array element.</li>
+<ul>
+<li><span class="hilight">currentValue</span> - The current element being passed from the array.</li>
+</ul>
+<li><span class="hilight">thisArg</span> - Optional. Default value is undefined. Value to use as this when executing callback.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(value, index, array) {
+  return value > 2;
+}
+
+numbers.every(myFunction);  // Result: false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-every" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The some() Method</h2>
+<p>The JavaScript <span class="hilight">some()</span> method tests whether any of the array elements pass the given test function.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.some(callback(currentValue), thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - Test for each array element.</li>
+<ul><li><span class="hilight">currentValue</span> - The current element being passed from the array.</li></ul>
+<li><span class="hilight">thisArg</span> -Optional. Default value is undefined. Value to use as this when executing callback.</li>
+</ul>
+<p>The <span class="hilight">some()</span> method change the original array.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(value, index, array) {
+  return value > 2;
+}
+
+numbers.some(myFunction);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-some" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The indexOf() Method</h2>
+<p>The JavaScript <span class="hilight">indexOf()</span> method returns the first index of occurance of an array element.</p>
+<p>It will return <span class="hilight">-1</span> if it is not found.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.indexOf(searchElement, fromIndex)</code></pre>
+<ul>
+<li><span class="hilight">searchElement</span> - Item to locate in the array.</li>
+<li><span class="hilight">fromIndex</span> - Optional. Default value is 0. The index to start the search at.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+
+mobiles.indexOf("Google");  // Result: 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-indexof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th>1</th>
+<th><span class="hilight">2</span></th>
+<th>3</th>
+</tr>
+<tr>
+<td>Items</td>
+<td>Apple</td>
+<td>Samsung</td>
+<td><span class="hilight">Google</span></td>
+<td>Motorola</td>
+</tr>
+</table>
+</div>
+<p>You use second parameter also:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+
+mobiles.indexOf("Google", 3);  // Result: 4</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-indexof-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th><span class="hilight">4</span></th>
+</tr>
+<tr>
+<td>Items</td>
+<td>Apple</td>
+<td>Samsung</td>
+<td>Google</td>
+<td>Motorola</td>
+<td><span class="hilight">Google</span></td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>The lastIndexOf() Method</h2>
+<p>The JavaScript <span class="hilight">lastIndexOf()</span> method returns the index of the last occurrence of a specified element in the array.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.lastIndexOf(searchElement, fromIndex)</code></pre>
+<ul>
+<li><span class="hilight">searchElement</span> - Item to locate in the array.</li>
+<li><span class="hilight">formIndex</span> - Optional. Default value is array.length - 1. The index to start searching backwards.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Google"];
+
+mobiles.lastIndexOf("Google");  // Result: 4</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-lastindexof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th><span class="hilight">4</span></th>
+</tr>
+<tr>
+<td>Items</td>
+<td>Apple</td>
+<td>Samsung</td>
+<td>Google</td>
+<td>Motorola</td>
+<td><span class="hilight">Google</span></td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>The find() Method</h2>
+<p>The JavaScript <span class="hilight">find()</span> method returns the value of the first array element that satisfies the provided test function.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.find(callback(element, index, arr),thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - Function to execute on each element of the array.</li>
+<ul><li><span class="hilight">element</span> - The current element of array.</li></ul>
+<li><span class="hilight">thisArg</span> - Optional. Object to use as this inside callback.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(value, index, array) {
+  return value > 2;
+}
+
+numbers.find(myFunction); // Result: 4</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-find-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>It will find first item only. (4 is greater than 2)</p>
+
+<br><hr><br>
+
+<h2>The findIndex() Method</h2>
+<p>The JavaScript <span class="hilight">findIndex()</span> method returns the index of the first array element that satisfies the provided test function.</p>
+<p>If not found it will returns <span class="hilight">-1</span>.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.findIndex(callback(element, index, arr),thisArg)</code></pre>
+<ul>
+<li><span class="hilight">callback</span> - Function to execute on each element of the array.</li>
+<ul><li><span class="hilight">element</span> - The current element of array.</li></ul>
+<li><span class="hilight">thisArg</span> - Optional. Object to use as this inside callback.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const numbers = [2, 4, 1, 10, 7];
+
+function myFunction(value, index, array) {
+  return value > 2;
+}
+
+numbers.findIndex(myFunction);  // Result: 1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-findindex" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th><span class="hilight">1</span></th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+<tr>
+<td>Items</td>
+<td>2</td>
+<td><span class="hilight">4</span></td>
+<td>1</td>
+<td>10</td>
+<td>7</td>
+</tr>
+</table>
+</div>
+<p>It will find first item(index) only (4 is greater than 2 (see index number)).</p>
+
+<br><hr><br>
+
+<h2>The Array.from() Method</h2>
+<p>The JavaScript <span class="hilight">Array.from()</span> method creates a new array object from any object with a length property or any iterable object.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Array.from(String)</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = "JavaScript";
+
+Array.from(x);  // Result: J,a,v,a,S,c,r,i,p,t</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-array-from" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The Array.keys() Method</h2>
+<p>The JavaScript <span class="hilight">Array.keys()</span> method returns a new array iterator object that contains the keys for each element in the array.</p>
+<p>This method change the original array and ignore empty array elements.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>Array.keys()</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+
+const keys = mobiles.keys();
+
+let text = "";
+for (let x of keys) {
+  text += mobiles[x] + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-array-keys" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The entries() Method</h2>
+<p>The JavaScript <span class="hilight">entries()</span> method returns a new array iterator object containing <span class="hilight">key/value</span> pairs for each array index.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.entries()</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+
+const ent = mobiles.entries();
+
+let text = "";
+for (let x of ent) {
+  text += x + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-entries" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The includes() Method</h2>
+<p>The JavaScript <span class="hilight">includes()</span> method checks if an array contains a specified item or not.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>array.includes(valueToFind, fromIndex)</code></pre>
+<ul>
+<li><span class="hilight">searchValue</span> - The value to search for.</li>
+<li><span class="hilight">fromIndex</span> Optional. Default value is 0. The position in the array at which to begin the search.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola"];
+
+mobiles.includes("Google");  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-includes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+</tr>
+<tr>
+<td>Items</td>
+<td>Apple</td>
+<td>Samsung</td>
+<td><span class="hilight">Google</span></td>
+<td>Motorola</td>
+</tr>
+</table>
+</div>
+<p>You can use second parameter also:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Google"];
+
+mobiles.includes("Google", 3);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-includes-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th><span class="hilight">3</span></th>
+<th>4</th>
+</tr>
+<tr>
+<td>Items</td>
+<td>Apple</td>
+<td>Samsung</td>
+<td>Google</td>
+<td>Motorola</td>
+<td><span class="hilight">Google</span></td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-array-sort.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-array-spreading.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  position: absolute;',
+'  left: 100px;',
+'  top: 400px;',
+'  right: 100px;',
+'  border: 1px solid black;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The position Property</h1>',
+'',
+'<p>The heading with an position: absolute; top: 400px; left: 100px.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

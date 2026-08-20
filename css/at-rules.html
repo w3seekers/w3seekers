@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS At-rules Reference</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS At-rules Reference</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-functions.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="css-aural-properties.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">At-rules</span> are CSS statements that instruct CSS how to behave. They begin with an at sign, '@' (U+0040 COMMERCIAL AT), followed by an identifier and includes everything up to the next semicolon, ';' (U+003B SEMICOLON), or the next CSS block, whichever comes first.</p>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<h3>Regular</h3>
+<pre class="syntax language-css" ><code>/* General structure */
+@identifier (RULE);
+
+/* Example: tells browser to use UTF-8 character set */
+@charset "utf-8";</code></pre>
+<p>There are several regular at-rules, designated by their identifiers, each with a different syntax:</p>
+<ul>
+<li><a href="at-charset.html" class="hilight">@charset</a> - Defines the character set used by the style sheet.</li>
+<li><a href="at-import.html" class="hilight">@import</a> - Tells the CSS engine to include an external style sheet.</li>
+<li><a href="at-namespace.html" class="hilight">@namespace</a> - Tells the CSS engine that all its content must be considered prefixed with an XML namespace.</li>
+</ul>
+<h3>Nested</h3>
+<pre class="syntax language-css" ><code>@identifier (RULE) {
+}</code></pre>
+<p>A subset of nested statements, which can be used as a statement of a style sheet as well as inside of conditional group rules.</p>
+<ul>
+<li><a href="at-media.html" class="hilight">@media</a> - A conditional group rule that will apply its content if the device meets the criteria of the condition defined using a media query.</li>
+<li><a href="at-supports.html" class="hilight">@supports</a> - A conditional group rule that will apply its content if the browser meets the criteria of the given condition.</li>
+<li><a href="at-page.html" class="hilight">@page</a> -Describes the aspect of layout changes that will be applied when printing the document.</li>
+<li><a href="at-font-face.html" class="hilight">@font-face</a> - Describes the aspect of an external font to be downloaded.</li>
+<li><a href="at-keyframes.html" class="hilight">@keyframes</a> - Describes the aspect of intermediate steps in a CSS animation sequence.</li>
+<li><a href="at-counter-style.html" class="hilight">@counter-style</a> - Defines specific counter styles that are not part of the predefined set of styles. (at the Candidate Recommendation stage, but only implemented in Gecko as of writing)</li>
+<!--li><a href="at-font-feature-values.html" class="hilight">@font-feature-values</a> - (plus @swash, @ornaments, @annotation, @stylistic, @styleset and @character-variant) Define common names in font-variant-alternates for feature activated differently in OpenType. (at the Candidate Recommendation stage, but only implemented in Gecko as of writing)</li>
+<li><a href="at-property.html" class="hilight">@property</a> - Experimental. Describes the aspect of custom properties and variables. (currently at the Working Draft stage)</li-->
+<li><a href="at-layer.html" class="hilight">@layer</a> - Declares a cascade layer and defines the order of precedence in case of multiple cascade layers.</li>
+</ul>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>CSS At-rules Reference</h2>
+<p>The table below lists of all CSS At-rules reference:</p>
+<div class="overflow">
+<table class="order-table">
+<thead>
+<tr>
+<th style="display: none">Alphabetical Order</th>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="at-charset.html">@charset</a></td>
+<td>Specifies the character encoding used in the style sheet.</td>
+</tr>
+<tr>
+<td><a href="at-counter-style.html">@counter-style</a></td>
+<td>Define counter styles that are not part of the predefined set of styles.</a>
+</tr>
+<tr>
+<td><a href="at-font-face.html">@font-face</a></td>
+<td>Used to associate a font name to be used in a style sheet with some downloadable font.</td>
+</tr>
+<!--tr>
+<td><a href="at-font-feature-values.html">@font-feature-values</td>
+<td>Allows authors to use a common name in font-variant-alternate for feature activated differently in OpenType.</td>
+</tr-->
+<tr>
+<td><a href="at-import.html">@import</a></td>
+<td>Define style rules for multiple media types in a single embedded style sheet.</td>
+</tr>
+<tr>
+<td><a href="at-keyframes.html">@keyframes</a></td>
+<td>Specifies the animation code.</td>
+</tr>
+<tr>
+<td><a href="at-layer.html">@layer</a></td>
+<td>Used to declare a cascade layer and can also be used to define the order of precedence in case of multiple cascade layers.</td>
+</tr>
+<tr>
+<td><a href="at-media.html">@media</a></td>
+<td>Define style rules for multiple media types in a single embedded style sheet.</td>
+</tr>
+<tr>
+<td><a href="at-namespace.html">@namespace</a></td>
+<td>Defines XML namespaces to be used in a CSS style sheet.</td>
+</tr>
+<tr>
+<td><a href="at-page.html">@page</a></td>
+<td>Used to modify some CSS properties when printing a document.</a>
+</tr>
+<tr>
+<td><a href="at-supports.html">@supports</a></td>
+<td>Specify CSS declarations that depend on a browser's support for CSS features.</td>
+</tr>
+<tr>
+<td><a href="at-viewport.html">@viewport</a></td>
+<td>Configure the viewport through which the document is viewed.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-functions.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="css-aural-properties.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

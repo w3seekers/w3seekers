@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Web Geolocation API - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Web Geolocation API</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-fetch-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-jquery-selectors.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">Geolocation API</span> allows the user to provide their location to web applications.</p>
+<p><b>Note:</b> For privacy reasons, the user is asked for permission to allow or deny location information.</p>
+<p><b>Note:</b> The <span class="hilight">Geolocation API</span> will only work on secure contexts such as HTTPS.</p>
+<p><span class="hilight">GPS</span> allow Geolocation API to get most accurate location of the device.</p>
+
+<br><hr><br>
+
+<p>You can access visitors browser device position by using the following methods:</p>
+<ul>
+<li><span class="hilight">Geolocation. getCurrentPosition()</span> - Retrieves the device current location.</li>
+<li><span class="hilight">Geolocation.watchPosition()</span> - Registers a handler function that will be called automatically each time the position of the device changes, returning the updated location.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>getCurrentPosition()</h2>
+<p>The <span class="hilight">getCurrentPosition()</span> method is used to return the visitors browser device position.</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>getCurrentPosition(success, error, options)</code></pre>
+<ul>
+<li><span class="hilight">success</span> - A callback function that takes a <span class="hilight">GeolocationPosition</span> object as its sole input parameter.</li>
+<li><span class="hilight">error</span> Optional. An callback function that takes a <span class="hilight">GeolocationPositionError</span> object as its sole input parameter.</li>
+<li><span class="hilight">options</span> Optional. This can take parameters (maximumAge | timeout | enableHighAccuracy).</li>
+</ul>
+<p>The following example returns the <span class="hilight">latitude</span>, <span class="hilight">longitude</span> and <span class="hilight">accuracy</span> of the visitors browser device position:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function success(pos) {
+  const crd = pos.coords;
+  document.getElementById("demo").innerHTML = 
+  "Latitude: " + crd.latitude + "&lt;br&gt;" +
+  "Longitude: " + crd.longitude + "&lt;br&gt;" +
+  "Accuracy: " + crd.accuracy;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p></p>
+<p>The following example returns the Error <span class="hilight">code</span> and <span class="hilight">message</span> if error occurred (like: visitors denied to give access of location):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function error(err) {
+  document.getElementById("demo").innerHTML = 
+  "ERROR Code: " + err.code + "&lt;br&gt;" +
+  "ERROR Message: " + err.message;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>The following example sets third parameters for this method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const options = {
+  enableHighAccuracy: true,
+  timeout: 5000,
+  maximumAge: 0
+};</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>The following code will call <span class="hilight">getCurrentPosition()</span> method on page load:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>navigator.geolocation.getCurrentPosition(success, error, options);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-geolocation-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The <span class="hilight">getCurrentPosition()</span> method returns an object on success. The <span class="hilight">latitude</span>, <span class="hilight">longitude</span> and <span class="hilight">accuracy</span> properties are always returned.</p>
+<p>The other properties are returned if available:</p>
+<ul>
+<li><span class="hilight">.altitude</span> - The altitude in meters above the mean sea level (returned if available)</li>
+<li><span class="hilight">.altitudeAccuracy</span> - The altitude accuracy of position (returned if available)</li>
+<li><span class="hilight">.heading</span> - The heading as degrees clockwise from North (returned if available)</li>
+<li><span class="hilight">.speed</span> - The speed in meters per second (returned if available)</li>
+<li><span class="hilight">.timestamp</span> - The date/time of the response (returned if available)</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function success(pos) {
+  const crd = pos.coords;
+  document.getElementById("demo").innerHTML = 
+  "Latitude: " + crd.latitude + "&lt;br&gt;" +
+  "Longitude: " + crd.longitude + "&lt;br&gt;" +
+  "Accuracy: " + crd.accuracy + "&lt;br&gt;" +
+  "Altitude: " +crd.altitude + "&lt;br&gt;" +
+  "Altitude Accuracy: " + crd.altitudeAccuracy + "&lt;br&gt;" +
+  "heading: " + crd.heading + "&lt;br&gt;" +
+  "speed: " + crd.speed + "&lt;br&gt;" +
+  "timestamp: " + crd.timestamp;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-geolocation-api-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>watchPosition()</h2>
+<p>The Geolocation method <span class="hilight">watchPosition()</span> method is used to register a handler function that will be called automatically each time the position of the device changes.</p>
+<p>You can also, optionally, specify an error handling callback function.</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>watchPosition(success, error, options)</code></pre>
+<p>Parameters are same as getCurrentPosition().</p>
+<p>The following example show live location of the visitors browser device position:.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>navigator.geolocation.watchPosition(success, error, options);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-geolocation-api-watch" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>clearWatch()</h2>
+<p>The <span class="hilight">Geolocation.clearWatch()</span> method is used to unregister location/error monitoring handlers previously installed using <span class="hilight">Geolocation.watchPosition()</span>.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>clearWatch(id)</code></pre>
+<p><span class="hilight">id</span> - Returned by the <span class="hilight">Geolocation.watchPosition()</span> method when installing the handler.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let watchId;
+// Start showing live location.
+watchId = navigator.geolocation.watchPosition(success, error, options);
+
+// Stop showing live location.
+navigator.geolocation.clearWatch(watchId);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-geolocation-api-clearwatch" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-fetch-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-jquery-selectors.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The JavaScript Exponentiation Operator</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 3;',
+'let y = 2;',
+'let z = x ** y;',
+'',
+'// result will be 25',
+'document.getElementById("demo").innerHTML = z',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

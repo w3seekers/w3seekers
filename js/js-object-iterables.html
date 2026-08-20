@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Object Iterables - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Object Iterables</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-prototypes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-advanced.html">Next &#10095;</a>
+</div><br>
+
+<p>Iterable objects are objects that can be iterated over with <span class="hilight">for..of</span> and iterables must implement the <span class="hilight">Symbol.iterator</span> method.</p>
+
+<br><hr><br>
+
+<h2>Iterating Over a String</h2>
+<p>You can use a <span class="hilight">for..of</span> loop to iterate over the elements of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a String
+const language = "JavaScript";
+
+// List all Elements
+let text = ""
+for (const x of language) {
+  text += x + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-iterables" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Iterating Over an Array</h2>
+<p>You can use a <span class="hilight">for..of</span> loop to iterate over the elements of an Array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create a Array
+const myArray = [1,2,3,4,5];
+
+// List all Elements
+let text = ""
+for (const x of myArray) {
+  text += x + "&lt;br&gt;";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-iterables-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Iteration Protocols</h2>
+<p>Iteration protocols aren't new built-ins or syntax, but protocols.</p>
+<p>These protocols can be implemented by any object by following some conventions.</p>
+<p>There are two protocols:</p>
+<ul>
+<li><span class="hilight">next()</span></li>
+<li><span class="hilight">Symbol.iterator</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>next()</h2>
+<p>A function that accepts zero or one argument and returns an object conforming to the <span class="hilight">IteratorResult</span> interface.</p>
+<p>If a non-object value gets returned (such as <span class="hilight">false</span> or <span class="hilight">undefined</span>) when a built-in language feature (such as <span class="hilight">for...of</span>) is using the iterator, a <span class="hilight">TypeError</span> ("iterator.next() returned a non-object value") will be thrown.</p>
+<p><b>Note:</b> It does not support the JavaScript <span class="hilight">for..of</span> statement.</p>
+<p>The next() method must return an object with two properties:</p>
+<ul>
+<li>value (the next value)</li>
+<li>done (true or false)</li>
+</ul>
+<p><span class="hilight">done</span> - Optional. A boolean that's <span class="hilight">false</span> if the iterator was able to produce the next value in the sequence. Has the value true if the iterator has completed its sequence. In this case, value optionally specifies the return value of the iterator.</p>
+<p><span class="hilight">value</span> - Optional. Any JavaScript value returned by the iterator. Can be omitted when done is <span class="hilight">true</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Iterable
+function myNumbers() {
+  let n = 0;
+  return {
+    next: function() {
+      n += 10;
+      return {value:n, done:false};
+    }
+  };
+}
+
+// Create Iterable
+const n = myNumbers();
+n.next(); // 10
+n.next(); // 20
+n.next(); // 30
+n.next(); // 40
+
+n.next().value;  // Returns 50</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-iterables-next" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Symbol.iterator</h2>
+<p>A zero-argument function that returns an object, conforming to the iterator protocol.</p>
+<p>Creating Object and making it Iterable:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an Object
+const myNumbers = {};
+
+// Make it Iterable
+myNumbers[Symbol.iterator] = function() {
+  let n = 0;
+  done = false;
+  return {
+    next() {
+      n += 10;
+      if (n == 100) {done = true}
+      return {value:n, done:done};
+    }
+  };
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p>Using <span class="hilight">for of</span> loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let text = ""
+for (const num of myNumbers) {
+  text += num +"&lt;br&gt;"
+}
+
+document.getElementById("demo").innerHTML = text;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-iterables-symbols" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using <span class="hilight">while</span> loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an Iterator
+let iterator = myNumbers[Symbol.iterator]();
+
+let text = ""
+while (true) {
+  const result = iterator.next();
+  if (result.done) break;
+  text += result.value +"&lt;br&gt;";
+}
+
+document.getElementById("demo").innerHTML = text;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-iterables-while" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-prototypes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-advanced.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

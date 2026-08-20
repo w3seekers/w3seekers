@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Arrays - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Arrays</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-number-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-date-and-time.html">Next &#10095;</a>
+</div><br>
+
+<p>An array is an object that can store multiple values at once.</p>
+<p>The following example store 3 values as array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Benefits of Using Arrays</h2>
+<p>JavaScript arrays can store any valid value, including strings, numbers, objects, functions, and even other arrays, thus making it possible to create more complex data structures such as an array of objects or an array of arrays.</p>
+<p>If you need to store data in variables and this can be very time consuming, it's quite hard to store each of them in a separate variable:</p>
+<pre class="language-javascript"><code>const mobile1 = "Apple";
+let mobile2 = "Samsung";
+let mobile3 = "Google";</code></pre>
+<p>Also, using so many variables simultaneously and keeping track of them all will be a very difficult task.</p>
+<p>Arrays solve this problem by providing an ordered structure for storing multiple values or a group of values.</p>
+<p>An array can hold many values under a single name, and you can access the values by referring to an index number:</p>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];</code></pre>
+
+<br><hr><br>
+
+<h2>Creating Arrays</h2>
+<p>There are two ways to create an array:</p>
+<h3>1. Using an array <span class="hilight">literal</span> (Recommended)</h3>
+<p>You can create literal array by using <span class="hilight">[]</span>:</p>
+<pre class="language-javascript"><code>const arrayName = ["item1", "item2", "itemN"];</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>2. Using the <span class="hilight">new</span> keyword</h3>
+<p>You can also create an array using JavaScript's <span class="hilight">new</span> keyword:</p>
+<pre class="language-javascript"><code>const arrayName = new Array("item1", "item2", "itemN");</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = new Array("Apple", "Samsung", "Google");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-new" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> It is recommended to use array <span class="hilight">literal</span> to create an array.</p>
+<p>It is a good and common practice to declare arrays with the <span class="hilight">const</span> keyword.</p>
+<!--p>You will learn more about const with arrays in JS Array Const chapter.</p-->
+
+<br><hr><br>
+
+<p>In JavaScript Arrays spaces and line breaks are not important. A declaration can span multiple lines:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = [
+  "Apple",
+  "Samsung",
+  "Google"
+];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-spaces" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Accessing Array Elements</h2>
+<p>You can access elements of an array using index number:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Creating Array
+const myArray = ["A", "B", "C", "D", "E"];
+
+// Accessing Array
+myArray[2];  // Result: C</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-accessing-array" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="overflow">
+<table>
+<tr>
+<td>Length</td>
+<td>A</td>
+<td>B</td>
+<td>C</td>
+<td>D</td>
+<td>E</td>
+</tr>
+<tr>
+<td>Index number</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+</table>
+</div>
+<br>
+<p>Array indexes start with 0, not 1. Apple is 0, Samsung is 1 and Google is 2 index number:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+mobiles[0];  // Result: Apple</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-accessing" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Access the Full Array</h2>
+<p>You can access full array by referring to the array name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+document.getElementById("demo").innerHTML = mobiles;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Array length</h2>
+<p>You can use <span class="hilight">length</span> property to know length of the array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+mobiles.length;  // Result: 3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-length" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Changing an Array Element</h2>
+<p>You can add elements or change the elements by using accessing the index value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+// Change Google to Motolora
+mobiles[2] = "Motolora"
+mobiles[2];  // Result: Motolora</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-changing" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can add elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+// Change Google to Motolora
+mobiles[3] = "Motolora"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-adding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Add an Element to an Array</h2>
+<p>You can use the built-in JavaScript array method <span class="hilight">push()</span> and <span class="hilight">unshift()</span> to add elements to an array.</p>
+<p>The JavaScript array <span class="hilight">push()</span> method adds an element at the end of the array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+mobiles.push("Motolora");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-push" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript array <span class="hilight">unshift()</span> method adds an element at the beginning of the array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+mobiles.unshift("Motolora");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-unshift" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Removing Array Elements</h2>
+<p>You can use the JavaScript <span class="hilight">pop()</span> method to remove the last element from an array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+mobiles.pop();  // Result: Apple,Samsung</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-pop" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">pop()</span> method can returns the removed value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+let removedValue = mobiles.pop();
+removedValue;  // Result: Google</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-pop-return" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you need to remove the first element, you can use the JavaScript array <span class="hilight">shift()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+mobiles.shift();  // Result: Samsung,Google</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-shift" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The JavaScript array <span class="hilight">shift()</span> method can also returns the removed element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+let removedValue = mobiles.shift();
+removedValue;  // Result: Apple</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-shift-return" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Array delete</h2>
+<p>Array elements can be deleted using the JavaScript operator <span class="hilight">delete</span>, by using it leaves undefined holes in the array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+delete mobiles[0];</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-delete" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Recommended to use <span class="hilight">pop()</span> or <span class="hilight">shift()</span> instead of this.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Array Working</h2>
+<p>In JavaScript, an array is an object. And, the indices of arrays are objects keys:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+typeof mobiles;  // Result: object</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-typeof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Array elements are stored by reference. Hence, when an array value is copied, any change in the copied array will also reflect in the original array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+
+let mobiles1 = mobiles;
+
+mobiles1.push("Motorola");
+
+mobiles;  // Result: Apple,Samsung,Google,Motorola</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrays-reference" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> You will learn more about Arrays in <a href="js-array-intro.html" class="hilight">JavaScript Arrays</a> section.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-number-methods.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-date-and-time.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

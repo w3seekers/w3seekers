@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Math Methods</h1>',
+'',
+'<button onclick="myFunction()">Click Me</button>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").innerHTML = Math.floor(Math.random() * 11);',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

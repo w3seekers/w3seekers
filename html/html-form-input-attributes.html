@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Input Attributes - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Input Attributes</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-form-input-types.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-media.html">Next &#10095;</a>
+</div>
+
+<p>The HTML have different attributes for the HTML <a href="input.html" class="hilight">&lt;input&gt;</a> element.</p>
+
+<br><hr><br>
+
+<h2>The value Attribute</h2>
+<p>The input value attribute specifies an predefined value for an input field that can be changed</p>
+<p>The <a href="input-attr-value.html" class="hilight">value</a> attribute has two different uses, depending on the value for the type attribute.</p>
+<p>With data-entry controls <a href="input-attr-type-text.html" class="hilight">&lt;input type="text"&gt;</a> and <a href="input-attr-type-password.html" class="hilight">&lt;input type="password"&gt;</a>, this attribute is used to set the default value for the control.</p>
+<p>When used with <a href="input-attr-type-checkbox.html" class="hilight">checkbox</a> or <a href="input-attr-type-radio.html" class="hilight">radio</a> button form controls, this attribute specifies the return value for the control. If it is not set for these fields, a default value of on will be submitted when the control is activated.</p>
+<p>When specified in the HTML, this is the initial value, and from then on it can be altered or retrieved at any time using JavaScript to access the respective HTMLInputElement object's value property.</p>
+<p>The value attribute is always optional, though should be considered mandatory for <a href="input-attr-type-checkbox.html" class="hilight">checkbox</a>, <a href="input-attr-type-radio.html" class="hilight">radio</a>, and <a href="input-attr-type-hidden.html" class="hilight">hidden</a>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="fname"&gt;First name:&lt;/label&gt;
+  &lt;input type="text" id="fname" name="fname" value="John"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;label for="lname"&gt;Last name:&lt;/label&gt;
+  &lt;input type="text" id="lname" name="lname" value="Doe"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-value" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The readonly Attribute</h2>
+<p>The <a href="input-attr-readonly.html" class="hilight">readonly</a> attribute prevents the form control’s value from being changed.</p>
+<p>It might receive focus from the user but not permit the user to modify the value.</p>
+<p><span class="hilight">readonly</span> form control will be part of the form’s tabbing order. The control’s value will be sent on form submission.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="fname"&gt;First name:&lt;/label&gt;
+  &lt;input type="text" id="fname" name="fname" value="John" readonly&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-readonly" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> This is a boolean attribute, the presence of a boolean attribute on an element represents the <span class="hilight">true</span> value, and the absence of the attribute represents the <span class="hilight">false</span> value.</p>
+
+<br><hr><br>
+
+<h2>The disabled Attribute</h2>
+<p>The <a href="input-attr-disabled.html" class="hilight">disabled</a> attribute is used to turn off a form control.</p>
+<p>Elements will not be submitted, nor will they receive any focus from the keyboard or mouse.</p>
+<p>The browser also might gray out the form that is disabled, to indicate to the user that the form control is inactive.</p>
+<p>Disabled input in a form will not be submitted.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;label for="fname"&gt;First name:&lt;/label&gt;
+&lt;input type="text" id="fname" name="fname" disabled&gt;&lt;br&gt;&lt;br&gt;
+&lt;label for="lname"&gt;Last name:&lt;/label&gt;
+&lt;input type="text" id="lname" name="lname"&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type="submit" value="Submit"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-disabled" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> This is a boolean attribute, the presence of a boolean attribute on an element represents the <span class="hilight">true</span> value, and the absence of the attribute represents the <span class="hilight">false</span> value.</p>
+
+<br><hr><br>
+
+<h2>The size Attribute</h2>
+<p>The <a href="input-attr-size.html" class="hilight">size</a> attribute specifies the visible dimension, in characters, of a text form control.</p>
+<p>This differs from the maximum length of content, which can be entered in a form control set by the maxlength attribute.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="uname"&gt;User name:&lt;/label&gt;
+  &lt;input type="text" id="uname" name="uname" size="10"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;label for="pin"&gt;PIN:&lt;/label&gt;
+  &lt;input type="password" id="pin" name="pin" maxlength="4" size="4"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-size" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Default value is 20.</p>
+
+<br><hr><br>
+
+<h2>The maxlength & minlength Attribute</h2>
+<p>The <a href="input-attr-maxlength.html" class="hilight">maxlength</a> attribute specifies the maximum content length that can be entered in a text form control.</p>
+<p>The <a href="input-attr-minlength.html" class="hilight">minlength</a> attribute specifies the mainimum content length that can be entered in a text form control.</p>
+<p><a href="input-attr-maxlength.html" class="hilight">maxlength</a> and <a href="input-attr-minlength.html" class="hilight">minlength</a> attribute is valid for <a href="input-attr-type-password.html" class="hilight">password</a>, <a href="input-attr-type-search.html" class="hilight">search</a>, <a href="input-attr-type-tel.html" class="hilight">tel</a>, <a href="input-attr-type-text.html" class="hilight">text</a>, <a href="input-attr-type-url.html" class="hilight">url</a></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="username"&gt;Username:&lt;/label&gt;
+  &lt;input type="text" id="username" name="username" minlength="6" maxlength="10"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;label for="pasw"&gt;Password:&lt;/label&gt;
+  &lt;input type="password" id="pasw" name="password" minlength="8" maxlength="16"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-maxlength-minlength" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3>Notes:</h3>
+<ul>
+<li>The maximum number of characters allowed differs from the visible dimension of the form control, which is set with the size attribute.</li>
+<li>Default value is 524288.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>The min and max Attributes</h2>
+<p>The <a href="input-attr-min.html" class="hilight">min</a> attribute should be set to a numeric value that is the low range allowed in the form control.</p>
+<p>The <a href="input-attr-max.html" class="hilight">max</a> attribute should be set to a numeric value that is the high range allowed in the form control.</p>
+<p>The min and max attributes valid for <a href="input.html" class="hilight">&lt;input&gt;</a> type number, range, date, datetime-local, month, time and week.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+&lt;label for="date"&gt;Enter a date between (2020-01-01 - 2021-01-01):&lt;/label&gt;
+&lt;input type="date" id="date" name="date" min="2020-01-01" max="2021-01-01"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;label for="quantity"&gt;Quantity (between 1 and 10):&lt;/label&gt;
+&lt;input type="number" id="quantity" name="quantity" min="0" max="10"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;input type="submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-max-min" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The pattern Attribute</h2>
+<p>The <a href="input-attr-pattern.html" class="hilight">pattern</a> attribute specifies a regular expression against which the field should be validated.</p>
+<p>The title attribute should be provided when this attribute is used, to give an indication of what is an acceptable pattern and what is not acceptable.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="phone"&gt;Enter your phone number:&lt;/label&gt;
+  &lt;input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{2}-[0-9]{5}"&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-pattern" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The required Attribute</h2>
+<p>The <a href="input-attr-required.html" class="hilight">required</a> is a Boolean attribute specifies that the form field must be set in order for form submission to proceed.</p>
+<p>User agents that understand this should set the CSS pseudo-class :invalid when the field goes into error.</p>
+<p>The required attribute works with the following input types: <a href="input-attr-type-text.html" class="hilight">text</a>, <a href="input-attr-type-search.html" class="hilight">search</a>, <a href="input-attr-type-url.html" class="hilight">url</a>, <a href="input-attr-type-tel.html" class="hilight">tel</a>, <a href="input-attr-type-email.html" class="hilight">email</a>, <a href="input-attr-type-password.html" class="hilight">password</a>, <a href="input-attr-type-date.html" class="hilight">date</a>, <a href="input-attr-type-number.html" class="hilight">number</a>, <a href="input-attr-type-checkbox.html" class="hilight">checkbox</a>, <a href="input-attr-type-radio.html" class="hilight">radio</a>, and <a href="input-attr-type-file.html" class="hilight">file</a></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="fname"&gt;First name:&lt;/label&gt;
+  &lt;input type="text" id="fname" name="fname" required&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-required" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> This is a boolean attribute, the presence of a boolean attribute on an element represents the <span class="hilight">true</span> value, and the absence of the attribute represents the <span class="hilight">false</span> value.</p>
+
+<br><hr><br>
+
+<h2>The step Attribute</h2>
+<p>The <span class="hilight">step</span> attribute defines the step in which values can take.</p>
+<p>The <span class="hilight">step</span> defaults to 1 for number and range.</p>
+<p>In date/time input types, step is expressed in seconds, with the default step being 60 seconds. The step scale factor is 1000 (which converts the seconds to milliseconds, as used in other algorithms).</p>
+
+<h3>Example: </h3>
+<ul>
+<li>if <span class="hilight">step="2"</span>, legal numbers could be -2, 0, 4, 6, etc.</li>
+<li>if <span class="hilight">step="3"</span>, legal numbers could be -3, 0, 3, 6, etc.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="qty"&gt;quantity:&lt;/label&gt;
+  &lt;input type="number" id="qty" name="qty" step="2"&gt;
+  &lt;input type="submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-step" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The placeholder Attribute</h2>
+<p>The <a href="input-attr-placeholder.html" class="hilight">placeholder</a> attribute specifies a short bit of text that is used to help the user figure out what type of information to fill in for a form control.</p>
+<p>The text will be placed in the field and cleared on entering.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="fname"&gt;First name:&lt;/label&gt;
+  &lt;input type="text" id="fname" name="fname" placeholder="First Name"&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-placeholder" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The multiple Attribute</h2>
+<p>The <a href="input-attr-multiple.html" class="hilight">multiple</a> is a boolean attribute, when set to true, specifies that multiple values are allowed for the field.</p>
+<p>The multiple attribute works with the <a href="input-attr-type-email.html" class="hilight">email</a>, <a href="input-attr-type-file.html" class="hilight">file</a> type.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="email"&gt;Enter a emails:&lt;/label&gt;
+  &lt;input type="email" id="email" name="emails" multiple&gt;&lt;br&gt;&lt;br&gt;
+  &lt;input type="submit"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The autofocus Attribute</h2>
+<p>The <a href="input-attr-autofocus.html" class="hilight">autofocus</a> is Boolean attribute is used to indicate that the user agent should immediately focus this form item once its containing window load.</p>
+<p>No more than one element in the document may have the autofocus attribute. If put on more than one element, the first one with the attribute receives focus.</p>
+<p>The autofocus attribute cannot be used on inputs of type <a href="input-attr-type-hidden.html" class="hilight">hidden</a>, since hidden inputs cannot be focused.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;label for="fname"&gt;First name:&lt;/label&gt;
+&lt;input type="text" id="fname" name="fname"&gt;
+
+&lt;label for="lname"&gt;Last name:&lt;/label&gt;
+&lt;input type="text" id="lname" name="lname" autofocus&gt;
+
+&lt;input type="submit"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-autofocus" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The height and width Attributes</h2>
+<p>The <a href="input-attr-height.html" class="hilight">height</a> attribute is used to size an input element particularly when images are used as in <a href="input-attr-type-image.html" class="hilight">&lt;input type="image"&gt;</a>.</p>
+<p>The <a href="input-attr-width.html" class="hilight">width</a> attribute is used to size an input element particularly when images are used as in <a href="input-attr-type-image.html" class="hilight">&lt;input type="image"&gt;</a>.</p>
+<p>CSS properties are preferred.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;form action="action.php"&gt;
+  &lt;label for="fname"&gt;First name:&lt;/label&gt;
+  &lt;input type="text" id="fname" name="fname"&gt;
+  
+  &lt;label for="lname"&gt;Last name:&lt;/label&gt;
+  &lt;input type="text" id="lname" name="lname"&gt;
+
+  &lt;input type="image" src="submit.jpg" alt="Submit" width="50" height="50"&gt;
+&lt;/form&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-height-width" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Always specify both the <a href="input-attr-height.html" class="hilight">height</a> and <span class="hilight">width</span> attributes for images.</p>
+
+<br><hr><br>
+
+<h2>The autocomplete Attribute</h2>
+<p>The <a href="input-attr-autocomplete.html" class="hilight">autocomplete</a> is Not a Boolean attribute is used to specifies whether or not the form field should be automatically filled in.</p>
+<p>The default value is on. HTML5 also supports this attribute.</p>
+<p>The autocomplete attribute for input elements indicates to the browser whether a value should or should not be autofilled when appropriate.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;label for="fname"&gt;First name:&lt;/label&gt;
+&lt;input type="text" id="fname" name="fname"&gt;&lt;br&gt;
+&lt;label for="lname"&gt;Last name:&lt;/label&gt;
+&lt;input type="text" id="lname" name="lname" autofocus&gt;&lt;br&gt;
+&lt;input type="submit"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-autofocus" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML Form and Input Elements</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Tag</th>
+<th style="min-width: 300px">Description</th>
+</tr>
+<tr>
+<td><a href="form.html" >&lt;form&gt;</a></td>
+<td>Defines a fill-in form that can contain labels and form controls, such as menus and text entry boxes that might be filled in by a user.</td>
+</tr>
+<tr>
+<td><a href="input.html" >&lt;input&gt;</a></td>
+<td>Defines an input control for a form.</td>
+</tr>
+</table>
+</div>
+<p class="note">A complete list of all HTML tags, <a href="tags.html" >see HTML Tag Reference</a>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="html-form-input-types.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-media.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

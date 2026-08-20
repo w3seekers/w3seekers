@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Box Sizing</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Box Sizing</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-variables.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-media-queries.html">Next &#10095;</a>
+</div><br>
+
+<h2>What is CSS Box Sizing?</h2>
+
+<p>The <span class="hilight">box-sizing</span> property sets how the total width and height of an element is calculated.</p>
+<h2>Syntax:</h2>
+<pre class="syntax language-css" ><code>box-sizing: content-box|border-box;</code></pre>
+<ul>
+<li><span class="hilight">content-box</span> - Default. The width and height properties (and min/max properties) includes only the content (ie. Border and padding are not included).</li>
+<li><span class="hilight">border-box</span> - The width and height properties (and min/max properties) includes content, padding and border.</li>
+</ul>
+<h3>box-sizing: content-box; (default)</h3>
+<p>The width and height only apply to the content of the element (Resize Browser Window if screen size is less than 380px):</p>
+<div style="overflow:hidden"><div style="box-sizing:content-box;width:300px;height:100px;padding:30px;border:10px solid red;">The div element has a width of 300px. But the full width is 300px + 20px (left and right border) + 60px (left and right padding) = 380px!</div>
+</div>
+<h3>box-sizing: border-box;</h3>
+<p>The width and height apply to all parts of the element content, padding and borders:</p>
+<div style="box-sizing:border-box;width:300px;height:100px;padding:30px;border:10px solid red;">The full width is 300px.</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#example1 {
+  box-sizing: content-box;  
+  width: 300px;
+  height: 100px;
+  padding: 30px;  
+  border: 10px solid red;
+}
+
+#example2 {
+  box-sizing: border-box;
+  width: 300px;
+  height: 100px;
+  padding: 30px;  
+  border: 10px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=box-sizing" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3>Example Explained:</h3>
+<h3>#example1</h3>
+<p>The CSS box-sizing: content-box; is default value.</p>
+<div style="border:1px solid #ddd;padding:16px;">
+<p><span class="hilight">width</span> = width + padding-left + padding-right + border-left + border-right</p>
+<p><span class="hilight">380px</span>  = 300px + 30px + 30px + 10px + 10px</p>
+</div>
+<div style="border:1px solid #ddd;padding:16px;">
+<p><span class="hilight">height</span> = height + padding-top + padding-bottom + border-top + border-bottom</p>
+<p><span class="hilight">180px</span>  = 100px + 30px + 30px + 10px + 10px</p>
+</div>
+
+<h3>#example1</h3>
+<div style="border:1px solid #ddd;padding:16px;">
+<p><span class="hilight">actual width</span> = width - padding-left + padding-right + border-left + border-right</p>
+<p><span class="hilight">220px</span>  = 300px - 30px + 30px + 10px + 10px</p>
+<p><span class="hilight">width</span> = actual width + padding-left + padding-right + border-left + border right</p>
+<p><span class="hilight">300px</span>  = 220px - 30px + 30px + 10px + 10px</p>
+</div>
+<div style="border:1px solid #ddd;padding:16px;">
+<p><span class="hilight">actual height</span> = height - padding-top + padding-bottom + border-top + border-bottom</p>
+<p><span class="hilight">20px</span>  = 100px - 30px + 30px + 10px + 10px</p>
+<p><span class="hilight">height</span> = actual height + padding-top + padding-bottom + border-top + border-bottom</p>
+<p><span class="hilight">100px</span>  = 20px - 30px + 30px + 10px + 10px</p>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<p>The following example will set box-sizing: border-box; to all elements using universal selector:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>* {
+  box-sizing: border-box;
+}
+
+h2, p, div {
+  width: 300px;
+  height: 100px;
+  padding: 30px;  
+  border: 4px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-box-sizing" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>CSS Box-sizing Property</h2>
+<div>
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="box-sizing.html">box-sizing</a></td>
+<td>Sets how the total width and height of an element is calculated.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-variables.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-media-queries.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

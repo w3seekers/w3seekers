@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Math</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'document.getElementById("demo").innerHTML =',
+'Number.isSafeInteger(2) + "<br>" + ',
+'Number.isSafeInteger(2.5) + "<br>" + ',
+'Number.isSafeInteger(2.0) + "<br>" + ',
+'Number.isSafeInteger(12345678901234567890);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

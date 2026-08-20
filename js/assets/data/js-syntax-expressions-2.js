@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Expressions</h1>',
+'',
+'<p>JavaScript Expressions Evaluate the values:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;',
+'let y = 3;',
+'',
+'  document.getElementById("demo").innerHTML = x + y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

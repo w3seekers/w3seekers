@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Web APIs</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'sessionStorage.setItem("fname","John");',
+'sessionStorage.setItem("lname","Doe");',
+'',
+'document.getElementById("demo").innerHTML = ',
+'sessionStorage.getItem("fname") + " " +',
+'sessionStorage.getItem("lname");',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

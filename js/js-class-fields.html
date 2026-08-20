@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Class Fields - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Class Fields</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-constructor.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-methods.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, <span class="hilight">Class fields</span> are variables that hold data.</p>
+
+<p>There are two ways to attached class fields entities:</p>
+<ul>
+<li>Fields on the class instance</li>
+<li>Fields on the class itself</li>
+</ul>
+<p>And there is also two slots to access class fields:</p>
+<ul>
+<li><span class="hilight">Public</span> - field is accessible anywhere.</li>
+<li><span class="hilight">Private</span> - field is accessible only within the body of the class.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Instance public fields</h2>
+<p>Instances of the following class have two instance properties:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  name; // (1)
+  constructor(name) {
+     this.name = name; // (2)
+  }
+}
+
+const person = new Person("John");
+
+person.name; // John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-fields-public" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If we create an instance property inside the constructor, we don’t need to <span class="hilight">declare</span> it elsewhere.</p>
+<p>The expression <span class="hilight">this.name = name;</span> creates an instance field name and assigns to it an initial value.</p>
+<p><span class="hilight">name (1)</span> and <span class="hilight">name (2)</span> is a public field because you can access it outside of the <span class="hilight">Person</span> class body.</p>
+<p>You can initialize the value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  fname = "John";
+  lname = "Doe";
+}
+
+const person = new Person();
+
+person.fname; // John
+person.lname; // Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-fields-public-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Or you can let modify the class and declare a public field name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  fname;
+  lname;
+  constructor(x, y) {
+    this.fname = x;
+    this.lname = y;
+  }
+}
+
+const person = new Person("John", "Doe");
+
+person.fname; // John
+person.lname; // Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-fields-public-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Instance private fields</h2>
+<p>The private fields are accessible only within the body of the class.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  #fname;
+  #lname;
+  constructor(x, y) {
+    this.#fname = x;
+    this.#lname = y;
+  }
+  fullName() {
+    return this.#fname + " " + this.#lname;
+  }
+}
+
+const person = new Person("John", "Doe");
+
+person.fullName(); // John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-fields-private" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note</b> - If you try to access the private field #name outside of User class body, a syntax error is thrown: SyntaxError.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Static Public fields</h2>
+<p>You can also define fields on the class itself is known as static fields.</p>
+<p>These are helpful to define class constants or store information specific to the class.</p>
+<p>By using <span class="hilight">static</span> keyword you can  create static fields in a JavaScript class.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  static Admin = "admin";
+  static Regular = "regular";
+  name;
+  type;
+  constructor(name, type) {
+    this.name = name;
+    this.type = type;
+  }
+}
+const visitor = new Person("John", Person.Admin);
+
+visitor.type ===  Person.Admin;   // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-fields-static-public" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+
+<h2>Static Private fields</h2>
+<p>You can create private static fields.</p>
+<p>To make the static field private, prefix the field name with <span class="hilight">#</span> special symbol.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  static #Admin = "admin";
+  static #Regular = "regular";
+  name;
+  type;
+  constructor(name, type) {
+    this.name = name;
+    this.type = type;
+  }
+  status() {
+    return Person.#Admin
+  }
+}
+const visitor = new Person("John", Person.Admin);
+
+visitor.status();  // Returns admin</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-fields-static-private" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note</b> - Private fields can not be accessed outside the <span class="hilight">class</span> directly.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-constructor.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-methods.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

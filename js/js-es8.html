@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 2017 (ES8) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 2017 (ES8)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es7.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es9.html">Next &#10095;</a>
+</div><br>
+
+<p>This chapter introduces the new features in ECMAScript 2017:</p>
+<p>The following are <span class="hilight">ES8</span> features were introduced in ECMAScript 2017:</p>
+
+<ul>
+<li><a href="#target1" class="hilight">String padding</a></li>
+<li><a href="#target2" class="hilight">Object.values()</a></li>
+<li><a href="#target3" class="hilight">Object.entries()</a></li>
+<li><a href="#target4" class="hilight">Async functions (async/await)</a></li>
+<li><a href="#target5" class="hilight">Object.getOwnPropertyDescriptors()</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>JavaScript String Padding</h2>
+<p>The JavaScript <span class="hilight">ECMAScript 2017</span> introduced two String methods:</p>
+<p>The <span class="hilight">string.padEnd()</span> functions to support padding at the beginning of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"7".padStart(3, "0");  // Returns 007</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-padstart" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">string.padStart()</span> functions to support padding at the end of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"7".padEnd(3, "0");  // Returns 700</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-padend" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>Object.values()</h2>
+<p>The <span class="hilight">Object.values()</span> return an array of a given objects own enumerable property values.</p>
+<p><b>Note</b> - That the order is the same as provided by the <span class="hilight">for...in</span> loop.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var fruits = {
+    apple: 10,
+    orange: 20,
+    grapes: 30,
+    pineapple: 40
+}
+
+Object.values(fruits);  // Returns 10,20,30,40</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-values" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>Object.entries()</h2>
+<p>The JavaScript <span class="hilight">Object.entries()</span> method is used to return an array of a given object's own enumerable property <span class="hilight">[key, value]</span> pairs:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var fruits = {
+    apple: 10,
+    orange: 20,
+    grapes: 30,
+    pineapple: 40
+}
+
+Object.entries(fruits);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-entries" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can aslo use <span class="hilight">for/of</span> loop:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>var fruits = {
+    apple: 10,
+    orange: 20,
+    grapes: 30,
+    pineapple: 40
+}
+
+for (var [key, val] of Object.entries(fruits)) {
+  document.getElementById("demo").innerHTML += key + " " + val + "<br>";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-entries-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target4"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript async functions</h2>
+<p></p>
+<p>async and await make promises easier to write.</p>
+<p>async makes a function return a Promise.</p>
+<p>await makes a function wait for a Promise.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function resolveAfter3Seconds() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve("resolved");
+    }, 3000);
+  });
+}
+
+async function asyncCall() {
+  document.getElementById("demo").innerHTML = "calling";
+  const result = await resolveAfter3Seconds();
+  console.log(result);
+    document.getElementById("demo").innerHTML = result;
+}
+
+asyncCall();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-async-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note</b> - The await keyword is only valid inside async functions within regular JavaScript code. If you use it outside of an async function's body, you will get a <span class="hilight">SyntaxError</span>.</p>
+
+<br id="target5"><hr><br>
+
+<h2>Object.getOwnPropertyDescriptors()</h2>
+<p>The JavaScript <span class="hilight">Object.getOwnPropertyDescriptor()</span> method returns a property descriptor for an object's own property.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const obj = {
+  fullName: "John",
+  lastName: "Doe",
+  age: 42
+};
+
+const descriptor = Object.getOwnPropertyDescriptor(obj, "fullName");
+
+descriptor.value;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es8-getownpropertydescriptors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es7.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es9.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

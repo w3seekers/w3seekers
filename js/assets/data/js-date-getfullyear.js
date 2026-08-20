@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>The getFullYear() method Returns the year of local time.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date();',
+'',
+'document.getElementById("demo").innerHTML = x.getFullYear();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

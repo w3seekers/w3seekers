@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'textarea:blank {',
+'  border: 5px solid red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :blank Selector</h1>',
+'',
+'<textarea></textarea>',
+'',
+'<p><b>Note:</b> No browser support</p>',
+'</body>',
+'</html>'
+].join('\n');

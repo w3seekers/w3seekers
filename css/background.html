@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS background Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS background Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="backface-visibility.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="background-attachment.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>body {
+  background: green url("smiley.png") repeat-y fixed center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=background" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+  background: green url("smiley.png") repeat-y fixed center;
+}
+</style>
+<button onclick="livedemo('livedemo','background','green url(smiley.png) repeat-y fixed center')" class="lvbtn">green url("smiley.png") repeat-y fixed center</button>
+<button onclick="livedemo('livedemo','background','content-box radial-gradient(crimson, skyblue)')" class="lvbtn">content-box radial-gradient(crimson, skyblue)</button>
+<button onclick="livedemo('livedemo','background','no-repeat url(fox.png)')" class="lvbtn">no-repeat url("fox.png")</button>
+<br><br>
+<button onclick="livedemo('livedemo','background','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','background','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','background','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','background','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','background','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<div id="livedemo" class="livedemo">
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+</div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">background</span> is shorthand CSS property sets all background style properties at once, such as color, image, origin and size, or repeat method.</p>
+<h2>Constituent properties</h2>
+<p>This property is a shorthand for the following CSS properties:</p>
+<ul>
+<li><a href="background-attachment.html" >background-attachment</a></li>
+<li><a href="background-clip.html" >background-clip</a></li>
+<li><a href="background-color.html" >background-color</a></li>
+<li><a href="background-image.html" >background-image</a></li>
+<li><a href="background-origin.html" >background-origin</a></li>
+<li><a href="background-position.html" >background-position</a></li>
+<li><a href="background-repeat.html" >background-repeat</a></li>
+<li><a href="background-size.html" >background-size</a></li>
+</ul>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>See individual properties</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>Yes</td></tr>
+<tr><td><b>Version:</b></td><td>CSS1 + new properties in CSS3</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.background="bg-color bg-image position/bg-size bg-repeat bg-origin bg-clip bg-attachment initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>background: [ bg-color bg-image bg-position/bg-size bg-repeat bg-origin bg-clip bg-attachment ] initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+<th>CSS Version</th>
+</tr>
+<tr>
+<td><a href="background-color.html" >background-color</a></td>
+<td>Specifies the background color of an element.</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="background-image.html" >background-image</a></td>
+<td>Specifies one or several background images for an element.</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="background-position.html" >background-position</a></td>
+<td>Specifies the initial position of the background image.</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="background-size.html" >background-size</a></td>
+<td>Specifies the size of the background images.</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="background-repeat.html" >background-repeat</a></td>
+<td>Specifies how background images are tiled after they have been sized and positioned.</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="background-origin.html" >background-origin</a></td>
+<td>Specifies the positioning area of the background images.</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="background-clip.html" >background-clip</a></td>
+<td>Specifies the area within which the background is painted.</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="background-attachment.html" >background-attachment</a></td>
+<td>Specifies whether the background scrolls with the document, or remains fixed to the viewing area.</td>
+<td>CSS1</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+<td>CSS3</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+<td>CSS2</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+<td>CSS4</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+<td>CSS4</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+<td>CSS4</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  background-image: none
+  background-position: 0% 0%
+  background-size: auto auto
+  background-repeat: repeat
+  background-origin: padding-box
+  background-clip: border-box
+  background-attachment: scroll
+  background-color: transparent
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="background-size.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="border-bottom-color.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>background</span>",
+"Chrome": "4",
+"Chrome Android": "102",
+"Edge": "12",
+"Firefox": "2",
+"Firefox Android": "101",
+"IE": "6",
+"Opera": "10",
+"Opera Android": "12",
+"Safari": "3.1",
+"Safari IOS": "3.2",
+"Samsung Internet Android": "4",
+"Webview Android": "2.1",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

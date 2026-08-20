@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  text-emphasis: double-circle red;',
+'  text-emphasis-position: under;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The text-emphasis-position Property</h1>',
+'',
+'<p>Hello World!</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

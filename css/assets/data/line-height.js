@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'h1 {',
+'  line-height: 5.5;',
+'}',
+'',
+'p {',
+'  line-height: 500%;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The line-height Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

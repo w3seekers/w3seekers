@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  background-color: #1A73E8;',
+'  min-block-size: 500px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The min-block-size Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
+'<br>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTTP Status Messages</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTTP Status Messages</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="reference-iso-country-codes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="reference-html-document-type.html">Next &#10095;</a>
+</div>
+
+<h2>Hypertext Transfer Protocol (HTTP)</h2>
+<p>In the Internet suite of protocols, the protocol that is used to transfer and display hypertext documents.</p>
+
+<p>The users may get an error while sending a request to a server. Here you can find the list of Hypertext Transfer Protocol (HTTP) response status codes. These codes are used to respond to the request of the client made to the server.</p>
+
+<div class="overflow">
+<table>
+<tr>
+<th>Status</th>
+<th>Code</th>
+<th>Name</th>
+<th>Notes</th>
+</th>
+</tr>
+<tr>
+<td rowspan="3">1xx: Information</td>
+<td>100</td>
+<td>Continue</td>
+<td>The client should continue to send request body.</td>
+</tr>
+<tr>
+<td>101</td>
+<td>Switching Protocols</td>
+<td>The server to change protocols.</td>
+</tr>
+<tr>
+<td>103</td>
+<td>Checkpoint</td>
+<td>The resumable requests proposal to resume aborted PUT or POST requests.</td>
+</tr>
+
+
+<tr>
+<td rowspan="7">2xx: Successful</td>
+<td>200</td>
+<td>OK</td>
+<td>Everything is normal</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Created</td>
+<td>The request has been fulfilled and a new resource is create.</td>
+</tr>
+<tr>
+<td>202</td>
+<td>Accepted</td>
+<td>The request has been accepted for processing, but the processing is going on.</td>
+</td>
+</tr>
+<tr>
+<td>203</td>
+<td>Non-Authoritative Information</td>
+<td>The request has been successfully processed, but it is returning information which may be from another source.</td>
+</tr>
+<tr>
+<td>204</td>
+<td>No Content</td>
+<td>The request has been successfully processed, but it is not giving any content.</td>
+</tr>
+<tr>
+<td>205</td>
+<td>Reset Content</td>
+<td>The requester reset the document view.</td>
+</tr>
+<tr>
+<td>206</td>
+<td>Partial Content</td>
+<td>The server commits only a part of the resource, because of a range header, which was sent by the client.</td>
+</tr>
+
+<tr>
+<td rowspan="8">3xx: Redirection</td>
+<td>300</td>
+<td>Multiple Choices</td>
+<td>The user can select a link and go there. It can contain maximum five addresses.</td>
+</tr>
+<tr>
+<td>301</td>
+<td>Moved Permanently</td>
+<td>Update your URL, this has moved for good.</td>
+</tr>
+<tr>
+<td>302</td>
+<td>Found</td>
+<td>The requested page has been moved to a new URL temporarily.</td>
+</tr>
+<td>303</td>
+<td>See Other</td>
+<td>The requested page can be found in another URL.</td>
+</tr>
+<tr>
+<td>304</td>
+<td>Not Modified</td>
+<td>The requested page hasn't been modified since the last request.</td>
+</tr>
+<tr>
+<td>305</td>
+<td>Use Proxy</td>
+<td>Use Proxy for access.</td>
+</tr>
+<tr>
+<td>306</td>
+<td>Unused</td>
+<td>Is not used anymore.</td>
+</tr>
+<tr>
+<td>307</td>
+<td>Temporary Redirect</td>
+<td>This is temporarly moved, don't update your bookmarks.</td>
+</tr>
+
+<tr>
+<td rowspan="18">4xx: Client Error</td>
+<td>400</td>
+<td>Bad Request</td>
+<td>Server didn't understand the URL you gave it.</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Unauthorized</td>
+<td>Must be authenticated</td>
+</tr>
+<tr>
+<td>402</td>
+<td>Payment</td>
+<td>Required Not used really</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Forbidden</td>
+<td>Server refuses to give you a file, authentication won't help</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Not Found</td>
+<td>A file doesn't exist at that address</td>
+</tr>
+<tr>
+<td>405</td>
+<td>Method Not Allowed</td>
+<td>The request was made of a page that uses an unsupported request method for that page.</td>
+</tr>
+<tr>
+<td>406</td>
+<td>Not Acceptable</td>
+<td>The server can only generate an answer which the client doesn't accept.</td>
+</tr>
+<tr>
+<td>407</td>
+<td>Proxy Authentication Required</td>
+<td>The client first authenticate itself with the proxy.</td>
+</tr>
+<tr>
+<td>408</td>
+<td>Request</td>
+<td>Timeout Browser took too long to request something</td>
+</tr>
+<tr>
+<td>409</td>
+<td>Conflict</td>
+<td>The request cannot be completed, because of a conflict in the request.</td>
+</tr>
+<tr>
+<td>410</td>
+<td>Gone</td>
+<td>The requested page is not available anymore.</td>
+</tr>
+<tr>
+<td>411</td>
+<td>Lengh Required</td>
+<td>The content length is not defined and the server won't accept the request without it.</td>
+</tr>
+<tr>
+<td>412</td>
+<td>Precondition Failed</td>
+<td>The request, is evaluated to false by the server.</td>
+</tr>
+<tr>
+<td>413</td>
+<td>Reqeust Entity Too Large</td>
+<td>The request entity is too large and that's why the server won't accept the request.</td>
+</tr>
+<tr>
+<td>414</td>
+<td>Request-URI Too Long</td>
+<td>The URL is too long and that's why the server won't accept the request. It happens when you convert a POST request to a GET request with a long query information.</td>
+</tr>
+<tr>
+<td>415</td>
+<td>Unsupported Media Type</td>
+<td>The server won't accept the request.</td>
+</tr>
+<tr>
+<td>416</td>
+<td>Request Range Not Satisfiable</td>
+<td>The client asked for a part of the file but the server cannot supply that part.</td>
+</tr>
+<tr>
+<td>417</td>
+<td>Expectation Failed</td>
+<td>The requirements of the expected request header field.</td>
+</tr>
+
+<tr>
+<td rowspan="7">5xx: Server Error</td>
+<td>500</td>
+<td>Internal</td>
+<td>Server Error Something on the server didn't work right.</td>
+</tr>
+<tr>
+<td>501</td>
+<td>Not Implemented</td>
+<td>The request method or it lacks the ability to fulfill the request.</td>
+</tr>
+<tr>
+<td>502</td>
+<td>Bad Gateway</td>
+<td>A gateway or proxy and it received an invalid answer from the upstream server.</td>
+</tr>
+<tr>
+<td>503</td>
+<td>Service</td>
+<td>Unavailable Too busy to respond to a client</td>
+</tr>
+<tr>
+<td>504</td>
+<td>Gateway Timeout</td>
+<td>A gateway or proxy and it didn't get answer on time from the upstream server.</td>
+</tr>
+<tr>
+<td>505</td>
+<td>HTTP Version Not Supported</td>
+<td>HTTP protocol version is not supported by the server.</td>
+</tr>
+<tr>
+<td>511</td>
+<td>Network Authentication Required</td>
+<td>The client needs to authenticate to gain network access.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container" >
+	<a class="btn left" href="reference-iso-country-codes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="reference-html-document-type.html">Next &#10095;</a>
+</div>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+<script src="lib/filter.js" type="text/javascript"></script>
+</body>
+</html>

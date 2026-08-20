@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM Location - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript BOM Window Location</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-screen.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-history.html">Next &#10095;</a>
+</div><br>
+
+<p>The location property of a <span class="hilight">window.location</span> is a reference to a Location object; it represents the current <span class="hilight">URL</span> of the document being displayed in that window.</p>
+<p class="note"><b>Note:</b> <span class="hilight">window</span> object is at the top of the scope chain, so properties of the <span class="hilight">window.location</span> object can be accessed without <span class="hilight">window</span> prefix.</p>
+
+<br><hr><br>
+
+<h2>Window Location href</h2>
+<p>The <span class="hilight">window.location.href</span> property returns the href (URL) of the current page:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = window.location.href;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-location-href" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Window Location Hostname</h2>
+<p>The <span class="hilight">window.location.hostname</span> property returns the domain name of the web host:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = window.location.hostname;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-location-hostname" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Window Location Pathname</h2>
+<p>The <span class="hilight">window.location.pathname</span> property returns the path and filename of the current page:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = window.location.pathname;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-location-pathname" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Window Location Protocol</h2>
+<p>The <span class="hilight">window.location.protocol</span> property returns the web protocol used (http: or https:):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = window.location.protocol;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-location-protocol" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Window Location Port</h2>
+<p>The <span class="hilight">window.location.port</span> property returns the number of the internet host port (of the current page):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("demo").innerHTML = window.location.port;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-location-port" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Almost all browsers will not display default port numbers (80 for http and 443 for https).</p>
+
+<br><hr><br>
+
+<h2>window.location.assign()</h2>
+<p>The <span class="hilight">window.location.assign()</span> method loads a new document:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>window.location.assign("https://www.w3seekers.com");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-location-assign" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-screen.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-history.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

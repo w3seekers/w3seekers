@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Regular Expression</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'document.getElementById("demo").innerHTML = ',
+'/^\p{White_Space}+$/u.test("\n \t") + "<br>" +',
+'/^\p{Script=Greek}+$/u.test("ΩΔΨ") + "<br>" +',
+'/^\p{Lowercase_Letter}+$/u.test("hello") + "<br>" +',
+'/^\p{Uppercase_Letter}+$/u.test("HELLO");',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

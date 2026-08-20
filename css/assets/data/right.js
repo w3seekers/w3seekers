@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  position: absolute;',
+'  right: 0;',
+'  width: 100px;',
+'  height: 120px;',
+'  border: 3px solid blue;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The resize Property</h1>',
+'',
+'<div class="example">This div element is right: 0;</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

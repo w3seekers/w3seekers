@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  width: 200px;',
+'  border: 25px solid red;',
+'  padding: 50px;',
+'  margin: 25px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS box-model</h1>',
+'',
+'<div>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

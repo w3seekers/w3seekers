@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>The getMonth() returns the month, from 0 to 11 of local time.</p>',
+'',
+'<p>To get the correct month, you have to add 1.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date();',
+'',
+'document.getElementById("demo").innerHTML = x.getMonth()+1;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

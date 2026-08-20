@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Editor v1.1</title>
+<meta name="Description" content="HTML Editor for demonstration purpose"/>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/index.css">
+<script src="assets/codemirror.min.js" type="text/javascript"></script>
+<script src="assets/xml.min.js"></script>
+<script src="assets/javascript.min.js"></script>
+<script src="assets/css.min.js"></script>
+<script src="assets/htmlmixed.min.js"></script>
+<script src="https://polyfill.io/v3/polyfill.min.js" type="text/javascript"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+
+</head>
+<body>
+
+<header id="header">
+	<div class="header-left">
+		<a href="javascript:void(0);" id="logo"></a>
+	</div>
+	<div class="header-right">
+		<!--div class="dropdown">
+			<a href="javascript:void(0);" id="donate"></a>
+			<div id="dropdown1" class="dropdown-content">
+			</div>
+		</div-->
+		<a href="javascript:void(0);" id="save"></a>
+		<div class="btn-container">
+		<a href="javascript:void(0);" id="sizeWH" class="btn-outline"></a>
+		<a href="javascript:void(0);" id="run" class="btn" onclick="updatePreview();">Run</a>
+		</div>
+	</div>
+</header>
+<div id="spliter">
+<textarea id="sourceCode" name="sourceCode"></textarea>
+<div id="iframewrapper"><iframe id="preview" >Preview</iframe></div>
+</div>
+
+<script type="text/javascript">
+(function() {
+let parameters = location.search.substring(1).split("&");
+let temp = parameters[0].split("=");
+l = unescape(temp[1]);
+addScript( 'assets/data/'+l+'.js' );
+})();
+
+function addScript( src ) {
+	let s = document.createElement( 'script' );
+	s.type = 'text/javascript';
+	s.src = src;
+	document.body.appendChild( s );
+}
+</script>
+<!--script type="text/javascript">
+document.getElementById("run").addEventListener("click", function(){
+updatePreview();
+});
+</script-->
+<script type="text/javascript">
+let delay;
+/* Initialize CodeMirror editor with a nice html5 canvas demo.*/
+let editor = CodeMirror.fromTextArea(document.getElementById('sourceCode'), {
+		/*lineNumbers: true,*/
+		lineWrapping: true,
+		mode: "text/html"
+});
+
+function updatePreview() {
+/*  let previewFrame = document.getElementById('preview');
+  let preview =  previewFrame.contentDocument ||  previewFrame.contentWindow.document;
+  preview.open();
+  preview.write(editor.getValue());
+  preview.close();
+*/
+let text = document.getElementById("sourceCode").value;
+
+let ifr = document.createElement("iframe");
+ifr.setAttribute("frameborder", "0");
+ifr.setAttribute("id", "preview");
+
+ifr.setAttribute("allowfullscreen", "true");  
+
+document.getElementById("iframewrapper").innerHTML = "";
+document.getElementById("iframewrapper").appendChild(ifr);
+
+let previewFrame = document.getElementById('preview');
+let preview =  previewFrame.contentDocument ||  previewFrame.contentWindow.document;
+preview.open();
+preview.write(editor.getValue());
+preview.close();
+ 
+//23.02.2016: contentEditable is set to true, to fix text-selection (bug) in firefox.
+//(and back to false to prevent the content from being editable)
+//(To reproduce the error: Select text in the result window with, and without, the contentEditable statements below.)  
+if (ifrw.document.body && !ifrw.document.body.isContentEditable) {
+  ifrw.document.body.contentEditable = true;
+  ifrw.document.body.contentEditable = false;
+}
+
+}
+/*
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<title></title>',
+'</head>',
+'<body>',
+'\t<p>Hello</p>',
+'</body>',
+'</html>'
+].join('\n');
+*/
+window.onload = function(){
+editor.setValue(content);
+updatePreview();
+PreviewWH();
+}
+
+
+
+function PreviewWH() {
+let elementPreview = document.getElementById("preview")
+document.getElementById("sizeWH").innerText = elementPreview.offsetWidth + " × " + elementPreview.offsetHeight;; 
+}
+window.onresize = PreviewWH();
+setInterval("PreviewWH()", 500)
+/*new ResizeObserver(PreviewWH).observe(elementPreview);*/
+
+</script>
+<!--script type="text/javascript">
+document.getElementById("donate").addEventListener("click", function(){
+dropdown('dropdown1')
+});
+
+function dropdown(x) {
+  document.getElementById(x).classList.toggle("dropdownshow");
+  document.getElementById('dropdown1').innerHTML = '<a href="#home">Patron 2</a><a href="#about">Donorbox 3</a><a href="#contact">Contact</a>'
+}
+</script-->
+<script type="text/javascript">
+/*Download file*/
+document.getElementById('save').onclick = function(e)
+{
+	let parameters = location.search.substring(1).split("&");
+	let temp = parameters[0].split("=");
+	l = unescape(temp[1]);
+	
+    let fname = prompt('Save As: Enter a file name', l+".html");
+    if (fname) {
+        saveAsFile(fname, editor.getValue());
+    }
+}
+
+function saveAsFile(filename, data)
+{
+    let blob = new Blob([data], {type: 'text/html'});
+
+    if (window.navigator.msSaveOrOpenBlob) {
+        window.navigator.msSaveBlob(blob, filename);
+
+        return;
+    }
+
+    let elem = window.document.createElement('a');
+    elem.href = window.URL.createObjectURL(blob);
+    elem.download = filename;
+    document.body.appendChild(elem);
+
+    elem.click();
+    document.body.removeChild(elem);
+
+    window.URL.revokeObjectURL(blob);
+}
+</script>
+
+</body>
+</html>

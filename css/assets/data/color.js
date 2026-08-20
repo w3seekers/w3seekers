@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'h1 {',
+'  color: red;',
+'}',
+'',
+'p {',
+'  color: blue;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The color Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  height: 100px;',
+'  background: linear-gradient(red, green, yellow, pink, purple);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The linear-gradient() Function</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

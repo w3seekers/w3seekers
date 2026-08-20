@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Classes - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Classes</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-block-inline.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-id.html">Next &#10095;</a>
+</div>
+
+
+<h2>HTML class Attribute</h2>
+<p>The HTML class attribute is used to specify a class or classes for an HTML element.</p>
+<h3>Possiblity</h3>
+<ul>
+<li>Multiple class can share for single HTML elements.</li>
+<li>Multiple HTML elements can share the same class.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Syntax</h2>
+
+<p><b>Step 1:</b> To create a class use a period <span class="hilight">(.)</span> character, followed by a class name.</p>
+<p><b>Step 2:</b> Then, define the CSS properties within curly braces <span class="hilight">{}</span></p>
+<pre class="language-css"><code>.className {
+  property: value;
+}</code></pre>
+
+<p><b>Step 3:</b> Use the class attribute to set class(es) for the element(s).</p>
+
+<pre class="language-html"><code>&lt;tagName class="className(s)"&gt;</code></pre>
+
+<br><hr><br>
+
+<h2>How to Use the class Attribute</h2>
+<p>The class attribute is often used to a class name in a <span class="hilight">style sheet</span>. It can also be used by a <span class="hilight">JavaScript</span> to access and manipulate elements with the specific class name.</p>
+<p>This example shows how to set class for 2 <a href="div.html" class="hilight">&lt;div&gt;</a> elements:</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+.demo {
+  background-color: tomato;
+  color: white;
+  border: 1px solid black;
+  border-radius: 4px;
+  margin: 8px;
+  padding: 8px;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class="demo"&gt;
+  &lt;h2&gt;Div 1&lt;/h2&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="demo"&gt;
+  &lt;h2&gt;Div 2&lt;/h2&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-classes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Single Class</h2>
+<p>Single class can be used for the element(s).</p>
+<p>See the above example shows how to set single class for the element(s).</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Multiple Classes</h2>
+<p>The HTML elements can have more than one class.</p>
+<p>To define multiple classes, separate the class names with a space, e.g. <span class="hilight">&lt;div class="className className"&gt;</span>.</p>
+<p>This example shows how to set multiple classes for the element:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div class="demo demo2"&gt;
+  &lt;h2&gt;Div 1&lt;/h2&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="demo"&gt;
+  &lt;h2&gt;Div 2&lt;/h2&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-classes-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>How to Use different Elements for Class</h2>
+<p>The different HTML elements can allocate the same class name.</p>
+<p>This example shows how to set single class for multiple elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h1 class="demo"&gt;Heading of the Page&lt;/h1&gt;
+&lt;p class="demo"&gt;Paragraph of the page.&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-classes-elements" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>How to Use the class Attribute in JavaScript</h2>
+<p>The class name can also be used by <span class="hilight">JavaScript</span> to perform certain tasks for specific or all the class allotted elements.</p>
+<p>This example shows how to use <span class="hilight">JavaScript</span> for access elements with a specific class name with the <span class="hilight">getElementsByClassName()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;script&gt;
+function myFunction() {
+  let x = document.getElementsByClassName("demo")[0];
+  x.style.display = "none";
+}
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-classes-js" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p class="note">You will learn more about JavaScript in our <a href="html-js.html" > HTML JavaScript chapter</a>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="html-block-inline.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-id.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Fonts</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Fonts</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-outline.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-lists.html">Next &#10095;</a>
+</div><br>
+
+<p>Choosing the right font and style is very important for the readability of text on a page.</p>
+
+<br><hr><br>
+
+<p>CSS provide several properties for styling the font of the text and changing their face, controlling their size and boldness, managing variant, and so on.</p>
+
+<p>The font properties are:</p>
+<ul>
+<li><span class="hilight">font-family</span></li>
+<li><span class="hilight">font-style</span></li>
+<li><span class="hilight">font-weight</span></li>
+<li><span class="hilight">font-size</span></li>
+<li><span class="hilight">font-variant</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>Basic Font Families</h2>
+<p>In CSS there are five basic font families:</p>
+<ul>
+<li><span class="hilight">Serif</span></li>
+<li><span class="hilight">Sans-serif</span></li>
+<li><span class="hilight">Monospace</span></li>
+<li><span class="hilight">Cursive</span></li>
+<li><span class="hilight">Fantasy</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>Difference Between Serif and Sans-serif Fonts</h2>
+<img src="data:image/jpeg;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//Z" alt="Difference Between Serif and Sans-serif Fonts" />
+
+<div class="overflow">
+<table>
+<tr>
+<th>Serif</th>
+<th>Sans Serif</th>
+</tr>
+<tr>
+<td>Serif typeface contains a little decorative stroke at the end of the characters.</td>
+<td>Sans Serif fonts do not contain a little decorative stroke at the end of the characters.</td>
+</tr>
+<tr>
+<td>Serif font is considered to be classic, formal, elegant, and confident.</td>
+<td>Sans Serif font is considered to be modern, direct, simple and minimal.</td>
+</tr>
+<tr>
+<td>Serif font is widely used in printed works such as newspapers, magazines and books.</td>
+<td>Sans serif is widely used in the web.</td>
+</tr>
+<tr>
+<td>Serif font is used for large texts.</td>
+<td>Sans Serif is used for small texts.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Examples</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Basic Font Family</th>
+<th>Examples of Font Names</th>
+<th>CSS</th>
+</tr>
+
+<tr><td rowspan="4" >Serif</td></tr>
+<tr>
+<td><span style="font-family:'Times New Roman',serif">Times New Roman</span></td>
+<td><pre class="language-css"><code>font-family: 'Times New Roman',serif;</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:Georgia,serif">Georgia</span></td>
+<td><pre class="language-css"><code>font-family: Georgia,serif;</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:Garamond,serif">Garamond</span></td>
+<td><pre class="language-css"><code>font-family: Garamond,serif</code></pre></td>
+</tr>
+
+<tr>
+<td rowspan="4">Sans-serif</td>
+<tr>
+<td><span style="font-family:Arial,sans-serif">Arial</span></td>
+<td><pre class="language-css"><code>font-family: Arial,sans-serif</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:Verdana,sans-serif">Verdana</span></td>
+<td><pre class="language-css"><code>font-family: Verdana,sans-serif</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:Helvetica,sans-serif">Helvetica</span></td>
+<td><pre class="language-css"><code>font-family: Helvetica,sans-serif</code></pre></td>
+</tr>
+
+<tr>
+<td rowspan="4">Monospace</td>
+</tr>
+<tr>
+<td><span style="font-family:'Courier New',monospace">Courier New</span></td>
+<td><pre class="language-css"><code>font-family: 'Courier New',monospace</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:'Lucida Console',monospace">Lucida Console</span></td>
+<td><pre class="language-css"><code>font-family: 'Lucida Console',monospace</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:Monaco,monospace">Monaco</span></td>
+<td><pre class="language-css"><code>font-family: Monaco,monospace</code></pre></td>
+</tr>
+
+<tr>
+<td rowspan="3">Cursive</td>
+</tr>
+<tr>
+<td><span style="font-family:'Brush Script MT',cursive">Brush Script MT</span></td>
+<td><pre class="language-css"><code>font-family: 'Brush Script MT',cursive</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:'Lucida Handwriting',cursive">Lucida Handwriting</span></td>
+<td><pre class="language-css"><code>font-family: 'Lucida Handwriting',cursive</code></pre></td>
+</tr>
+
+<tr>
+<td rowspan="3">Fantasy</td>
+</tr>
+<tr>
+<td><span style="font-family:Copperplate,fantasy">Copperplate</span></td>
+<td><pre class="language-css"><code>font-family: Copperplate,fantasy</code></pre></td>
+</tr>
+<tr>
+<td><span style="font-family:Papyrus,fantasy">Papyrus</span></td>
+<td><pre class="language-css"><code>font-family: Papyrus,fantasy</code></pre></td>
+</tr>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Font Family</h2>
+<p>The <a href="font-family.html" class="hilight">font-family</a> property to specify the font of a text.</p>
+<p>If the font name is more than one word, it must be in quotation marks, like: "Times New Roman".</p>
+<p>Start with the font you want, and end with a basic family.</p>
+<p>The font names should be separated with comma.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p {
+  font-family: "Times New Roman", Times, serif;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=font-family" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+
+<h2>Font Style</h2>
+<p>The <a href="font-style.html" class="hilight">font-style</a> property sets the style of a font.</p>
+<p>Following are property values:</p>
+<ul>
+<li><b>normal:</b> This is default value. Specifies that the browser displays a normal font style.</li>
+<li><b>italic:</b> Specifies that the browser displays an italic font style.</li>
+<li><b>oblique:</b> Specifies that the browser displays an oblique font style.</li>
+<li><b>initial:</b> Sets this property to its default value.</li>
+<li><b>inherit:</b> If specified, the associated element takes the computed value of its parent element animation-delay property.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  font-style: normal;
+}
+
+.example2 {
+  font-style: italic;
+}
+
+.example3 {
+  font-style: oblique;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=font-style" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Font Weight</h2>
+<p>The <a href="font-weight.html" class="hilight">font-weight</a> property sets the weight, or relative boldness, of text.</p>
+<p>Following are property values:</p>
+<ul>
+<li><b>normal:</b> This is default value. Defines normal characters.</li>
+<li><b>bold:</b> Defines bold characters.</li>
+<li><b>bolder:</b> Defines bolder characters.</li>
+<li><b>lighter:</b> Defines lighter characters.</li>
+<li><b>number:</b> Defines from lighter to bolder characters (400 is the same as normal).</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  font-weight: normal;
+}
+
+.example2 {
+  font-weight: bold;
+}
+
+.example3 {
+  font-weight: 900;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=font-weight" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Font Variant</h2>
+<p>The <a href="font-variant.html" class="hilight">font-variant</a> property sets a variation of the specified or default font family.</p>
+<p>Following are property values:</p>
+<ul>
+<li><b>normal:</b> This is default value. Specifies that the browser should displays a normal font.</li>
+<li><b>small-caps:</b> Specifies that the browser should displays a small-caps font.</li>
+<li><b>initial:</b> Sets this property to its default value.</li>
+<li><b>inherit:</b> If specified, the associated element takes the computed value of its parent element animation-delay property.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  font-variant: normal;
+}
+
+.example2 {
+  font-variant: small-caps
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=font-variant" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Font Size</h2>
+<p>The <a href="font-size.html" class="hilight">font-size</a> property sets the font size of text.</p>
+<p>Following are property values:</p>
+<ul>
+<li><b>medium:</b> This is the default value. Specifies that the font-size to a medium size.</li>
+<li><b>xx-small:</b> Specifies that the font-size to an xx-small size.</li>
+<li><b>x-small:</b> Specifies that the font-size to an extra small size.</li>
+<li><b>small:</b> Specifies the font-size to a small size.</li>
+<li><b>large:</b> Specifies that the font-size to a large size.</li>
+<li><b>x-large:</b> Specifies that the font-size to an extra large size.</li>
+<li><b>xx-large:</b> Specifies that the font-size to an xx-large size.</li>
+<li><b>smaller:</b> Specifies that the font-size to a smaller size than the parent element.</li>
+<li><b>larger:</b> Specifies that the font-size to a larger size than the parent element.</li>
+<li><b>length:</b> Specifies that the font-size to a fixed size in px, cm, etc.</li>
+<li><b>%(percentage):</b> Specifies that the font-size to a percent of  the parent element's font size.</li>
+<li><b>initial:</b> Sets this property to its default value.</li>
+<li><b>inherit:</b> If specified, the associated element takes the computed value of its parent element animation-delay property.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.a {
+  font-size: 10px;
+}
+
+.b {
+  font-size: small;
+}
+
+.c {
+  font-size: 200%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=font-size" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Font Google</h2>
+<p>If you do not want to use any of the standard fonts in HTML, you can use Google Fonts.</p>
+<p>Google Fonts are free to use, and have more than 1000+ fonts <a href="https://fonts.google.com/" target="_blank">visit now</a>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;head&gt;
+&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Tangerine" rel="stylesheet"&gt;
+
+&lt;style type="text/css"&gt;
+p {
+  font-family: 'Tangerine', cursive;
+}
+&lt;/style&gt;
+&lt;/head&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-fonts-google" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> You can use multiple fonts but fetching multiple fonts may slow down your web pages.</p>
+
+<br><hr><br>
+
+<h2>Font Shorthand</h2>
+<p>It is also possible to specify all the individual font properties in one property by using <a href="font.html" class="hilight">font</a> property.</p>
+<p>The font property is a shorthand property for:</p>
+<ul>
+<li><a href="font-style.html" >font-style</a></li>
+<li><a href="font-variant.html" >font-variant</a></li>
+<li><a href="font-weight.html" >font-weight</a></li>
+<li><a href="font-size.html" >font-size</a>/<a href="line-height.html" >line-height</a></li>
+<li><a href="font-family.html" >font-family</a></li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>p {
+  font: italic small-caps bold 12px Georgia;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=font" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> The font-size and font-family values are required. If one of the other values is missing, their default value are used.</p>
+
+<br><hr><br>
+
+<h2>Notes:</h2>
+<ul>
+<li>Choosing the right font has a huge impact on how the readers experience a website.</li>
+<li>The right font can create a strong identity for your brand.</li>
+<li>Using a font that is easy to read is important.</li>
+<li>The font adds value to your text.</li>
+<li>It's also important to choose the correct color and text size for the font.</li>
+<li>Sans Serif fonts are considered easier to read than serif fonts.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>All CSS Font Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="font.html">font</a></td>
+<td>A shorthand property for the font-style, font-variant, font-weight, font-size/line-height, and the font-family properties.</td>
+</tr>
+<tr>
+<td><a href="font-family.html">font-family</a></td>
+<td>Sets the font face to be used for text.</td>
+</tr>
+<tr>
+<td><a href="font-feature-settings.html">font-feature-settings</a></td>
+<td>Controls advanced typographic features in OpenType fonts.</td>
+</tr>
+<tr>
+<td><a href="font-kerning.html">font-kerning</a></td>
+<td>Controls the usage of the kerning information (how letters are spaced)</td>
+</tr>
+<tr>
+<td><a href="font-size.html">font-size</a></td>
+<td>Sets the font size of text.</td>
+</tr>
+<tr>
+<td><a href="font-size-adjust.html">font-size-adjust</a></td>
+<td>Sets the size of lower-case letters relative to the current font size.</td>
+</tr>
+<tr>
+<td><a href="font-stretch.html">font-stretch</a></td>
+<td>Selects a normal, condensed, or expanded face from a font family.</td>
+</tr>
+<tr>
+<td><a href="font-style.html">font-style</a></td>
+<td>Sets the font style for text.</td>
+</tr>
+<tr>
+<td><a href="font-variant.html">font-variant</a></td>
+<td>Sets a variation of the specified or default font family.</td>
+</tr>
+<tr>
+<td><a href="font-variant-caps.html">font-variant-caps</a></td>
+<td>Controls the usage of alternate glyphs for capital letters.</td>
+</tr>
+<tr>
+<td><a href="font-weight.html">font-weight</a></td>
+<td>Sets the weight, or relative boldness, of text.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-outline.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-lists.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

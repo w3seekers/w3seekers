@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Convert Decimal to Binary</h1>',
+'',
+'<input onkeyup="dec2bin(this.value)" placeholder="Enter the integer" type="number">',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'function dec2bin(dec){',
+'  let x = (dec >>> 0).toString(2);',
+'  document.getElementById("demo").innerHTML = x;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

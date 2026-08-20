@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<p>x is defined the value is 2 and y is defined the value is 3:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script type="text/javascript">',
+'let x;',
+'x = 2;',
+'',
+'var y;',
+'y = 3;',
+'',
+'document.getElementById("demo").innerHTML = x + y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

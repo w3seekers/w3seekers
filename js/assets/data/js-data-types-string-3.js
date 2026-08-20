@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Data Type</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let fname = "John";',
+'let lname = "Doe";',
+'',
+'let fullname = fname + " " + lname;',
+'',
+'document.getElementById("demo").innerHTML = fullname;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

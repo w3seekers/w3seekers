@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Const - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Const</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-let.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-operators.html">Next &#10095;</a>
+</div><br>
+
+<p>Variables declare with const cannot be <span class="hilight">redeclared</span> and not be <span class="hilight">reassigned</span>, it is <span class="hilight">block scope</span>.</p>
+<p>The const keyword was introduced in ES6 (2015).</p> 
+
+<br><hr><br>
+
+<h2>const</h2>
+<p>The <span class="hilight">const</span> defines a constant reference to a value.</p>
+<p>This means the reference cannot be changed.</p>
+<p>Variables declared via const are immutable.</p>
+<p>The <span class="hilight">const</span> variables must be initialized at the declaration time:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = 2; // must declare value</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You cannot do declare value later:</p>
+<p>This will cause an <span class="hilight">error: TypeError:</span> Assignment to constant variable..</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x;
+x = 2;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You cannot reassign a new value to it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = 2;
+x = 3;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>When to use JavaScript const?</h2>
+<p>Using <span class="hilight">const</span> It guarantees the value can’t be reassigned, and so it’s safer to use. avoid if you want to <span class="hilight">Redeclare</span> value.</p>
+<h2>It will be good practice if you use const for following:</h2>
+<ul>
+<li><span class="hilight">Array</span></li>
+<li><span class="hilight">Object</span></li>
+<li><span class="hilight">Function</span></li>
+<li><span class="hilight">RegExp</span></li>
+</ul>
+
+<h3><span class="hilight">Array</span></h3>
+<p>You can change constant array elements:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an Array:
+const animals = ["dog", "cat", "cow"];
+
+// Change an element:
+animals[0] = "lion";
+
+// Add an element:
+animals.push("tiger");
+
+// Display the Array:
+document.getElementById("demo").innerHTML = animals; </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const-array" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can't reassign the array:</p>
+<div class="codebox">
+<div class="codebox-header" style="background: #F9E5E5;">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an Array:
+const animals = ["dog", "cat", "cow"];
+
+// Redeclaring an Array:
+const animals = ["lion", "tiger", "deer"];
+
+// Display the Array:
+document.getElementById("demo").innerHTML = animals; </code></pre>
+<div class="codebox-footer" style="background: #F9E5E5;">
+<a href="editor.html?example=js-const-array-error" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">Object</span></h3>
+<p>You can change the properties of a constant object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// creating object
+const user = {fname:"john", lname:"Doe", age:"25"};
+
+// You can change a property:
+user.age = "30";
+
+// Display the object:
+document.getElementById("demo").innerHTML = user.age; </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const-object" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can't change assign the object:</p>
+<div class="codebox">
+<div class="codebox-header" style="background: #F9E5E5;">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// creating object
+const user = {fname:"john", lname:"Doe", age:"25"};
+
+// reassigning object :
+const user = {fname:"jane", lname:"Doe", age:"30"};
+
+// Display the object:
+document.getElementById("demo").innerHTML = user.age; </code></pre>
+<div class="codebox-footer" style="background: #F9E5E5;">
+<a href="editor.html?example=js-const-object-error" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>What is Block Scope?</h2>
+<p>The <span class="hilight">const</span> are block scope.</p>
+<p>Inside block x value is 3 outside block 2, see the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = 2; // here is x declare value 2
+
+{  
+const x = 3; // here is x declare value 3
+}
+
+// here is x declare value 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const-block-scope" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Redeclaring</h2>
+<p>The JavaScript <span class="hilight">const</span> redeclaring allowed and not allowed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = 2;  // Allowed
+const x = 2;  // Not allowed
+
+{
+const x = 2;  // Allowed
+}
+
+{
+const x = 2;  // Allowed
+const x = 2;  // Not allowed
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Reassigning</h2>
+<p>The JavaScript <span class="hilight">const</span> reassigning allowed and not allowed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = 2;     // Allowed
+x = 2;           // Not allowed
+var x = 2;       // Not allowed
+let x = 2;       // Not allowed
+const x = 2;     // Not allowed
+
+{
+  const x = 2;   // Allowed
+  x = 2;         // Not allowed
+  var x = 2;     // Not allowed
+  let x = 2;     // Not allowed
+  const x = 2;   // Not allowed
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Multiple block scope:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = 2;  // Allowed
+
+{
+  const x = 3;  // Allowed
+}
+
+{
+  const x = 4;  // Allowed
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Hoisting</h2>
+<p>The JavaScript Variables declared with <span class="hilight">var</span> are hoisted to the top and can be initialized at any time.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+
+var x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-var-hoisting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Variables defined with <span class="hilight">const</span> are hoisted to the top and can not be initialized at any time.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+
+const x;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-const-hoisting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-let.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-operators.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

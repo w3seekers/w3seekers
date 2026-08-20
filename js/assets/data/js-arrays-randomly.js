@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p>Refresh the page to randomly sort arrays:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'',
+'const numbers = [1, 3, 8, 5, 7];',
+'',
+'// Randomly sorting',
+'document.getElementById("demo").innerHTML = numbers.sort(function(){return 0.5 - Math.random()});',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

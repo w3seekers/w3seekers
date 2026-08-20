@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  position: absolute;',
+'  right: 25px;',
+'  width: 100px;',
+'  border: 2px solid #1A73E8;',
+`  padding: 16px;`,
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Alignment by Using position Property</h1>',
+'',
+'<div>Hello World!</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

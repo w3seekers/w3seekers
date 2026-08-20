@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>10000000000 milliseconds from Jan 1, 1970, will be:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date(-10000000000);',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Combinators</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Combinators</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-alignment.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-pseudo-classes.html">Next &#10095;</a>
+</div><br>
+
+<p>Defines the relationship between the selectors is known as a combinator.</p>
+
+<br><hr><br>
+
+<p>A CSS selector can contain more than one selector.</p>
+<p>Here are some combinators in CSS:</p>
+<ul>
+<li>Multiple selector (,)</li>
+<li>Descendant selector (space)</li>
+<li>Child selector (>)</li>
+<li>Adjacent sibling selector (+)</li>
+<li>Sibling selector (~)</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Multiple Selector (,)</h2>
+<p>Multiple selector applies the same rules to a group of tags.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>h1, div, p  { 
+  background-color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-element-comma" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> Don’t leave a comma after the last selector in the group.</p>
+
+<br><hr><br>
+
+<h2>Descendant Selector (space)</h2>
+<p>The descendant selector matches all elements that are descendants of a specified element.</p>
+<p>The below example selector matches all <span class="hilight">&lt;li&gt;</span> elements that are descendants of a <span class="hilight">&lt;ul&gt;</span> element—that is, every <span class="hilight">&lt;li&gt;</span> element that has a <span class="hilight">&lt;ul&gt;</span> element as its ancestor.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>ol li {
+  background-color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-element-element" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Child Selector (>)</h2>
+<p>This selector matches all elements that are the immediate children of a specified element.</p>
+<p>The combinator in a child selector is a greater-than sign <span class="hilight">(>)</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div > p {
+  background-color: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-element-gt" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> The selector may be surrounded by whitespace characters.</p>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Adjacent Sibling Selector (+)</h2>
+<p>The adjacent sibling selector is used to select an element that is immediately after another specific element.</p>
+<p>Sibling elements must have the same parent element.</p>
+<p>The below example selector matches all p elements that appear immediately after div elements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div + p {
+  background: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-element-plus" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> <span class="hilight">adjacent</span> means <span class="hilight">immediately</span> following".</p>
+
+<br><hr><br>
+
+<h2>Sibling Selector (~)</h2>
+<p>The sibling selector selects all elements that are preceding siblings of a specified element.</p>
+<p>The below example selector matches all p elements that appear immediately after div elements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div ~ p {
+  background: red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=sel-element-sibling" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Combinator Selectors</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="sel-element-comma.html">element,element</td>
+<td>Applies the same rules to a group of tags.</td>
+</tr>
+<tr>
+<td><a href="sel-element-element.html">element element</td>
+<td>Selects descendent tags.</td>
+</tr>
+<tr>
+<td><a href="sel-element-gt.html">element>element</td>
+<td>Selects direct descendents.</td>
+</tr>
+<tr>
+<td><a href="sel-element-plus.html">element+element</td>
+<td>Selects adjacent siblings.</td>
+</tr>
+<tr>
+<td><a href="sel-element-sibling.html">element1~element2</td>
+<td>Selects preceding siblings.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-alignment.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-pseudo-classes.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>One day (24 hours) is equivalent to <b>86 400 000</b> milliseconds:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date(86400000);',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

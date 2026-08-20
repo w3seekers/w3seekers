@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript jQuery</h1>',
+'',
+'<input id="demo" value="Hello jQuery!">',
+'',
+'<script src="jquery-3.6.1.min.js"></script>',
+'<script>',
+'$(document).ready(function() {',
+'  let val = $("#demo").val();',
+'  alert(val);',
+'});',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

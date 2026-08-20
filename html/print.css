@@ -1,0 +1,13 @@
+body {
+	background: white;
+	color: black;
+}
+
+h1,h2 {
+  text-align: center;
+}
+
+p {
+  font-family: monaco;
+  font-size: 20px;
+}

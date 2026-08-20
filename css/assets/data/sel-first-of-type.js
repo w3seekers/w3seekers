@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p:first-of-type {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :first-of-type Selector</h1>',
+'',
+'<h2>Chapter One</h2>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'<h2>Chapter Two</h2>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  opacity: 0.5;',
+'  width: 300px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Opacity 0.5</h1>',
+'',
+'<img src="flowers.jpg"alt="flowers">',
+'',
+'</body>',
+'</html>'
+].join('\n');

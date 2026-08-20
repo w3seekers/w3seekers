@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  position: relative;',
+'  left: 50px;',
+'  border: 2px solid #1A73E8;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>position: relative;</h1>',
+'',
+'<div>This div element has position: relative; and left: 50px;</div>',
+'',
+'<p>A relative positioned element is positioned relative to its normal(here is body element) position.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

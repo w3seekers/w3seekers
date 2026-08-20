@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  border-radius: 25px;',
+'  border: 2px solid #0069FF;',
+'  padding: 20px;',
+'  width: 100px;',
+'  height: 100px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Rounded Corners</h1>',
+'',
+'<div>Hello World!</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

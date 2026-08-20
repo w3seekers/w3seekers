@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<p>It will cause <b>error</b>.</p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'const mobiles = ["Motorola", "Nokia", "Sony"];',
+'',
+'document.getElementById("demo").innerHTML = mobiles;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

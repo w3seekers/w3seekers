@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Navigation Bar</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Navigation Bar</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-sprites.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-dropdowns.html">Next &#10095;</a>
+</div><br>
+
+<h2>Navigation Bars</h2>
+<p>A navigation bar can be an attractive, interactive feature of Web sites.</p>
+<p>Navigation bars, which provide quick and easy access to various sections of a website, are becoming an increasingly popular element of websites.</p>
+
+<br><hr><br>
+
+<h2>Navigation Bar Using &lt;nav&gt; Element</h2>
+<p>The <a href="/html/nav.html" class="hilight">&lt;nav&gt;</a> element is a generic block-level element used to define a broad, generic section of a document.</p>
+<p>The <span class="hilight">&lt;nav&gt;</span> element represents a group of links to other locations either inside or outside of a document.</p>
+<p>Links are not restricted to occur solely within <span class="hilight">&lt;nav&gt;</span> elements.</p>
+<p>The intent of this element is that it collects navigation together often as a unit; commonly this would be primary or secondary site navigation or possibly page-related links.</p>
+<p>A document may have several <span class="hilight">&lt;nav&gt;</span> elements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>nav {
+  border: 1px solid black;
+  padding: 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-nav" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Navigation Bar Using &lt;li&gt; Element</h2>
+<p>Navigation bars typically have one or several menu items, and their items are contained within <span class="hilight">&lt;li&gt;</span> elements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;ul&gt;
+  &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/html/index.html"&gt;HTML&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/css/index.html"&gt;CSS&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/about/index.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/about/terms-conditions.html"&gt;Terms Conditions&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/about/privacy-policy.html"&gt;Privacy Policy&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-ul" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<p>Use the <span class="hilight">list-style-type</span> property to format your lists. Remove the bullets, margins and padding from the list.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-list-style-type" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Horizontal Navigation Bar</h2>
+<p>You can create a horizontal navigation bar using <span class="hilight">inline</span>, <span class="hilight">floating</span> or <a href="/html/a.html" class="hilight">&lt;a&gt;</a> element.</p>
+
+<h3><span class="hilight">Inline</span></h3>
+<p>You can create a horizontal navigation bar by using the <span class="hilight">&lt;li&gt;</span> elements as inline.</p>
+<p><span class="hilight">display: inline;</span> The element generates an inline-level box.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>li {
+  display: inline;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-inline" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">float</span></h3>
+<p>You can create a horizontal navigation bar by using the <span class="hilight">&lt;li&gt;</span> elements as float.</p>
+<p><span class="hilight">display: block;</span> - The element generates a block-level box.</p>
+<p><span class="hilight">float: left;</span> - Specifies that the element floats to the left of its container.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>li {
+  float: left;
+}
+
+li a {
+  display: block;
+  padding: 8px;
+  border: 1px solid black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-float" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">&lt;a&gt; element:</span></h3>
+<p>You can create a horizontal navigation bar by using the <span class="hilight">&lt;nav&gt;</span> as parent element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>nav {
+  border: 1px solid black;
+  padding: 16px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-nav" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Vertical Navigation Bar</h2>
+<p>You can create a vertical navigation bar by using <span class="hilight">&lt;ul&gt;</span> element.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+li a {
+  display: block;
+  padding: 8px;
+  border: 1px solid black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-vertical" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Styling Navigation Bar</h2>
+<h3>Horizontal Navigation Bar Examples:</h3>
+<p>The following example change the link color and background-color on hover and links will be inline:</p>
+<style type="text/css">
+.livedemo ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+}
+.livedemo li {
+  float: left;
+}
+.livedemo li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 18px;
+  text-decoration: none;
+}
+/* Change the link color and background-color on hover */
+.livedemo li a:hover {
+  background-color: white;
+  color: black;
+}
+</style>
+<div class="livedemo">
+<ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="/html/index.html">HTML</a></li>
+  <li><a href="/css/index.html">CSS</a></li>
+  <li><a href="/about/index.html">About</a></li>
+</ul>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 18px;
+  text-decoration: none;
+}
+
+/* Change the link color and background-color on hover */
+li a:hover {
+  background-color: white;
+  color: black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-styling-1" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3>Active Navigation Bar Link</h3>
+<p>You can customize the current link to let the user know which page they're:</p>
+<div class="livedemo">
+<ul>
+  <li><a style="background-color:#1A73E8" href="index.html">Home</a></li>
+  <li><a href="/html/index.html">HTML</a></li>
+  <li><a href="/css/index.html">CSS</a></li>
+  <li><a href="/about/index.html">About</a></li>
+</ul>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.active {
+  background-color: #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-styling-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3>Vertical Navigation Bar</h3>
+<p>The following example change the link color and background-color on hover and links will be in block:</p>
+<style type="text/css">
+.livedemo2 ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: black;
+}
+.livedemo2 li a {
+  display: block;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+/* Change the link color and background-color on hover */
+.livedemo2 li a:hover {
+  background-color: white;
+  color: black;
+}
+</style>
+<div class="livedemo2">
+<ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="/html/index.html">HTML</a></li>
+  <li><a href="/css/index.html">CSS</a></li>
+  <li><a href="/about/index.html">About</a></li>
+</ul>
+</div><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: black;
+}
+
+li a {
+  display: block;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/* Change the link color and background-color on hover */
+li a:hover {
+  background-color: white;
+  color: black;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-styling-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3>Active Vertical Navigation Link</h3>
+<p>You can customize the current link to let the user know which page they're:</p>
+<div class="livedemo2">
+<ul>
+  <li><a href="index.html" style="background: #1A73E8">Home</a></li>
+  <li><a href="/html/index.html">HTML</a></li>
+  <li><a href="/css/index.html">CSS</a></li>
+  <li><a href="/about/index.html">About</a></li>
+</ul>
+</div>
+<br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.active {
+  background-color: #1A73E8;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-navigation-bar-styling-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-sprites.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-dropdowns.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

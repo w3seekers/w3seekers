@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'ul {',
+'  list-style-image: url("list.gif");',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The list-style-image Property</h1>',
+'',
+'<ul>',
+'  <li>One</li>',
+'  <li>Two</li>',
+'  <li>Three</li>',
+'</ul>',
+'',
+'</body>',
+'</html>'
+].join('\n');

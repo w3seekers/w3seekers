@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Typeof</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'',
+'document.getElementById("demo").innerHTML =',
+'(mobiles instanceof Array) + "<br>" + ',
+'(mobiles instanceof Object) + "<br>" +',
+'(mobiles instanceof String) + "<br>" +',
+'(mobiles instanceof Number);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The oncut Event Attribute</h1>',
+'',
+'<input type="text" oncut="myFunction()" value="Try to cut this text!">',
+'<br>',
+'<output id="demo"></output>',
+'',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").innerHTML = "Text has been cut!"',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

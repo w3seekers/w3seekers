@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>The getMinutes() method returns the minute from 0 to 59 of local time.</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date();',
+'',
+'document.getElementById("demo").innerHTML = x.getMinutes();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

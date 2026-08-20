@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Regular Expression - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Regular Expression</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-shift.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-errors.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, a <span class="hilight">Reg</span>ular <span class="hilight">Exp</span>ression (RegEx) is an object in which patterns are given to match with the desired string.</p>
+<p>The search pattern can be used for text search and text replace operations.</p>
+
+<br><hr><br>
+
+<h2>What Is a Regular Expression?</h2>
+<p>A <span class="hilight">Regular Expression</span> is an object in which patterns are given to match with the desired string.</p>
+<p>A regular expression can be a single character, or a more complicated pattern.</p>
+<p>Regular expressions can be used to perform all types of text search and text replace operations.</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>/pattern/modifiers;</code></pre>
+<ul>
+<li><span class="hilight">pattern</span> It is a string in which you provide a pattern to match another string.</li>
+<li><span class="hilight">modifiers</span> Optional. This is used in a search.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>/Hello/g;</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+<p><span class="hilight">Hello</span> is pattern and <span class="hilight">g</span>(global) is modifier.</p>
+
+
+<br><hr><br>
+
+<h2>JavaScript Regular Expression</h2>
+<h3 class="hilight">The search() Method</h3>
+<p>The JavaScript <span class="hilight">search()</span> method uses an expression to search for a match, and returns the position of the match:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!"
+
+x.search(/World/i);  // Returns 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-search" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The following is the index number of string:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Index Number</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+</tr>
+<tr>
+<td>String</td>
+<td>H</td>
+<td>e</td>
+<td>l</td>
+<td>l</td>
+<td>o</td>
+<td> </td>
+<td>W</td>
+<td>o</td>
+<td>r</td>
+<td>l</td>
+<td>d</td>
+</tr>
+</table>
+</div>
+<p>Use a regular expression to do a case-insensitive search for <span class="hilight">world</span> in a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!"
+
+x.search(/world/i);  // Returns 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-search-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><hr><br>
+<h3 class="hilight">The replace() Method</h3>
+<p>The JavaScript <span class="hilight">replace()</span> method returns a modified string where the pattern is replaced:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!"
+
+x.replace("World", "Earth");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-replace" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Use string replace() with a regular expression:</p>
+<p><span class="hilight">i</span> means insensitive.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!"
+
+x.replace(/world/i, "Earth");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-replace-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><hr><br>
+<h3 class="hilight">The test() Method</h3>
+<p>The JavaScript <span class="hilight">test()</span> method searches a string for pattern, and returns <span class="hilight">true</span> or <span class="hilight">false</span>.</p>
+<p>The following example searches a string for the character "e":</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = /e/
+
+x.test("Hello World!");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-test" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Using <span class="hilight">i</span> modifier means insensitive.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = /E/i;
+
+x.test("Hello World!");  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-test-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">The exec() Method</h3>
+<p>The exec() method is a RegExp expression method searches a string for a specified pattern, and returns the found text as an object.</p>
+<p><b>Note:</b> If no match is found, it returns an empty (null) object.</p>
+<p>The following example searches a string for the character "e":</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let obj = /e/.exec("Hello World!");
+
+obj[0]  // Returns e
+obj.index  // Returns 1
+obj.input  // Returns Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-exec" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><hr><br>
+<h3 class="hilight">The split() Method</h3>
+<p>The JavaScript <span class="hilight">split()</span> method break a string into an array of substrings:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!"
+
+x.split(/o/);  // Returns Hell, W,rld!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-split" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br><hr><br>
+
+<h2>Regular Expression Modifiers</h2>
+<p>The following are regular expression modifiers:</p>
+<ul>
+<li><span class="hilight">i</span> matches case-insensitive patterns</li>
+<li><span class="hilight">g</span> matches a global patterns (find all matches rather than stopping after the first match).</li>
+<li><span class="hilight">m</span> maches multiline patterns.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/world/i);  // Returns World</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-i" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World! ok and Hello Earth! ok";
+
+x.match(/ok/g);  // Returns ok,ok</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-g" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello \nWorld! \nok and Hello \nEarth! ok";
+
+x.match(/^ok/m);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-m" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Metacharacters Regular Expression Patterns</h2>
+<p>Metacharacters are characters that are interpreted in a special way by a RegEx engine.</p>
+<p>The following are metacharacters regular expression patterns:</p>
+
+<h3 class="hilight">[] - Square brackets</h3>
+<p>Square brackets specify a set of characters want to match.</p>
+<p>It will match if the string you are trying to match contains any of the a, b, c, d or e:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/[abcde]/g);  // Returns e,d</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also specify a range of characters using - inside square brackets.</p>
+<p><span class="hilight">[a-e]</span> is the same as <span class="hilight">[abcde]</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/[a-e]/g);  // Returns e,d</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">[a-e]</span> is the same as <span class="hilight">[abcdeo]</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/[a-eo]/g);  // Returns e,o,o,d</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">[1-4]</span> is the same as <span class="hilight">[1234]</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "12425379";
+
+x.match(/[1-4]/g);  // Returns 1,2,4,2,3</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>[0-47] is the same as [012347].</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "12425379";
+
+x.match(/[1-47]/g);  // Returns 1,2,4,2,3,7</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can invert the character set by using caret <span class="hilight">^</span> symbol at the start of a square-bracket.</p>
+<p>[^abce] means any character except a or b, c or e:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/[^abcde]/g);  // Returns H,l,l,o, ,W,o,r,l,!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>[^1-4] means any non-digit character:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "12425379";
+
+x.match(/[^1-4]/g);  // Returns 5,7,9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also search symbols:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "&$|√π÷";
+
+x.match(/[&$√|π]/g);  // Returns </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Make sure you won't put caret <span class="hilight">^</span> symbol first:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "^&$|√π÷";
+
+x.match(/[&$√|π^]/g);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-9" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">. - Period</h3>
+<p>A period matches any single character.</p>
+<p>Note: It maches except newline <span class="hilight">\n</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/../g);  // Returns He,ll,o ,Wo,rl,d!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">^ - Caret</h3>
+<p>The caret symbol <span class="hilight">^</span> is used to check if a string starts with a certain character:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/^He/g);  // Returns He</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-11" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">$ - Dollar</h3>
+<p>The dollar symbol <span class="hilight">$</span> is used to check if a string ends with a certain character:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/ld!$/g);  // Returns ld!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-12" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">* - Star</h3>
+<p>The star symbol <span class="hilight">*</span> matches zero or more occurrences of the pattern left to it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/Hell*o/g);  // Returns Hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-13" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">+ - Plus</h3>
+<p>The plus symbol + matches one or more occurrences of the pattern left to it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/Hell+o/g);  // Returns Hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-14" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">? - Question Mark</h3>
+<p>The question mark symbol <span class="hilight">?</span> will matches zero or one occurrence of the pattern left to it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/Hell?o/g);  // Returns Hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-15" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">{} - Curly Braces</h3>
+<p>The Curly Braces symbol <span class="hilight">{}</span> matches, first value last, and second value starting repetitions of the pattern left to it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Helloooo Wooorld!";
+
+x.match(/o{1,2}/g);  // Returns oo,oo,oo,o</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-16" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can also use square brackets also:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "123456123456789";
+
+x.match(/[1-4]{1,2}/g);  // Returns 12,34,12,34</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-17" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">| - Alternation</h3>
+<p>The Vertical bar symbol <span class="hilight">|</span> is used for alternation (or operator):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/a|e/g);  // Returns e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-18" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>It searches a or e and mached e so returns e.</p>
+
+<br><hr><br>
+
+<h3 class="hilight">() - Parentheses</h3>
+<p>The Parentheses symbol <span class="hilight">()</span> is used to group sub-patterns:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/(a|e)|W/g);  // Returns eW</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-19" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">\ - Backslash</h3>
+<p>The Backslash symbol <span class="hilight">\</span> is used when you are unsure if a character has special meaning or not, you can put <span class="hilight">\</span> in front of it and it will make makes sure the character is not treated in a special way.</p>
+<p>Backslash is special character so it will exclude one backslash:</p></p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello\\World!";
+
+x  // Returns Hello\World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-20" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you want to use caret symbol you hav to use Backslash \ is used to escape characters, (it is used to escape various including all metacharacters):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "^Hello World!";
+
+x.match(/\^|H|e/g);  // Returns ^,H,e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-21" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h3 class="hilight">Special Sequences</h3>
+<p>In JavaScript, special sequences make commonly used patterns easier to write.</p>
+<p><span class="hilight">\b</span> - Matches if the specified characters are at the beginning or end of a word:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/\bHello/g);  // Returns Hello</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-22" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.match(/\bWorld!/g);  // Returns World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-23" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p><span class="hilight">\d</span> - Matches any decimal digit.</p>
+<p>It is equivalent to [0-9]:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hell000o World101!";
+
+x.match(/\d/g);  // Returns 0,0,0,1,0,1</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-24" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<p><span class="hilight">\D</span> - Matches any non-decimal digit.</p>
+<p>It is equivalent to [^0-9]:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hell000o World101!";
+
+x.match(/\D/g);  // Returns H,e,l,l,o, ,W,o,r,l,d,!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-25" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p><span class="hilight">\s</span> - Matches where a string contains any whitespace character.</p>
+<p>It is equivalent to <span class="hilight">[ \t\n\r\f\v]</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = " Hell o Wor ld!";
+
+x.match(/\s/g);  // Returns , , ,</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-26" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p><span class="hilight">\S</span> - Matches where a string contains any non-whitespace character.</p>
+<p>It is equivalent to <span class="hilight">[^ \t\n\r\f\v]</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = " Hell o Wor ld!";
+
+x.match(/\S/g);  // Returns H,e,l,l,o,W,o,r,l,d,!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-27" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p><span class="hilight">\w</span> - Matches any alphanumeric character (digits and alphabets).</p>
+<p>It is equivalent to <span class="hilight">[a-zA-Z0-9_]</span></p>
+<p class="note"><b>Note:</b>  Underscore _ is also considered an alphanumeric character.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hell_o World100%!";
+
+x.match(/\w/g);  // Returns H,e,l,l,_,o,W,o,r,l,d,1,0,0</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-28" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p><span class="hilight">\W</span> - Matches any non-alphanumeric character.</p>
+<p>It is equivalent to <span class="hilight">[^a-zA-Z0-9_]</span>.</p>
+<p class="note"><b>Note:</b> whitespace "<span class="hilight"> </span>" is also counted.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hell_o World100%!";
+
+x.match(/\w/g);  // Returns ,%,!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-29" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p><span class="hilight">\uxxxx</span> - Find the Unicode character specified by the hexadecimal number <span class="hilight">xxxx</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!"; 
+
+x.match(/\u0057/g);  // Returns W</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-regexp-metacharacters-30" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="js-shift.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-errors.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Errors</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'try {',
+'  alter("Hello World!");',
+'} catch(err) {',
+'  document.getElementById("demo").innerHTML = err.message;',
+'} finally {',
+'  alert("Finally Statement");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

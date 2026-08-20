@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'li:first-child {',
+'  background: green;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :first-child Selector</h1>',
+'',
+'<ul>',
+'<li>One</li>',
+'<li>Two</li>',
+'<li>Three</li>',
+'</ul>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Debugging</h1>',
+'',
+'<p>Open debugger to see how it works:</p>',
+'',
+'<script>',
+'x = 2;',
+'y = 3;',
+'z = x + y;',
+'console.log(z);',
+'',
+'debugger;',
+'',
+'console.log(z);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

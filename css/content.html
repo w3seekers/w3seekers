@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS content Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS content Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="contain-intrinsic-width.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="content-visibility.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>a::after {
+  content: " (" attr(href) ")";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=content" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo::after {
+content: " (" attr(href) ")";
+}
+</style>
+<button onclick="livedemo('livedemo','content','attr(href)')" class="lvbtn">"(" attr(href) ")"</button>
+<button onclick="livedemo('livedemo','content','url(smiley.png)')" class="lvbtn">url(smiley.png)</button>
+<br><br>
+<button onclick="livedemo('livedemo','content','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','content','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','content','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','content','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','content','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<a href="https://www.w3seekers.com" >W3seekers!<a id="livedemo" class="livedemo" href="https://www.w3seekers.com" ></a></a>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">content</span> property generates content in a document and is used with the <span class="hilight">:before</span> and <span class="hilight">:after</span> pseudo-elements.</p>
+<p>This attribute replaces an element with a generated value. Objects inserted using the content property are anonymous replaced elements.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>normal</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>No</td></tr>
+<tr><td><b>Version:</b></td><td>CSS2</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.content="normal|none|counter|attr|string|open-quote|close-quote|no-open-quote|no-close-quote|url|initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>content: normal|none|counter|attr|string|open-quote|close-quote|no-open-quote|no-close-quote|url|initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>normal</td>
+<td>This is default value. It computes to none for the :before and :after pseudo-elements.</td>
+</tr>
+<tr>
+<td>none</td>
+<td>The pseudo-element is not generated.</td>
+</tr>
+<tr>
+<td>counter()</td>
+<td>This value specifies the content as a counter. See the <a href="counter-reset.html" class="hilight">counter-reset</a> and <a href="counter-increment.html" class="hilight">counter-increment</a> property for more information.</td>
+</tr>
+<tr>
+<td>string</td>
+<td>Inserts the specified string (text content).</td>
+</tr>
+<tr>
+<td>url(url)</td>
+<td>The value of url() designates an external resource (such as an image). If the resource or image can't be displayed, it is either ignored or some placeholder shows up.</td>
+</tr>
+<tr>
+<td>attr(attribute)</td>
+<td>This function inserts the value of specified attribute before or after the selected element(s). If the subject of the selector does not have the specified attribute, an empty string will be inserted.</td>
+</tr>
+<tr>
+<td>open-quote</td>
+<td>Insert the opening quotation mark. These values are replaced by the appropriate string from the quotes property.</td>
+</tr>
+<tr>
+<td>close-quote</td>
+<td>Insert the closing quotation mark. These values are replaced by the appropriate string from the quotes property.</td>
+</tr>
+<tr>
+<td>no-open-quote</td>
+<td>Do not display the opening quotation mark, but increments (decrements) the level of nesting for quotes.</td>
+</tr>
+<tr>
+<td>no-close-quote</td>
+<td>Do not display the closing quotation mark, but increments (decrements) the level of nesting for quotes.</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  content: normal;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="columns.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="content-visibility.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>content</span>",
+"Chrome": "4",
+"Chrome Android": "4",
+"Edge": "12",
+"Firefox": "2",
+"Firefox Android": "2",
+"IE": "8",
+"Opera": "10",
+"Opera Android": "11",
+"Safari": "3.1",
+"Safari IOS": "3.2",
+"Samsung Internet Android": "4",
+"Webview Android": "2.1",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

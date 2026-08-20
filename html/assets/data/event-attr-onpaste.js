@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onpaste Event Attribute</h1>',
+'',
+'<input type="text" onpaste="myFunction()" value="Try to paste text!">',
+'<br>',
+'<output id="demo"></output>',
+'',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").innerHTML = "Text has been pasted!"',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

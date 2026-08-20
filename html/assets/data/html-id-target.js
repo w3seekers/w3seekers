@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'#main {',
+'  background-color: tomato;',
+'  color: white;',
+'  padding: 20px;',
+'  text-align: center;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<a href="#main">Go to main</a>',
+'<div style="height: 5000px; background: green">Dummy element, ignore me!</div>',
+'<div id="main">This is the main of the page.</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'body {',
+`  background-image: url('img-sunset.jpg');`,
+`  background-repeat: no-repeat;`,
+'  background-attachment: fixed;',
+'  background-size: cover;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

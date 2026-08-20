@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Strict Mode - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Strict Mode</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-hoisting.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-this-keyword.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, 'use strict'; states that the code should be executed in 'strict mode'.</p>
+<p>This makes it easier to write good and secure JS code.</p>
+<h2>Strict mode vs. sloppy mode</h2>
+<p>In JavaScript there are two modes in which JavaScript can be executed:</p>
+<ul>
+<li><span class="hilight">Normal “sloppy” mode</span> - This is the default in scripts</li>
+<li><span class="hilight">Strict mode</span> - This is the default in <span class="hilight">modules</span> and <span class="hilight">classes</span>, and can be switched on in scripts</li>
+</ul>
+<p>In <span class="hilight">strict mode</span>, several pitfalls of normal mode are removed and more exceptions are thrown.</p>
+<p>You’ll rarely encounter sloppy mode in modern JavaScript code, which is almost always located in modules.</p>
+
+<br><hr><br>
+
+<h2>Switching to strict mode</h2>
+<p>You switch on strict mode for a complete file, by putting the following code in the first line:</p>
+<pre class="language-javascript"><code>'use strict';
+// code</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+let x = 2;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>This will cause <span class="hilight">ReferenceError</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+x = 2;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>This will cause an error(ReferenceError) because <span class="hilight">x</span> is not declared:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+myFunction();
+
+function myFunction() {
+  x = 2;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> In strict mode, using a variable without declaring it throws an error.</p>
+
+<br><hr><br>
+
+<h2>Strict Mode in Function</h2>
+<p>You can also switch on strict mode for just a single function:</p>
+<pre class="language-javascript"><code>function functionName() {
+  'use strict';
+  // Code
+}</code></pre>
+
+<p>This will <span class="hilight">not</span> cause an error because <span class="hilight">x</span> is declared:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  "use strict";
+  
+  let x = 2;
+  document.getElementById("demo").innerHTML = x;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>This will cause an error(<span class="hilight">ReferenceError</span>) because <span class="hilight">x</span> is <span class="hilight">not</span> declared:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  "use strict";
+  
+  x = 2;
+  document.getElementById("demo").innerHTML = x;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-function-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>You need to declare strict mode at the beginning of the script. If you declare strict mode below some code, it won't work:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>x = 2;
+
+"use strict";  // does not cause a error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-beginning" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p class="note"><b>Note:</b> Strict mode doesn't apply to block statements with <span class="hilight">{}</span> braces.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Not Allowed in Strict Mode</h2>
+<p>Undeclared variable is not allowed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+
+x = 2;  // This will cause an error because x is not declared</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Undeclared objects are not allowed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+
+user = {name: "John", age: 24};  // This will cause an error because user is not declared</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Deleting an object is not allowed.</p>
+<p>Normal variables in JavaScript can't be deleted using the <span class="hilight">delete</span> operator. In <span class="hilight">strict mode</span>, an attempt to delete a variable will throw an error and is not allowed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+
+let user = {name: "John"};
+
+delete user;  // This will cause an error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Duplicate parameter not allowed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+
+function myFunction(x, x) { 
+  // code 
+}; // This will cause an error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Octal syntax is not allowed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+
+let x = 010; // This will cause an error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Octal literals and octal escape sequences are deprecated and will throw a <span class="hilight">SyntaxError</span> in strict mode.</p>
+<p>Octal escape characters are not allowed:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+let x = "\010";  // This will cause an error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The word arguments cannot be used as a variable:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+let arguments = 2;  // This will cause an error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The word eval cannot be used as a variable:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>"use strict";
+let eval = 2;  // This will cause an error</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strict-mode-not-allowed-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>Keywords reserved for future JavaScript versions can NOT be used as variable names in strict mode:</p>
+<ul>
+<li><span class="hilight">implements</span></li>
+<li><span class="hilight">interface</span></li>
+<li><span class="hilight">let</span></li>
+<li><span class="hilight">package</span></li>
+<li><span class="hilight">private</span></li>
+<li><span class="hilight">protected</span></li>
+<li><span class="hilight">public</span></li>
+<li><span class="hilight">static</span></li>
+<li><span class="hilight">yield</span></li>
+</ul>
+
+<div class="btn-container">
+	<a class="btn left" href="js-hoisting.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-this-keyword.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

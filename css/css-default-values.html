@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Default Values</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Default Values</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-aural-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-web-safe-fonts.html">Next &#10095;</a>
+</div><br>
+
+
+<style type="text/css">
+.order-table td:nth-child(4) span{display: none;}
+.order-table td:nth-child(2) {background: white;}
+
+.table-filter {
+padding: 8px;
+background: #ddd;
+}
+.table-filter input {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: calc(100% - 8px);
+font-family: monaco
+}
+.html5dep {
+color: #C7254E;
+}
+</style>
+
+
+<div class="table-filter">
+<input type="search" class="light-table-filter" data-table="order-table" placeholder="Filter" />
+</div>
+
+<div class="overflow">
+<table class="order-table">
+<thead>
+<tr>
+<th>Element</th>
+<th>Default CSS Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a:link</td>
+<td><pre class="language-css"><code>color: (internal value);
+text-decoration: underline;
+cursor: auto;</code></pre></td>
+</tr>
+<tr>
+<td>a:visited</td>
+<td><pre class="language-css"><code>color: (internal value);
+text-decoration: underline;
+cursor: auto;</code></pre></td>
+</tr>
+<tr>
+<td>a:link:active</td>
+<td><pre class="language-css"><code>color: (internal value);</code></pre></td>
+</tr>
+<tr>
+<td>a:visited:active</td>
+<td><pre class="language-css"><code>color: (internal value);</code></pre></td>
+</tr>
+<tr>
+<td>abbr</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>address</td>
+<td><pre class="language-css"><code>display: block;
+font-style: italic;</code></pre></td>
+</tr>
+<tr>
+<td>area</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>article</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>aside</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>audio</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>b</td>
+<td><pre class="language-css"><code>font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>base</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>bdi</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>bdo</td>
+<td><pre class="language-css"><code>unicode-bidi: bidi-override;</code></pre></td>
+</tr>
+<tr>
+<td>blockquote</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 40px;
+margin-right: 40px;</code></pre></td>
+</tr>
+<tr>
+<td>body</td>
+<td><pre class="language-css"><code>display: block;
+margin: 8px;</code></pre></td>
+</tr>
+<tr>
+<td>body:focus</td>
+<td><pre class="language-css"><code>outline: none;</code></pre></td>
+</tr>
+<tr>
+<td>br</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>button</td>
+<td><pre class="language-css"><code>None</code></pre></td>
+</tr>
+<tr>
+<td>canvas</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>caption</td>
+<td><pre class="language-css"><code>display: table-caption;
+text-align: center;</code></pre></td>
+</tr>
+<tr>
+<td>cite</td>
+<td><pre class="language-css"><code>font-style: italic;</code></pre></td>
+</tr>
+<tr>
+<td>code</td>
+<td><pre class="language-css"><code>font-family: monospace;</code></pre></td>
+</tr>
+<tr>
+<td>col</td>
+<td><pre class="language-css"><code>display: table-column;</code></pre></td>
+</tr>
+<tr>
+<td>colgroup</td>
+<td><pre class="language-css"><code>display: table-column-group</code></pre></td>
+</tr>
+<tr>
+<td>datalist</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>dd</td>
+<td><pre class="language-css"><code>display: block;
+margin-left: 40px;</code></pre></td>
+</tr>
+<tr>
+<td>del</td>
+<td><pre class="language-css"><code>text-decoration: line-through;</code></pre></td>
+</tr>
+<tr>
+<td>details</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>dfn</td>
+<td><pre class="language-css"><code>font-style: italic;</code></pre></td>
+</tr>
+<tr>
+<td>dialog</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>div</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>dl</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 0;
+margin-right: 0;</code></pre></td>
+</tr>
+<tr>
+<td>dt</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>em</td>
+<td><pre class="language-css"><code>font-style: italic;</code></pre></td>
+</tr>
+<tr>
+<td>embed:focus</td>
+<td><pre class="language-css"><code>outline: none;</code></pre></td>
+</tr>
+<tr>
+<td>fieldset</td>
+<td><pre class="language-css"><code>display: block;
+margin-left: 2px;
+margin-right: 2px;
+padding-top: 0.35em;
+padding-bottom: 0.625em;
+padding-left: 0.75em;
+padding-right: 0.75em;
+border: 2px groove (internal value);</code></pre></td>
+</tr>
+<tr>
+<td>figcaption</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>figure</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 40px;
+margin-right: 40px;</code></pre></td>
+</tr>
+<tr>
+<td>footer</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>form</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 0em;</code></pre></td>
+</tr>
+<tr>
+<td>h1</td>
+<td><pre class="language-css"><code>display: block;
+font-size: 2em;
+margin-top: 0.67em;
+margin-bottom: 0.67em;
+margin-left: 0;
+margin-right: 0;
+font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>h2</td>
+<td><pre class="language-css"><code>display: block;
+font-size: 1.5em;
+margin-top: 0.83em;
+margin-bottom: 0.83em;
+margin-left: 0;
+margin-right: 0;
+font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>h3</td>
+<td><pre class="language-css"><code>display: block;
+font-size: 1.17em;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 0;
+margin-right: 0;
+font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>h4</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 1.33em;
+margin-bottom: 1.33em;
+margin-left: 0;
+margin-right: 0;
+font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>h5</td>
+<td><pre class="language-css"><code>display: block;
+font-size: .83em;
+margin-top: 1.67em;
+margin-bottom: 1.67em;
+margin-left: 0;
+margin-right: 0;
+font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>h6</td>
+<td><pre class="language-css"><code>display: block;
+font-size: .67em;
+margin-top: 2.33em;
+margin-bottom: 2.33em;
+margin-left: 0;
+margin-right: 0;
+font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>head</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>header</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>hr</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 0.5em;
+margin-bottom: 0.5em;
+margin-left: auto;
+margin-right: auto;
+border-style: inset;
+border-width: 1px;</code></pre></td>
+</tr>
+<tr>
+<td>html</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>html:focus</td>
+<td><pre class="language-css"><code>outline: none;</code></pre></td>
+</tr>
+<tr>
+<td>i</td>
+<td><pre class="language-css"><code>font-style: italic;</code></pre></td>
+</tr>
+<tr>
+<td>iframe:focus</td>
+<td><pre class="language-css"><code>outline: none;</code></pre></td>
+</tr>
+<tr>
+<td>iframe[seamless]</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>img</td>
+<td><pre class="language-css"><code>display: inline-block;</code></pre></td>
+</tr>
+<tr>
+<td>input</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>ins</td>
+<td><pre class="language-css"><code>text-decoration: underline;</code></pre></td>
+</tr>
+<tr>
+<td>kbd</td>
+<td><pre class="language-css"><code>font-family: monospace;</code></pre></td>
+</tr>
+<tr>
+<td>label</td>
+<td><pre class="language-css"><code>cursor: default;</code></pre></td>
+</tr>
+<tr>
+<td>legend</td>
+<td><pre class="language-css"><code>display: block;
+padding-left: 2px;
+padding-right: 2px;
+border: none;</code></pre></td>
+</tr>
+<tr>
+<td>li</td>
+<td><pre class="language-css"><code>display: list-item;</code></pre></td>
+</tr>
+<tr>
+<td>link</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>main</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>map</td>
+<td><pre class="language-css"><code>display: inline;</code></pre></td>
+</tr>
+<tr>
+<td>mark</td>
+<td><pre class="language-css"><code>background-color: yellow;
+color: black;</code></pre></td>
+</tr>
+<tr>
+<td>menu</td>
+<td><pre class="language-css"><code>display: block;
+list-style-type: disc;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 0;
+margin-right: 0;
+padding-left: 40px;</code></pre></td>
+</tr>
+<tr>
+<td>menuitem</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>meta</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>meter</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>nav</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>noscript</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>object:focus</td>
+<td><pre class="language-css"><code>outline: none;</code></pre></td>
+</tr>
+<tr>
+<td>ol</td>
+<td><pre class="language-css"><code>display: block;
+list-style-type: decimal;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 0;
+margin-right: 0;
+padding-left: 40px;</code></pre></td>
+</tr>
+<tr>
+<td>optgroup</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>option</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>output</td>
+<td><pre class="language-css"><code>display: inline;</code></pre></td>
+</tr>
+<tr>
+<td>p</td>
+<td><pre class="language-css"><code>display: block;
+margin-top: 1em;
+margin-bottom: 1em;
+margin-left: 0;
+margin-right: 0;</code></pre></td>
+</tr>
+<tr>
+<td>param</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>picture</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>pre</td>
+<td><pre class="language-css"><code>display: block;
+font-family: monospace;
+white-space: pre;
+margin: 1em 0;</code></pre></td>
+</tr>
+<tr>
+<td>progress</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>q</td>
+<td><pre class="language-css"><code>display: inline;</code></pre></td>
+</tr>
+<tr>
+<td>q::before</td>
+<td><pre class="language-css"><code>content: open-quote;</code></pre></td>
+</tr>
+<tr>
+<td>q::after</td>
+<td><pre class="language-css"><code>content: close-quote;</code></pre></td>
+</tr>
+<tr>
+<td>rp</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>rt</td>
+<td><pre class="language-css"><code>line-height: normal;</code></pre></td>
+</tr>
+<tr>
+<td>ruby</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>s</td>
+<td><pre class="language-css"><code>text-decoration: line-through;</code></pre></td>
+</tr>
+<tr>
+<td>samp</td>
+<td><pre class="language-css"><code>font-family: monospace;</code></pre></td>
+</tr>
+<tr>
+<td>script</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>section</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>select</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>small</td>
+<td><pre class="language-css"><code>font-size: smaller;</code></pre></td>
+</tr>
+<tr>
+<td>source</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>span</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>strike</td>
+<td><pre class="language-css"><code>text-decoration: line-through;</code></pre></td>
+</tr>
+<tr>
+<td>strong</td>
+<td><pre class="language-css"><code>font-weight: bold;</code></pre></td>
+</tr>
+<tr>
+<td>style</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>sub</td>
+<td><pre class="language-css"><code>vertical-align: sub;
+font-size: smaller;</code></pre></td>
+</tr>
+<tr>
+<td>summary</td>
+<td><pre class="language-css"><code>display: block;</code></pre></td>
+</tr>
+<tr>
+<td>sup</td>
+<td><pre class="language-css"><code>vertical-align: super;
+font-size: smaller;</code></pre></td>
+</tr>
+<tr>
+<td>table</td>
+<td><pre class="language-css"><code>display: table;
+border-collapse: separate;
+border-spacing: 2px;
+border-color: gray;</code></pre></td>
+</tr>
+<tr>
+<td>tbody</td>
+<td><pre class="language-css"><code>display: table-row-group;
+vertical-align: middle;
+border-color: inherit;</code></pre></td>
+</tr>
+<tr>
+<td>td</td>
+<td><pre class="language-css"><code>display: table-cell;
+vertical-align: inherit;</code></pre></td>
+</tr>
+<tr>
+<td>template</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>textarea</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>tfoot</td>
+<td><pre class="language-css"><code>display: table-footer-group;
+vertical-align: middle;
+border-color: inherit;</code></pre></td>
+</tr>
+<tr>
+<td>th</td>
+<td><pre class="language-css"><code>display: table-cell;
+vertical-align: inherit;
+font-weight: bold;
+text-align: center;</code></pre></td>
+</tr>
+<tr>
+<td>thead</td>
+<td><pre class="language-css"><code>display: table-header-group;
+vertical-align: middle;
+border-color: inherit;</code></pre></td>
+</tr>
+<tr>
+<td>time</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>title</td>
+<td><pre class="language-css"><code>display: none;</code></pre></td>
+</tr>
+<tr>
+<td>tr</td>
+<td><pre class="language-css"><code>display: table-row;
+vertical-align: inherit;
+border-color: inherit;</code></pre></td>
+</tr>
+<tr>
+<td>track</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>u</td>
+<td><pre class="language-css"><code>text-decoration: underline;</code></pre></td>
+</tr>
+<tr>
+<td>ul</td>
+<td><pre class="language-css"><code>display: block;
+list-style-type: disc;
+margin-top: 1em;
+margin-bottom: 1 em;
+margin-left: 0;
+margin-right: 0;
+padding-left: 40px;</code></pre></td>
+</tr>
+<tr>
+<td>var</td>
+<td><pre class="language-css"><code>font-style: italic;</code></pre></td>
+</tr>
+<tr>
+<td>video</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+<tr>
+<td>wbr</td>
+<td><pre class="language-css"><code>None.</code></pre></td>
+</tr>
+</tbody>
+</table>
+<script src="lib/filter.js" type="text/javascript"></script>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-aural-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-web-safe-fonts.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

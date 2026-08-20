@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The JavaScript Ternary Operators</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let age = 19;',
+'',
+'let result = (age < 21) ? "Not Eligible":"Eligible";',
+'',
+'// try to change age',
+'document.getElementById("demo").innerHTML = result',
+'',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

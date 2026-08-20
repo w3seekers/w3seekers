@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Markdown HTML - W3Seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>Markdown HTML</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="md-escaping-characters.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="index.html">Next &#10095;</a>
+</div><br>
+
+<p>You can use many <span class="hilight">HTML</span> tags in <span class="hilight">Markdown</span> applications.</p>
+<p>If you prefer certain HTML tags to Markdown syntax. For example, some people find it easier to use HTML tags for images.</p>
+<p>Using HTML is also helpful when you need to change the attributes of an element, like specifying the color of text or changing the width of an image.</p>
+<p>You can use HTML place the tags in the text of your Markdown-formatted file.</p>
+<p>Remember that not all Markdown applications support HTML in Markdown documents.</p>
+<p>Check your Markdown application’s documentation and some applications support only a subset of HTML tags.</p>
+<p>You have to use blank lines to separate block-level HTML elements like <span class="hilight">&lt;div&gt;</span>, <span class="hilight">&lt;table&gt;</span>, <span class="hilight">&lt;pre&gt;</span>, and <span class="hilight">&lt;p&gt;</span> from the surrounding content.</p>
+<p>And try not to indent the tags with tabs or spaces — that can interfere with the formatting.</p>
+<p><b>Note:</b> You can’t use Markdown syntax inside block-level HTML tags. For example, <span class="hilight">&lt;p&gt;</span>This is **bold** text. <span class="hilight">&lt;/p&gt;</span> won’t work.</p>
+
+<br><hr><br>
+
+<h2>Underline</h2>
+<p>You can underlined text is not something you typically see in web writing, probably because underlined text is nearly synonymous with links.</p>
+<p>However, if you’re writing a paper or a report, you may need the ability to underline words and phrases. A couple of applications like Bear and Simplenote provide support for underlining text, but Markdown doesn’t natively support underlining.</p>
+<p>If your Markdown processor supports HTML, you can use the <span class="hilight">&lt;ins&gt;</span> or <span class="hilight">&lt;u&gt;</span> HTML tag to underline text in your document.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">This text is &lt;ins&gt;underlined&lt;/ins&gt;.
+
+This text is &lt;u&gt;underlined&lt;/u&gt;.</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Centering Text</h2>
+<p>You can use <span class="hilight">style</span> attribute and <span class="hilight">text-align</span> CSS property to centering text.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;p style="text-align: center"&gt;Centered&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Strike Through</h2>
+<p>You can use HTML <span class="hilight">&lt;strike&gt;</span> or <span class="hilight">&lt;del&gt;</span> tag to strike through the text, as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">
+This text is &lt;strike&gt;strike through&lt;/strike&gt;.
+
+This text is &lt;del&gt;strike through&lt;/del&gt;.
+</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=text-formatting-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Color</h2>
+<p>The Markdown doesn’t allow you to change the color of text, but if your Markdown processor supports HTML, you can use the <span class="hilight">style</span> attribute and set <span class="hilight">color</span> CSS property to set color using a <span class="hilight">color’s name</span> or the hexadecimal <span class="hilight">#RRGGBB</span> code.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">This is &lt;span style="color:red"&gt;red&lt;/span&gt; color
+
+&lt;p style="color:red"&gt;This paragraph is red&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Background Color</h2>
+<p>You can set background color by using <span class="hilight">background-color</span> CSS property if your markdown application support HTML.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">This is &lt;span style="background-color:red"&gt;red&lt;/span&gt; color
+
+&lt;p style="background-color:red"&gt;This paragraph is red&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Subscript</h2>
+<p>If your markdown application support HTML by using <span class="hilight">&lt;sub&gt;</span> tag you make subscript.</p>
+<h3>Syntax:</h3>
+<pre><code class="language-markdown">&lt;sub&gt;words or phrases&lt;/sub&gt;</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">H&lt;sub&gt;2&lt;/sub&gt;O</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=text-formatting-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Superscript</h2>
+<p>If your Markdown application supports HTML than you can use the <span class="hilight">&lt;sup&gt;</span> HTML tag.</p>
+<h3>Syntax:</h3>
+<pre><code class="language-markdown">&lt;sup&gt;2&lt;/sup&gt;</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">X&lt;sup&gt;2&lt;/sup&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=text-formatting-8" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Tables</h2>
+<p>You can create table by using html table elements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;table&gt;
+ &lt;tr&gt;
+  &lt;th&gt;First Name&lt;/th&gt;
+  &lt;th&gt;Last Name&lt;/th&gt;
+  &lt;th&gt;Age&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+  &lt;td&gt;John&lt;/td&gt;
+  &lt;td&gt;Doe&lt;/td&gt;
+  &lt;td&gt;24&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+  &lt;td&gt;Jane&lt;/td&gt;
+  &lt;td&gt;Doe&lt;/td&gt;
+  &lt;td&gt;34&lt;/td&gt;
+ &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=table-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="5928176575"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<br><hr><br>
+
+<h2>blockquote</h2>
+<p>You can use <span class="hilight">&lt;blockquote&gt;</span> HTML tag if your markdown application support Markup Language, as show in following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;blockquote&gt;Climate change includes both global warming driven by human-induced emissions of greenhouse gases and the resulting large-scale shifts in weather patterns.&lt;/blockquote&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=blockquotes-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Line Break</h2>
+<p>You can also use <span class="hilight">trailing</span> white space or the <span class="hilight">&lt;br&gt;</span> HTML tag at the end of the line.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">This paragraph will break here&lt;br&gt;and continue.</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=line-breaks-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Images</h2>
+<p>There is no Markdown syntax for images doesn’t allow you to specify the <span class="hilight">width</span> and <span class="hilight">height</span> of images.</p>
+<p>If you need to add width and height of a image and your Markdown processor supports HTML, you can use the <a href="/html/img.html" class="hilight">&lt;img&gt;</a> HTML tag with the <a href="/html/img-attr-width.html" class="hilight">width</a> and <a href="/html/img-attr-height.html" class="hilight">height</a> attributes to set the dimensions of an image in pixels.</p>
+<p>This is how image will displayed:</p>
+<img src="flowers.jpg" width="100" height="100">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;img src="flowers.jpg" width="100" height="100"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=images-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Caption</h2>
+<p>There is no caption support image in <span class="hilight">Markdown</span>, but there are two possible workarounds. If your Markdown application supports HTML, you can use the <a href="/html/figure.html" class="hilight">&lt;figure&gt;</a> and <a href="/html/figcaption.html" class="hilight">&lt;figcaption&gt;</a> HTML tags to add a caption for your image.</p>
+<figure>
+  <img src="flowers.jpg" alt="flowers">
+  <figcaption>Flowers</figcaption>
+</figure>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre><code class="language-markdown">&lt;figure&gt;
+  &lt;img src="flowers.jpg" alt="flowers"&gt;
+  &lt;figcaption&gt;Flowers&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=images-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Related Pages</h2>
+<p>HTML reference: <a href="/html/tags.html" class="hilight">HTML Elements(tags) List</a></p>
+
+<div class="btn-container">
+	<a class="btn left" href="md-escaping-characters.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="index.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="3299526690"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

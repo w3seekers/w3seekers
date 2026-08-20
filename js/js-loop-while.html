@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript While Loop - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript While Loop</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-loop-for-of.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-break.html">Next &#10095;</a>
+</div><br>
+
+
+
+<h3>Syntax:</h3>
+<p>A while loop has the following syntax:</p>
+<pre class="language-javascript"><code>while (condition) {
+  // statements
+}</code></pre>
+<p>Before each loop iteration, while evaluates condition:</p>
+<ul>
+<li>If the result is <span class="hilight">false</span>, the loop is finished.</li>
+<li>If the result is <span class="hilight">true</span>, the while body is executed one more time.</li>
+</ul>
+<img src="js-loop-while.png" alt="JavaScript loop while">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// initialize the variable
+let x = "";
+let i = 1;
+
+// while loop from i = 1 to 5
+while (i <= 5) {
+  x += i + "&lt;br&gt;";
+  i++;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-while" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>From the example above, how program works:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Iteration</th>
+<th>Variable</th>
+<th>Condition: i <= 5</th>
+<td>Output</td>
+</tr>
+<tr>
+<td>1</td>
+<td>i <= 1</td>
+<td>true</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>i <= 2</td>
+<td>true</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>i <= 3</td>
+<td>true</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>i <= 4</td>
+<td>true</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>i <= 5</td>
+<td>true</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>i <= 5</td>
+<td>false</td>
+<td>terminated</td>
+</tr>
+</table>
+</div>
+<p><b>Note:</b> If you forget to increase the variable used in the condition, the loop will never end. This will crash your browser.</p>
+
+<br><hr><br>
+
+<h2>do-while loops</h2>
+<p>The <span class="hilight">do while</span> loop was introduced in the versions of JavaScript <span class="hilight">ES3</span>.</p>
+<p>The <span class="hilight">do while</span> loop works much like while, but it checks its condition after each loop iteration, not before.</p>
+<h3>Syntax:</h3>
+<p>A while loop has the following syntax:</p>
+<pre class="language-javascript"><code>do {
+  // statements
+} while (condition)</code></pre>
+<img src="js-loop-while-do.png" alt="JavaScript loop do while">
+<p>This loop will execute the code block once, before checking if the condition is <span class="hilight">true</span>, then it will repeat the loop as long as the condition is <span class="hilight">true</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// initialize the variable
+let x = "";
+let i = 1;
+
+// do while loop from 1 to 5
+do {
+  x += i + "&lt;br&gt;";
+  i++;
+} while(i <= 5);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-while-do" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>From the example above, how program works:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Iteration</th>
+<th>Variable</th>
+<th>Condition: i <= 5</th>
+<td>Output</td>
+</tr>
+<tr>
+<td>1</td>
+<td>i <= 1</td>
+<td>condition is not checked</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>i <= 2</td>
+<td>true</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>i <= 3</td>
+<td>true</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>i <= 4</td>
+<td>true</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>i <= 5</td>
+<td>true</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>i <= 5</td>
+<td>false</td>
+<td>terminated</td>
+</tr>
+</table>
+</div>
+<p>The <span class="hilight">do-while</span> can also be viewed as a while loop that runs at least once.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The do while Infinite</h2>
+<p>If the condition of a loop is always true, the loop runs for infinite times.</p>
+<p>If you forget to increase <span class="hilight">++</span> the variable used in the condition, the loop will never end. This will crash your browser.</p>
+
+<br><hr><br>
+
+<h2>for Vs while Vs do while Loop</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Nokia"];
+let x = "";
+let i = 0;
+
+for (;mobiles[i];) {
+  x += mobiles[i] + "&lt;br&gt;";
+  i++;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-while-for-vs-while" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Nokia"];
+let x = "";
+let i = 0;
+
+while (mobiles[i]) {
+  x += mobiles[i] + "&lt;br&gt;";
+  i++;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-while-for-vs-while-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google", "Motorola", "Nokia"];
+let x = "";
+let i = 0;
+
+do {
+  x += mobiles[i] + "&lt;br&gt;";
+  i++;
+} while (mobiles[i]) </code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-loop-while-for-vs-while-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-loop-for-of.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-break.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

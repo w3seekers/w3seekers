@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES2022</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'let x = Object.hasOwn(mobiles, 2);',
+'let y = Object.hasOwn(mobiles, 3);',
+'',
+'document.getElementById("demo").innerHTML = x + "<br>" + y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

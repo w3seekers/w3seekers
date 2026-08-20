@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript jQuery</h1>',
+'',
+'<p>First paragraph.</p>',
+'<p>Second paragraph.</p>',
+'<p>Third paragraph.</p>',
+'<p>Fourth paragraph.</p>',
+'',
+'<script src="js/jquery-3.6.1.min.js"></script>',
+'<script>',
+'$(function() {',
+'  $("p").css("background", "red");',
+'});',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

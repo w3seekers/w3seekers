@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  height: 300px;',
+'  background-image: repeating-linear-gradient(-45deg, transparent, transparent 20px, black 20px, black 40px);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The repeating-linear-gradient() Function</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

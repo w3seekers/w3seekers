@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// Creating Array',
+'const myArray = ["A", "B", "C", "D", "E"];',
+'',
+'// Accessing Array',
+'document.getElementById("demo").innerHTML = myArray[2];',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

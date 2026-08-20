@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS cursor Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS cursor Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="counter-set.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="direction.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.alias {
+  cursor: alias;
+}
+.auto {
+  cursor: auto;
+}
+.context-menu {
+  cursor: context-menu;
+}
+.copy {
+  cursor: copy;
+}
+.default {
+  cursor: default;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=cursor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">cursor</span> property sets the mouse cursor, if any, to show when the mouse pointer is over an element.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>auto</td></tr>
+<tr><td><b>Inherited:</b></td><td>Yes</td></tr>
+<tr><td><b>Animatable:</b></td><td>No</td></tr>
+<tr><td><b>Version:</b></td><td>CSS2</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.cursor="value";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>cursor: value;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+    <th>Value</th>
+    <th>Look like</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <th colspan="3" class="section">General</th>
+</tr>
+<tr>
+    <td style="cursor: auto;"><code>auto</code></td>
+    <td>&nbsp;</td>
+    <td>The browser determines the cursor to display based on the current context. E.g. equivalent to text when hovering text. This is default.</td>
+</tr>
+<tr>
+    <td style="cursor: default;"><code>default</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaANUAAAAAAP///wsLGBgYJCgoNCwsOC4uOjMzP8LCyc7O0vT09/Dw8+jo6uXl5+Hh49bW2Pf3+EtMV0NETkJDTURFT0pLVVBRWmFibLO0vLKzuMjJzMnKzfj5+/7+/v39/fz8/Pr6+vf39////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACIALAAAAAAaABoAAAaHwIBwSCwaj8ikcslEDjTN5WACjToDVOtxIMxqidxu9RsIi8nloldrHq6jbSHnzYwLF3SlXciQbOBJDhWAQgpdExMUFkIgHnqFAhgBEhlFEFIBCgIaBQEOnUQhUppQEQgBEZVDjkoTm0IaBAEPBmhDEQ8BB0UdWg0EFwlFrLarxUQfx0PJykRBADs=" alt="Default Cursor" /></td>
+    <td>The default cursor for the platform, without regard for the context, typically an arrow.</td>
+</tr>
+<tr>
+    <td style="cursor: none;"><code>none</code></td>
+    <td>&nbsp;</td>
+    <td>No cursor is rendered.</td>
+</tr>
+<tr>
+	<td style="cursor: initial;"><a href="inherit.html">inherit</a></td>
+	<td></td>
+	<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+    <td style="cursor: inherit;"><a href="inherit.html">inherit</a></td>
+	<td></td>
+    <td>If specified, the associated element takes the computed value of its parent element <code>cursor</code> property.</td>
+</tr>
+<tr>
+  <td style="cursor: revert;"><a href="revert.html">revert</a></td>
+  <td></td>
+  <td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+  <td style="cursor: revert-layer;"><a href="revert-layer.html">revert-layer</td>
+  <td></td>
+  <td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+  <td style="cursor: unset;"><a href="unset.html">unset</a></td>
+  <td></td>
+  <td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+
+<tr>
+    <th colspan="3" class="section">Links & status Cursors</th>
+</tr>
+<tr>
+    <td style="cursor: context-menu;"><code>context-menu</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaANUAAAAAAP///7CwteXl5+Li5NnZ29bW2M/P0cnJy8DAwlZXZVtcahsdMCUnOi4wQTAyQzU3R0RGVUVHVk1PXQ0QIxodL2JkcaSlq7KzuSotPcjJzc7P0uXm6Nzd3/7+/v39/fz8/Pv7+/r6+vj4+Pf39/X19fT09PLy8vHx8e/v7+7u7uvr6+rq6ujo6Obm5uXl5ePj4+Li4uDg4N3d3dvb29jY2NPT0////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAADcALAAAAAAaABoAAAa8wIBwSCwaj8ikUljRLJ+BSsQJTVY40yqyEsBStURuNwseisdf8BldjhI/BLL2/AmNOnKouD4qoQx5S1x8fiosB4FWhCiGLjEIDQySkwpHFXYlBYYRnBEMHiAiJCYnDJZ9BRQXLhIYQgyhoycppkYVmRQaDo8Or5O/lqlOEwI0E64MsikrLbVFEblCGhk1CQ8BDKTLLS/OShMJNhDYv5NQAxkWG9jbLzAy3lUMzO4yM/FQC+UMC23+/wCFBAEAOw==" alt="Context-menu Cursor" /></td>
+    <td>Indicates that a context-menu is available.</td>
+</tr>						
+<tr>
+    <td style="cursor: help;"><code>help</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaANUAAAAAAP///wAADQsLGBgYJCIiLygoNCkpNSwsOC4uOjMzPz8/S8LCyejo7eHh5s7O0vT09/Dw8+jo6uXl5+Hh49bW2EtMV0NETkJDTVdYYmFibGlqc5WWnYuMk7O0vLe4wJydo7KzuKanrNrb4MjJzObn6vj5+/f39////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACgALAAAAAAaABoAAAaswIBwSCwaj0ICCck8EjDLpjRACECnzao1ijVqt10v8RoefoXk8hnN7a4DpjT2HYjIpfSA5M7MBygYbkMQaBiGgQEPCwsCCyJiARADHgEXIUUZH0INGY9EVZIkCH+jRAIBGwsBJQdFBKEBFgyxl0McAhunDq1jA1EkBgEVCUW3QhsbUhYVAQpFp6iqUhMGGg/PDiPQZUQdBQUd3EXOzeJEzifk5gEgCgog6/FdQQA7" alt="Help Cursor" /></td>
+    <td>Indicates that help is available.</td>
+</tr>
+<tr>
+    <td style="cursor: pointer;"><code>pointer</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAJEjI+py+0KwJsy1MnqxdBsjmjgokVj6HnmKFoq2IpfEklx6mYvifO93mgFHzaikYI8OmY0DvPw7AydQKrPWcuuTtzuoQAAOw==" alt="Pointer Cursor" /></td>
+    <td>A cursor that Indicates a link, typically a hand with an extended index finger.</td>
+</tr>
+<tr>
+    <td style="cursor: progress;"><code>progress</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAcANUAAAAAAP///wsLGBgYJCgoNCwsOC4uOjMzP8LCyc7O0vT09/Dw8+jo6uXl5+Hh49bW2EtMV0NETkJDTWFibLO0vLKzuMjJzPj5+yqX8zWb8kKh8lqs8XG175bG7p7I6rbR6MHW5zSf8z2m9JfI7Cmh9We48Sex+a7V6mPH9XHI8pLQ7jLD/DXB+13I9ibF/ibB/SnF/iXJ/iXM//r6+vj4+Pf39/X19fDw8O3t7evr6+jo6Ofn5////wAAAAAAAAAAACH5BAEAADwALAAAAAAaABwAAAb/wIBwSCTacLkkzlZsNmk6zwZD3Xh0NKfTBtJQv1QNiKkd0k4hsDoDypYDOtiLhNF0Ph1vWPe2pWQyMSU7NzU3OxxfHmROOCuAMDszQzM7ehs4ZTmAMig3RTcdXzlDAxZEOpwqNUU2H6OlEqdCOS+ALZ9EobBCAwGyQjgsLiYikpSWVZm9QsA2I18chDaHiVSLpUPAOnp1d3lfGnzZ2hY0IBlqYGxuzESyXN1gYozu7+ZRU1VX7eREF86QKKlHxFeTBcDeFNTCIKHCAAadOJDw0J6CZhIyUqxoUIEACgEiVKi40KOFAgEcoCTZy2QACAhejmQpQcAsCwQCPDDA0gmEDwcBDvRs0oDAhARDkxIJAgA7" alt="Progress Cursor" /></td>
+    <td>A progress indicator. The program is performing some processing but the user can still interact with the interface (unlike for <code>wait</code>).</td>
+</tr>
+<tr>
+    <td style="cursor: wait;"><code>wait</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaANUAAAAAAP///yqa9CqX8zWb8kKh8lut8max8HK28H2774rA74m/7qrM6LbR6Nng5jKk9Sin93DC8pDL7Ce0+ojL7ie4+1fF95LQ7s7f5zLD/DzE+jzB+ULD+UvE+CbF/ibB/SnF/izE/SXJ/iXM//39/fr6+vf39/T09PLy8u/v7+vr6+rq6ufn5////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAC0ALAAAAAAaABoAAAbuwIBwSCwaj8ik0mhKqZ6qlGlZPLEYCYPWkGCwTlSSqlEYmM/mQkNFSpJWC7T8vFi1j6rIfD9YqI4nFyMVAmYECAoKCARyDWBFLCAjIx8CBw4pKCgpDgdoBSxFJhSTkxssJUQlLJ5nDFNDKR2lIhipRSUOjGYJKUQqGaUcvkcpCGcGf0MqIaUWKEgoCsjKQszO0EfS1L/BkxrERsbcsbMeEw8Ot6q6Z71EJhIQZweoqqxor5Bl9JianK3ShKrSQM6hRIsaPSqiIg4fOX6QvHH4sI8dN2P4zVHDhooVLFu4eFlIJUATKFFglVzJsmWAIAA7" alt="Wait Cursor" /></td>
+    <td>Indicates that the program is busy and the user should wait. </td>
+</tr>
+<tr>
+    <th colspan="3" class="section">Selection Cursors</th>
+</tr>
+<tr>
+    <td style="cursor: cell;"><code>cell</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAI5jI+py+0Po5y0QoCzNQDh3R2fFXLllZ3pybDL2LgK3KKPnNBv6q0ovcK9eiAiKbgJIJPMpvMJRRQAADs=" alt="Cell Cursor" /></td>
+    <td>Indicates that a cell (or set of cells) can be selected.</td>
+</tr>
+<tr>
+    <td style="cursor: crosshair;"><code>crosshair</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAJEAAAAAAP///////wAAACH5BAEAAAIALAAAAAAaABoAAAI5jI+pywbQYnqyBmojzmxz5X1IKDpQOZ3oQZYt+MTyTMdmjdfW+/GcnwHuVKsLcSWsJCVLzRHVLBoKADs=" alt="Crosshair Cursor" /></td>
+    <td>A simple crosshair. Often used to indicate selection in a bitmap.</td>
+</tr>
+<tr>
+    <td style="cursor: text;"><code>text</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAItjI+py+0Po5z0gBsuqGlz5X1IKBpkeYrpt3Jt9VLxNEt1dEM5o2VYCQwKh8ICADs=" alt="Text Cursor" /></td>
+    <td>Indicates text that can be selected, typically an I-beam.</td>
+</tr>
+<tr>
+    <td style="cursor: vertical-text;"><code>vertical-text</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAIrjI+py+0Po5y02osNqFv1+SFhNGocA6Tqyqbo6cFJ+dC0c2f6zvf+DwwiCgA7" alt="Vertical-text Cursor" /></td>
+    <td>Indicates that vertical text can be selected, a sideways I-beam.</td>
+</tr>
+<tr>
+    <th colspan="3" class="section">Drag and Drop Cursors</th>
+</tr>
+<tr>
+    <td style="cursor: alias;"><code>alias</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaANUAAAAAAP///7CwteXl5+Li5NnZ29bW2M/P0cnJy8DAwi4wQTAyQzU3R0RGVUVHVk1PXQ0QIxodL2JkcaSlq7KzuSotPcjJzc7P0uXm6Nzd3/39/fv7+/j4+PX19fHx8e7u7urq6ubm5uLi4tvb29jY2NPT0////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACYALAAAAAAaABoAAAaUwIBwSCwaj8ikcslsOosRyzMZaUiPgCxgGcFYkVpuwHslarfKiJBszgbQ1CFb6G6q5d/38y7UEPJwYn0bHBl5TncahB0eBodMaoocjB8gB49pkpQgISIIDYiLBZUNpaWIkwUQEyEOFFMBER2qFgqeCrARtAEPAiMPr08NEFcWFSQJC7BFDwklDMtEAxUSF9HX2NlGQQA7" alt="Alias Cursor" /></td>
+    <td>Indicates that an alias or shortcut is to be created.</td>
+</tr>
+<tr>
+    <td style="cursor: copy;"><code>copy</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaANUAAAAAAP///7CwteXl5+Li5NnZ29bW2M/P0cnJy8DAwhsdMC4wQTAyQzU3R0RGVUVHVk1PXQ0QIxodL2JkcaSlq7KzuSotPcjJzc7P0uXm6Nzd3/39/fv7+/j4+PX19fHx8e7u7urq6ubm5uLi4tvb29jY2NPT0////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACcALAAAAAAaABoAAAaPwIBwSCwaj8ikcslsOo2SyzMpcUin0IwVqWhKAtprscv8grdDhVq9NJ/FQnKbGCbKle7AhoB+ujccHRp9XkKAHR4fBoRzh4kgIQeMVI4fkCIjCA5OEoEeBZAOoqKciAURFCIPFVgSnxEXC5kLradSEAIkEKxPDrBCFxYlCQxYRRAJJg3GRAMWExjM0tPURUEAOw==" alt="Copy Cursor" /></td>
+    <td>Indicates that something can be copied.</td>
+</tr>
+<tr>
+    <td style="cursor: move;"><code>move</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADUJCTfX1+PDw8/Pz9UJDTcjJzPj5+////wAAAAAAAAAAAAAAAAAAACH5BAEAAAoALAAAAAAaABoAAAR9MMhJq704a4wO2lsXeCB3TGRJidTwqdJpyfAhCOdw03A89h3eSZiyiASUIUWQKE5YSNRvgiQ4WaPD4MDNcrsBQ5HXK9Cw2+9QLTO/JNDkVIJ0G09RH09gvyC2ckRvJUo9KDsjiD0DCRVmhh0EE31ABwYBlJAHmYYBf4OdPREAOw==" alt="Move Cursor" /></td>
+    <td>Indicates that the hovered object can be moved.</td>
+</tr>
+<tr>
+    <td style="cursor: no-drop;"><code>no-drop</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAOYAAAAAAP///98AAN8DA98GBuAJCeEMDOESEuIUFOEVFeIXF+IYGOIaGuIbG+IeHuMkJOQmJuQpKeUsLOQtLeUwMOUyMuUzM+Y4OOY5OeY8POhLS+lXV+paWutfX+tgYOtiYutjY+xlZexpae1ycu53d+54eO99fe5+fu+BgfCDg/CJifGPj/GSkvKVlfSqqva5ufe8vPfGxvnMzPjMzPnS0vrb2/re3vvh4fzk5Pzn5/zq6v3z8/329v75+f/8/P78/P///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAEAALAAAAAAaABoAAAfGgAGCg4SFhoeIiYqLjI2Oj5CRjTEcCQICCx4zkDsbl5+fIDyNOxSXFy0yMisVlxk9jByXCjmFKwMCIosxlwgCEbWEKgIDNIqyFzoSv8GCPsu6iQ4CLAHKvzqEKQITigQCMILXEdmCLgIJirgvg+Pl5weKDwIqhO4BJAIWiiICED72lkXAwUBACUU0cJkodM2AAAI2Fo24FGIHoRq4BKBg1EPDrA8tWHTwJWCDox8lvoESUGAjpBonMDRwkAHFDUk4c+rcySgQADs=" alt="No-drop Cursor" /></td>
+    <td>Indicates that the dragged item cannot be dropped at the current location.</td>
+</tr>
+<tr>
+    <td style="cursor: not-allowed;"><code>not-allowed</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAOYAAAAAAP///98AAN8DA98GBuAJCeEMDOESEuIUFOEVFeIXF+IYGOIaGuIbG+IeHuMkJOQmJuQpKeUsLOQtLeUwMOUyMuUzM+Y4OOY5OeY8POhLS+lXV+paWutfX+tgYOtiYutjY+xlZexpae1ycu53d+54eO99fe5+fu+BgfCDg/CJifGPj/GSkvKVlfSqqva5ufe8vPfGxvnMzPjMzPnS0vrb2/re3vvh4fzk5Pzn5/zq6v3z8/329v75+f/8/P78/P///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAEAALAAAAAAaABoAAAfGgAGCg4SFhoeIiYqLjI2Oj5CRjTEcCQICCx4zkDsbl5+fIDyNOxSXFy0yMisVlxk9jByXCjmFKwMCIosxlwgCEbWEKgIDNIqyFzoSv8GCPsu6iQ4CLAHKvzqEKQITigQCMILXEdmCLgIJirgvg+Pl5weKDwIqhO4BJAIWiiICED72lkXAwUBACUU0cJkodM2AAAI2Fo24FGIHoRq4BKBg1EPDrA8tWHTwJWCDox8lvoESUGAjpBonMDRwkAHFDUk4c+rcySgQADs=" alt="Not-allowed Cursor" /></td>
+    <td>Indicates that something cannot be done.</td>
+</tr>
+<tr>
+    <th colspan="3" class="section">Resizing & scrolling Cursors</th>
+</tr>
+<tr>
+    <td style="cursor: all-scroll;"><code>all-scroll</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADUJCTfX1+PDw8/Pz9UJDTcjJzPj5+////wAAAAAAAAAAAAAAAAAAACH5BAEAAAoALAAAAAAaABoAAAR9MMhJq704a4wO2lsXeCB3TGRJidTwqdJpyfAhCOdw03A89h3eSZiyiASUIUWQKE5YSNRvgiQ4WaPD4MDNcrsBQ5HXK9Cw2+9QLTO/JNDkVIJ0G09RH09gvyC2ckRvJUo9KDsjiD0DCRVmhh0EE31ABwYBlJAHmYYBf4OdPREAOw==" alt="All-scroll Cursor" /></td>
+    <td>Indicates that something can be scrolled in any direction (panned).</td>
+</tr>
+<tr>
+    <td style="cursor: col-resize;"><code>col-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAJBjI+py+0Po3Qg1LnqxUlz5X1IiG3WeZgMYJKW2rEjarBwbdunlsuZX6O9bqmWENgwGjkuUfPzZAqdU5H1is1qGQUAOw==" alt="Col-resize Cursor" /></td>
+    <td>Indicates that the column can be resized horizontally.</td>
+</tr>
+<tr>
+    <td style="cursor: row-resize;"><code>row-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAIvjI+py+0Po3xgNoCtwlwfDnpIJSZk+aEqyLaZCrnyC3vnWge33ZbsSkPtcsQiowAAOw==" alt="Row-resize Cursor" /></td>
+    <td>Indicates that the row can be resized vertically.</td>
+</tr>
+<tr>
+    <td style="cursor: n-resize;"><code>n-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADfDw8+zs7ujo6kJDTcjJzP///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARRMMhJq71YHnOyn1vAfVkojWRlTmh6XobLCkJs0LFM2Tos9hYecPcbsorGXy4pZCKNTehzGNXdaiJczzCoFJauDWHy7fQ2hUDZiG4NN+akHBgBADs=" alt="N-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved up (north).</td>
+</tr>
+<tr>
+	<td style="cursor: e-resize;"><code>e-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADfDw8+zs7ujo6kJDTcjJzP///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARKMMhJq7046827/2AojmRpcodhbOqBpYGwCYPhVnA8B4RN5QGVcDiUFHyS1eg4ARKfKiNSkpNpZMfbb2XNCLKvqKZ1KpvP6LSaEgEAOw==" alt="E-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved right (east).</td>
+</tr>
+<tr>
+    <td style="cursor: s-resize;"><code>s-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADfDw8+zs7ujo6kJDTcjJzP///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARRMMhJq71YHnOyn1vAfVkojWRlTmh6XobLCkJs0LFM2Tos9hYecPcbsorGXy4pZCKNTehzGNXdaiJczzCoFJauDWHy7fQ2hUDZiG4NN+akHBgBADs=" alt="S-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved down (south).</td>
+</tr>
+<tr>
+    <td style="cursor: w-resize;"><code>w-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADfDw8+zs7ujo6kJDTcjJzP///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARKMMhJq7046827/2AojmRpcodhbOqBpYGwCYPhVnA8B4RN5QGVcDiUFHyS1eg4ARKfKiNSkpNpZMfbb2XNCLKvqKZ1KpvP6LSaEgEAOw==" alt="W-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved left (west).</td>
+</tr>
+<tr>
+    <td style="cursor: ne-resize;"><code>ne-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wsLGAwMGeHh59zc4tDQ1WFibHh5grS1utLT2MjJzNja3v///wAAAAAAACH5BAEAAA0ALAAAAAAaABoAAARVMMhJq7046827/6CGDCSJhJJAUAMaLOrUuskh0/ZRBDNYB4eEgNHz/IIvwelzTLgCzWf0gxAsoDknaFAQTLcBRtbVQ5InCut5YhC4RqXB8kmv2++VCAA7" alt="NE-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved up and right (north/east).</td>
+</tr>
+<tr>
+    <td style="cursor: nw-resize;"><code>nw-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wsLGAwMGeHh59zc4tDQ1WFibHh5grS1utLT2MjJzNja3v///wAAAAAAACH5BAEAAA0ALAAAAAAaABoAAARXMMhJq7046827/2CIIUNZImIwUISQrlK7vNORpGpQHIH9MoIEzxdCCGbC3g0XSBJxziV0KE1FAwsBKhQVFGDcISNn5UnAoKxigv4IDJS2h2QabJn4vCcCADs=" alt="NW-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved up and left (north/west).</td>
+</tr>                        
+<tr>
+    <td style="cursor: se-resize;"><code>se-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wsLGAwMGeHh59zc4tDQ1WFibHh5grS1utLT2MjJzNja3v///wAAAAAAACH5BAEAAA0ALAAAAAAaABoAAARXMMhJq7046827/2CIIUNZImIwUISQrlK7vNORpGpQHIH9MoIEzxdCCGbC3g0XSBJxziV0KE1FAwsBKhQVFGDcISNn5UnAoKxigv4IDJS2h2QabJn4vCcCADs=" alt="SE-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved down and right (south/east).</td>
+</tr>
+<tr>
+    <td style="cursor: sw-resize;"><code>sw-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wsLGAwMGeHh59zc4tDQ1WFibHh5grS1utLT2MjJzNja3v///wAAAAAAACH5BAEAAA0ALAAAAAAaABoAAARVMMhJq7046827/6CGDCSJhJJAUAMaLOrUuskh0/ZRBDNYB4eEgNHz/IIvwelzTLgCzWf0gxAsoDknaFAQTLcBRtbVQ5InCut5YhC4RqXB8kmv2++VCAA7" alt="SW-resize Cursor" /></td>
+	<td>Indicates that some edge is to be moved down and left (south/west).</td>
+</tr>
+<tr>
+    <td style="cursor: ew-resize;"><code>ew-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADfDw8+zs7ujo6kJDTcjJzP///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARKMMhJq7046827/2AojmRpcodhbOqBpYGwCYPhVnA8B4RN5QGVcDiUFHyS1eg4ARKfKiNSkpNpZMfbb2XNCLKvqKZ1KpvP6LSaEgEAOw==" alt="EW-resize Cursor" /></td>
+	<td>Indicates a bidirectional resize cursor.</td>
+</tr>
+<tr>
+    <td style="cursor: ns-resize;"><code>ns-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wAADfDw8+zs7ujo6kJDTcjJzP///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARRMMhJq71YHnOyn1vAfVkojWRlTmh6XobLCkJs0LFM2Tos9hYecPcbsorGXy4pZCKNTehzGNXdaiJczzCoFJauDWHy7fQ2hUDZiG4NN+akHBgBADs=" alt="NS-resize Cursor" /></td>
+    <td>Indicates a bidirectional resize cursor.</td>
+</tr>
+<tr>
+    <td style="cursor: nesw-resize;"><code>nesw-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wsLGAwMGeHh59zc4tDQ1WFibHh5grS1utLT2MjJzNja3v///wAAAAAAACH5BAEAAA0ALAAAAAAaABoAAARVMMhJq7046827/6CGDCSJhJJAUAMaLOrUuskh0/ZRBDNYB4eEgNHz/IIvwelzTLgCzWf0gxAsoDknaFAQTLcBRtbVQ5InCut5YhC4RqXB8kmv2++VCAA7" alt="NESW-resize Cursor" /></td>
+    <td>Indicates a bidirectional resize cursor.</td>
+</tr>
+<tr>
+    <td style="cursor: nwse-resize;"><code>nwse-resize</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///wsLGAwMGeHh59zc4tDQ1WFibHh5grS1utLT2MjJzNja3v///wAAAAAAACH5BAEAAA0ALAAAAAAaABoAAARXMMhJq7046827/2CIIUNZImIwUISQrlK7vNORpGpQHIH9MoIEzxdCCGbC3g0XSBJxziV0KE1FAwsBKhQVFGDcISNn5UnAoKxigv4IDJS2h2QabJn4vCcCADs=" alt="NWSE-resize Cursor" /></td>
+    <td>Indicates a bidirectional resize cursor.</td>
+</tr>
+<tr>
+    <th colspan="3" class="section">Zoom and Grab Cursors</th>
+</tr>
+<tr>
+    <td style="cursor: zoom-in;"><code>zoom-in</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAI5jI+py+0Po5z0gAuqzbty9UXfZU0hWYoGhq0Sx6Khc55m597LDKFr6wECNYgh8cfTGI/Jo/MJjRILADs=" alt="Zoom-in Cursor" /></td>
+    <td>Indicates that something can be zoomed in.</td>
+</tr>
+<tr>
+    <td style="cursor: zoom-out;"><code>zoom-out</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAIAAAAAAAP///yH5BAAAAAAALAAAAAAaABoAAAI3jI+py+0Po5z0gAuqzbty9UUhMjolKXEYZpyLuqqpObkuY3vhqvEBq0kAg5tb7UJEJZfMppNYAAA7" alt="Zoom-out Cursor" /></td>
+    <td>Indicates that something can be zoomed out.</td>
+</tr>
+<tr>
+    <td style="cursor: grab;"><code>grab</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaALMAAAAAAP///x4eHhoaGhEREQsLCwcHBwEBAf///wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAAgALAAAAAAaABoAAARGMMhJq7046827/6AFAOE0BiR6funaspIbo95Lq/dm7zqZVjZM63chikwZY5GjXGqaxyQMcwBVLYISwTIoGSyFknhMLps/EQA7" alt="Grab Cursor" /></td>
+    <td>Indicates that something can be grabbed (dragged to be moved).</td>
+</tr>
+<tr>
+    <td style="cursor: grabbing;"><code>grabbing</code></td>
+    <td><img src="data:image/gif;base64,R0lGODlhGgAaAJEAAAAAAP///////wAAACH5BAEAAAIALAAAAAAaABoAAAIyjI+py+0Po5y02gtAyFtTDxqc5ClaCaGJ2owL+z6w6cwxY9+rxeY4fQkKh8Si8YhsFAAAOw==" alt="Grabbing Cursor" /></td>
+    <td>Indicates that something is grabbed.</td>
+</tr>
+
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  cursor: auto;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="counter-set.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="direction.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>cursor</span>",
+"Chrome": "Yes",
+"Chrome Android": "Yes",
+"Edge": "Yes",
+"Firefox": "Yes",
+"Firefox Android": "Yes",
+"IE": "Yes",
+"Opera": "Yes",
+"Opera Android": "Yes",
+"Safari": "Yes",
+"Safari IOS": "Yes",
+"Samsung Internet Android": "Yes",
+"Webview Android": "Yes",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

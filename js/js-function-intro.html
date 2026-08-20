@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Function Introduction - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Function Introduction</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-array-spreading.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-function-parameters.html">Next &#10095;</a>
+</div><br>
+
+<p>A <span class="hilight">function</span> is a block of code that performs a specific task.</p>
+<p>Function makes the code reusable. You can declare it once and use it multiple times.</p>
+<p>Function makes the program easier as each small task is divided into a function.</p>
+<p>Function makes code readability.</p>
+
+<br><hr><br>
+
+<h2>Function Declaration</h2>
+<p>Function declarations always produce ordinary functions.</p>
+<p>The following is the syntax to declare a function:</p>
+<pre class="language-javascript"><code>function functionName(parameters) {
+    // code
+}</code></pre>
+<p>JavaScript functions are defined with the <span class="hilight">function</span> keyword.</p>
+<p>You can use a function <span class="hilight">declaration</span> or a function <span class="hilight">expression</span>.</p>
+<p>The basic rules of naming a function are similar to naming a <span class="hilight">variable</span>.</p>
+<p>It is better to write a descriptive name for your function. For example, if a function is used to add two numbers, you could name the function <span class="hilight">add()</span> or <span class="hilight">addNumbers()</span>.</p>
+<p>The code to be executed of function is written within <span class="hilight">{}</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  "Hello World!";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> Semicolons <span class="hilight">;</span> are used to separate executable JavaScript statements.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(a, b) {
+  return a * b;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The following most of the terms also apply to function expressions:</p>
+<ul>
+<li><span class="hilight">myFunction</span> is the name of the function declaration.</li>
+<li><span class="hilight">myFunction(a, b)</span> is the head of the function declaration.</li>
+<li><span class="hilight">a</span> and <span class="hilight">y</span> are the parameters.</li>
+<li>The curly braces <span class="hilight">{ }</span> and everything between them are the body of the function declaration.</li>
+<li>The return statement explicitly returns a value from the function.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Function Expressions</h2>
+<p>A JavaScript function can also be defined using an expression and function expression can be stored in a variable:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = function (a, b) {
+  return a * b
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-expressions" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If a function expression has been stored in a variable, the variable can be used as a function.</p>
+<p>The following function is actually an anonymous function (a function without a name) because functions stored in variables do not need function names. They are always invoked (called) using the variable name.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = function (a, b) {
+  return a * b
+};
+
+x(2, 3);  // Returns 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-expressions-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> In ES2015, JavaScript expressions are written as arrow functions.</p>
+
+<br><hr><br>
+
+<h2>Function Parameters</h2>
+<p>A <span class="hilight">function</span> can also be declared with parameters.</p>
+<p>A <span class="hilight">parameter</span> is a value that is passed when declaring a function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(a, b) {
+  return a * b;
+}
+
+myFunction(2, 3)</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<ul>
+<li>When a value is passed when declaring a function, it is called <span class="hilight">parameter</span>.</li>
+<li>And when the function is called, the value passed is called <span class="hilight">argument</span>.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>The Function() Constructor</h2>
+<p>In JavaScript, <span class="hilight">functions</span> can also be defined with a <span class="hilight">built-in</span> JavaScript function constructor called <span class="hilight">Function()</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const myFunction = new Function("a", "b", "return a * b");
+
+myFunction(2, 3);  // Returns 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-constructor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>There is no need to use the function constructor.</p>
+<p>The following example is the same as above example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const myFunction = function (a, b) {return a * b};
+
+myFunction(2, 3);  // Returns 6</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-constructor-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Function Hoisting</h2>
+<p>In JavaScript <span class="hilight"> Function Hosting</span> is a behavior in which a function moving declarations to the top of the current scope.</p>
+<p>For Example, JavaScript functions can be called before they are declared:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = myFunction(2, 3);
+
+function myFunction(a, b) {
+  return a * b;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-hoisting" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Hoisting can cause undesirable outcomes in your program. And it is best to declare variables and functions first before using them and avoid hoisting.</p>
+<p>To Learn more about Hoisting see <a href="js-hoisting.html" class="hilight">JavaScript Hosting</a> chapter.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Recursion</h2>
+<p>In JavaScript, recursion is a process of calling function:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(a, b) {
+  document.getElementById("demo").innerHTML = a * b;
+}
+
+myFunction(2, 3);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-recursion" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Self-Invoking Functions</h2>
+<p>A self-invoking(self calling) expression is invoked (started) automatically, without being called.</p>
+<p>Function expressions will execute automatically if the expression is followed by <span class="hilight">()</span>.</p>
+<p>By adding parentheses around the function to indicate that it is a function expression.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>(function () {
+  document.getElementById("demo").innerHTML = 2 * 3;
+})();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-self-invoking" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Arrow Functions</h2>
+<p>Arrow functions allows a short syntax for writing function expressions.</p>
+<p>This allows you to create function without the function keyword, the return keyword, and the curly brackets.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// ES5
+var myFunction = function(x, y) {
+  return x * y;
+}
+
+// ES6
+let myFunction = (x, y) => x * y;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-arrow-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To learn more about JavaScript Arrow Function see <a href="js-arrow-function.html" class="hilight">JavaScript Arrow Function</a> chapter.</p>
+
+<br><hr><br>
+
+<p>The <span class="hilight">typeof</span> operator in JavaScript returns "function" for functions. But functions are <span class="hilight">objects</span> in JavaScript.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(a, b) {
+  return a * b
+}
+
+typeof myFunction;  // Returns function</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-typeof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">toString()</span> method returns the function as a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>myFunction.toString();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-tostring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The <span class="hilight">.length</span> property returns the number of arguments received when the function was invoked:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(a, b) {
+  return a * b
+}
+
+myFunction.length;  // Returns 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-function-intro-length" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-array-spreading.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-function-parameters.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

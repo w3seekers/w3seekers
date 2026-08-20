@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Errors</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'try {',
+`  eval("alert('Hello)");`,
+'}',
+'catch(err) {',
+'  document.getElementById("demo").innerHTML = err.name;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

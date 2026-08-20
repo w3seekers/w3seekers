@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Class Prototype - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Class Prototype</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-subclassing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-intro.html">Next &#10095;</a>
+</div><br>
+
+
+
+<h2>Public Prototype Methods and Accessors</h2>
+<p>There are three ways to create public prototype <span class="hilight">methods</span>:</p>
+<ul>
+<li><span class="hilight">Identifier keys</span></li>
+<li><span class="hilight">Quoted keys</span></li>
+<li><span class="hilight">Bracket keys</span></li>
+</ul>
+<p>There are three ways to access public prototype <span class="hilight">accessors</span>:</p>
+<ul>
+<li><span class="hilight">Dot Key</span></li>
+<li><span class="hilight">Quoted Key</span></li>
+<li><span class="hilight">Bracket key</span></li>
+</ul>
+<p>Creating public prototype methods using <span class="hilight">Identifier keys</span> and accessors with <span class="hilight">Dot keys</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor() {
+    this.fname = "John";
+    this.lname = "Doe";
+  }
+  fullName() {
+    return this.fname + " " + this.lname
+  }
+}
+
+const myClass = new Person();
+
+myClass.fullName();  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-public-prototype" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Creating public prototype methods and accessors with <span class="hilight">Quoted Key</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor() {
+    this.fname = "John";
+    this.lname = "Doe";
+  }
+  "full Name"() {
+    return this.fname + " " + this.lname
+  }
+}
+
+const myClass = new Person();
+
+myClass["full Name"]();  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-public-prototype-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Creating public prototype methods and accessors with <span class="hilight">Bracket Key</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor() {
+    this.fname = "John";
+    this.lname = "Doe";
+  }
+  [fullName] () {
+    return this.fname + " " + this.lname
+  }
+}
+
+const myClass = new Person();
+
+myClass["fullName"]();  // Returns John Doe</code></pre>
+<div class="codebox-footer">
+<!--a href="editor.html?example=js-class-static-public-prototype-3" target="_blank" class="try-btn" >Try this code &#10095;</a-->
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Private methods and accessors [ES2022]</h2>
+<p><span class="hilight">Private methods</span> are not stored in .prototype objects because Private slots are not inherited, only properties are.</p>
+<p>In JavaScript Classes, <span class="hilight">private methods</span> and accessors are an interesting mix of prototype members and instance members:</p>
+<p>Private methods are stored in slots in instances but they are shared between instances – like prototype public methods:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class myClass {
+  #privateField() {}
+    static check(obj) {
+      return #privateField in obj;
+  }
+}
+
+myClass.check(new myClass());  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-static-private-prototype" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The .prototype.constructor</h2>
+<p>The <span class="hilight">.prototype.constructor</span> will return true if class object exist:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor() {
+    this.name = "John";
+  }
+}
+
+Person.prototype.constructor === Person;  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-prototype" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-subclassing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-intro.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

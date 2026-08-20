@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onkeydown Event Attribute</h1>',
+'',
+'<p>A function is triggered when the user is pressing a key in the input field.</p>',
+'',
+'<input type="text" onkeydown="myFunction()">',
+'',
+'<script>',
+'function myFunction() {',
+'  alert("You pressed a key inside the input field");',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

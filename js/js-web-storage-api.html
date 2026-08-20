@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Web Storage API - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Web Storage API</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-history-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-worker-api.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">Web Storage API</span> is used for storing and retrieving data in the browser.</p>
+<!--p class="note"><b>Note:</b> This feature is available only in secure website (HTTPS).</p-->
+
+<br><hr><br>
+
+<h2>The localStorage Object</h2>
+<p>The <span class="hilight">localStorage object</span> provides access to a local storage for a particular Web Site.</p>
+<p>It allows to store, read, add, modify, and delete data items for that domain.</p>
+<p class="note"><b>Note:</b> The data is stored with no expiration date, and will not be deleted when the browser is closed.</p>
+<p>The data can be available for hours, days, weeks, and years.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.setItem("fname","John");
+localStorage.setItem("lname","Doe");
+
+localStorage.getItem("fname"); // John
+localStorage.getItem("lname"); // Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The sessionStorage Object</h2>
+<p>The <span class="hilight">sessionStorage</span> object is identical to the localStorage object, but the <span class="hilight">sessionStorage</span> object stores data for one session.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>sessionStorage.setItem("fname","John");
+sessionStorage.setItem("lname","Doe");
+
+sessionStorage.getItem("fname"); // John
+sessionStorage.getItem("lname"); // Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api-sessionstorage" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> The data is deleted when the browser is closed.</p>
+
+<br><hr><br>
+
+<h2>The setItem() Method</h2>
+<p>The <span class="hilight">localStorage.setItem()</span> method stores a data item in a name/value pair in a storage.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>localStorage.setItem(name, value)</code></pre>
+<ul>
+<li><span class="hilight">name</span> - It is used to access value(some developers call it key).</li>
+<li><span class="hilight">value</span> - Stored date.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.setItem("fname","John");
+localStorage.setItem("lname","Doe");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The getItem() Method</h2>
+<p>The <span class="hilight">localStorage.getItem()</span> method is used to retrieve a data item from the storage.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>localStorage.getItem(name)</code></pre>
+<p><span class="hilight">name</span> - returns stored value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.setItem("fname","John");
+localStorage.setItem("lname","Doe");
+
+localStorage.getItem("fname"); // John
+localStorage.getItem("lname"); // Doe</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The removeItem() Method</h2>
+<p>The <span class="hilight">removeItem()</span> removes that stored item from the storage.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>localStorage.removeItem(name)</code></pre>
+<p><span class="hilight">name</span> - Specifies the key/name of stored item.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.removeItem("fname");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api-remove" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The key() Method</h2>
+<p>The <span class="hilight">key()</span> returns the name of the nth key in the storage:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.setItem("fname","John");
+localStorage.setItem("lname","Doe");
+
+function myFunction() {
+  let x = localStorage.key(0);
+  document.getElementById("demo").innerHTML = x;
+}
+
+// Returns lname</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api-key" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The clear() Method</h2>
+<p>The <span class="hilight">clear()</span> delete all the key(s) from the storage:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.clear();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api-clear" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The length Property</h2>
+<p>The <span class="hilight">length</span> returns the number of data items stored in the Storage object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>localStorage.setItem("fname","John");
+localStorage.setItem("lname","Doe");
+
+localStorage.length; // 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-web-storage-api-length" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-web-history-api.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-worker-api.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

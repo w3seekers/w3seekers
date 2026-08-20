@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;ol&gt; start Attribute</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML &lt;ol&gt; start Attribute</h1>
+
+<div class="btn-container clearfix" >
+	<a class="btn-2 left" href="ol.html">&#10094;  HTML &lt;ol&gt; tag</a>
+</div>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;ol start="3"&gt;
+  &lt;li&gt;One&lt;/li&gt;
+  &lt;li&gt;Two&lt;/li&gt;
+  &lt;li&gt;Three&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=ol-attr-start" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">start</span> attribute specifies the start value for numbering the individual list items.</p> 
+<p><span class="hilight">&lt;list&gt;</span> elements might be Roman numerals, such as XXXI, or letters, the value of start is always represented as a number. To start numbering elements from the letter B, use <span class="hilight">&lt;ol type="A" start="2"&gt;</span>.</p>
+
+<hr>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>&lt;ol start="number"&gt;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Attribute Values</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>number</td>
+<td>Specifies the starting number of the first item in an ordered list.</td>
+</tr>
+</table>
+</div>
+<br><hr><br>
+
+<div class="livedemo">
+<h2>Live Demonstration:</h2>
+<ol id="demoOut">
+<li>One</li>
+<li>Two</li>
+<li>Three</li>
+</ol>
+<label for="demotypes">Choose a list style type:</label>
+<select onchange="demoFunction()" name="demotypes" id="demoIn">
+	<option>disc</option>
+	<option>circle</option>
+	<option>square</option>
+	<option selected>decimal</option>
+	<option>decimal-leading-zero</option>
+	<option>lower-roman</option>
+	<option>upper-roman</option>
+	<option>lower-greek</option>
+	<option>lower-alpha</option>
+	<option>lower-latin</option>
+	<option>upper-alpha</option>
+	<option>upper-latin</option>
+	<option>armenian</option>
+	<option>georgian</option>
+	<option>none</option>
+	<option>inherit</option>
+</select><br><br>
+<label for="demostarts">Enter list start:</label>
+<input onkeyup="demoFunction()" name="demostarts" id="demoInTwo" value="5">
+<br><br>
+<h3>CSS:</h3>
+<pre class="syntax language-html" ><output id="livedemoout"></output>
+  &lt;One&gt;
+  &lt;Two&gt;
+  &lt;Three&gt;
+&lt;ol&gt;</pre>
+<script type="text/javascript">
+function demoFunction(){
+let o = document.getElementById("demoOut")
+let i = document.getElementById("demoIn").value
+let s = document.getElementById("demoInTwo").value
+o.style.listStyleType = i;
+o.start = s;
+let x = '&lt;ol style="list-style-type: '+i+'" start="'+s+'"&gt;';
+document.getElementById("livedemoout").innerHTML = x;
+}
+demoFunction();
+</script>
+</div>
+
+<div class="btn-container clearfix" >
+	<a class="btn-2 left" href="ol.html">&#10094;  HTML &lt;ol&gt; tag</a>
+</div>
+<script type="text/javascript">
+var browsersup = [{
+"Browsers": "<span class='hilight'>start</span>",
+"Chrome": "Yes",
+"Chrome Android": "Yes",
+"Edge": "Yes",
+"Firefox": "Yes",
+"Firefox Android": "Yes",
+"IE": "Yes",
+"Opera": "Yes",
+"Opera Android": "Yes",
+"Safari": "Yes",
+"Safari IOS": "Yes",
+"Samsung Internet Android": "Yes",
+"Webview Android": "Yes",
+}]
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}]
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

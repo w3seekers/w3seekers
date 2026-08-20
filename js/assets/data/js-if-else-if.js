@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript If Statement</h1>',
+'',
+'<p id="demo">You are not eligible.</p>',
+'',
+'<script>',
+'let x = 19;',
+'',
+'if (x > 18) {',
+'  document.getElementById("demo").innerHTML = "You are eligible.";',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

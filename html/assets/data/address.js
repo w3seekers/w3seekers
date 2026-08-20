@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The address Element</h1>',
+'',
+'<address>',
+'	You can contact at <a href="http://www.example.com/contact">',
+'	www.example.com</a>.<br>',
+'	If you see any bugs, please <a href="mailto:contact@example.com">',
+'	contact us</a>.<br>',
+'	123 floor<br>',
+'	New York<br>',
+'	USA',
+'</address>',
+'',
+'</body>',
+'</html>'
+].join('\n');

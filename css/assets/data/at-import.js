@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'@import url("demo.css") print;',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The @import Rule</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'<button onclick="window.print()">Click me to print!</button>',
+'',
+'<p><a href="demo.css" >demo.css</a> Try to print this page to see changes.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

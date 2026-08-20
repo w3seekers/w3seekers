@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;marquee&gt; (Marquee Display) tag</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML &lt;marquee&gt; (Marquee Display) Tag</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="listing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="nobr.html">Next &#10095;</a>
+</div><br>
+
+<p class="deprecated">Deprecated: Not Supported in HTML5.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;marquee&gt;This text will scroll from right to left&lt;/marquee&gt;
+
+&lt;marquee direction="up"&gt;This text will scroll from bottom to top&lt;/marquee&gt;
+
+&lt;marquee direction="down" width="250" height="200" behavior="alternate" style="border:solid"&gt;
+  &lt;marquee behavior="alternate"&gt;
+    This text will bounce
+  &lt;/marquee&gt;
+&lt;/marquee&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=marquee" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">&lt;marquee&gt;</span> specifies a scrolling, sliding, or bouncing text marquee.</p>
+
+<br><hr><br>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>&lt;marquee&gt;...&lt;/marquee&gt;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Attributes</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>behavior</td>
+<td>scroll<br>slide<br>alternate.</td>
+<td>Specifies the text is scrolled within the marquee.</td>
+</tr>
+<tr>
+<td>bgcolor</td>
+<td>color</td>
+<td>Specifies the background color through color name or hexadecimal value.</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>left<br>right<br>up<br>down</td>
+<td>Specifies the direction of the scrolling within the marquee.</td>
+</tr>
+<tr>
+<td>height</td>
+<td>pixels<br>percentage</td>
+<td>Specifies the height of marquee.</td>
+</tr>
+<tr>
+<td>hspace</td>
+<td>pixels<br>percentage</td>
+<td>Specifies the horizontal margin</td>
+</tr>
+<tr>
+<td>loop</td>
+<td>number</td>
+<td>Specifies the number of times the marquee will scroll, the default value is −1, which means the marquee will scroll continuously.</td>
+</tr>
+<tr>
+<td>scrollamount</td>
+<td>pixels</td>
+<td>Specifies the amount of scrolling at each interval in pixels. The default value is 6.</td>
+</tr>
+<tr>
+<td>scrolldelay</td>
+<td>seconds</td>
+<td>Specifies the interval between each scroll movement in milliseconds. The default value is 85. Note that any value smaller than 60 is ignored and the value 60 is used instead, unless truespeed is specified.</td>
+</tr>
+<tr>
+<td>truespeed</td>
+<td>seconds</td>
+<td>By default, scrolldelay values lower than 60 are ignored. If truespeed is present, those values are not ignored.</td>
+</tr>
+<tr>
+<td>vspace</td>
+<td>pixels<br>percentage</td>
+<td>Sets the vertical margin in pixels or percentage value.</td>
+</tr>
+<tr>
+<td>width</td>
+<td>pixels<br>percentage</td>
+<td>Specifies the width of marquee.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Event handlers</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>onbounce</td>
+<td>Fires when the marquee has reached the end of its scroll position. It can only fire when the behavior attribute is set to alternate.</td>
+</tr>
+<tr>
+<td>onfinish</td>
+<td>Fires when the marquee has finished the amount of scrolling that is set by the loop attribute. It can only fire when the loop attribute is set to some number that is greater than 0.</td>
+</tr>
+<tr>
+<td>onstart</td>
+<td>Fires when the marquee starts scrolling.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Methods</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Methods</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>start()</td>
+<td>Starts scrolling of the marquee.</td>
+</tr>
+<tr>
+<td>stop()</td>
+<td>Stops scrolling of the marquee.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+<h2>Global Attributes</h2>
+<p><span class="hilight">&lt;marquee&gt;</span> element also supports the <a href="reference-global-attributes.html" >Global Attributes in HTML</a>.</p>
+<hr>
+<h2>Event Attributes</h2>
+<p><span class="hilight">&lt;marquee&gt;</span> element also supports the <a href="reference-event-attributes.html" >Event Attributes in HTML</a>.</p>
+<br><hr><br>
+
+<div class="btn-container" >
+	<a class="btn left" href="listing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="nobr.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{
+"Browsers": "<span class='hilight'>&lt;marquee&gt;</span>",
+"Chrome": "1",
+"Chrome Android": "18",
+"Edge": "12",
+"Firefox": "65",
+"Firefox Android": "65",
+"IE": "2",
+"Opera": "7.2",
+"Opera Android": "10.1",
+"Safari": "1.2",
+"Safari IOS": "Yes",
+"Samsung Internet Android": "1.0",
+"Webview Android": "1",
+}]
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "Yes"
+}]
+</script>
+</div>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

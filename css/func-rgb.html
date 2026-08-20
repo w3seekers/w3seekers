@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS rgb() Function</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS rgb() Function</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="func-repeating-radial-gradient.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-functions.html">Functions</a>
+	<a class="btn right" href="func-rgba.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  background: rgb(0, 255, 0);
+}
+
+.example2 {
+  background: rgb(0%, 100%, 0%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-rgb" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+height: 200px;
+background: rgb(0%, 100%, 0%);
+}
+</style>
+<button onclick="livedemo('livedemo','background','rgb(0, 255, 0)')" class="lvbtn">rgb(0, 255, 0)</button>
+<button onclick="livedemo('livedemo','background','rgb(255, 0, 0)')" class="lvbtn">rgb(255, 0, 0)</button>
+<button onclick="livedemo('livedemo','background','rgb(0% 100% 0%)')" class="lvbtn">rgb(0% 100% 0%)</button>
+<button onclick="livedemo('livedemo','background','rgb(0% 0% 100%)')" class="lvbtn">rgb(0% 0% 100%)</button>
+<button onclick="livedemo('livedemo','background','rgb(30%, 30%, 30%)')" class="lvbtn">rgb(30%, 30%, 30%)</button>
+<br><br>
+<div class="livedemoContainer">
+<div id="livedemo" class="livedemo"></div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">rgb()</span> css function defines a given color in the sRGB color space according to its red, green, and blue components.</p>
+<p><b>Note:</b> RGB colors can be expressed through both hexadecimal (prefixed with <span class="hilight">#</span>) and functional (<span class="hilight">rgb()</span>, <span class="hilight">rgba()</span>) notations.</p>
+<p><b>Note:</b> The legacy <a href="func-rgba.html" class="hilight">rgba()</a> syntax is an alias for <span class="hilight">rgb()</span>, accepting the same parameters and behaving in the same way.</p>
+<p>The <span class="hilight">rgb()</span> function accepts three space-separated values, representing respectively values for <span class="hilight">red</span>, <span class="hilight">green</span>, and <span class="hilight">blue</span>.</p>
+<h2>Live Demonstration:</h2>
+<div class="demonstration"> 
+<p>Red:</p>
+<input id="dRed" type="range" value="1" min="0" max="255" onclick="func()">
+<br>
+<p>Green:</p>
+<input id="dGreen" type="range" value="1" min="0" max="255" oninput="func()">
+<br>
+<p>Blue:</p>
+<input id="dBlue" type="range" value="1" min="0" max="255" onkeyup="func()">
+<div id="dOut" style="width: 150px; height: 100px" ></div>
+<script type="text/javascript">
+var r = document.getElementById("dRed");
+var g = document.getElementById("dGreen");
+var b = document.getElementById("dBlue");
+var o = document.getElementById("dOut");
+o.innerHTML = r.value + g.value + b.value;
+o.style.backgroundColor = "rgb("+r.value + "," + g.value + "," + b.value +")";
+
+r.oninput = function() {
+  o.innerHTML = "rgb("+this.value + "," + g.value + "," + b.value +")";
+  o.style.backgroundColor = "rgb("+this.value + "," + g.value + "," + b.value +")";
+}
+g.oninput = function() {
+o.innerHTML = "rgb("+r.value + "," + this.value + "," + b.value +")";
+o.style.backgroundColor = "rgb("+this.value + "," + g.value + "," + b.value +")";
+}
+b.oninput = function() {
+o.innerHTML = "rgb("+r.value + "," + g.value + "," + this.value +")";
+o.style.backgroundColor = "rgb("+this.value + "," + g.value + "," + b.value +")";
+}
+</script>
+</div>
+<p class="Versioninfo"><strong>Version:</strong> CSS3</p>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>/* Syntax with space-separated values */
+rgb(r g b)
+
+/* Syntax with comma-separated values */
+rgb(r, g, b)</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+
+<h2>Function Arguments</h2>
+<p>The following table describes the arguments of this function.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Argument</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>r</td>
+<td>Red. Specifies numbers or percentages, where the number 255 corresponds to 100%.</td>
+</tr>
+<tr>
+<td>g</td>
+<td>Green. Specifies numbers or percentages, where the number 255 corresponds to 100%.</td>
+</tr>
+<tr>
+<td>b</td>
+<td>Blue. Specifies numbers or percentages, where the number 255 corresponds to 100%.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="func-repeating-radial-gradient.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-functions.html">Functions</a>
+	<a class="btn right" href="func-rgba.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>rgb()</span>",
+"Chrome": "4",
+"Chrome Android": "4",
+"Edge": "12",
+"Firefox": "2",
+"Firefox Android": "2",
+"IE": "7",
+"Opera": "9.6",
+"Opera Android": "11",
+"Safari": "3.1",
+"Safari IOS": "3.2",
+"Samsung Internet Android": "4",
+"Webview Android": "2.2.2",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/tagsappfunctions.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

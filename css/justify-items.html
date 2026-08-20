@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS justify-items Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS justify-items Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="justify-content.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="justify-self.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-items: center;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=justify-items" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: auto auto auto;
+}
+.livedemo > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+<button onclick="livedemo('livedemo','justify-items','legacy')" class="lvbtn">legacy</button>
+<button onclick="livedemo('livedemo','justify-items','auto')" class="lvbtn">auto</button>
+<button onclick="livedemo('livedemo','justify-items','normal')" class="lvbtn">normal</button>
+<button onclick="livedemo('livedemo','justify-items','stretch')" class="lvbtn">stretch</button>
+<button onclick="livedemo('livedemo','justify-items','center')" class="lvbtn">center</button>
+<button onclick="livedemo('livedemo','justify-items','safe center')" class="lvbtn">safe center</button>
+<button onclick="livedemo('livedemo','justify-items','unsafe center')" class="lvbtn">unsafe center</button>
+<button onclick="livedemo('livedemo','justify-items','start')" class="lvbtn">start</button>
+<button onclick="livedemo('livedemo','justify-items','end')" class="lvbtn">end</button>
+<button onclick="livedemo('livedemo','justify-items','self-start')" class="lvbtn">self-start</button>
+<button onclick="livedemo('livedemo','justify-items','self-end')" class="lvbtn">self-end</button>
+<button onclick="livedemo('livedemo','justify-items','left')" class="lvbtn">left</button>
+<button onclick="livedemo('livedemo','justify-items','right')" class="lvbtn">right</button>
+<button onclick="livedemo('livedemo','justify-items','baseline')" class="lvbtn">baseline</button>
+<button onclick="livedemo('livedemo','justify-items','first baseline')" class="lvbtn">first baseline</button>
+<button onclick="livedemo('livedemo','justify-items','last baseline')" class="lvbtn">last baseline</button>
+<br><br>
+<button onclick="livedemo('livedemo','Manoj','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','Manoj','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','Manoj','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','Manoj','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','Manoj','unset')" class="lvbtn">unset</button>
+<br><br>
+<div class="livedemoContainer">
+<div id="livedemo" class="livedemo">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The CSS <span class="hilight">justify-items</span> property defines the default justify-self for all items of the box, giving them all a default way of justifying each box along the appropriate axis.</p>
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>legacy</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>discrete</td></tr>
+<tr><td><b>Version:</b></td><td>CSS3</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.justifySelf="auto | normal | stretch | baseline-position | overflow-position ? [ self-position | left | right ] legacy";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>justify-items: auto | normal | stretch | baseline-position | overflow-position ? [ self-position | left | right ] | legacy;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>auto</td>
+<td>Behaves as normal if the box has no parent, or when determining the actual position of an absolutely positioned box. It behaves as the computed justify-items value of the parent box (minus any legacy keywords) otherwise (including when determining the static position of an absolutely positioned box).</td>
+</tr>
+<tr>
+<td>normal</td>
+<td>Represents the “default” alignment for the layout mode. Its behavior depends on the layout mode, as described below.</td>
+</tr>
+<tr>
+<td>start</td>
+<td>The items is packed flush to each other toward the start edge of the alignment container in the appropriate axis.</td>
+</tr>
+<tr>
+<td>end</td>
+<td>The items is packed flush to each other toward the end edge of the alignment container in the appropriate axis.</td>
+</tr>
+<tr>
+<td>flex-start</td>
+<td>The items that are not children of a flex container, this value is treated like start.</td>
+</tr>
+<tr>
+<td>flex-end</td>
+<td>The items that are not children of a flex container, this value is treated like end.</td>
+<tr>
+<td>self-start</td>
+<td>The item is packed flush to the edge of the alignment container of the start side of the item, in the appropriate axis.</td>
+<tr>
+<td>self-end</td>
+<td>The item is packed flush to the edge of the alignment container of the end side of the item, in the appropriate axis.</td>
+</tr>
+<tr>
+<td>center</td>
+<td>The items are packed flush to each other toward the center of the alignment container.</td>
+</tr>
+<tr>
+<td>left</td>
+<td>The items are packed flush to each other toward the left edge of the alignment container. If the property's axis is not parallel with the inline axis, this value behaves like start.</td>
+<tr>
+<td>right</td>
+<td>The items are packed flush to each other toward the right edge of the alignment container in the appropriate axis. If the property's axis is not parallel with the inline axis, this value behaves like start.</td>
+</tr>
+<tr>
+<td>baseline, first baseline, last baseline</td>
+<td>Specifies participation in first- or last-baseline alignment: aligns the alignment baseline of the box's first or last baseline set with the corresponding baseline in the shared first or last baseline set of all the boxes in its baseline-sharing group. The fallback alignment for first baseline is start, the one for last baseline is end.</td>
+</tr>
+<tr>
+<td>stretch</td>
+<td>When the box’s computed width/height (as appropriate to the axis) is auto and neither of its margins (in the appropriate axis) are auto, sets the box’s used size to the length necessary to make its outer size as close to filling the alignment container as possible while still respecting the constraints imposed by min-height/min-width/max-height/max-width.</td>
+</tr>
+<tr>
+<td>safe</td>
+<td>If the size of the alignment subject overflows the alignment container, the alignment subject is instead aligned as if the alignment mode were start.</td>
+</tr>
+<tr>
+<td>unsafe</td>
+<td>Regardless of the relative sizes of the alignment subject and alignment container, the given alignment value is honored.</td>
+</tr>
+<tr>
+<td>legacy</td>
+<td>Makes the value inherited by the box descendants.
+<br><b>Note</b> - If a descendant has a <span class="hilight">justify-self:</span> auto value, the legacy keyword is not considered by the descend, only the <span class="hilight">left</span>, <span class="hilight">right</span>, or <span class="hilight">center</span> value associated to it.</td>
+</tr>
+
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  justify-items: legacy;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="align-self.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="animation-delay.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>all</span>",
+"Chrome": "37",
+"Chrome Android": "102",
+"Edge": "79",
+"Firefox": "27",
+"Firefox Android": "101",
+"IE": "No",
+"Opera": "24",
+"Opera Android": "64",
+"Safari": "9.1",
+"Safari IOS": "9.3",
+"Samsung Internet Android": "4.0",
+"Webview Android": "4.4.4",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

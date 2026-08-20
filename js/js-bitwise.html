@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Bitwise Operators - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Bitwise Operators</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-type-conversion.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-shift.html">Next &#10095;</a>
+</div><br>
+
+<p>The JavaScript bitwise operators work with <span class="hilight">32-bit</span> integers.</p>
+<p>The JavaScript bitwise operators produce their results in the following steps:</p>
+<ul>
+<li><span class="hilight">Input</span> (JavaScript numbers): The 1–2 operands are first converted to JavaScript numbers (64-bit floating point numbers) and then to 32-bit integers.</li>
+<li><span class="hilight">Computation</span> (32-bit integers): The actual operation processes 32-bit integers and produces a 32-bit integer.</li>
+<li><span class="hilight">Output</span> (JavaScript number): After the bitwise operation is performed, the result is converted back to 64 bits JavaScript numbers.</li>
+</ul>
+
+<br><hr><br>
+
+<h2>JavaScript Bitwise Operators</h2>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operators</th>
+<th>Name</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&amp;</td>
+<td>Bitwise AND</td>
+<td>Sets each bit to 1 if both bits are 1</td>
+<td>x &amp; y</td>
+</tr>
+<tr>
+<td>|</td>
+<td>Bitwise OR</td>
+<td>Sets each bit to 1 if one of two bits is 1</td>
+<td>x | y</td>
+</tr>
+<tr>
+<td>^</td>
+<td>Bitwise XOR</td>
+<td>Sets each bit to 1 if only one of two bits is 1</td>
+<td>x ^ y</td>
+</tr>
+<tr>
+<td>~</td>
+<td>Bitwise NOT</td>
+<td>Inverts all the bits</td>
+<td>~x</td>
+</tr>
+<tr>
+<td>&lt;&lt;</td>
+<td>Left shift</td>
+<td>Shifts left by pushing zeros in from the right and let the leftmost bits fall off</td>
+<td>x &lt;&lt; y</td>
+</tr>
+<tr>
+<td>&gt;&gt;</td>
+<td>Sign-propagating right shift</td>
+<td>Shifts right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off</td>
+<td>x &gt;&gt; y</td>
+</tr>
+<tr>
+<td>&gt;&gt;&gt;</td>
+<td>Zero-fill right shift</td>
+<td>Shifts right by pushing zeros in from the left, and let the rightmost bits fall off</td>
+<td>x &gt;&gt;&gt; y</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Example</h2>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Result</th>
+<th>Binary</th>
+<th>Binary Result</th>
+</tr></thead>
+<tbody><tr>
+<td>5 &amp; 1</td>
+<td>1</td>
+<td>0101 &amp; 0001</td>
+<td> 0001</td>
+</tr>
+<tr>
+<td>5 | 1</td>
+<td>5</td>
+<td>0101 | 0001</td>
+<td> 0101</td>
+</tr>
+<tr>
+<td>~ 5</td>
+<td>10</td>
+<td> ~0101</td>
+<td> 1010</td>
+</tr>
+<tr>
+<td>5 &lt;&lt; 1</td>
+<td>10</td>
+<td>0101 &lt;&lt; 1</td>
+<td> 1010</td>
+</tr>
+<tr>
+<td>5 ^ 1</td>
+<td>4</td>
+<td>0101 ^ 0001</td>
+<td> 0100</td>
+</tr>
+<tr>
+<td>5 &gt;&gt; 1</td>
+<td>2</td>
+<td>0101 &gt;&gt; 1</td>
+<td> 0010</td>
+</tr>
+<tr>
+<td>5 &gt;&gt;&gt; 1</td>
+<td>2</td>
+<td>0101 &gt;&gt;&gt; 1</td>
+<td> 0010</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Integer to Binary converter:</h2>
+<p>The minimum and the maximum integers that are representable through a 32-bit signed number are <span class="hilight">-2147483648</span> to <span class="hilight">2147483647</span>.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Integer</th>
+<th>Binary</th>
+</tr>
+<tr>
+<td><input onkeyup="dec2bin(this.value)" value="15" style="max-width:100px"></td>
+<td><span id="livedemo"></span></td>
+</tr>
+</table>
+<script>
+function dec2bin(dec) {
+let x = (dec >>> 0).toString(2);
+document.getElementById("livedemo").innerHTML = x
+}
+dec2bin(15);
+</script>
+</div>
+<p><b>Note:</b> Remember that converting <span class="hilight">15</span> to 32-bit binary gives us <span class="hilight">00000000000000000000000000001111</span> it have removed the preceding zeros for simplicity.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Bitwise AND</h2>
+<p>Bitwise AND <span class="hilight">&</span> returns <span class="hilight">1</span> if the corresponding bits of both operands are <span class="hilight">1</span> else it returns <span class="hilight">0</span>.</p>
+<p>What if 1 bit:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &amp; 0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0 &amp; 1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1 &amp; 0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1 &amp; 1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>What if 4 bits:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1111 &amp; 0000</td>
+<td>0000</td>
+</tr>
+<tr>
+<td>1111 &amp; 0001</td>
+<td>0001</td>
+</tr>
+<tr>
+<td>1111 &amp; 0010</td>
+<td>0010</td>
+</tr>
+<tr>
+<td>1111 &amp; 0100</td>
+<td>0100</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The bitwise AND operation of two integers 15 and 25:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 001111 = 15
+// 011001 = 25
+// ---------
+// 001001 = 9
+
+let x = 15;
+let y = 25;
+let z = (x & y);  // Returns 9</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-and" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Remember that converting <span class="hilight">15</span> to 32-bit binary gives us <span class="hilight">00000000000000000000000000001111</span> and <span class="hilight">25</span> gives <span class="hilight">00000000000000000000000000011001</span>. However, we have removed the preceding zeros for simplicity. </p>
+<p>Another example , the bitwise AND operation of two integers 12 and 25:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 001100 = 12
+// 011001 = 25
+// ---------
+// 001000 = 8
+
+let x = 12;
+let y = 25;
+let z = (x & y);  // Returns 8</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-and-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> See <a href="js-bitwise-calculator.html" class="hilight">JavaScript bitwise converter</a>.</p>
+
+<br><hr><br>
+
+<h2>JavaScript Bitwise OR</h2>
+<p>The JavaScript Bitwise <span class="hilight">OR |</span> returns <span class="hilight">1</span> if either 1 if one of the bits is <span class="hilight">1</span> else returns <span class="hilight">0</span>.</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 | 0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0 | 1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1 | 0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1 | 1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The bitwise <span class="hilight">OR</span> operation of two integers 15 and 25:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 001111 = 12
+// 011001 = 25
+// ---------
+// 011111 = 31
+
+let x = 15;
+let y = 25;
+let z = (x | y);  // Returns 31</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-or" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Another example , the bitwise OR operation of two integers 12 and 25:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 001100 = 12
+// 011001 = 25
+// ---------
+// 011101 = 29
+
+let x = 12;
+let y = 25;
+let z = (x | y);  // Returns 29</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-or-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> See <a href="js-bitwise-calculator.html" class="hilight">JavaScript bitwise converter</a>.</p>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Bitwise XOR</h2>
+<p>Bitwise <span class="hilight">XOR ^</span> returns <span class="hilight">1</span> if the bits are different else returns <span class="hilight">0</span>.</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 ^ 0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0 ^ 1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1 ^ 0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1 ^ 1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The bitwise <span class="hilight">XOR</span> operation of two integers 15 and 25:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 001111 = 15
+// 011001 = 25
+// ---------
+// 010110 = 22
+
+let x = 15;
+let y = 25;
+let z = (x ^ y);  // Returns 22</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-xor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Another example , the bitwise XOR operation of two integers 12 and 25:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 001100 = 12
+// 011001 = 25
+// ---------
+// 010101 = 21
+
+let x = 12;
+let y = 25;
+let z = (x ^ y);  // Returns 21</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-xor-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p class="note"><b>Note:</b> See <a href="js-bitwise-calculator.html" class="hilight">JavaScript bitwise converter</a>.</p>
+
+<br><hr><br>
+
+<h2>Bitwise NOT Operator</h2>
+<p>Bitwise <span class="hilight">NOT ~</span> inverts the bit( 0 becomes 1, 1 becomes 0) returns into the decimal value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 00000000000000000000000000001111    15
+// 11111111111111111111111111110000    -16
+
+let x = ~15;  // Returns -16</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-not" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Another example , the bitwise <span class="hilight">NOT</span> operation of integers 21:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// 00000000000000000000000000010101    21
+// 11111111111111111111111111101010    -22
+
+let x = ~21;  // Returns -22</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-not-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Binary Numbers</h2>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Decimal</th>
+<th>Binary</th>
+</tr></thead>
+<tbody><tr>
+<td>1<hr>-1</td>
+<td>00000000000000000000000000000001
+<hr>11111111111111111111111111111111</td>
+</tr>
+<tr>
+<td>2<hr>-2</td>
+<td>00000000000000000000000000000010
+<hr>11111111111111111111111111111110</td>
+</tr>
+<tr>
+<td>4<hr>-4</td>
+<td>00000000000000000000000000000100
+<hr>11111111111111111111111111111100</td>
+</tr>
+<tr>
+<td>8<hr>-8</td>
+<td>00000000000000000000000000001000
+<hr>11111111111111111111111111111000</td>
+</tr>
+<tr>
+<td>16<hr>-16</td>
+<td>00000000000000000000000000010000
+<hr>11111111111111111111111111110000</td>
+</tr>
+<tr>
+<td>32<hr>-32</td>
+<td>00000000000000000000000000100000
+<hr>11111111111111111111111111100000</td>
+</tr>
+<tr>
+<td>64<hr>-64</td>
+<td>00000000000000000000000001000000
+<hr>11111111111111111111111111000000</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Converting Decimal to Binary:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function dec2bin(dec){
+  let x = (dec >>> 0).toString(2);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-binary-to-decimal" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Converting Binary to Decimal:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function bin2dec(bin){
+  let x = parseInt(bin, 2).toString(10);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bitwise-decimal-to-binary" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p class="note"><b>Note:</b> You will learn about Shift Operators in next chapter of this tutorial.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-type-conversion.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-shift.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

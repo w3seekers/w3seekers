@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Styling Images</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Styling Images</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-animations.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-object-fit-position.html">Next &#10095;</a>
+</div><br>
+
+<p>This chapter will show how to style images using CSS.</p>
+
+<br><hr><br>
+
+<h2>Rounded Images</h2>
+<p>By using <a href="border-radius.html" class="hilight">border-radius</a> CSS property you make image rounded:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;border-radius:10px;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  border-radius: 10px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Setting each corner different value to make rounded image:</p>
+<p>Syntax:</p>
+<pre class="syntax language-css" ><code>border-radius: top-left top-right bottom-right bottom-left;</code></pre>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;border-radius:10px 10px 4px 4px;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  border-radius: 10px 10px 4px 4px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>10px and 10px are used top side of the image and 4px and 4px in used bottom side of the image.</p>
+
+<br><hr><br>
+
+<p>Create 50% circle type rounded image:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;border-radius:50%;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  border-radius: 50%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Create styled rounded image:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;border-radius:50% 25%;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  border-radius: 50% 25%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Create Thumbnail Images</h2>
+<p>By use the <a href="border.html" class="hilight">border</a> and <a href="padding.html" class="hilight">padding</a> property to create thumbnail images:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width:100%;border:1px solid #eee;border-radius:4px;padding:5px;width:200px;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  border:1px solid #eee;
+  border-radius:4px;
+  padding:5px;
+  width:200px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-thumbnail" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Create thumbnail image with hover effect:</p>
+<style type="text/css">
+.livedemo:hover {
+  box-shadow: 1px 1px 1px 1px rgba(0,0,0,0.4);
+}
+</style>
+<img class="livedemo" src="flowers.jpg" alt="flowers.jpg" style="max-width:100%;border:1px solid #eee;border-radius:4px;padding:5px;width:200px;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  border:1px solid #eee;
+  border-radius:4px;
+  padding:5px;
+  width:200px;
+}
+
+img:hover {
+  box-shadow: 1px 1px 1px 1px rgba(0,0,0,0.4);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-thumbnail-hover" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Create Centered Image</h2>
+<p>By using <a href="margin.html" class="hilight">margin</a> and <a href="display.html" class="hilight">display</a> property you can create centered image.</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="width:50%;display:block;margin:auto;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: 50%;
+  display: block;
+  margin: auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-centered" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Create Responsive Images</h2>
+<p>To create responsive images you can use <span class="hilight">max-width:100%</span> it won't disrupt layout of the page.</p>
+<p>Resize the browser window to see the changes in image:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;height: auto;"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  max-width: 100%;
+  height: auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-responsive" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Create Transparent Images</h2>
+<p>By using <a href="opacity.html" class="hilight">opacity</a> property can take a value from 0.0 - 1.0. The lower value it make more transparent image:</p>
+<p>opacity: 1.0:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;opacity:1.0">
+<p>opacity: 0.5:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;opacity:0.5">
+<p>opacity: 0.25:</p>
+<img src="flowers.jpg" alt="flowers.jpg" style="max-width: 100%;opacity:0.25"><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  opacity: 0.5;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-opacity" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Image Filters</h2>
+<p>The <a href="filter.html" class="hilight">filter</a> property applies graphical effects like blur or color shift to an element.</p>
+<p>Filters are commonly used to adjust the rendering of images, backgrounds, and borders.</p>
+<style type="text/css">
+#livedemoinput {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: 300px;
+max-width: 100%;
+}
+</style>
+<select id="livedemoinput" onchange="livedemo()">
+ <optgroup label="blur()">
+  <option value="blur(1px)">blur(1px)</option>
+  <option value="blur(5px)">blur(5px)</option>
+  <option value="blur(10px)">blur(100px)</option>
+  <option value="blur(50px)">blur(50px)</option>
+ </optgroup>
+ <optgroup label="brightness()">
+  <option value="brightness(50%)">brightness(50%)</option>
+  <option value="brightness(100%)">brightness(100%)</option>
+  <option value="brightness(250%)" selected>brightness(250%)</option>
+  <option value="brightness(500%)">brightness(500%)</option>
+ </optgroup>
+ <optgroup label="contrast()">
+  <option value="contrast(50%)">contrast(50%)</option>
+  <option value="contrast(100%)">contrast(100%)</option>
+  <option value="contrast(250%)">contrast(250%)</option>
+  <option value="contrast(500%)">contrast(500%)</option>
+ </optgroup>
+ <optgroup label="drop-shadow()">
+  <option value="drop-shadow(10px 10px 10px red)">drop-shadow(10px 10px 10px red)</option>
+  <option value="drop-shadow(10px 10px 10px green)">drop-shadow(10px 10px 10px green)</option>
+  <option value="drop-shadow(10px 10px 10px blue)">drop-shadow(10px 10px 10px blue)</option>
+  <option value="drop-shadow(10px 10px 10px yellow)">drop-shadow(10px 10px 10px yellow)</option>
+ </optgroup>
+ <optgroup label="grayscale()">
+  <option value="grayscale(50%)">grayscale(50%)</option>
+  <option value="grayscale(100%)">grayscale(100%)</option>
+  <option value="grayscale(250%)">grayscale(250%)</option>
+  <option value="grayscale(500%)">grayscale(500%)</option>
+ </optgroup>
+ <optgroup label="hue-rotate()">
+  <option value="hue-rotate(45deg)">hue-rotate(45deg)</option>
+  <option value="hue-rotate(90deg)">hue-rotate(90deg)</option>
+  <option value="hue-rotate(180deg)">hue-rotate(180deg)</option>
+  <option value="hue-rotate(360deg)">hue-rotate(360deg)</option>
+ </optgroup>
+ <optgroup label="invert()">
+  <option value="invert(50%)">invert(50%)</option>
+  <option value="invert(100%)">invert(100%)</option>
+  <option value="invert(250%)">invert(250%)</option>
+  <option value="invert(500%)">invert(500%)</option>
+ </optgroup>
+ <optgroup label="opacity()">
+  <option value="opacity(0%)">opacity(0%)</option>
+  <option value="opacity(25%)">opacity(25%)</option>
+  <option value="opacity(75%)">opacity(75%)</option>
+  <option value="opacity(100%)">opacity(100%)</option>
+ </optgroup>
+ <optgroup label="saturate()">
+  <option value="saturate(10)">saturate(10)</option>
+  <option value="saturate(50)">saturate(50)</option>
+  <option value="saturate(100)">saturate(100)</option>
+  <option value="saturate(250)">saturate(250)</option>
+  <option value="saturate(500)">saturate(500)</option>
+  <option value="saturate(1000)">saturate(1000)</option>
+ </optgroup>
+ <optgroup label="sepia()">
+  <option value="sepia(0%)">sepia(0%)</option>
+  <option value="sepia(25%)">sepia(25%)</option>
+  <option value="sepia(50%)">sepia(50%)</option>
+  <option value="sepia(75%)">sepia(75%)</option>
+  <option value="sepia(100%)">sepia(100%)</option>
+ </optgroup>
+</select><br><br>
+<img id="livedemo" src="flowers.jpg" style="filter:brightness(250%);"><br><br>
+<script type="text/javascript">
+livedemoinput.oninput = function() {
+  var livedemoX = document.getElementById("livedemoinput").value;
+  var livedemo = document.getElementById("livedemo").style.filter = livedemoX;
+  document.getElementById("livedemocode").innerHTML ="<span style='color:#990055'>filter: </span>"+livedemoX+";";
+}
+</script>
+<pre id="livedemocode" class="language-css"><code>filter: brightness(250%);</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  filter: opacity(10%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-filter" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Create Flippable Image</h2>
+<p>The following example create flippable image when hovered image:</p>
+<style type="text/css">
+.livedemo3:hover {
+  transform: scaleX(-1);
+}
+</style>
+<img class="livedemo3" src="flowers.jpg" alt="flowers">
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img:hover {
+  transform: scaleX(-1);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-styling-images-flip" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="css-animations.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-object-fit-position.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript BOM</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<button onclick="windowSize();">Click me!</button>',
+'',
+'<script>',
+'function windowSize(){',
+'  let w = document.body.clientWidth;',
+'  let h = document.body.clientHeight;',
+'  document.getElementById("demo").innerHTML = "Width: " + w + ", " + "Height: " + h;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

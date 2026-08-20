@@ -1,0 +1,10 @@
+User-agent: Mediapartners-Google 
+Disallow:
+
+User-agent: *
+Disallow: /cgi-bin/
+Disallow: /html/editor.html
+Disallow: /css/editor.html
+Disallow: /js/editor.html
+Disallow: /md/editor.html
+Sitemap: https://www.w3seekers.com/sitemap.xml

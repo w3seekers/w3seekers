@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  position: absolute;',
+'  z-index: -1;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The z-index Property</h1>',
+'',
+'<img src="fox.png" alt="flowers">',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

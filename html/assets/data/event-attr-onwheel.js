@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onwheel Event Attribute</h1>',
+'',
+'<div style="border: 1px solid black;" id="demo" onwheel="myFunction()">This example demonstrates how to assign an "onwheel" event event to a DIV element. Roll the mouse wheel over me - either up or down!</div>',
+'',
+'<p>A function will run when you roll the mouse wheel over div element. The function sets the font-size of div to 32 pixels and color to red.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  let x = document.getElementById("demo")',
+'  x.style.fontSize = "32px";',
+'  x.style.color = "red";',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

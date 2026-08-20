@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Modules</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script type="module">',
+'import {fullName as name, myFunction as calculation} from "./js-modules-named.js";',
+'',
+'document.getElementById("demo").innerHTML = ',
+'name +"<br>"+',
+'calculation(2,3);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

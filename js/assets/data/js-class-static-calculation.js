@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Classes</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'class Calculate {',
+'  static add(x, y) {',
+'    return x + y;',
+'  }',
+'}',
+'',
+'document.getElementById("demo").innerHTML = ',
+'Calculate.add(2, 3)',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

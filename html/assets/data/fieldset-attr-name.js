@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<title></title>',
+'</head>',
+'<body>',
+'',
+'<form action="action.php" method="get">',
+'  <fieldset name="userinfo">',
+'     <legend>User Info:</legend>',
+'     <label for="fname">First name:</label>',
+'     <input type="text" id="fname" name="fname">',
+'  </fieldset>',
+'	<br>',
+'  <button type="button" onclick="form.userinfo.style.backgroundColor=`tomato`"> Change background color of fieldset</button>',
+'  <input type="submit" value="submit">',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

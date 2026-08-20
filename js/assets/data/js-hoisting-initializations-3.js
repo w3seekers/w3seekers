@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Hoisting</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'var x = 2; // Initialize x',
+'var y;  // Declared y',
+'',
+'document.getElementById("demo").innerHTML = x + " and " + y;',
+'',
+'y = 3; // Initialize y',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

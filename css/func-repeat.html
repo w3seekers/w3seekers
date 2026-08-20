@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS repeat() Function</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS repeat() Function</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="func-radial-gradient.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-functions.html">Functions</a>
+	<a class="btn right" href="func-repeating-conic-gradient.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>#container {
+  display: grid;
+  grid-template-columns: repeat(2, 50px 1fr) 100px;
+  grid-gap: 5px;
+  box-sizing: border-box;
+  height: 200px;
+  width: 100%;
+  background-color: #8cffa0;
+  padding: 10px;
+}
+
+#container > div {
+  background-color: #1A73E8;
+  padding: 5px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-repeat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning:</h2>
+<p>The <span class="hilight">repeat()</span> CSS function represents a repeated fragment of the track list, allowing a large number of columns or rows that exhibit a recurring pattern to be written in a more compact form.</p>
+<p>This function can be used in the CSS Grid properties:</p>
+<ul>
+<li><a href="grid-template-columns.html" >grid-template-columns</a></li>
+<li><a href="grid-template-rows.html" >grid-template-rows</a></li>
+</ul>
+<p>The <span class="hilight">repeat()</span> function takes two arguments:</p>
+<ul>
+<li><span class="hilight">repeatCount</span>: the first argument specifies the number of times that the track list should be repeated. It is specified with an integer value of 1 or more, or with the keyword values <span class="hilight">auto-fill</span> or <span class="hilight">auto-fit</span>. These keyword values repeat the set of tracks as many times as is needed to fill the grid container.</li>
+<li><span class="hilight">tracks</span>: the second argument specifies the set of tracks that will be repeated. Fundamentally this consists of one or more values, where each value represents the size of that track. Each size is specified using either a <span class="hilight">trackSize</span> value or a <span class="hilight">fixedSize</span> value. You can also specify one or more line names before or after each track, by providing <span class="hilight">lineNames</span> values before and/or after the track size.</li>
+</ul>
+
+<p class="Versioninfo"><strong>Version:</strong> CSS3</p>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>repeat(repeatCount|tracks)</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Function Arguments</h2>
+<p>The following table describes the arguments of this function.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Argument</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>fixedSize</td>
+<td>One of the following forms:
+<ul>
+<li>a length|percentage value</li>
+<li>a <a href="func-minmax.html" class="hilight">minmax()</a> function with:</li>
+<ul>
+<li>min given as a length|percentage value</li>
+<li>max given as one of a length|percentage value, a <span class="hilight">flex</span> value, or one of the following keywords: min-content, max-content, or auto</li>
+</ul>
+<li>a <a href="func-minmax.html" class="hilight">minmax()</a> function with:</li>
+<li>min given as a length|percentage value or one of the following keywords: min-content, max-content, or auto</li>
+<li>max given as a length|percentage value.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>trackSize</td>
+<td>One of the following forms:
+<ul>
+<li>a length|percentage value, a <span class="hilight">flex</span> value, or one of the following keywords: min-content, max-content, or auto</li>
+<li>a <a href="minmax.html" class="hilight">minmax()</a> function with:</li>
+<ul>
+<li>min given as a length|percentage value, or one of the following keywords: min-content, max-content, or auto</li>
+<li>max given as a length|percentage value, a flex value, or one of the following keywords: min-content, max-content, or auto</li>
+</ul>
+<li>a fit-content() function, passed a length|percentage value.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>flex</td>
+<td>A non-negative dimension with the unit <span class="hilight">fr</span> specifying the track's flex factor.</td>
+</tr>
+<tr>
+<td>length</td>
+<td>A positive integer length.</td>
+</tr>
+<tr>
+<td>lineNames</td>
+<td>Zero or more customIdent values, space-separated and enclosed in square brackets, like this: [first header-start].</td>
+</tr>
+<tr>
+<td>percentage</td>
+<td>A non-negative percentage relative to the inline size of the grid container in column grid tracks, and the block size of the grid container in row grid tracks.</td>
+</tr>
+<tr>
+<td>auto</td>
+<td>As a maximum, identical to max-content. As a minimum it represents the largest minimum size (as specified by <a href="min-width.html" class="hilight">min-width</a>/<a href="min-height.html" class="hilight">min-height</a>) of the grid items occupying the grid track.</td>
+</tr>
+<tr>
+<td>auto-fill</td>
+<td>If the grid container has a definite or maximal size in the relevant axis, then the number of repetitions is the largest possible positive integer that does not cause the grid to overflow its grid container.</td>
+</tr>
+<tr>
+<td>auto-fit</td>
+<td>Behaves the same as <span class="hilight">auto-fill</span>, except that after placing the grid items any empty repeated tracks are collapsed.</td>
+</tr>
+<tr>
+<td>max-content</td>
+<td>Represents the largest max-content contribution of the grid items occupying the grid track.</td>
+</tr>
+<tr>
+<td>min-content</td>
+<td>Represents the largest min-content contribution of the grid items occupying the grid track.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="func-radial-gradient.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-functions.html">Functions</a>
+	<a class="btn right" href="func-repeating-conic-gradient.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>repeat()</span>",
+"Chrome": "57",
+"Chrome Android": "57",
+"Edge": "16",
+"Firefox": "76",
+"Firefox Android": "79",
+"Opera": "44",
+"Opera Android": "43",
+"Safari": "10.1",
+"Safari IOS": "10.2",
+"Samsung Internet Android": "6.0",
+"Webview Android": "57",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

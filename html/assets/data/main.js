@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<main>',
+'  <h1>The main Element</h1>',
+'  <article>',
+'    <h2>Heading</h2>',
+'    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque id ipsum sit amet nunc venenatis finibus at tincidunt mauris. Praesent quis volutpat diam. In at malesuada lectus, ac gravida arcu. Aliquam feugiat, nulla nec scelerisque interdum, lorem leo porttitor nibh, viverra ornare diam felis a nisl. Nulla pellentesque feugiat hendrerit. Maecenas aliquam velit enim, eget interdum orci maximus efficitur. Fusce lectus justo, fermentum at massa pellentesque, consequat pulvinar mi. Nulla pellentesque risus id turpis rhoncus, efficitur sagittis velit vehicula. In pretium consequat maximus.</p>',
+'  </article>',
+'  <section>',
+'    <h2>Heading</h2>',
+'    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque id ipsum sit amet nunc venenatis finibus at tincidunt mauris. Praesent quis volutpat diam. In at malesuada lectus, ac gravida arcu. Aliquam feugiat, nulla nec scelerisque interdum, lorem leo porttitor nibh, viverra ornare diam felis a nisl. Nulla pellentesque feugiat hendrerit. Maecenas aliquam velit enim, eget interdum orci maximus efficitur. Fusce lectus justo, fermentum at massa pellentesque, consequat pulvinar mi. Nulla pellentesque risus id turpis rhoncus, efficitur sagittis velit vehicula. In pretium consequat maximus.</p>',
+'  </section>',
+'</main>',
+'',
+'</body>',
+'</html>'
+].join('\n');

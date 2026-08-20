@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  writing-mode: vertical-rl;',
+'  text-orientation: upright;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The text-orientation Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

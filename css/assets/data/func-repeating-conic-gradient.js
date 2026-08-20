@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  height: 300px;',
+'  background: repeating-conic-gradient(red 0%, yellow 15%, red 33%);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The repeating-conic-gradient() Function</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS border-start-start-radius Property</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS border-start-start-radius Property</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="border-start-end-radius.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="border-style.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  background-color: tomato;
+  width: 150px;
+  min-height:150px
+}
+
+.example1 {
+  padding: 10px;
+  background-color: red;
+  border-start-start-radius: 50px;
+}
+
+.example2 {
+  writing-mode: vertical-rl;
+  padding: 10px;
+  background-color: red;
+  border-start-start-radius: 50px;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=border-start-start-radius" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+padding: 10px;
+background-color: red;
+border-start-start-radius: 50px;
+}
+</style>
+<button onclick="livedemo('livedemo','border-start-start-radius','0')" class="lvbtn">0</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','50px')" class="lvbtn">50px</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','50px 25px')" class="lvbtn">50px 25px</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','100px 250px')" class="lvbtn">100px 250px</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','50%')" class="lvbtn">50%</button>
+<br><br>
+<button onclick="livedemo('livedemo','border-start-start-radius','initial')" class="lvbtn">initial</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','inherit')" class="lvbtn">inherit</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','revert')" class="lvbtn">revert</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','revert-layer')" class="lvbtn">revert-layer</button>
+<button onclick="livedemo('livedemo','border-start-start-radius','unset')" class="lvbtn">unset</button>
+<br><br>
+<button onclick="livedemo('livedemo','writing-mode','vertical-rl')" class="lvbtn">writing-mode: vertical-rl;</button>
+<button onclick="livedemo('livedemo','writing-mode','vertical-lr')" class="lvbtn">writing-mode: vertical-lr;</button>
+<button onclick="livedemo('livedemo','writing-mode','horizontal-tb')" class="lvbtn">writing-mode: horizontal-tb;</button>
+<br><br>
+<div class="livedemoContainer">
+<div id="livedemo" class="livedemo">Hello World!</div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning:</h2>
+<p>The <span class="hilight">border-start-start-radius</span> CSS property specifies a logical border radius on an element, which maps to a physical border radius that depends on the element's <a href="writing-mode.html" class="hilight">writing-mode</a>, <a href="direction.html" class="hilight">direction</a>, and <a href="text-orientation.html" class="hilight">text-orientation</a>.
+
+<div class="overflow">
+<table class="order-table">
+<tr><td><b>Default value:</b></td><td>0</td></tr>
+<tr><td><b>Inherited:</b></td><td>No</td></tr>
+<tr><td><b>Animatable:</b></td><td>No</td></tr>
+<tr><td><b>Version:</b></td><td>CSS</td></tr>
+<tr><td><b>JavaScript syntax:</b></td><td><pre class="language-js"><code>object.style.borderEndStartRadius="length|percentage|initial|inherit|revert|revert-layer|unset";</code></pre></td></tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>border-start-start-radius: length|percentage|initial|inherit|revert|revert-layer|unset;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Property Values</h2>
+<p>The following table describes the values of this property.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>length</td>
+<td>Specifies the length value in px, pt, cm, em, etc. Negative values are not allowed.</td>
+</tr>
+<tr>
+<td>percentage</td>
+<td>The size of the radius in percentage. (In case of two values, the first value is horizontal radius and the second value is vertical radius.)</td>
+</tr>
+<tr>
+<td><a href="initial.html">initial</a></td>
+<td>Sets this property to its default value.</td>
+</tr>
+<tr>
+<td><a href="inherit.html">inherit</a></td>
+<td>If specified, the associated element takes the computed value of its parent element animation-delay property.</td>
+</tr>
+<tr>
+<td><a href="revert.html">revert</a></td>
+<td>Reverts the cascaded value of the property from its current value to the value the property</td>
+</tr>
+<tr>
+<td><a href="revert-layer.html">revert-layer</td>
+<td>Rollback styles to the ones specified in previous cascade layers.</td>
+</tr>
+<tr>
+<td><a href="unset.html">unset</a></td>
+<td>Resets a property to its inherited value if the property naturally inherits from its parent, and to its initial value if not.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>Default CSS Property Values</h2>
+<div class="codebox">
+<div class="codebox-header">
+</div>
+<pre class="language-css"><code>selectors {
+  border-start-start-radius: 0;
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="border-start-end-radius.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="border-style.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>border-start-start-radius</span>",
+"Chrome": "89",
+"Chrome Android": "89",
+"Edge": "89",
+"Firefox": "66",
+"Firefox Android": "66",
+"IE": "No",
+"Opera": "75",
+"Opera Android": "62",
+"Safari": "15.1",
+"Safari IOS": "15.5",
+"Samsung Internet Android": "15.0",
+"Webview Android": "89",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Flexbox Flexibility</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Flexbox Flexibility</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-flexbox-flexibility.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid.html">Next &#10095;</a>
+</div><br>
+
+<style type="text/css">
+.livedemoflex {
+  border: 2px dashed #0069FF;
+  display: flex;
+  padding: 10px;
+}
+.livedemoflex > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+
+<h2>Flexibility</h2>
+<p>The defining aspect of flex layout is the ability to make the flex items <span class="hilight">flex</span>, altering their width/height to fill the available space in the main dimension.</p>
+<p>A flex item is fully inflexible if both its <span class="hilight">flex-grow</span> and <span class="hilight">flex-shrink</span> values are zero, and flexible otherwise.</p>
+
+<br><hr><br>
+
+<h2>flex-grow</h2>
+<p>The <span class="hilight">flex-grow</span> property specifies the flex grow factor of a flex item's main size.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>flex-grow: number;</code></pre>
+<p><span class="hilight">number</span> Default value is 0. Apecifies how much the item will grow relative to the rest of the flexible items.</p>
+
+<button onclick="livedemo('livedemo1','flex-grow','0')" class="lvbtn">0</button>
+<button onclick="livedemo('livedemo1','flex-grow','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo1','flex-grow','3')" class="lvbtn">3</button>
+<button onclick="livedemo('livedemo1','flex-grow','5')" class="lvbtn">5</button>
+<button onclick="livedemo('livedemo1','flex-grow','10')" class="lvbtn">10</button>
+
+<br><br>
+<div class="livedemoflex">
+<div style="flex-grow: 1;">1</div>
+<div style="flex-grow: 2;">2</div>
+<div id="livedemo1" style="flex-grow: 3;color: white">3</div>
+<div style="flex-grow: 2;">4</div>
+<div style="flex-grow: 1;">5</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div class="container"&gt;
+&lt;div style="flex-grow: 1;"&gt;1&lt;/div&gt;
+&lt;div style="flex-grow: 2;"&gt;2&lt;/div&gt;
+&lt;div style="flex-grow: 3;"&gt;3&lt;/div&gt;
+&lt;div style="flex-grow: 2;"&gt;4&lt;/div&gt;
+&lt;div style="flex-grow: 1;"&gt;5&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-flexbox-flex-grow" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>flex-shrink</h2>
+<p>The <span class="hilight">flex-shrink</span> property sets the flex shrink factor of a flex item. If the size of all flex items is larger than the flex container, items shrink to fit according to flex-shrink.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>flex-shrink: number;</code></pre>
+<p><span class="hilight">number</span> - Default value is 1. Specifies how much the item will shrink relative to the rest of the flexible items. Negative numbers are invalid.</p>
+<button onclick="livedemo('livedemo2','flex-shrink','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo2','flex-shrink','0')" class="lvbtn">0</button>
+<br><br>
+<div class="livedemoflex">
+<div style="width:200px;">1</div>
+<div style="width:200px;">2</div>
+<div id="livedemo2" style="width:200px;flex-shrink: 1;color:white">3</div>
+<div style="width:200px;">4</div>
+<div style="width:200px;">5</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div class="container"&gt;
+ &lt;div&gt;1&lt;/div&gt;
+ &lt;div&gt;2&lt;/div&gt;
+ &lt;div style="flex-shrink: 0;"&gt;3&lt;/div&gt;
+ &lt;div&gt;4&lt;/div&gt;
+ &lt;div&gt;5&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-flexbox-flex-shrink" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>flex-basis</h2>
+<p>The <span class="hilight">flex-basis</span> property sets the flex basis.</p>
+<p>It accepts the same values as the <span class="hilight">width</span> and <span class="hilight">height</span> property and content.</p>
+<p>For all values other than auto and content (defined above), <span class="hilight">flex-basis</span> is resolved the same way as width in horizontal writing modes, except that if a value would resolve to auto for width, it instead resolves to content for flex-basis.</p>
+<p>For example, percentage values of flex-basis are resolved against the flex item’s containing block (i.e. its flex container); and if that containing block’s size is indefinite, the used value for flex-basis is content.</p>
+<p>As another corollary, flex-basis determines the size of the content box, unless otherwise specified such as by box-sizing.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>flex-basis: number|auto;</code></pre>
+<ul>
+<li><span class="hilight">number</span> - Specifies a length unit, or percentage, specifying the initial length of the flexible item(s).</li>
+<li><span class="hilight">auto</span> - This is default value. The length is equal to the length of the flexible item. If the item has no length specified, the length will be according to its content.</li>
+</ul>
+<button onclick="livedemo('livedemo3','flex-basis','25%')" class="lvbtn">25%</button>
+<button onclick="livedemo('livedemo3','flex-basis','50%')" class="lvbtn">50%</button>
+<button onclick="livedemo('livedemo3','flex-basis','75%')" class="lvbtn">75%</button>
+<button onclick="livedemo('livedemo3','flex-basis','auto')" class="lvbtn">auto</button>
+<button onclick="livedemo('livedemo3','flex-basis','content')" class="lvbtn">content</button>
+<br><br>
+<div class="livedemoflex">
+<div>1</div>
+<div>2</div>
+<div id="livedemo3" style="flex-basis: auto;">Hello World<br>3</div>
+<div>4</div>
+<div>5</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.container {
+  display: flex;
+  flex-basis: auto;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-flexbox-flex-basis" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>flex</h2>
+<p>The <span class="hilight">flex</span> is shorthand property sets how a flex item will grow or shrink to fit the space available in its flex container.</p>
+<p>It specifies the components of a flexible length: the flex factors (grow and shrink) and the flex basis.</p>
+<p>When a box is a flex item, flex is consulted instead of the main size property to determine the main size of the box.</p>
+<p>If a box is not a flex item, flex has no effect.</p>
+<p>The default values of the flex components are equivalent to <span class="hilight">flex: 0 1 auto;</span>.</p>
+
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>flex: flex-grow flex-shrink flex-basis|none|auto;</code></pre>
+<ul>
+<li><span class="hilight">flex-grow</span> - Specifies the flex grow factor or positive flexibility for the flex item.
+<li><span class="hilight">flex-shrink</span> - Specifies the flex shrink factor or negative flexibility for the flex item.</li>
+<li><span class="hilight">flex-basis</span> - Specifies the initial size of the flex item.</li>
+<li><span class="hilight">none</span> - Sets to flex to 0 0 auto.</li>
+<li><span class="hilight">auto</span> - Sets to flex to 1 1 auto.</li>
+</ul>
+<button onclick="livedemo('livedemo4','flex','0 1 auto')" class="lvbtn">0 1 auto</button>
+<button onclick="livedemo('livedemo4','flex','0 1 30%')" class="lvbtn">0 1 30%</button>
+<button onclick="livedemo('livedemo4','flex','1 0 30%')" class="lvbtn">1 0 30%</button>
+<button onclick="livedemo('livedemo4','flex','none')" class="lvbtn">none</button>
+<button onclick="livedemo('livedemo4','flex','auto')" class="lvbtn">auto</button>
+<br><br>
+<div class="livedemoflex">
+<div>1</div>
+<div>2</div>
+<div id="livedemo4" style="color:white;flex: 1 0 30%;">3</div>
+<div>4</div>
+<div>5</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.item3 {
+  flex: 1 0 30%;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-flexbox-flex" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Flexbox Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="align-content.html">align-content</a></td>
+<td>Sets the distribution of space between and around content items along a flexbox's cross-axis or a grid's block axis.</td>
+</tr>
+<tr>
+<td><a href="align-items.html">align-items</a></td>
+<td>Sets the align-self value on all direct children as a group.</td>
+</tr>
+<tr>
+<td><a href="align-self.html">align-self</a></td>
+<td>Specifies the default alignment for items within the flex container.</td>
+</tr>
+<tr>
+<td><a href="display.html">display</a></td>
+<td>Specifies an element’s display type and can override an element’s defined presentation.</td>
+</tr>
+<tr>
+<td><a href="flex.html">flex</a></td>
+<td>Sets how a flex item will grow or shrink to fit the space available in its flex container.</td>
+</tr>
+<tr>
+<td><a href="flex-basis.html">flex-basis</a></td>
+<td>Sets the initial main size of a flex item.</td>
+</tr>
+<tr>
+<td><a href="flex-direction.html">flex-direction</a></td>
+<td>Sets how flex items are placed in the flex container defining the main axis and the direction (normal or reversed).</td>
+</tr>
+<tr>
+<td><a href="flex-flow.html">flex-flow</a></td>
+<td>A shorthand property for the flex-direction and the flex-wrap properties.</td>
+</tr>
+<tr>
+<td><a href="flex-grow.html">flex-grow</a></td>
+<td>Specifies the flex grow factor of a flex item's main size.</td>
+</tr>
+<tr>
+<td><a href="flex-shrink.html">flex-shrink</a></td>
+<td>Sets the flex shrink factor of a flex item.</td>
+</tr>
+<tr>
+<td><a href="flex-wrap.html">flex-wrap</a></td>
+<td>Sets whether flex items are forced onto one line or can wrap onto multiple lines.</td>
+</tr>
+<tr>
+<td><a href="justify-content.html">justify-content</a></td>
+<td>Specifies the alignment between the items inside a flexible container when the items do not use all available space.</td>
+</tr>
+</table>
+</div>
+
+<script type="text/javascript">
+function livedemo(x,y,z) {
+  var a = document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+
+<div class="btn-container">
+	<a class="btn left" href="css-flexbox-flexibility.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

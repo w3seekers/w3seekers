@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* sets the background color to red if the p element is its parents second child */',
+'p:nth-child(2) {',
+'  background-color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :nth-child Selector</h1>',
+'',
+'<p>First paragraph.</p>',
+'<p>Second paragraph.</p>',
+'<p>Third paragraph.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

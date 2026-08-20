@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES8</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'var fruits = {',
+'    apple: 10,',
+'    orange: 20,',
+'    grapes: 30,',
+'    pineapple: 40',
+'}',
+'',
+'document.getElementById("demo").innerHTML = Object.entries(fruits);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

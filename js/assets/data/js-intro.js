@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>Getting Date by Using JavaScript</h1>',
+'',
+'<button onclick="myFunction()">Click me!</button>',
+'',
+'<p id="demo"></p>',
+'',
+'<script type="text/javascript">',
+'function myFunction() {',
+'  let x = document.getElementById("demo")',
+'  x.innerHTML = Date()',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

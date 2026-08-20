@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'img {',
+'  width: 200px;',
+'  height: 300px;',
+'  object-fit: none;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Object Fit/Position</h1>',
+'',
+'<img src="flowers.jpg" alt="flowers" width="600" height="400">',
+'',
+'</body>',
+'</html>'
+].join('\n');

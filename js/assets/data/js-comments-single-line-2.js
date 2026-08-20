@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h2>JavaScript Single Line Comments</h2>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;  // Declare x, defined value is 2',
+'let y = 2;  // Declare y, defined value is 2',
+'',
+'// calculation of x and y :',
+'document.getElementById("demo").innerHTML = x + y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

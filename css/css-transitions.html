@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Transitions</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Transitions</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-3d-transforms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-animations.html">Next &#10095;</a>
+</div><br>
+
+<p>The CSS transition feature that allows you to animate a elements.</p>
+<p>The CSS transitions provide a way to control animation speed when changing CSS properties.</p>
+<p>The following are transition properties:</p>
+<ul>
+<li><span class="hilight">transition-delay</span></li>
+<li><span class="hilight">transition-duration</span></li>
+<li><span class="hilight">transition-property</span></li>
+<li><span class="hilight">transition-timing-function</span></li>
+<li><span class="hilight">transition</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>transition-delay</h2>
+<p>The <span class="hilight">transition-delay</span> property specifies the duration to wait before starting a property's transition effect when its value changes.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>transition-delay: time;</code></pre>
+<p><span class="hilight">time</span> - Denotes the amount of time to wait between a property's value changing and the start of the transition effect.</p>
+<style>
+.livedemo1 {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: width 2s;
+  transition-delay: 2s;
+}
+.livedemo1:hover {
+  width: 100%;
+}
+</style>
+<div class="livedemo1">Hoover me! transition-delay: 2s;</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  transition-delay: 2s;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=transition-delay" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>transition-duration</h2>
+<p>The <span class="hilight">transition-duration</span> property sets the length of time a transition animation should take to complete.</p>
+<p><b>Note:</b> By default, the value is 0s, meaning that no animation will occur.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>transition-duration: time;</code></pre>
+<p><span class="hilight">time</span> - Default value is 0s. Specifies how many seconds or milliseconds a transition effect takes to complete.</p>
+<style>
+.livedemo2 {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: width;
+  transition-duration: 2s;
+}
+
+.livedemo2:hover {
+  width: 100%;
+}
+</style>
+<div class="livedemo2">Hoover me! transition-duration: 2s;</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  transition-duration: 2s;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=transition-duration" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>transition-property</h2>
+<p>The <span class="hilight">transition-property</span> property sets the CSS properties to which a transition effect should be applied.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>transition-property: none|all|property;</code></pre>
+<ul>
+<li><span class="hilight">none</span> - No property will get a transition effect.</li>
+<li><span class="hilight">all</span> - This is default value. All properties will get a transition effect.</li>
+<li><span class="hilight">property</span> - Sets a comma separated list of CSS property names the transition effect is for.</li>
+</ul>
+<style>
+.livedemo3 {
+width: 100px;
+height: 100px;
+background: red;
+transition-property: width;
+transition-duration: 2s;
+}
+.livedemo3:hover {
+  width: 100%;
+}
+</style>
+<div class="livedemo3">Hoover me! transition-property: width;</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  transition-property: width;
+  transition-duration: 2s;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=transition-property" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>transition-timing-function</h2>
+<p>The <span class="hilight">transition-timing-function</span> property sets how intermediate values are calculated for CSS properties being affected by a transition effect.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>transition-timing-function: linear|ease|ease-in|ease-out|ease-in-out|step-start|step-end|steps(int,start|end)|cubic-bezier(n,n,n,n);</code></pre>
+<ul>
+<li><span class="hilight">linear</span> - Specifies a transition effect with the same speed from start to end.</li>
+<li><span class="hilight">ease</span> - This is default value. Specifies a transition effect with a slow start, then fast, then end slowly.</li>
+<li><span class="hilight">ease-in</span> - Specifies a transition effect with a slow start.</li>
+<li><span class="hilight">ease-out</span> - Specifies a transition effect with a slow end.</li>
+<li><span class="hilight">ease-in-out</span> - Specifies a transition effect with a slow start and end.</li>
+<li><span class="hilight">step-start</span> - Equivalent to steps(1, start).</li>
+<li><span class="hilight">step-end</span> - Equivalent to steps(1, end).</li>
+<li><span class="hilight">steps(int,start|end)</span> - Displays the transition along n stops along the transition, displaying each stop for equal lengths of time.</li>
+<li><span class="hilight">cubic-bezier(n,n,n,n)</span> - Sets values in the cubic-bezier function. Possible values are numeric values from 0 to 1.</li>
+</ul>
+<style>
+.livedemo4 {
+width: 100px;
+height: 100px;
+background: red;
+transition-property: width;
+transition-duration: 2s;
+transition-timing-function: ease-in-out;
+}
+.livedemo4:hover {
+  width: 100%;
+}
+</style>
+<div class="livedemo4">Hoover me! transition-timing-function: ease-in-out;</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  transition: width 2s;
+  transition-timing-function: ease-in-out;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=transition-timing-function" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>transition</h2>
+<p>The <span class="hilight">transition</span> property is a shorthand property for:</p>
+<ul>
+<li><a href="transition-property.html" >transition-property</a></li>
+<li><a href="transition-duration.html" >transition-duration</a></li>
+<li><a href="transition-timing-function.html" >transition-timing-function</a></li>
+<li><a href="transition-delay.html" >transition-delay</a></li>
+</ul>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>transition: transition-property transition-duration transition-timing-function transition-delay;</code></pre>
+<ul>
+<li><a href="transition-property.html" >transition-property</a> - Default value is <span class="hilight">all</span>. Specifies the name of the CSS property the transition effect is for.</li>
+<li><a href="transition-duration.html" >transition-duration</a> - Default value is <span class="hilight">0s</span>. Specifies how many seconds or milliseconds the transition effect takes to complete.</li>
+<li><a href="transition-timing-function.html" >transition-timing-function</a> - Default value is <span class="hilight">ease</span>. Specifies the speed curve of the transition effect.</li>
+<li><a href="transition-delay.html" >transition-delay</a> - default value is <span class="hilight">0s</span>. Specifies when the transition effect will start.</li>
+</ul>
+<style>
+.livedemo {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: width 2s ease-in-out 2s;
+}
+.livedemo:hover {
+  width: 100%;
+}
+</style>
+<div class="livedemo">Hoover me!</div><br>
+<p>This example will show longhand transition properties:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  transition-property: width
+  transition-duration: 2s
+  transition-timing-function: ease-in-out
+  transition-delay: 2s
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-transitions-long" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The following example show how to set all transition properties using shorthand property:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  transition: width 2s ease-in-out 2s;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-transitions" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<ul>
+<li>transition-property: width</li>
+<li>transition-duration: 2s</li>
+<li>transition-timing-function: ease-in-out</li>
+<li>transition-delay: 2s</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Multiple Animated Properties</h2>
+<p>The following element combines transitions for: border, width, height, background-color, transform. Hover over the red div element to see these properties animated.</p>
+<style type="text/css">
+.livedemomultiple {
+  border: 1px solid;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: border 5s, width 2s, height 2s, background-color 2s, transform 2s;
+
+}
+.livedemomultiple:hover {
+  border: 10px solid;
+  background-color: #0069FF;
+  width: 200px;
+  height: 200px;
+  transform: rotate(180deg);
+}
+</style>
+<div class="livedemomultiple">Hover me!</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  border: 1px solid;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: border 5s, width 2s, height 2s, background-color 2s, transform 2s;
+}
+
+div:hover {
+  border: 10px solid;
+  background-color: #0069FF;
+  width: 200px;
+  height: 200px;
+  transform: rotate(180deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-transitions-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Transition Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="transition.html">transition</a></td>
+<td>A shorthand property for all the transition-* properties.</td>
+</tr>
+<tr>
+<td><a href="transition-delay.html">transition-delay</a></td>
+<td>Specifies the duration to wait before starting a property's transition effect when its value changes.</td>
+</tr>
+<tr>
+<td><a href="transition-duration.html">transition-duration</a></td>
+<td>Sets the length of time a transition animation should take to complete.</td>
+</tr>
+<tr>
+<td><a href="transition-property.html">transition-property</a></td>
+<td>Sets the CSS properties to which a transition effect should be applied.</td>
+</tr>
+<tr>
+<td><a href="transition-timing-function.html">transition-timing-function</a></td>
+<td>Sets how intermediate values are calculated for CSS properties being affected by a transition effect.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-3d-transforms.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-animations.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

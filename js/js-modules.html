@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Modules - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Modules</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-classes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-json.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript may contain many lines of code. Instead of putting everything in a single file, you can use modules to separate codes in separate files as per their functionality.</p>
+<p>JavaScript modules allow you to break up your code into separate files.</p>
+<p>This makes your code organized and easier to maintain.</p>
+<p>Module is a file that contains code to perform a specific task. A module may contain variables, functions, classes etc.</p>
+<p>JavaScript modules rely on the <span class="hilight">import</span> and <span class="hilight">export</span> statements.</p>
+
+<br><hr><br>
+
+<h2>Exporting and Importing Modules</h2>
+<p>First lets create <span class="hilight">user.js</span> file.</p>
+<p>You can export modules individually:</p>
+<pre class="language-javascript"><code>export const name = "John";
+export const age = 24;</code></pre>
+<p>You can also export modules all at once at the bottom:</p>
+<pre class="language-javascript"><code>const name = "John";
+const age = 24;
+
+export {name, age};</code></pre>
+<p>Now you can import module from above creted file:</p>
+<pre class="language-javascript"><code>import {name, age} from "./user.js";</code></pre>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Default Export</h2>
+<p>You can also perform default export of the module.</p>
+<p>In the file user-default.js:</p>
+<pre class="language-javascript"><code>const user = () => {
+  const name = "John";
+  const age = 24;
+  return name + " " + age ;
+};
+
+export default user;</code></pre>
+<p>You can directly use the default export without enclosing curly brackets <span class="hilight">{}</span>.</p>
+<p class="note"><b>Note:</b> You can only have one default export in a file.</p>
+
+<br><hr><br>
+
+<p>Import from named exports from the file <a href="user.js" target="_blank" class="hilight">user.js</a>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import { name, age } from "./user.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>Import a default export from the file <a href="user-default.js" target="_blank" class="hilight">user-default.js</a>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import user from "./user-default.js";</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-modules-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>Modules only work with the HTTP(s) protocol.</p>
+<p>A web-page opened via the <span class="hilight">file://</span> protocol cannot use <span class="hilight">import</span> / <span class="hilight">export</span>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-classes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-json.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

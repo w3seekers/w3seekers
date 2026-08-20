@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example:focus { ',
+'  background-color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :focus Selector</h1>',
+'',
+'<h2>Custom (:focus)</h2>',
+'<input class="example">',
+'',
+'<h2>Default</h2>',
+'<input>',
+'',
+'</body>',
+'</html>'
+].join('\n');

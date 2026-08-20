@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Object</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const obj = Object.freeze({ x: 2, y: 3, z: 5 });',
+'',
+'obj.x = 10',
+'',
+'document.getElementById("demo").innerHTML = obj.x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

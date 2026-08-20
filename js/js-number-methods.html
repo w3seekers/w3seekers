@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Number Methods and Properties - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Number Methods and Properties</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-numbers.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-arrays.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript treats primitive values as objects when executing methods and properties.</p>
+
+<br><hr><br>
+
+<h2>The isNaN() Method</h2>
+<p>The JavaScript built-in function <span class="hilight">isNaN()</span> can be used to find if a value is a number.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 10;
+let y = "Hello";
+let z = x - y;
+
+isNaN(z);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-isnan" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The isFinite() Method</h2>
+<p>The <span class="hilight">isFinite()</span> method returns <span class="hilight">true</span> if argument value is finite otherwise returns <span class="hilight">false</span> if the argument is Infinity or NaN:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>isFinite(1 / 0);  // Returns false
+isFinite(1 / 1);  // Returns true
+isFinite(NaN);  // Returns false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-isfinite" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The toString() Method</h2>
+<p>The <span class="hilight">toString()</span> method returns a number as a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2;
+let y = x.toString();
+
+typeof y;  // Result: string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-tostring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The toExponential() Method</h2>
+<p>The <span class="hilight">toExponential()</span> returns a string, with a number rounded and written using exponential notation.</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>toExponential(fractionDigits)</code></pre>
+<p><span class="hilight">fractionDigits</span> - (optional) defines the number of characters behind the decimal point.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2.22;
+let y = x.toExponential();
+
+y;  // Result: 2.22e+0</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-toexponential" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The toFixed() Method</h2>
+<p>The <span class="hilight">toFixed()</span> returns a string, with the number written with a specified number of decimals, this method is perfect for working with money:</p>
+<h3 class="hilight">Syntax:</h3>
+<pre class="language-javascript"><code>toFixed(digits)</code></pre>
+<p><span class="hilight">digits</span> - (optional) defines floating number size.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2.22;
+let y = x.toFixed(1);
+
+y;  // Result: 2.2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-tofixed" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The toPrecision() Method</h2>
+<p>The <span class="hilight">toPrecision()</span> method returns a string, with a number written with a specified length.</p>
+<pre class="language-javascript"><code>toPrecision(digits)</code></pre>
+<p><span class="hilight">digits</span> - (optional) defines number size.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 2.22;
+let y = x.toPrecision(4);
+
+y;  // Result: 2.220</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The valueOf() Method</h2>
+<p>The <span class="hilight">valueOf()</span> returns a number as a number.</p>
+<p>In JavaScript, a number can be a primitive value (typeof = number) or an object (typeof = object).</p>
+<p>This method is used internally in JavaScript to convert Number objects to primitive values.</p>
+<p>This method has no reason to use it in your code.</p>
+<p><b>Note:</b> All JavaScript data types have a <span class="hilight">valueOf()</span> and a <span class="hilight">toString()</span> method.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 22;
+let y = x.valueOf();
+ 
+typeof y;  // Result: string</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-valueof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Converting Variables to Numbers</h2>
+<p>There are 3 JavaScript methods used to to convert variables to numbers:</p>
+<ul>
+<li>The <span class="hilight">Number()</span> method</li>
+<li>The <span class="hilight">parseInt()</span> method</li>
+<li>The <span class="hilight">parseFloat()</span> method</li>
+</ul>
+
+<br><hr><br>
+
+<h2>The Number() method</h2>
+<p>The <span class="hilight">Number()</span> method returns a number, converted from its argument:</p>
+<p>If the number cannot be converted it will return <span class="hilight">NaN</span> (Not a Number).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Number(true);
+Number(false);
+Number("2");
+Number(" 2");
+Number("2 ");
+Number("2.22");
+Number("2,22");
+Number("2 2");
+Number("John");
+Number("John Doe");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-number" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can can also convert a date to a number:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Number(new Date("2022-01-01"));
+
+// Result will be in milliseconds: 1640995200000</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-number-date" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The parseInt() Method</h2>
+<p>The <span class="hilight">parseInt()</span> method parses a string and returns a whole number.</p>
+<p>Spaces are allowed and only the first number is returned.</p>
+<p><b>Note:</b> If the number cannot be converted, NaN (Not a Number) is returned.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>parseInt("-2");
+parseInt("-2.22");
+parseInt("2");
+parseInt("2.22");
+parseInt("2 5 10");
+parseInt("2 years");
+parseInt("years 2");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-parseint" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The parseFloat() Method</h2>
+<p>The <span class="hilight">parseFloat()</span> parses a string and returns a number.</p>
+<p>Spaces are allowed and only the first number is returned.</p>
+<p><b>Note:</b> If the number cannot be converted, NaN (Not a Number) is returned.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>parseFloat("-2");
+parseFloat("-2.22");
+parseFloat("2");
+parseFloat("2.22");
+parseFloat("2 5 10");
+parseFloat("2 years");
+parseFloat("years 2");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-parsefloat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Number.isInteger()</h2>
+<p>The <span class="hilight">Number.isInteger()</span> method returns <span class="hilight">true</span> if the argument is an integer otherwise returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Number.isInteger(2);  // Returns true
+Number.isInteger(2.5);  // Returns false
+Number.isInteger(2.0);  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-isinteger" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Number.isSafeInteger()</h2>
+<p>The <span class="hilight">Number.isSafeInteger()</span> method returns <span class="hilight">true</span> if the argument is a safe integer otherwise returns <span class="hilight">false</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>Number.isSafeInteger(2);  // Returns true
+Number.isSafeInteger(2.5);  // Returns false
+Number.isSafeInteger(2.0);  // Returns true
+Number.isSafeInteger(12345678901234567890);  // Returns false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-issafeinteger" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>JavaScript Numbers Properties</h2>
+
+<h2>The MIN_VALUE Property</h2>
+<p>The <span class="hilight">MIN_VALUE</span> property returns the lowest possible number in JavaScript:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.MIN_VALUE;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-min-value" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The MAX_VALUE Property</h2>
+<p>The <span class="hilight">MAX_VALUE</span> property returns the largest possible number in JavaScript:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.MAX_VALUE;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-max-value" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The EPSILON Property</h2>
+<p>The <span class="hilight">EPSILON</span> property returns the smallest interval between two representable numbers:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.EPSILON;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-epsilon" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The MAX_SAFE_INTEGER Property</h2>
+<p>The <span class="hilight">MAX_SAFE_INTEGER</span> property returns the maximum safe integer:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.MAX_SAFE_INTEGER;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-max-safe-integer" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The MIN_SAFE_INTEGER Property</h2>
+<p>The <span class="hilight">MIN_SAFE_INTEGER</span> returns the minimum safe integer:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.MIN_SAFE_INTEGER;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-min-safe-integer" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The NEGATIVE_INFINITY Property</h2>
+<p>The <span class="hilight">NEGATIVE_INFINITY</span> property represents negative infinity:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.NEGATIVE_INFINITY;  // Result: -Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-negative-infinity" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = -1 / 0;  // Result: -Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-negative-infinity-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The POSITIVE_INFINITY Property</h2>
+<p>The <span class="hilight">POSITIVE_INFINITY</span> property represents positive infinity:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.POSITIVE_INFINITY;  // Result: Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-positive-infinity" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = 1 / 0;  // Result: Infinity</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-positive-infinity-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The NaN Property</h2>
+<p>The <span class="hilight">NaN</span> property represents &#39;Not-a-Number&#39; value:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.NaN;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-nan" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can check by using <span class="hilight">isNaN()</span> Method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Number.NaN;
+
+isNaN(x);  // Result: true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-number-methods-nan-isnan" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Number Methods</h2>
+<p>The following are list of built-in number methods in JavaScript:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>isNaN()</td>
+<td>Determines whether the passed value is NaN.</td>
+</tr>
+<tr>
+<td>isFinite()</td>
+<td>Determines whether the passed value is a finite number.</td>
+</tr>
+<tr>
+<td>isInteger()</td>
+<td>Determines whether the passed value is an integer.</td>
+</tr>
+<tr>
+<td>isSafeInteger()</td>
+<td>Determines whether the passed value is a safe integer.</td>
+</tr>
+<tr>
+<td>parseFloat(string)</td>
+<td>Converts the numeric floating string to floating-point number.</td>
+</tr>
+<tr>
+<td>parseInt(string, [radix])</td>
+<td>Converts the numeric string to integer.</td>
+</tr>
+<tr>
+<td>toExponential(fractionDigits)</td>
+<td>Returns a string value for a number in exponential notation.</td>
+</tr>
+<tr>
+<td>toFixed(digits)</td>
+<td>Returns a string value for a number in fixed-point notation.</td>
+</tr>
+<tr>
+<td>toPrecision()</td>
+<td>Returns a string value for a number to a specified precision.</td>
+</tr>
+<tr>
+<td>toString([radix])</td>
+<td>Returns a string value in a specified radix(base).</td>
+</tr>
+<tr>
+<td>valueof()</td>
+<td>Returns the numbers value.</td>
+</tr>
+<tr>
+<td>toLocaleString()</td>
+<td>Returns a string with a language sensitive representation of a number.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Number Properties</h2>
+<p>The following are list of Number properties in JavaScript:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EPSILON</td>
+<td>Returns the smallest interval between two representable numbers</td>
+</tr>
+<tr>
+<td>MAX_SAFE_INTEGER</td>
+<td>Returns the maximum safe integer</td>
+</tr>
+<tr>
+<td>MAX_VALUE</td>
+<td>Returns the largest possible value</td>
+</tr>
+<tr>
+<td>MIN_SAFE_INTEGER</td>
+<td>Returns the minimum safe integer</td>
+</tr>
+<tr>
+<td>MIN_VALUE</td>
+<td>Returns the smallest possible value</td>
+</tr>
+<tr>
+<td>NaN</td>
+<td>Represents &#39;Not-a-Number&#39; value</td>
+</tr>
+<tr>
+<td>NEGATIVE_INFINITY</td>
+<td>Represents negative infinity</td>
+</tr>
+<tr>
+<td>POSITIVE_INFINITY</td>
+<td>Represents positive infinity</td>
+</tr>
+<!--tr>
+<td>prototype</td>
+<td>Allows the addition of properties to Number objects</td>
+</tr-->
+</tbody>
+</table>
+</div>
+
+
+<div class="btn-container">
+	<a class="btn left" href="js-numbers.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-arrays.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

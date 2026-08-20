@@ -1,0 +1,2116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Reference</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Reference</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="css-grid-spacing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-selectors.html">Next &#10095;</a>
+</div><br>
+
+<p>The table below lists of all CSS reference:</p>
+
+<style type="text/css">
+.order-table td:nth-child(4) span{display: none;}
+
+.table-filter {
+padding: 8px;
+background: #ddd;
+}
+.table-filter input {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: calc(100% - 108px);
+font-family: monaco
+}
+
+.table-filter select {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: 100px;
+text-align: right;
+
+}
+
+.html5dep {
+color: #C7254E;
+}
+</style>
+
+
+<div class="table-filter">
+<input type="search" class="light-table-filter" data-table="order-table" placeholder="Filter" />
+
+<select type="search" class="select-table-filter" data-table="order-table">
+<option value="">All</option>
+<option value="Alphabet-@">@</option>
+<option value="Alphabet-A">A</option>
+<option value="Alphabet-B">B</option>
+<option value="Alphabet-C">C</option>
+<option value="Alphabet-D">D</option>
+<option value="Alphabet-E">E</option>
+<option value="Alphabet-F">F</option>
+<option value="Alphabet-G">G</option>
+<option value="Alphabet-H">H</option>
+<option value="Alphabet-I">I</option>
+<option value="Alphabet-J">J</option>
+<option value="Alphabet-K">K</option>
+<option value="Alphabet-L">L</option>
+<option value="Alphabet-M">M</option>
+<option value="Alphabet-N">N</option>
+<option value="Alphabet-O">O</option>
+<option value="Alphabet-P">P</option>
+<option value="Alphabet-Q">Q</option>
+<option value="Alphabet-R">R</option>
+<option value="Alphabet-S">S</option>
+<option value="Alphabet-T">T</option>
+<option value="Alphabet-U">U</option>
+<option value="Alphabet-V">V</option>
+<option value="Alphabet-W">W</option>
+<option value="Alphabet-X">X</option>
+<option value="Alphabet-Y">Y</option>
+<option value="Alphabet-Z">Z</option>
+</select>
+</div>
+
+<div class="overflow">
+<table class="order-table">
+<thead>
+<tr>
+<th style="display: none">Alphabetical Order</th>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="custom-properties.html">--* (Custom Property)</a></td>
+<td>Specifies a value that can be used in other declarations using the var() function.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="important.html">! (Important)</a></td>
+<td>Specifies that a style takes precedence over any different, conflicting styles.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-charset.html">@charset</a></td>
+<td>Specifies the character encoding used in the style sheet.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-counter-style.html">@counter-style</a></td>
+<td>Define counter styles that are not part of the predefined set of styles.</a>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-font-face.html">@font-face</a></td>
+<td>Used to associate a font name to be used in a style sheet with some downloadable font.</td>
+</tr>
+<!--tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-font-feature-values.html">@font-feature-values</td>
+<td>Allows authors to use a common name in font-variant-alternate for feature activated differently in OpenType.</td>
+</tr-->
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-import.html">@import</a></td>
+<td>Define style rules for multiple media types in a single embedded style sheet.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-keyframes.html">@keyframes</a></td>
+<td>Specifies the animation code.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-layer.html">@layer</a></td>
+<td>Used to declare a cascade layer and can also be used to define the order of precedence in case of multiple cascade layers.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-media.html">@media</a></td>
+<td>Define style rules for multiple media types in a single embedded style sheet.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-namespace.html">@namespace</a></td>
+<td>Defines XML namespaces to be used in a CSS style sheet.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-page.html">@page</a></td>
+<td>Used to modify some CSS properties when printing a document.</a>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-supports.html">@supports</a></td>
+<td>Specify CSS declarations that depend on a browser's support for CSS features.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-@</td>
+<td><a href="at-viewport.html">@viewport</a></td>
+<td>Configure the viewport through which the document is viewed.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="accent-color.html">accent-color</a></td>
+<td>Specifies the accent color for user-interface controls generated by some elements.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="align-content.html">align-content</a></td>
+<td>Sets the distribution of space between and around content items along a flexbox's cross-axis or a grid's block axis.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="align-items.html">align-items</a></td>
+<td>Sets the align-self value on all direct children as a group.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="align-self.html">align-self</a></td>
+<td>Specifies the default alignment for items within the flex container.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="all.html">all</a></td>
+<td>Resets all of an element's properties except unicode-bidi, direction, and CSS Custom Properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation.html">animation</a></td>
+<td>A shorthand property for all the animation-* properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-delay.html">animation-delay</a></td>
+<td>Define a delay before an animation starts.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-direction.html">animation-direction</a></td>
+<td>Sets whether an animation should play forward, backward, or alternate back and forth between playing the sequence forward and backward.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-duration.html">animation-duration</a></td>
+<td>Define the time it takes one iteration of an animation to play.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-fill-mode.html">animation-fill-mode</a></td>
+<td>Sets how a CSS animation applies styles to its target before and after its execution.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-iteration-count.html">animation-iteration-count</a></td>
+<td>Define the number of times an animation should play.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-name.html">animation-name</a></td>
+<td>Define the animations that should be run.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-play-state.html">animation-play-state</a></td>
+<td>Sets whether an animation is running or paused.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="animation-timing-function.html">animation-timing-function</a></td>
+<td>Sets how an animation progresses through the duration of each cycle.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-A</td>
+<td><a href="aspect-ratio.html">aspect-ratio</a></td>
+<td>Sets a preferred aspect ratio for the box, which will be used in the calculation of auto sizes and some other layout functions.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="backdrop-filter.html">backdrop-filter</a></td>
+<td>Defines a graphical effect to the area behind an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="backface-visibility.html">backface-visibility</a></td>
+<td>Sets whether or not the back face of an element should be visible when facing the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background.html">background</a></td>
+<td>A shorthand property for all the background-* properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-attachment.html">background-attachment</a></td>
+<td>Sets whether a background image's position is fixed within the viewport, or scrolls with its containing block.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-blend-mode.html">background-blend-mode</a></td>
+<td>Sets how an element's background images should blend with each other and with the element's background color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-clip.html">background-clip</a></td>
+<td>Sets whether an element's background extends underneath its border box, padding box, or content box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-color.html">background-color</a></td>
+<td>Sets an element’s background color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-image.html">background-image</a></td>
+<td>Specifies one or more background images for an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-origin.html">background-origin</a></td>
+<td>Sets the background's origin: from the border start, inside the border, or inside the padding.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-position.html">background-position</a></td>
+<td>Sets the initial position for each background image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-position-x.html">background-position-x</a></td>
+<td>Specifies the initial horizontal position for each background image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-position-y.html">background-position-y</a></td>
+<td>Specifies the initial vertical position for each background image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-repeat.html">background-repeat</a></td>
+<td>Sets how background images are repeated.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="background-size.html">background-size</a></td>
+<td>Sets the size of the element's background image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="block-size.html">block-size</a></td>
+<td>Specifies the horizontal or vertical size of an element's block, depending on its writing mode.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border.html">border</a></td>
+<td>Defines in a shorthand form the border-color, border-style and border-width for all four sides of an element’s border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block.html">border-block</a></td>
+<td>Shorthand property for setting the individual logical block border property</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-color.html">border-block-color</a></td>
+<td>Defines the color of the logical block borders of an element, which maps to a physical border color depending on the element's writing mode, directionality, and text orientation.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-end.html">border-block-end</a></td>
+<td>Shorthand property for setting the individual logical block-end border property values in a single place in the style sheet.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-end-color.html">border-block-end-color</a></td>
+<td>Specifies the color of the logical block-end border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-end-style.html">border-block-end-style</a></td>
+<td>Specifies the style of the logical block end borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-end-width.html">border-block-end-width</a></td>
+<td>Specifies the width of the logical block end borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-start.html">border-block-start</a></td>
+<td>Shorthand property for setting the individual logical block-start border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-start-color.html">border-block-start-color</a></td>
+<td>Specifies the color of the logical block-start border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-start-style.html">border-block-start-style</a></td>
+<td>Specifies the style of the logical block start borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-start-width.html">border-block-start-width</a></td>
+<td>Specifies the width of the logical block start borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-style.html">border-block-style</a></td>
+<td>Specifies the style of the logical block borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-block-width.html">border-block-width</a></td>
+<td>Specifies the width of the logical block borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-bottom.html">border-bottom</a></td>
+<td>A shorthand property for border-bottom-width, border-bottom-style and border-bottom-color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-bottom-color.html">border-bottom-color</a></td>
+<td>Defines the color of an element’s bottom border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-bottom-left-radius.html">border-bottom-left-radius</a></td>
+<td>Defines the radius of the border of the bottom-left corner.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-bottom-right-radius.html">border-bottom-right-radius</a></td>
+<td>Defines the radius of the border of the bottom-right corner.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-bottom-style.html">border-bottom-style</a></td>
+<td>Sets the line style of an element's bottom border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-bottom-width.html">border-bottom-width</a></td>
+<td>Sets the width of the bottom border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-collapse.html">border-collapse</a></td>
+<td>sets whether cells inside a <a href="/html/table.html" class="hilight">&lt;table&gt;</a> have shared or separate borders.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-color.html">border-color</a></td>
+<td>A shorthand property for setting the individual border color properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-image.html">border-image</a></td>
+<td>Sets the distance by which an element's border image is set out from its border box.</td>
+</tr>
+
+
+
+
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline.html">border-inline</a></td>
+<td>Shorthand property for setting the individual logical inline border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-color.html">border-inline-color</a></td>
+<td>Defines the color of the logical inline borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-end.html">border-inline-end</a></td>
+<td>Shorthand property for setting the individual logical inline-end border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-end-color.html">border-inline-end-color</a></td>
+<td>Specifies the color of the logical inline-end border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-end-style.html">border-inline-end-style</a></td>
+<td>Specifies the style of the logical inline end borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-end-width.html">border-inline-end-width</a></td>
+<td>Specifies the width of the logical inline end borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-start.html">border-inline-start</a></td>
+<td>Shorthand property for setting the individual logical inline-start border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-start-color.html">border-inline-start-color</a></td>
+<td>Specifies the color of the logical inline-start border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-start-style.html">border-inline-start-style</a></td>
+<td>Specifies the style of the logical inline start borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-start-width.html">border-inline-start-width</a></td>
+<td>Specifies the width of the logical inline start borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-style.html">border-inline-style</a></td>
+<td>Specifies the style of the logical inline borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-inline-width.html">border-inline-width</a></td>
+<td>Specifies the width of the logical inline borders of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-image-outset.html">border-image-outset</a></td>
+<td>Sets the distance by which an element's border image is set out from its border box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-image-repeat.html">border-image-repeat</a></td>
+<td>Defines how the edge regions of a source image are adjusted to fit the dimensions of an element's border image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-image-slice.html">border-image-slice</a></td>
+<td>Divides the image specified by border-image-source into regions.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-image-source.html">border-image-source</a></td>
+<td>Sets the source image used to create an element's border image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-image-width.html">border-image-width</a></td>
+<td>Specifies the width of an element's border image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-left.html">border-left</a></td>
+<td>A shorthand property for all the border-left-* properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-left-color.html">border-left-color</a></td>
+<td>Defines the color of an element’s left border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-left-style.html">border-left-style</a></td>
+<td>Defines the style for the left border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-left-width.html">border-left-width</a></td>
+<td>sets the width of an element’s left border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-radius.html">border-radius</a></td>
+<td>A shorthand property for the four border-*-radius properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-right.html">border-right</a></td>
+<td>A shorthand property for all the border-right-* properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-right-color.html">border-right-color</a></td>
+<td>Defines the color of an element’s right border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-right-style.html">border-right-style</a></td>
+<td>Defines the style for the right border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-right-width.html">border-right-width</a></td>
+<td>Sets the width of an element’s right border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-spacing.html">border-spacing</a></td>
+<td>Defines the space between cells in a table.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-start-end-radius.html">border-start-end-radius</a></td>
+<td>Specifies a logical border radius on an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-start-start-radius.html">border-start-start-radius</a></td>
+<td>Specifies a logical border radius on an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-style.html">border-style</a></td>
+<td>Defines the visual style of up to four different sides of a border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-top.html">border-top</a></td>
+<td>A shorthand property for border-top-width, border-top-style and border-top-color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-top-color.html">border-top-color</a></td>
+<td>Defines the color of an element’s top border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-top-left-radius.html">border-top-left-radius</a></td>
+<td>Defines the radius of the border of the top-left corner.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-top-right-radius.html">border-top-right-radius</a></td>
+<td>Defines the radius of the border of the top-right corner.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-top-style.html">border-top-style</a></td>
+<td>Sets the line style of an element's top border.</a>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-top-width.html">border-top-width</a></td>
+<td>Sets the width of the top border of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="border-width.html">border-width</a></td>
+<td>Sets the width of an element’s complete border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="bottom.html">bottom</a></td>
+<td>Sets the elements position, from the bottom of its parent element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="box-decoration-break.html">box-decoration-break</a></td>
+<td>Specifies how an element's fragments should be rendered when broken across multiple lines, columns, or pages.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="box-shadow.html">box-shadow</a></td>
+<td>Adds shadow effects around an element's frame.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="box-sizing.html">box-sizing</a></td>
+<td>Sets how the total width and height of an element is calculated.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="break-after.html">break-after</a></td>
+<td>Sets how page, column, or region breaks should behave after a generated box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="break-before.html">break-before</a></td>
+<td>Sets how page, column, or region breaks should behave before a generated box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-B</td>
+<td><a href="break-inside.html">break-inside</a></td>
+<td>Sets how page, column, or region breaks should behave inside a generated box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="caption-side.html">caption-side</a></td>
+<td>Specifies the position of a caption element within a <a href="/html/table.html" class="hilight">&lt;table&gt;</a> tag.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="caret-color.html">caret-color</a></td>
+<td>Sets the color of the insertion caret, the visible marker where the next character typed will be inserted.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="clear.html">clear</a></td>
+<td>Specifies the placement of an element in relation to floating objects.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="clip.html">clip</a></td>
+<td>Sets the coordinates of the clipping shape that exposes or hides the content of absolutely positioned elements.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="color.html">color</a></td>
+<td>Sets the foreground color of an element’s text content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="color-scheme.html">color-scheme</a></td>
+<td>Indicate which color schemes it can comfortably be rendered in</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-count.html">column-count</a></td>
+<td>Defines the number of columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-fill.html">column-fill</a></td>
+<td>Specifies how to fill columns, balanced or not.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-gap.html">column-gap</a></td>
+<td>Defines the gap between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-rule.html">column-rule</a></td>
+<td>A shorthand property for all the column-rule-* properties</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-rule-color.html">column-rule-color</a></td>
+<td>Defines the color of any rules between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-rule-style.html">column-rule-style</a></td>
+<td>Defines the style of the divider rule between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-rule-width.html">column-rule-width</a></td>
+<td>Defines the width of a rule between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-span.html">column-span</a></td>
+<td>Specifies how many columns an element should span across.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="column-width.html">column-width</a></td>
+<td>Defines the width of each column in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="columns.html">columns</a></td>
+<td>A shorthand property for column-width and column-count.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="contain.html">contain</a></td>
+<td>Specifies that an element and its contents are, as much as possible, independent from the rest of the document tree.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="contain-intrinsic-block-size.html">contain-intrinsic-block-size</a></td>
+<td>Defines the block size of an element that a browser can use for layout when the element is subject to size containment.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="contain-intrinsic-height.html">contain-intrinsic-height</a></td>
+<td>Sets the height of an element that a browser can use for layout when the element is subject to size containment.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="contain-intrinsic-inline-size.html">contain-intrinsic-inline-size</a></td>
+<td>Defines the inline-size of an element that a browser can use for layout when the element is subject to size containment.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="contain-intrinsic-size.html">contain-intrinsic-size</a></td>
+<td>Sets the size of an element that a browser will use for layout when the element is subject to size containment.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="contain-intrinsic-width.html">contain-intrinsic-width</a></td>
+<td>Sets the width of an element that a browser will use for layout when the element is subject to size containment.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="content.html">content</a></td>
+<td>Used with the :before and :after pseudo-elements, to insert generated content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="content-visibility.html">content-visibility</a></td>
+<td>Controls whether or not an element renders its contents at all.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="counter-increment.html">counter-increment</a></td>
+<td>Increases or decreases the value of a CSS counter by a given value.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="counter-reset.html">counter-reset</a></td>
+<td>Resets a CSS counter to a given value.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="counter-set.html">counter-set</a></td>
+<td>Sets a CSS counter to a given value.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="cursor.html">cursor</a></td>
+<td>Sets the mouse cursor, if any, to show when the mouse pointer is over an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-D</td>
+<td><a href="direction.html">direction</a></td>
+<td>Specifies the text direction/writing direction.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-D</td>
+<td><a href="display.html">display</a></td>
+<td>Specifies an element’s display type and can override an element’s defined presentation.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-E</td>
+<td><a href="empty-cells.html">empty-cells</a></td>
+<td>sets whether borders and backgrounds appear around <a href="/html/table.html" class="hilight">&lt;table&gt;</a> cells that have no visible content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="fallback.html">fallback</a></td>
+<td>Specify a counter style to fall back to if the current counter style cannot create a marker representation for a particular counter value.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="filter.html">filter</a></td>
+<td>Defines effects on an element before the element is displayed.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex.html">flex</a></td>
+<td>Sets how a flex item will grow or shrink to fit the space available in its flex container.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex-basis.html">flex-basis</a></td>
+<td>Sets the initial main size of a flex item.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex-direction.html">flex-direction</a></td>
+<td>Sets how flex items are placed in the flex container defining the main axis and the direction (normal or reversed).</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex-flow.html">flex-flow</a></td>
+<td>A shorthand property for the flex-direction and the flex-wrap properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex-grow.html">flex-grow</a></td>
+<td>Specifies the flex grow factor of a flex item's main size.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex-shrink.html">flex-shrink</a></td>
+<td>Sets the flex shrink factor of a flex item.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="flex-wrap.html">flex-wrap</a></td>
+<td>Sets whether flex items are forced onto one line or can wrap onto multiple lines.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="float.html">float</a></td>
+<td>Sets whether an element should float to the left, right, or not at all.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font.html">font</a></td>
+<td>A shorthand property for the font-style, font-variant, font-weight, font-size/line-height, and the font-family properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-family.html">font-family</a></td>
+<td>Sets the font face to be used for text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-feature-settings.html">font-feature-settings</a></td>
+<td>Controls advanced typographic features in OpenType fonts.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-kerning.html">font-kerning</a></td>
+<td>Controls the usage of the kerning information (how letters are spaced)</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-language-override.html">font-language-override</td>
+<td>Controls the use of language-specific glyphs in a typeface.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-optical-sizing.html">font-optical-sizing</a></td>
+<td>Sets whether text rendering is optimized for viewing at different sizes.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-size.html">font-size</a></td>
+<td>Sets the font size of text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-size-adjust.html">font-size-adjust</a></td>
+<td>Sets the size of lower-case letters relative to the current font size.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-stretch.html">font-stretch</a></td>
+<td>Selects a normal, condensed, or expanded face from a font family.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-style.html">font-style</a></td>
+<td>Sets the font style for text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-synthesis.html">font-synthesis</a></td>
+<td>Controls which missing typefaces, bold, italic, or small-caps, may be synthesized by the browser.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant.html">font-variant</a></td>
+<td>Sets a variation of the specified or default font family.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-alternates.html">font-variant-alternates</a></td>
+<td>Controls the usage of alternate glyphs.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-caps.html">font-variant-caps</a></td>
+<td>Controls the usage of alternate glyphs for capital letters.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-east-asian.html">font-variant-east-asian</a></td>
+<td>Controls the use of alternate glyphs for East Asian scripts, like Japanese and Chinese.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-emoji.html">font-variant-emoji</a></td>
+<td>Specifies the default presentation style for displaying emojis.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-ligatures.html">font-variant-ligatures</a></td>
+<td>Controls which ligatures and contextual forms are used in textual content of the elements it applies to.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-numeric.html">font-variant-numeric</a></td>
+<td>Controls the usage of alternate glyphs for numbers, fractions, and ordinal markers.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-variant-position.html">font-variant-position</a></td>
+<td>controls the use of alternate, smaller glyphs that are positioned as superscript or subscript.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="font-variation-settings.html">font-variation-settings</a></td>
+<td>Provides low-level control over variable font characteristics</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-F</td>
+<td><a href="font-weight.html">font-weight</a></td>
+<td>Sets the weight, or relative boldness, of text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-C</td>
+<td><a href="forced-color-adjust.html">forced-color-adjust</a></td>
+<td>Allows authors to opt certain elements out of forced colors mode.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="gap.html">gap</a></td>
+<td>A shorthand property for the row-gap and the column-gap properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid.html">grid</a></td>
+<td>A shorthand property for the grid-template-rows, grid-template-columns, grid-template-areas, grid-auto-rows, grid-auto-columns, and the grid-auto-flow properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-area.html">grid-area</a></td>
+<td>Specifies a grid item's size and location within a grid by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the edges of its grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-auto-columns.html">grid-auto-columns</a></td>
+<td>Specifies the size of an implicitly-created grid column track or pattern of tracks.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-auto-flow.html">grid-auto-flow</a></td>
+<td>Specifies how auto-placed items are inserted in the grid.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-auto-rows.html">grid-auto-rows</a></a></td>
+<td>Specifies the size of an implicitly-created grid row track or pattern of tracks.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-column.html">grid-column</a></td>
+<td>A shorthand property specifies a grid item's size and location within a grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start and inline-end edge of its grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-column-end.html">grid-column-end</a></td>
+<td>specifies a grid item's end position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the block-end edge of its grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-column-gap.html">grid-column-gap</a></td>
+<td>specifies the size of the gap between the columns in a grid layout.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-column-start.html">grid-column-start</a></td>
+<td>specifies a grid item's start position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement. This start position defines the block-start edge of the grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-gap.html">grid-gap</a></td>
+<td>A shorthand property specifies a grid item's size and location within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start and inline-end edge of its grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-row.html">grid-row</a></td>
+<td>A shorthand specifies the size of an implicitly-created grid row track or pattern of tracks.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-row-end.html">grid-row-end</a></td>
+<td>Specifies a grid item's end position within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-end edge of its grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-row-gap.html">grid-row-gap</a></td>
+<td>specifies the size of the gap between the rows in a grid layout.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-row-start.html">grid-row-start</a></td>
+<td>Specifies a grid item's start position within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start edge of its grid area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-template.html">grid-template</a></td>
+<td>A shorthand property for defining grid columns, rows, and areas.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-template-areas.html">grid-template-areas</a></td>
+<td>Specifies named grid areas, establishing the cells in the grid and assigning them names.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-template-columns.html">grid-template-columns</a></td>
+<td>Defines the line names and track sizing functions of the grid columns.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-G</td>
+<td><a href="grid-template-rows.html">grid-template-rows</a></td>
+<td>Defines the line names and track sizing functions of the grid rows.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-H</td>
+<td><a href="hanging-punctuation.html">hanging-punctuation</a></td>
+<td>Specifies whether a punctuation mark should hang at the start or end of a line of text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-H</td>
+<td><a href="height.html">height</a></td>
+<td>Sets the height of an element’s content region.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-H</td>
+<td><a href="hyphens.html">hyphens</a></td>
+<td>Specifies how words should be hyphenated when text wraps across multiple lines.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="image-orientation.html">image-orientation</a></td>
+<td>Specifies a layout-independent correction to the orientation of an image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="image-rendering.html">image-rendering</a></td>
+<td>Sets an image scaling algorithm.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inline-size.html">inline-size</a></td>
+<td>Defines the horizontal or vertical size of an element's block, depending on its writing mode.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset.html">inset</a></td>
+<td>Shorthand corresponds to the <a href="top.html" >top</a>, <a href="right.html" >right</a>, <a href="bottom.html" >bottom</a>, and/or <a href="left.html" >left</a> properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset-block.html">inset-block</a></td>
+<td>Defines the logical block start and end offsets of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset-block-end.html">inset-block-end</a></td>
+<td>Defines the logical block end offset of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset-block-start.html">inset-block-start</a></td>
+<td>Defines the logical block start offset of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset-inline.html">inset-inline</a></td>
+<td>Defines the logical start and end offsets of an element in the inline direction.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset-inline-end.html">inset-inline-end</a></td>
+<td>Defines the logical inline end inset of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="inset-inline-start.html">inset-inline-start</a></td>
+<td>Defines the logical inline start inset of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="isolation.html">isolation</a></td>
+<td>Determines whether an element must create a new stacking context.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-J</td>
+<td><a href="justify-content.html">justify-content</a></td>
+<td>Specifies the alignment between the items inside a flexible container when the items do not use all available space.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-J</td>
+<td><a href="justify-items.html">justify-items</a></td>
+<td>sets the way of justifying each box along the appropriate axis.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-J</td>
+<td><a href="justify-self.html">justify-self</a></td>
+<td>Sets the way a box is justified inside its alignment container along the appropriate axis.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="left.html">left</a></td>
+<td>Defines the x (horizontal) coordinate for a positioned element, relative to the left side of the containing element or browser window.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="letter-spacing.html">letter-spacing</a></td>
+<td>Sets the amount of spacing between letters.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="line-break.html">line-break</a></td>
+<td>Sets how to break lines of Chinese, Japanese, or Korean (CJK) text when working with punctuation and symbols.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="line-height.html">line-height</a></td>
+<td>Sets the height (leading) between lines of text in a block-level element such as a paragraph.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="list-style.html">list-style</a></td>
+<td>Sets all the properties for a list in one declaration.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="list-style-image.html">list-style-image</a></td>
+<td>Assigns a graphic image to a list item.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="list-style-position.html">list-style-position</a></td>
+<td>specifies whether the labels for an element’s list items are positioned inside or outside the “box” defined by the listed item.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-L</td>
+<td><a href="list-style-type.html">list-style-type</a></td>
+<td>Defines labels for a list of items.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin.html">margin</a></td>
+<td>Sets a consistent margin on all four sides of the affected element.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-block.html">margin-block</a></td>
+<td>Defines the logical block start and end margins of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-block-end.html">margin-block-end</a></td>
+<td>Defines the logical block end margin of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-block-start.html">margin-block-start</a></td>
+<td>Defines the logical block start margin of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-bottom.html">margin-bottom</a></td>
+<td>Sets an element’s bottom margin.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-inline.html">margin-inline</a></td>
+<td>Defines both the logical inline start and end margins of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-inline-end.html">margin-inline-end</a></td>
+<td>Defines the logical inline end margin of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-inline-start.html">margin-inline-start</a></td>
+<td>Defines the logical inline start margin of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-left.html">margin-left</a></td>
+<td>Sets an element’s left margin.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-right.html">margin-right</a></td>
+<td>Sets an element’s right margin.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="margin-top.html">margin-top</a></td>
+<td>Sets an element’s top margin.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask.html">mask</a></td>
+<td>Hides an element (partially or fully) by masking or clipping the image at specific points.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border.html">mask-border</a></td>
+<td>Create a mask along the edge of an element's border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border-mode.html">mask-border-mode</a></td>
+<td>Specifies the blending mode used in a mask-border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border-outset.html">mask-border-outset</a></td>
+<td>Specifies the distance by which an element's mask-border is set out from its border box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border-repeat.html">mask-border-repeat</a></td>
+<td>Sets how the edge regions of a source image are adjusted to fit the dimensions of an element's mask-border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border-slice.html">mask-border-slice</a></td>
+<td>Divides the image set by mask-border-source into regions.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border-source.html">mask-border-source</a></td>
+<td>Sets the source image used to create an element's mask-border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-border-width.html">mask-border-width</a></td>
+<td>Sets the width of an element's mask-border.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-clip.html">mask-clip</a></td>
+<td>Sets the mask area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-composite.html">mask-composite</a></td>
+<td>Represents a compositing operation used on the current mask layer with the mask layers below it.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-image.html">mask-image</a></td>
+<td>Sets the image that is used as mask layer for an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-mode.html">mask-mode</a></td>
+<td>Sets whether the mask reference defined by mask-image is treated as a luminance or alpha mask.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-origin.html">mask-origin</a></td>
+<td>Sets the origin of a mask.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-position.html">mask-position</a></td>
+<td>Sets the initial position, relative to the mask position layer set by mask-origin, for each defined mask image.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-repeat.html">mask-repeat</a></td>
+<td>Sets how mask images are repeated.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-size.html">mask-size</a></td>
+<td>Specifies the sizes of the mask images.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mask-type.html">mask-type</a></td>
+<td></td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-I</td>
+<td><a href="max-block-size.html">max-block-size</a></td>
+<td>Specifies the maximum size of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="max-height.html">max-height</a></td>
+<td>Defines the maximum height a region may expand to if it is relatively sized.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="max-inline-size.html">max-inline-size</a></td>
+<td>Defines the horizontal or vertical maximum size of an element's block.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="max-width.html">max-width</a></td>
+<td>Defines the maximum width a region may expand to if it is relatively sized.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="min-block-size.html">min-block-size</a></td>
+<td>Defines the minimum horizontal or vertical size of an element's block.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="min-height.html">min-height</a></td>
+<td>Defines the minimum height a region may reduce to if it is relatively sized and the browser window is adjusted.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="min-inline-size.html">min-inline-size</a></td>
+<td>Defines the horizontal or vertical minimal size of an element's block.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="min-width.html">min-width</a></td>
+<td>Defines the minimum width a region may reduce to if it is relatively sized and the browser window is adjusted.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-M</td>
+<td><a href="mix-blend-mode.html">mix-blend-mode</a></td>
+<td>Sets how an element's content should blend with the content of the element's parent and the element's background.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="object-fit.html">object-fit</a></td>
+<td>Sets how the content of a replaced element, such as an <a href="/html/img.html" class="hilight">&lt;img&gt;</a> or <a href="/html/video.html" class="hilight">&lt;video&gt;</a>, should be resized to fit its container.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="object-position.html">object-position</a></td>
+<td>Specifies the alignment of the selected replaced element's contents within the element's box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="offset.html">offset</a></td>
+<td>Sets all the properties required for animating an element along a defined path.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="offset-anchor.html">offset-anchor</a></td>
+<td>Specifies the point inside the box of an element traveling along an offset-path that is actually moving along the path.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="offset-distance.html">offset-distance</a></td>
+<td>Specifies a position along an offset-path for an element to be place.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="offset-path.html">offset-path</a></td>
+<td>Specifies a motion path for an element to follow and defines the element's positioning within the parent container or SVG coordinate system.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="offset-position.html">offset-position</a></td>
+<td>Defines the initial position of the <a href="offset-path.html" class="hilight">offset-path</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="offset-rotate.html">offset-rotate</a></td>
+<td>Defines the orientation/direction of the element as it is positioned along the <a href="offset-path.html" class="hilight">offset-path</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="opacity.html">opacity</a></td>
+<td>Sets the opacity of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="order.html">order</a></td>
+<td>Sets the order to lay out an item in a flex or grid container.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="orphans.html">orphans</a></td>
+<td>Defines the minimum number of lines of a paragraph that must be left at the bottom of a page.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline.html">outline</a></td>
+<td>A shorthand form that sets all outline properties at once.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-color.html">outline-color</a></td>
+<td>Sets the color of an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-offset.html">outline-offset</a></td>
+<td>Defines a offset for an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-style.html">outline-style</a></td>
+<td>Defines a style for an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="outline-width.html">outline-width</a></td>
+<td>Defines a width for an element’s outline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow.html">overflow</a></td>
+<td>Specifies what happens if content overflows an element&#39;s box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-anchor.html">overflow-anchor</a></td>
+<td>Provides a way to opt out of the browser's scroll anchoring behavior, which adjusts scroll position to minimize content shifts.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-block.html">overflow-block</a></td>
+<td>Sets what shows when content overflows the block start and block end edges of a box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-clip-margin.html">overflow-clip-margin</a></td>
+<td>Determines how far outside its bounds an element with <a href="overflow.html" class="hilight">overflow: clip;</a> may be painted before being clipped.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-inline.html">overflow-inline</a></td>
+<td>Sets what shows when content overflows the inline start and end edges of a box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-wrap.html">overflow-wrap</a></td>
+<td>Specifies whether or not the browser can break lines with long words, if they overflow the container.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-x.html">overflow-x</a></td>
+<td>Sets what shows when content overflows a block-level element's left and right edges.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overflow-y.html">overflow-y</a></td>
+<td>Sets what shows when content overflows a block-level element's top and bottom edges.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overscroll-behavior.html">overscroll-behavior</a></td>
+<td>Sets what a browser does when reaching the boundary of a scrolling area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overscroll-behavior-block.html">overscroll-behavior-block</a></td>
+<td>Sets the browser's behavior when the block direction boundary of a scrolling area is reached.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overscroll-behavior-inline.html">overscroll-behavior-inline</a></td>
+<td>Sets the browser's behavior when the inline direction boundary of a scrolling area is reached.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overscroll-behavior-x.html">overscroll-behavior-x</a></td>
+<td>Sets the browser's behavior when the horizontal boundary of a scrolling area is reached.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-O</td>
+<td><a href="overscroll-behavior-y.html">overscroll-behavior-y</a></td>
+<td>Sets the browser's behavior when the vertical boundary of a scrolling area is reached.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding.html">padding</a></td>
+<td>Sets the space between an element’s border and its content.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-block.html">padding-block</a></td>
+<td>Defines the logical block start and end padding of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-block-end.html">padding-block-end</a></td>
+<td>Defines the logical block end padding of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-block-start.html">padding-block-start</a></td>
+<td>Defines the logical block start padding of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-bottom.html">padding-bottom</a></td>
+<td>Sets the distance between an element’s bottom border and the bottom of its contained content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-inline.html">padding-inline</a></td>
+<td>Defines the logical inline start and end padding of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-inline-end.html">padding-inline-end</a></td>
+<td>Defines the logical inline end padding of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-inline-start.html">padding-inline-start</a></td>
+<td>Defines the logical inline start padding of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-left.html">padding-left</a></td>
+<td>Sets the distance between an element’s left border and the left edge of its content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-right.html">padding-right</a></td>
+<td>Sets the distance between an element’s right border and the rightmost edge of its content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="padding-top.html">padding-top</a></td>
+<td>Sets the distance between an element’s top border and the top of its content.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="page-break-after.html">page-break-after</a></td>
+<td>Adjusts page breaks after the current element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="page-break-before.html">page-break-before</a></td>
+<td>Adjusts page breaks before the current element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="page-break-inside.html">page-break-inside</a></td>
+<td>Adjusts page breaks inside the current element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="paint-order.html">paint-order</a></td>
+<td>Control the order in which the fill and stroke (and painting markers) of text content and shapes are drawn.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="perspective.html">perspective</a></td>
+<td>Determines the distance between the z=0 plane and the user in order to give a 3D-positioned element some perspective.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="perspective-origin.html">perspective-origin</a></td>
+<td>Determines the position at which the viewer is looking.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="place-content.html">place-content</a></td>
+<td>Shorthand for <a href="align-content.html" class="hilight">align-content</a> and <a href="justify-content.html" class="hilight">justify-content</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="place-items.html">place-items</a></td>
+<td>Shorthand for <a href="align-items.html" class="hilight">align-items</a> and <a href="justify-items.html" class="hilight">justify-items</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="place-self.html">place-self</a></td>
+<td>Shorthand for <a href="align-self.html" class="hilight">align-self</a> and <a href="justify-self.html" class="hilight">justify-self</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="pointer-events.html">pointer-events</a></td>
+<td>Sets under what circumstances (if any) a particular graphic element can become the target of pointer events.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="position.html">position</a></td>
+<td>Defines how an element is positioned relative to other elements.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-P</td>
+<td><a href="print-color-adjust.html">print-color-adjust</a></td>
+<td>Sets what, if anything, the user agent may do to optimize the appearance of the element on the output device.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-Q</td>
+<td><a href="quotes.html">quotes</a></td>
+<td>Defines the style of quotation marks to be used with embedded quotations.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-R</td>
+<td><a href="resize.html">resize</a></td>
+<td>Sets whether an element is resizable, and if so, in which directions.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-R</td>
+<td><a href="right.html">right</a></td>
+<td>Defines the right position of a positioned element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-R</td>
+<td><a href="rotate.html">rotate</a></td>
+<td>Specify rotation transforms individually and independently of the <a href="transform.html" class="hilight">transform</a> property.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-R</td>
+<td><a href="row-gap.html">row-gap</a></td>
+<td>sets the size of the gap (gutter) between an element's rows.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-R</td>
+<td><a href="ruby-align.html">ruby-align</a></td>
+<td>Defines the distribution of the different ruby elements over the base.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-R</td>
+<td><a href="ruby-position.html">ruby-position</a></td>
+<td>Defines the position of a ruby element relatives to its base element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scale.html">scale</a></td>
+<td>Specify scale transforms individually and independently of the <a href="transform.html" class="hilight">transform</a> property.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-behavior.html">scroll-behavior</a></td>
+<td>Sets the behavior for a scrolling box when scrolling is triggered by the navigation or CSSOM scrolling APIs.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin.html">scroll-margin</a></td>
+<td>Sets all of the scroll margins of an element at once, assigning values much like the <a href="margin.html" class="hilight">margin</a> property does for margins of an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-block.html">scroll-margin-block</a></td>
+<td>Sets the scroll margins of an element in the block dimension.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-block-end.html">scroll-margin-block-end</a></td>
+<td>Defines the margin of the scroll snap area at the end of the block dimension that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-block-start.html">scroll-margin-block-start</a></td>
+<td>Defines the margin of the scroll snap area at the start of the block dimension that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-bottom.html">scroll-margin-bottom</a></td>
+<td>Defines the bottom margin of the scroll snap area that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-inline.html">scroll-margin-inline</a></td>
+<td>Sets the scroll margins of an element in the inline dimension.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-inline-end.html">scroll-margin-inline-end</a></td>
+<td>Defines the margin of the scroll snap area at the end of the inline dimension that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-inline-start.html">scroll-margin-inline-start</a></td>
+<td>Defines the margin of the scroll snap area at the start of the inline dimension that is used for snapping this box to the snapport.</td>
+</tr>
+
+
+
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-left.html">scroll-margin-left</a></td>
+<td>Defines the left margin of the scroll snap area that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-right.html">scroll-margin-right</a></td>
+<td>Defines the right margin of the scroll snap area that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-margin-top.html">scroll-margin-top</a></td>
+<td>Defines the top margin of the scroll snap area that is used for snapping this box to the snapport.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding.html">scroll-padding</a></td>
+<td>Sets scroll padding on all sides of an element at once, much like the <a href="padding.html" class="hilight">padding</a> property does for padding on an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-block.html">scroll-padding-block</a></td>
+<td>Sets the scroll padding of an element in the block dimension.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-block-end.html">scroll-padding-block-end</a></td>
+<td>Defines offsets for the end edge in the block dimension of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-block-start.html">scroll-padding-block-start</a></td>
+<td>Defines offsets for the start edge in the block dimension of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-bottom.html">scroll-padding-bottom</a></td>
+<td>Defines offsets for the bottom of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-inline.html">scroll-padding-inline</a></td>
+<td>Sets the scroll padding of an element in the inline dimension.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-inline-end.html">scroll-padding-inline-end</a></td>
+<td>Defines offsets for the end edge in the inline dimension of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-inline-start.html">scroll-padding-inline-start</a></td>
+<td>Defines offsets for the start edge in the inline dimension of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-left.html">scroll-padding-left</a></td>
+<td>Defines offsets for the left of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-right.html">scroll-padding-right</a></td>
+<td>Defines offsets for the right of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-padding-top.html">scroll-padding-top</a></td>
+<td>Defines offsets for the top of the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-snap-align.html">scroll-snap-align</a></td>
+<td>Specifies the box's snap position as an alignment of its snap area.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-snap-stop.html">scroll-snap-stop</a></td>
+<td>Defines whether or not the scroll container is allowed to "pass over" possible snap positions.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="scroll-snap-type.html">scroll-snap-type</a></td>
+<td>Sets how strictly snap points are enforced on the scroll container in case there is one.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="shape-image-threshold.html">shape-image-threshold</a></td>
+<td>Sets the alpha channel threshold used to extract the shape using an image as the value for <a href="shape-outside.html" class="hilight">shape-outside</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="shape-margin.html">shape-margin</a></td>
+<td>Sets a margin for a CSS shape created using <a href="shape-outside.html" class="hilight">shape-outside</a>.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-S</td>
+<td><a href="shape-outside.html">shape-outside</a></td>
+<td>Defines a shape—which may be non-rectangular—around which adjacent inline content should wrap.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="tab-size.html">tab-size</a></td>
+<td>Defines the width of a tab character.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="table-layout.html">table-layout</a></td>
+<td>Sets the algorithm used to lay out table cells, rows, and columns.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-align.html">text-align</a></td>
+<td>Sets the horizontal alignment of text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-align-last.html">text-align-last</a></td>
+<td>Sets how the last line of a block or a line, right before a forced line break, is aligned.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-combine-upright.html">text-combine-upright</a></td>
+<td>Sets the combination of characters into the space of a single character.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-decoration.html">text-decoration</a></td>
+<td>Sets the appearance of decorative lines on text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-decoration-color.html">text-decoration-color</a></td>
+<td>Sets the color of decorations added to text by text-decoration-line.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-decoration-skip-ink.html">text-decoration-skip-ink</a></td>
+<td>Specifies how overlines and underlines are drawn when they pass over glyph ascenders and descenders.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-decoration-line.html">text-decoration-line</a></td>
+<td>Sets the kind of decoration that is used on text in an element, such as an underline or overline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-decoration-style.html">text-decoration-style</a></td>
+<td>Sets the style of the lines specified by text-decoration-line.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-decoration-thickness.html">text-decoration-thickness</a></td>
+<td>Sets the stroke thickness of the decoration line that is used on text in an element, such as a line-through, underline, or overline.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-emphasis.html">text-emphasis</a></td>
+<td>A shorthand for text-emphasis-style and text-emphasis-color.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-emphasis-color.html">text-emphasis-color</a></td>
+<td>Sets the color of emphasis marks.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-emphasis-position.html">text-emphasis-position</a></td>
+<td>Sets where emphasis marks are drawn.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-emphasis-style.html">text-emphasis-style</a></td>
+<td>Sets the appearance of emphasis marks.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-indent.html">text-indent</a></td>
+<td>Specifies the indent in the first line of a block-level element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-justify.html">text-justify</a></td>
+<td>Sets what type of justification should be applied to text when text-align: justify; is set on an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-orientation.html">text-orientation</a></td>
+<td>Sets the orientation of the text in a line.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-overflow.html">text-overflow</a></td>
+<td>Sets how hidden overflow content is signaled to users.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-rendering.html">text-rendering</a></td>
+<td>Provides information to the rendering engine about what to optimize for when rendering text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-shadow.html">text-shadow</a></td>
+<td>Adds shadow to text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-size-adjust.html">text-size-adjust</a></td>
+<td>Controls the text inflation algorithm used on some smartphones and tablets.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-transform.html">text-transform</a></td>
+<td>Controls the capitalization of text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-underline-offset.html">text-underline-offset</a></td>
+<td>Sets the offset distance of an underline text decoration line.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="text-underline-position.html">text-underline-position</a></td>
+<td>Sets the position of the underline which is set using the text-decoration property.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="top.html">top</a></td>
+<td>Defines the top position of a positioned element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="touch-action.html">touch-action</a></td>
+<td>Sets how an element's region can be manipulated by a touchscreen user.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transform.html">transform</a></td>
+<td>Lets you rotate, scale, skew, or translate an element.
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transform-origin.html">transform-origin</a></td>
+<td>Sets the origin for an element's transformations.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transform-style.html">transform-style</a></td>
+<td>Sets whether children of an element are positioned in the 3D space or are flattened in the plane of the element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transition.html">transition</a></td>
+<td>A shorthand property for all the transition-* properties.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transition-delay.html">transition-delay</a></td>
+<td>Specifies the duration to wait before starting a property's transition effect when its value changes.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transition-duration.html">transition-duration</a></td>
+<td>Sets the length of time a transition animation should take to complete.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transition-property.html">transition-property</a></td>
+<td>Sets the CSS properties to which a transition effect should be applied.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transition-timing-function.html">transition-timing-function</a></td>
+<td>Sets how intermediate values are calculated for CSS properties being affected by a transition effect.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="translate.html">translate</a></td>
+<td></td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-U</td>
+<td><a href="unicode-bidi.html">unicode-bidi</a></td>
+<td>The text direction to be overridden to support multiple languages and text flow directions in the same document.</a>
+</tr>
+<tr>
+<td style="display: none">Alphabet-U</td>
+<td><a href="user-select.html">user-select</a></td>
+<td>Controls whether the user can select text.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-V</td>
+<td><a href="vertical-align.html">vertical-align</a></td>
+<td>Sets the vertical positioning of text and images with respect to the baseline setting.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-V</td>
+<td><a href="visibility.html">visibility</a></td>
+<td>Determines whether or not an element is visible.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="white-space.html">white-space</a></td>
+<td>Controls how spaces, tabs, and newline characters are handled in an element.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="widows.html">widows</a></td>
+<td>Sets the minimum number of lines in a block container that must be shown at the top of a page, region, or column.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="width.html">width</a></td>
+<td>Sets the width of an element’s content region (excluding padding, border, and margin).</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="word-break.html">word-break</a></td>
+<td>Sets whether line breaks appear wherever the text would otherwise overflow its content box.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="word-spacing.html">word-spacing</a></td>
+<td>Sets the spacing between words.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="word-wrap.html">word-wrap</a></td>
+<td>Sets unbreakable words to be broken and wrap to the next line.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-W</td>
+<td><a href="writing-mode.html">writing-mode</a></td>
+<td>Sets whether lines of text are laid out horizontally or vertically, as well as the direction in which blocks progress.</td>
+</tr>
+<tr>
+<td style="display: none">Alphabet-Z</td>
+<td><a href="z-index.html">z-index</a></td>
+<td>Defines a layering or stacking context for positioned elements.</a>
+</tr>
+</tbody>
+</table>
+<script src="lib/filter.js" type="text/javascript"></script>
+</div>
+
+<div class="btn-container" >
+	<a class="btn left" href="css-grid-spacing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-selectors.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

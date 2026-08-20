@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The input Element inputmode Attribute</h1>',
+'',
+'<form action="action.php">',
+'  <label for="tel">Telephone:</label>',
+'  <input type="tel" inputmode="tel" id="tel" name="tel"><br><br>',
+'  ',
+'  <label for="url">URL:</label>',
+`  <input type="url" inputmode="url" id="url" name="url"><br><br>`,
+'  ',
+'  <label for="email">email id:</label>',
+'  <input type="email" inputmode="email" id="email" name="email"><br><br>',
+'  ',
+'  <input type="submit">',
+'</form>',
+'',
+'</body>',
+'</html>'
+].join('\n');

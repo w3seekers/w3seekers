@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The select form attribute</h1>',
+'',
+'<form action="action.php" id="langform">',
+'	<input type="submit">',
+'</form>',
+'',
+'<label for="lang">Choose your option:</label>',
+'<select name="language" form="langform" id="lang">',
+'  <option value="HTML">HTML</option>',
+'  <option value="CSS">CSS</option>',
+'  <option value="JavaScript">JavaScript</option>',
+'</select>',
+'',
+'</body>',
+'</html>'
+].join('\n');

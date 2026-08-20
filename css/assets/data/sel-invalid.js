@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example:invalid {',
+'  border: 1px solid red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :invalid Selector</h1>',
+'',
+'<h2>Custom</h2>',
+'<input class="example" type="email" value="dummyemail">',
+'',
+'<h2>Default</h2>',
+'<input type="email" value="dummyemail">',
+'',
+'</body>',
+'</html>'
+].join('\n');

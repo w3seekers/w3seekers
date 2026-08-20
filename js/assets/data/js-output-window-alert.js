@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The Heading</h1>',
+'',
+'<p>This is paragraph.</p>',
+'',
+'<button onclick="myFunction()">Click me!</button>',
+'',
+'<script>',
+'function myFunction() {',
+'  window.alert("Hello World!")',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

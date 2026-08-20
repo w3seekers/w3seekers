@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM Cookies - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript BOM Cookies</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-timing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-api-intro.html">Next &#10095;</a>
+</div><br>
+
+<p>Cookies allows you store user information in web pages.</p>
+<p><button class="lvbtn" onclick="displayCookies()">Display All Cookies</button></p>
+<p>
+<button class="lvbtn" onclick="document.cookie='firstname=John;expires=Tue, 17 Dec 2026 12:00:00 GMT'">Create Cookie 1</button>&nbsp;
+<button class="lvbtn" onclick="document.cookie='firstname=;expires=Thu, 01 Jan 1970'">Delete Cookie 1</button>
+</p>
+<p>
+<button class="lvbtn" onclick="document.cookie='lastname=Doe;expires=Tue, 17 Dec 2026 12:00:00 GMT'">Create Cookie 2</button>&nbsp;
+<button class="lvbtn" onclick="document.cookie='lastname=;expires=Thu, 01 Jan 1970'">Delete Cookie 2</button>
+</p>
+<script>
+function displayCookies() {
+var fname=getCookie("firstname");
+if (fname==null) {fname="";}
+if (fname!="") {fname="firstname="+fname;}
+var lname=getCookie("lastname");
+if (lname==null) {lname="";}
+if (lname!="") {lname="lastname="+lname;}
+alert (fname + " " + lname);
+}
+function getCookie(name) {
+var nameEQ = name + "=";
+//alert(document.cookie);
+var ca = document.cookie.split(';');
+for(var i=0;i < ca.length;i++) {
+var c = ca[i];
+while (c.charAt(0)==' ') c = c.substring(1);
+if (c.indexOf(nameEQ) != -1) return c.substring(nameEQ.length,c.length);
+}
+return null;
+}
+</script>
+
+<br><hr><br>
+
+<p>The <span class="hilight">Cookies</span> are data, stored as text, on your device.</p>
+<p>The <span class="hilight">Cookies</span> are saved in <span class="hilight">name/value</span> pairs like:</p>
+<pre class="language-javascript"><code>firstName = John;
+lastName = Doe;</code></pre>
+<p>Cookies are used to remember information about the user.</p>
+<p>When a user visits a web page, user name can be stored in a cookie, if next time the user visits the page, the cookie "remembers" user name.</p>
+
+<br><hr><br>
+
+<h2>Creating a Cookies</h2>
+<p>JavaScript can create, read, and delete cookies by using <span class="hilight">document.cookie</span> property.</p>
+<p>The following example create <span class="hilight">username</span> cookie with <span class="hilight">John Doe</span> value:</p>
+<pre class="language-javascript"><code>document.cookie = "username=John Doe";</code></pre>
+<p>You can also add an expiry date (in UTC time).</p>
+<p><b>Note:</b> By default, the cookie is deleted when the browser is closed:</p>
+<pre class="language-javascript"><code>document.cookie = "username=John Doe; expires=Tue, 7 Dec 2026 12:00:00 UTC";</code></pre>
+<p>You can create a path parameter that tell the browser what path the cookie belongs to.</p>
+<p><b>Note:</b> By default, the cookie belongs to the current page.</p>
+<pre class="language-javascript"><code>document.cookie = "username=John Doe; expires=Tue, 7 Dec 2026 12:00:00 UTC; path=/";</code></pre>
+
+<br><hr><br>
+
+<h2>Accessing a Cookies</h2>
+<p>You can read cookies by using <span class="hilight">document.cookie</span> it will return all cookies in one string:</p>
+<pre class="language-javascript"><code>let x = document.cookie;</code></pre>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Change a Cookies</h2>
+<p>You can change a cookies as the same way as you create it:</p>
+<h3>Old cookie</h3>
+<pre class="language-javascript"><code>document.cookie = "username=John Doe";</code></pre>
+<h3>New cookie</h3>
+<pre class="language-javascript"><code>document.cookie = "username=Jane Doe";</code></pre>
+<p class="note"><b>Note:</b> The old cookie is overwritten.</p>
+
+<br><hr><br>
+
+<h2>Delete a Cookies</h2>
+<p>You don't have to specify a cookie value when you delete a cookie.</p>
+<p>By setting the expires parameter to a past date:</p>
+<pre class="language-javascript"><code>document.cookie = "username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";</code></pre>
+<p>You have to define the cookie path to ensure that you delete the right cookie.</p>
+<p>There are some browsers will not allow you delete a cookie if you don't specify the path.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-timing.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-web-api-intro.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS 2D Transforms</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS 2D Transforms</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-text-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-3d-transforms.html">Next &#10095;</a>
+</div><br>
+
+<p>The CSS 2D transform feature you can perform basic transform manipulations such as move, rotate, scale and skew on elements in a two-dimensional space.</p>
+
+<p>The following are the 2D transformation functions:</p>
+<ul>
+<li><span class="hilight">translateX()</span></li>
+<li><span class="hilight">translateY()</span></li>
+<li><span class="hilight">translate()</span></li>
+<li><span class="hilight">rotate()</span></li>
+<li><span class="hilight">scaleX()</span></li>
+<li><span class="hilight">scaleY()</span></li>
+<li><span class="hilight">scale()</span></li>
+<li><span class="hilight">skewX()</span></li>
+<li><span class="hilight">skewY()</span></li>
+<li><span class="hilight">skew()</span></li>
+<li><span class="hilight">matrix()</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>The translateX() Function</h2>
+<p>The <span class="hilight">translateX()</span> css function repositions an element horizontally on the 2D plane.</p>
+<p><b>Note:</b> <span class="hilight">translateX(translateX)</span> is equivalent to <span class="hilight">translate(0, translateX)</span> or <span class="hilight">translate3d(translateX, 0, 0)</span>.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>translateX(translateX)</code></pre>
+<p><span class="hilight">translateX</span> - Specifies a length or percentage representing the abscissa of the translating vector.</p>
+<div style="border: 1px solid">
+<div style="width: 100px;height: 100px;background-color:red;">Normal</div>
+<div style="width: 100px;height: 100px;background-color:red;transform: translateX(50px);">translateX(50px);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: translateX(50px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-translateX" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The translateY() Function</h2>
+<p>The <span class="hilight">translateY()</span> css function repositions an element vertically on the 2D plane.</p>
+<p><b>Note:</b> <span class="hilight">translateY(translateY)</span> is equivalent to <span class="hilight">translate(0, translateY)</span> or <span class="hilight">translate3d(0, translateY, 0)</span>.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>translateY(translateY)</code></pre>
+<p><span class="hilight">translateY</span> - Specifies the value is a length or percentage representing the ordinate of the translating vector. A percentage value refers to the height of the reference box defined by the transform-box property.</p>
+<div style="border: 1px solid">
+<div style="width: 100px;height: 100px;background-color:red;">Normal</div>
+<div style="width: 100px;height: 100px;background-color:red;transform: translateY(50px);">translateY(50px);</div>
+</div><br><br><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: translateY(50px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-translateY" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The translate() Function</h2>
+<p>The <span class="hilight">translate()</span> css function repositions an element in the horizontal and/or vertical directions.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>translate(translateX, translateY)</code></pre>
+<ul>
+<li><span class="hilight">translateX</span> - Specifies the length or percentage values representing the abscissa (x-coordinate) of the translating vector.</li>
+<li><span class="hilight">translateY</span> - Specifies the length or percentage values representing the ordinate (y-coordinate) of the translating vector.</li>
+</ul>
+<div style="border: 1px solid"><div style="width: 100px;height: 100px;background-color:red;">Normal</div>
+<div style="width: 100px;height: 100px;background-color:red;transform: translate(50px, 50px);">translate(50px, 50px);</div>
+</div><br><br><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: translate(50px, 50px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-translate" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The rotate() Function</h2>
+<p>The <span class="hilight">rotate()</span> css function defines a transformation that rotates an element around a fixed point on the 2D plane, without deforming it.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>rotate(angle)</code></pre>
+<p><span class="hilight">angle</span> - Defines the rotation of the element. A positive angle denotes a clockwise rotation, a negative angle a counter-clockwise one.</p>
+<div style="border:1px solid">
+<div style="width:100px;height:100px;background-color:red;">normal</div>
+<div style="width:100px;height:100px;background-color:red;transform:rotate(45deg);">transform: rotate(45deg);</div>
+</div><br><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: rotate(45deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-rotate" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The scaleX() Function</h2>
+<p>The <span class="hilight">scaleX()</span> css function defines a transformation that resizes an element along the x-axis (horizontally).</p>
+<p><b>Note:</b> <span class="hilight">scaleX(sx)</span> is equivalent to <span class="hilight">scale(sx, 1)</span> or <span class="hilight">scale3d(sx, 1, 1)</span>.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>scaleX(s)</code></pre>
+<p><span class="hilight">s</span> - Specifies the number representing the scaling factor to apply on the abscissa of each point of the element.</p>
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: scaleX(0.6);">transform: scaleX(0.6);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: scaleX(0.6);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-scaleX" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The scaleY() Function</h2>
+<p>The <span class="hilight">scaleY()</span> css function defines a transformation that resizes an element along the y-axis (vertically).</p>
+<p><b>Note:</b> <span class="hilight">scaleY(sy)</span> is equivalent to <span class="hilight">scale(1, sy)</span> or <span class="hilight">scale3d(1, sy, 1)</span>.</p>
+<p><b>Note:</b> <span class="hilight">transform: rotateX(180deg);</span> is equal to <span class="hilight">transform: scaleY(-1);</span></p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>scaleY(s)</code></pre>
+<p><span class="hilight">s</span> - Specifies the number representing the scaling factor to apply on the ordinate of each point of the element.</p>
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: scaleY(0.6);">transform: scaleY(0.6);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: scaleY(0.6);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-scaleY" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The scale() Function</h2>
+<p>The <span class="hilight">scale()</span> css function defines a transformation that resizes an element on the 2D plane.</p>
+<p>Because the amount of scaling is defined by a vector, it can resize the horizontal and vertical dimensions at different scales.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>scale(sx, sy)</code></pre>
+<ul>
+<li><span class="hilight">sx</span> - Specifies a number or percentage representing the abscissa of the scaling vector.</li>
+<li><span class="hilight">sy</span> - Specifies a number or percentage representing the ordinate of the scaling vector.</li>
+</ul>
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: scale(0.5);">transform: scale(0.5);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: scale(0.5);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-scale" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>The skewX() Function</h2>
+<p>The <span class="hilight">skewX()</span> css function defines a transformation that skews an element in the horizontal direction on the 2D plane.</p>
+<p><b>Note:</b> <span class="hilight">skewX(a)</span> is equivalent to <span class="hilight">skew(a)</span>.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>skewX(angle)</code></pre>
+<p><span class="hilight">angle</span> - Defines the angle to use to distort the element along the abscissa.</p>
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: skewX(45deg);">skewX(45deg);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: skewX(45deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-skewX" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The skewY() Function</h2>
+<p>The <span class="hilight">skewY()</span> css function defines a transformation that skews an element in the vertical direction on the 2D plane.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>skewY(angle)</code></pre>
+<p><span class="hilight">angle</span> - Defines the angle to use to distort the element along the ordinate.
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: skewY(45deg);">skewY(45deg);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: skewY(45deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-skewY" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The skew() Function</h2>
+<p>The <span class="hilight">skew()</span> css function defines a transformation that skews an element on the 2D plane.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>skew(angleX)
+or
+skew(angleX, angleY)</code></pre>
+<ul>
+<li><span class="hilight">angleX</span> - Defines the angle to use to distort the element along the x-axis (or abscissa).</li>
+<li><span class="hilight">angleY</span> - Defines the angle to use to distort the element along the y-axis (or ordinate).</li>
+</ul>
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: skew(45deg, 20deg);">skew(45deg, 20deg);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example {
+  transform: skew(45deg, 20deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-skew" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The matrix() Function</h2>
+<p>The <span class="hilight">matrix()</span> css function defines a homogeneous 2D transformation matrix.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY())</code></pre>
+<ul>
+<li><span class="hilight">scaleX()</span> - Defines a transformation that resizes an element along the x-axis (horizontally).</li>
+<li><span class="hilight">skewY()</span> - Defines a transformation that resizes an element along the y-axis (vertically).</li>
+<li><span class="hilight">skewX()</span> - Defines a transformation that skews an element in the horizontal direction on the 2D plane.</li>
+<li><span class="hilight">scaleY()</span> - Defines a transformation that skews an element in the vertical direction on the 2D plane.</li>
+<li><span class="hilight">translateX()</span> - Repositions an element horizontally on the 2D plane.</li>
+<li><span class="hilight">translateY()</span> - Repositions an element vertically on the 2D plane.</li>
+</ul>
+<div style="border: 1px solid">
+<div style="width:100px;height:100px;background-color:red;">Normal</div>
+<div style="width:100px;height:100px;background-color:red;transform: matrix(1.2, 0.2, -1, 0.9, 0, 20);">matrix(1.2, 0.2, -1, 0.9, 0, 20);</div>
+</div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img:hover {
+  transform: matrix(1.2, 0.2, -1, 0.9, 0, 20);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-matrix" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS 2D Transform Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td style="display: none">Alphabet-T</td>
+<td><a href="transform.html">transform</a></td>
+<td>Lets you rotate, scale, skew, or translate an element.
+</tr>
+<tr>
+<td><a href="transform-origin.html">transform-origin</a></td>
+<td>Sets the origin for an element's transformations.</td>
+</tr>
+<tr>
+<td><a href="transform-style.html">transform-style</a></td>
+<td>Sets whether children of an element are positioned in the 3D space or are flattened in the plane of the element.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS 2D Transform Functions</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Function</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="func-translatex.html" >translateX()</a></td>
+<td>Repositions an element horizontally on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-translatey.html" >translateY()</a></td>
+<td>Repositions an element vertically on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-translate.html" >translate()</a></td>
+<td>Repositions an element in the horizontal and/or vertical directions.</td>
+</tr>
+<tr>
+<td><a href="func-rotate.html" >rotate()</a></td>
+<td>Defines a transformation that rotates an element around a fixed point on the 2D plane, without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-scalex.html" >scaleX()</a></td>
+<td>Defines a transformation that resizes an element along the x-axis (horizontally).</td>
+</tr>
+<tr>
+<td><a href="func-scaley.html" >scaleY()</a></td>
+<td>Defines a transformation that resizes an element along the y-axis (vertically).</td>
+</tr>
+<tr>
+<td><a href="func-scale.html" >scale()</a></td>
+<td>Defines a transformation that resizes an element on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-skewx.html" >skewX()</a></td>
+<td>Defines a transformation that skews an element in the horizontal direction on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-skewy.html" >skewY()</a></td>
+<td>Defines a transformation that skews an element in the vertical direction on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-skew.html" >skew()</a></td>
+<td>Defines a transformation that skews an element on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-matrix.html" >matrix()</a></td>
+<td>Defines a homogeneous 2D transformation matrix.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-text-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-3d-transforms.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

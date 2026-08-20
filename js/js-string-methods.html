@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript String Methods - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript String Methods</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-strings.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-string-search.html">Next &#10095;</a>
+</div><br>
+
+<p>The JavaScript strings are treated as primitive values as objects when executing methods.</p>
+
+<br><hr><br>
+
+<h2>Extracting String Parts</h2>
+<p>There are 3 methods for extracting a part of a string:</p>
+<ul>
+<li><span class="hilight">slice(start, end)</span></li>
+<li><span class="hilight">substr(start, length)</span></li>
+<li><span class="hilight">substring(start, end)</span></li>
+</ul>
+
+<h3><span class="hilight">slice()</span></h3>
+<p>Returns a new string containing the extracted section of the string.</p>
+<h3><span class="hilight">Syntax:</span></h3>
+<pre class="language-javascript"><code>slice(start,end)</code></pre>
+<ul>
+<li><span class="hilight">start</span> - Starting index of the selection</li>
+<li><span class="hilight">end</span> - (optional) Ending index of the selection (Exclusive) By default, it extracts till the end of the string.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.slice(2,5);  // result: llo</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-slice" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If omitted the second parameter</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.slice(2);  // result: llo World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-slice-omit" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If a parameter is negative:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.slice(-5,-2);  // result: orl</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-slice-negative" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">substr()</span></h3>
+<p>Returns a difference is that the second parameter specifies the length of the extracted part.</p>
+<h3><span class="hilight">Syntax:</span></h3>
+<pre class="language-javascript"><code>substr(start, length)</code></pre>
+<ul>
+<li><span class="hilight">start</span> - Starting index of the selection</li>
+<li><span class="hilight">length</span> - (optional) Extract length (Exclusive) By default, it extracts till the end of the string.
+</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.substr(2, 5);  // result: llo W</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-substr" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If omitted the second parameter</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.substr(2);  // result: llo World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-substr-omit" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If a parameter is negative:</p>
+<p>Only single parameter is allowed.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.substr(-5);  // result: orld!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-substr-negative" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">substring()</span></h3>
+<p>Returns the difference is that start and end values less than 0 are treated as 0 in substring().</p>
+<h3><span class="hilight">Syntax:</span></h3>
+<pre class="language-javascript"><code>substr(substring(start,end))</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.substring(2, 5);  // result: llo</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-substring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If omitted the second parameter:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.substring(2);  // result: llo World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-substring-omit" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Changes character Case:</h2>
+<p>There are two methods to change character cases:</p>
+<ul>
+<li><span class="hilight">toLowerCase()</span></li>
+<li><span class="hilight">toUpperCase()</span></li>
+</ul>
+
+<h3><span class="hilight">toLowerCase()</span></h3>
+<p>Returns the passed string in lower case.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.toLowerCase();  //Result: hello world!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-tolowercase" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">toUpperCase()</span></h3>
+<p>Returns the passed string in upper case.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.toUpperCase();  //Result: HELLO WORLD!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-touppercase" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Joining Strings</h2>
+<h3><span class="hilight">concat()</span></h3>
+<p>Concatenate/joins two or more strings.</p>
+<p>All string methods return a new string. They don't modify the original string.</p>
+<p>Strings are immutable, Strings cannot be changed, only replaced.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello";
+
+x.concat(" World!");  // Result: Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-concat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello";
+let y = " World!";
+
+x.concat(y);  // Result: Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-concat-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Access String Characters</h2>
+<h3><span class="hilight">charAt()</span></h3>
+<p>Returns the character at the specified index:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.charAt(1)
+
+// Result: e</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-charat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h3><span class="hilight">charCodeAt()</span></h3>
+<p>The <span class="hilight">charCodeAt()</span> method returns the unicode of the character at a specified index in a string, and returns a UTF-16 code (an integer between 0 and 65535).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.charCodeAt(0)
+
+// Result: 72 (H)</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-strings-charcodeat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Replacing String</h2>
+<p>Replaces a string with another string.</p>
+<p>This method does not change the string it is called on and returns a new string.</p>
+<p>Remember that this method replaces the first match only.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.replace("World", "Earth"); // Result: Hello Earth!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-replace" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>replace() method is case sensitive, by default:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.replace("world", "Earth"); // Result: Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-replace-case-sensitive" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>To make replace() case insensitive, use a regular expression with an <span class="hilight">/i</span> flag (insensitive):</p>
+<p>Remember that regular expressions are written <span class="hilight">without quotes</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.replace(/world/i, "Earth"); // Result: Hello Earth!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-replace-case-insensitive" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you want to replace all matches, use a regular expression with the <span class="hilight">/g</span> flag set (global match):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World and World!";
+
+x.replace(/World/g, "Earth");  // Hello Earth and Earth!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-replace-matches" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Trimming String</h2>
+<p>The <span class="hilight">trim()</span>	removes whitespace from both sides of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "  Hello World!  ";
+
+x.trim();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-trim" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>ECMAScript 2019 added the String method trimStart() and trimEnd() to JavaScript.</p>
+<p>The <span class="hilight">trimStart()</span> removes whitespace only from the start of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "  Hello World!  ";
+
+x.trimStart();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-trimstart" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>The <span class="hilight">trimEnd()</span> method removes whitespace only from the end of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "  Hello World!  ";
+
+x.trimEnd();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-trimend" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Converting a String to an Array</h2>
+<h3><span class="hilight">split()</span></h3>
+<p>You can convert string into an array, if you want to work with a string as an array use with the <span class="hilight">split()</span> method:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.split("");  // Result: H,e,l,l,o, ,W,o,r,l,d,!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-split" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use whitespace <span class="hilight">" "</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "Hello World!";
+
+x.split(" ");  // Result: Hello,World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-split-whitespace" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use comma <span class="hilight">","</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "He,llo, Wor,ld!";
+
+x.split(",");  // Result: He,llo, Wor,ld!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-split-comma" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>This are are the commonly used JavaScript String methods:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>charAt(index)</td>
+<td>Returns the character at the specified index</td>
+</tr>
+<tr>
+<td>charCodeAt()</td>
+<td>Returns the unicode of the character at a specified index in a string.</td>
+</tr>
+<tr>
+<td>concat()</td>
+<td>Concatenate/joins two or more strings</td>
+</tr>
+<tr>
+<td>replace()</td>
+<td>Replaces a string with another string</td>
+</tr>
+<tr>
+<td>split(start, end)</td>
+<td>Converts the string to an array of strings</td>
+</tr>
+<tr>
+<td>substr(start, length)</td>
+<td>Returns a part of a string</td>
+</tr>
+<tr>
+<td>substring(start,end)</td>
+<td>Returns a part of a string</td>
+</tr>
+<tr>
+<td>slice(start, end)</td>
+<td>Returns a part of a string</td>
+</tr>
+<tr>
+<td>toLowerCase()</td>
+<td>Returns the passed string in lower case</td>
+</tr>
+<tr>
+<td>toUpperCase()</td>
+<td>Returns the passed string in upper case</td>
+</tr>
+<tr>
+<td>trim()</td>
+<td>Removes whitespace from both sides of a string.</td>
+</tr>
+<tr>
+<td>trimStart()</td>
+<td>Removes whitespace only from the start of a string.</td>
+</tr>
+<tr>
+<td>trimEnd()</td>
+<td>Removes whitespace only from the end of a string.</td>
+</tr>
+<tr>
+<td>split ()</td>
+<td>Return string into array.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-strings.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-string-search.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

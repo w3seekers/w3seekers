@@ -1,0 +1,12 @@
+@import url("codemirror.min.css");
+@import url("toastui-editor.min.css");
+/*
+@import url("https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.48.4/codemirror.min.css");
+@import url("https://uicdn.toast.com/editor/latest/toastui-editor.min.css");
+*/
+
+html, body {
+margin: 0;
+padding: 0;
+
+}

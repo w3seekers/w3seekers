@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<link rel="preconnect" href="https://fonts.googleapis.com">',
+'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
+'<link href="https://fonts.googleapis.com/css2?family=Tangerine" rel="stylesheet">',
+'<style>',
+'p {',
+'  font-family: "Tangerine", cursive;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Google Fonts</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

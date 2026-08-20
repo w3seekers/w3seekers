@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Case Sensitive</h1>',
+'',
+'<p>x and X are not same:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = 2;',
+'let X = 3;',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

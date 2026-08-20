@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 2020 (ES11) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 2020 (ES11)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es10.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es12.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript original version name is ECMAScript 2020, version is ES11.</p>
+<p>The following features were introduced in ECMAScript 2020:</p>
+
+<ul>
+<li><a href="#target1" class="hilight">BigInt</a></li>
+<li><a href="#target2" class="hilight">The Nullish Coalescing Operator (??)</a></li>
+<li><a href="#target3" class="hilight">The Optional Chaining Operator (?.)</a></li>
+<li><a href="#target4" class="hilight">Promise.allSettled()</a></li>
+<li><a href="#target5" class="hilight">String.matchAll()</a></li>
+<li><a href="#target6" class="hilight">globalThis</a></li>
+<li><a href="#target7" class="hilight">Standardization of for-in order</a></li>
+<li><a href="#target8" class="hilight">New module features</a>
+<ul>
+  <li>Dynamic imports via import()</li>
+  <li>import.meta</li>
+  <li>Namespace re-exporting</li>
+</ul>
+</li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>JavaScript BigInt</h2>
+<p>The <span class="hilight">BigInt</span> was introduced in the ECMAScript 2020 version of JavaScript.</p>
+<p>Number type can only represent numbers less than (253 - 1) and more than -(253 - 1).</p>
+<p>If you need to use a larger number than that, you can use the <span class="hilight">BigInt</span> data type.</p>
+<p>A BigInt number is created by appending <span class="hilight">n</span> to the end of an integer:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// BigInt value
+let x = 87747590n;
+
+// Adding big integers
+let y = x + 5n;
+
+y;  // Result: 87747595</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-numbers-bigint" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>Nullish coalescing operator (??)</h2>
+<p>Before ES2020 the Logical Or operator (<span class="hilight">||</span>) was used in this case but it has downsides here because it returns the default value whenever the left-hand side is <span class="hilight">false</span>.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>value ?? defaultValue</code></pre>
+<p>This expression is defaultValue if value is either undefined or null and value otherwise.</p>
+<p>This operator lets us use a default value whenever something is missing.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const nonNullishValue = "A non-nullish value";
+const nullishValue = null;
+
+const x = nonNullishValue ?? "Fallback value"; // "A non-nullish value"
+const y = nullishValue ?? "Fallback value"; // "Fallback value"</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es11-nullish" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>Optional Chaining Operator (?.)</h2>
+<p>A property access and function invocation operator that will short-circuit if the value to access/invoke is <span class="hilight">nullish</span>.</p>
+<h3>Syntax:</h3>
+<p>It is a question mark (<span class="hilight">?.</span>) followed by a dot (<span class="hilight">.</span>).</p>
+<p>If the method/function to access/call exists, it is <span class="hilight">executed</span>. Otherwise, the expression returns <span class="hilight">undefined</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const someObj = {
+  prop: {
+    subProp: {
+      value: "Hello, world!"
+    }
+  }
+};
+const notAFunction = null;
+const notAnArray = undefined;
+
+someObj.prop.subProp.value; // "Hello, world!"
+someObj.prop.nonExistentProp.value; // Error >> TypeError: Cannot read properties of undefined (reading "value")
+
+someObj?.prop?.subProp?.value; // "Hello, world!"
+someObj?.prop?.nonExistentProp?.value; // undefined
+
+notAFunction(); // Error >> TypeError: notAFunction is not a function
+notAFunction?.(); // undefined
+
+notAnArray[0]; // Error >> TypeError: Cannot read properties of undefined (reading '0')
+notAnArray?.[0]; // undefined</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es11-chaining" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target4"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Promise.allSettled()</h2>
+<p>The <span class="hilight">Promise.allSettled()</span> method is a new Promise combinator that does not short-circuit.</p>
+<p>It accepts an array of Promises and only resolves when all of them are settled—either resolved or rejected.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Shows the reason of failure of each rejected promise
+const promises = [fetch("/users"), fetch("/roles")];
+const allResults = await Promise.allSettled(promises);
+const errors = results
+  .filter(p => p.status === 'rejected')
+  .map(p => p.reason);</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br id="target5"><hr><br>
+
+<h2>String.matchAll()</h2>
+<p>The <span class="hilight">matchAll()</span> is a new method added to the String prototype which is related to Regular Expressions.</p>
+<p>It returns an iterator which returns all matched groups one after another.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const alphabets = "acbcdeabcde";
+
+const regex = /[a-c]/g;
+
+let results = alphabets.matchAll(regex);
+
+let x = "";
+
+for (i of results) {
+    x += i + "<br>"; 
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es11-string-matchall" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target6"><hr><br>
+
+<h2>globalThis</h2>
+<p>The <span class="hilight">globalThis</span> provides a way to access the global object that works both on browsers and server-side platforms such as <span class="hilight">Node.js</span> and <span class="hilight">Deno</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = globalThis === window;  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es11-global-this" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target7"><hr><br>
+
+<h2>Standardization of for-in order</h2>
+<p>The ECMA specification had not specified the enumeration order in which for in loops should iterate. Despite browsers implemented a consistent order on their own before now, this has been officially standardized in ES2020</p>
+
+<br id="target8"><hr><br>
+
+<h2>New module features</h2>
+
+<h3>Dynamic imports via import():</h3>
+<p>Dynamic Imports allow to asynchronously import JS files as modules in a native way.</p>
+<p>The modules are loaded dinamically by using the function like <span class="hilight">import()</span> syntax with a dynamic specifier: import(specifier).</p>
+<p>This behaves in many ways like a function. It returns a promise for the module namespace object of the requested module, created after fetching, instantiating, and evaluating a module’s dependencies, along with the module itself.</p>
+<p>The specifier will be interpreted the same way as in an import declaration. While the specifier is a string, it is not necessarily a string literal; thus, code like import(.<span class="hilight">`/users/${navigator.users}.js`</span>) will work.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const baseModulePath = "./baseModules";
+const btnImportModule = document.getElementById("btn-import-module");
+let userList = [];
+
+btnImportModule.addEventListener("click", async e => {
+  const userModule = await import(`${baseModulePath}/users.js`);
+  
+  userList = userModule.getUsers();
+});</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<h3>import.meta</h3>
+<p>The <span class="hilight">import.meta</span> contains metadata for the current module.</p>
+<p>Its first widely supported property is <span class="hilight">import.meta.url</span> which contains a string with the URL of the current module’s file.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import.meta;  // Returns { url: "file:///home/user/module.js" }</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<h3>Namespace re-exporting</h3>
+<p>Before <span class="hilight">ES2020</span> two separate statements were needed when exporting a module namespace—first import it and rename it, then export it.</p>
+<p>This is not the case anymore. Now, we can rename and export in a single line.</p>
+<p>The following expression imports all exports of module "<span class="hilight">module.js</span>" in a namespace object <span class="hilight">moduleName</span> and exports that object. export * as <span class="hilight">moduleName</span> from "<span class="hilight">module.js</span>":</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Before ES2020
+import * as moduleName from "./module.js";
+export { moduleName };
+
+// After ES2020
+export * as moduleName from "./module.js";
+</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es10.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es12.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

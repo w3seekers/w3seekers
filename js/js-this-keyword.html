@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript this Keyword - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript this Keyword</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-strict-mode.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-arrow-function.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript, the <span class="hilight">this</span> keyword refers to an object.</p>
+<p>Which object depends on how <span class="hilight">this</span> is being invoked (used or called).</p>
+<p class="note"><b>Note:</b> <span class="hilight">this</span> is not a variable, it is a keyword. You cannot change the value of <span class="hilight">this</span>.</p>
+
+<br><hr><br>
+
+<h2><span class="hilight">this</span> Inside Global Scope</h2>
+<p>When this is used alone, this refers to the global object (window object in browsers):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = this;  // Returns [object Window]</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can add and access object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = this;
+this.name = "John";
+
+x.name;  // Returns John
+window.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2><span class="hilight">this</span> Inside Function</h2>
+<p>In a function, the global object is the default binding for <span class="hilight">this</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  return this;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword-3" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2><span class="hilight">this</span> in Event Handlers</h2>
+<p>In HTML event handlers, this refers to the HTML element that received the event:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;p onclick="this.style.color='red'"&gt;Click to change color!&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword-4" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2><span class="hilight">this</span> Inside Constructor Function</h2>
+<p>In JavaScript, constructor functions are used to create objects.</p>
+<p>When a function is used as a constructor function, <span class="hilight">this</span> refers to the object inside which it is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction() {
+  this.name = "John";
+  this.age = 24;
+}
+
+let user = new myFunction();
+
+user.name;  // Returns John
+user.age;  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword-5" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Object Method Binding</h2>
+<p><span class="hilight">this</span> is the person object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an object:
+const person = {
+  name : "John",
+  age : 24,
+  myFunction : function() {
+    return this;
+  }
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword-6" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Create an object:
+const person = {
+  name: "John",
+  age: 24,
+  fullName : function() {
+    return this.name + " " + this.age;
+  }
+};  // Returns John 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-this-keyword-7" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-strict-mode.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-arrow-function.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

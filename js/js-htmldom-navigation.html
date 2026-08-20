@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript HTML DOM Navigation - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript HTML DOM Navigation</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-events.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-nodes.html">Next &#10095;</a>
+</div><br>
+
+<p>If you want to access a child, parent or ancestor element <span class="hilight">DOM nodes</span> are used.</p>
+<p>This chapter will explain DOM nodes the logical relationships between the nodes in a DOM tree.</p>
+<p>JavaScript <span class="hilight">DOM node</span> provides several properties and methods that allow you to navigate or traverse through the tree structure of the DOM and make changes very easily.</p>
+
+<br><hr><br>
+
+<h2>DOM Nodes</h2>
+<p>According to the W3C HTML DOM standard, everything in an HTML document is a node:</p>
+<ul>
+<li>Whole document is a <span class="hilight">document node</span></li>
+<li>All HTML element is an <span class="hilight">element node</span></li>
+<li>All HTML elements inside text are <span class="hilight">text nodes</span></li>
+<li>All comments in document are <span class="hilight">comment nodes</span></li>
+</ul>
+<p><b>Note</b> - All HTML attribute is an <span class="hilight">attribute node</span> (deprecated).</p>
+<h3>For Example:</h3>
+<pre class="language-html"><code>&lt;html&gt;
+
+  &lt;head&gt;
+    &lt;title&gt;Title of the document&lt;/title&gt;
+  &lt;/head&gt;
+
+  &lt;body&gt;
+    &lt;h1&gt;This is Heading&lt;/h1&gt;
+    &lt;p&gt;This is paragraph&lt;/p&gt;
+  &lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+
+<p>The following are the explaintion of nodes:</p>
+<ul>
+<li><span class="hilight">&lt;html&gt;</span> is the root node</li>
+<li><span class="hilight">&lt;html&gt;</span> has no parents</li>
+<li><span class="hilight">&lt;html&gt;</span> is the parent of <span class="hilight">&lt;head&gt;</span> and <span class="hilight">&lt;body&gt;</span></li>
+<li><span class="hilight">&lt;head&gt;</span> is the first child of <span class="hilight">&lt;html&gt;</span></li>
+<li><span class="hilight">&lt;body&gt;</span> is the last child of <span class="hilight">&lt;html&gt;</span> (second child)</li>
+<li><span class="hilight">&lt;head&gt;</span> has one child: <span class="hilight">&lt;title&gt;</span></li>
+<li><span class="hilight">&lt;title&gt;</span> has one child (a text node): "Title of the document"</li>
+<li><span class="hilight">&lt;body&gt;</span> has two children: <span class="hilight">&lt;h1&gt;</span> and <span class="hilight">&lt;p&gt;</span></li>
+<li><span class="hilight">&lt;h1&gt;</span> has one child: "This is Heading"</li>
+<li><span class="hilight">&lt;p&gt;</span> has one child: "This is paragraph"</li>
+<li><span class="hilight">&lt;h1&gt;</span> and <span class="hilight">&lt;p&gt;</span> are siblings</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Navigating Between Nodes</h2>
+<p>You will learn how to navigate up, down, and sideways in the DOM tree using JavaScript.</p>
+<p>The following node properties to navigate between nodes with JavaScript:</p>
+
+<ul>
+<li>parentNode</li>
+<li>childNodes[nodenumber]</li>
+<li>firstChild</li>
+<li>lastChild</li>
+<li>nextSibling</li>
+<li>previousSibling</li>
+</ul>
+
+<br><hr><br>
+
+<h2>Accessing the Child Nodes</h2>
+<p>You can use the <span class="hilight">firstChild</span> and <span class="hilight">lastChild</span> properties of the DOM node to access the first and last direct child node of a node, respectively.</p>
+
+<p>The value of the text node can be accessed by:</p>
+<ul>
+<li><span class="hilight">innerHTML</span> property</li>
+<li><span class="hilight">innerText</span> property</li>
+<li><span class="hilight">childNodes</span> property</li>
+<li><span class="hilight">firstChild</span> property</li>
+<li><span class="hilight">lastChild</span> property</li>
+</ul>
+
+<h3><span class="hilight">innerHTML</span> property</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 id="input"&gt;This is Heading&lt;/h2&gt;
+&lt;p id="output"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x = document.getElementById("input").innerHTML;
+
+document.getElementById("output").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-innerhtml" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">innerText</span> property</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 id="input"&gt;This is Heading&lt;/h2&gt;
+&lt;p id="output"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x = document.getElementById("input").innerText;
+
+document.getElementById("output").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-innertext" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">childNodes</span> property</h3>
+<p>It collects all child elements as array so <span class="hilight">bracket</span> is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 id="input"&gt;This is Heading&lt;/h2&gt;
+&lt;p id="output"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x = document.getElementById("input").childNodes[0].nodeValue;
+
+document.getElementById("output").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-child-nodes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">firstChild</span> property</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 id="input"&gt;This is Heading&lt;/h2&gt;
+&lt;p id="output"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x = document.getElementById("input").firstChild.nodeValue;
+
+document.getElementById("output").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-first-child" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">lastChild</span> property</h3>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;div id="input"&gt;
+first
+&lt;p&gt;This is Heading&lt;/p&gt;
+second
+&lt;/div&gt;
+
+&lt;p id="output"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x = document.getElementById("input").lastChild.nodeValue;
+
+document.getElementById("output").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-last-child" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>DOM Root Nodes</h2>
+<p>You can access to the full document by using the following properties:</p>
+<ul>
+<li><span class="hilight">document.body</span></li>
+<li><span class="hilight">document.documentElement</span></li>
+</ul>
+
+<h3><span class="hilight">document.body</span></h3>
+<p>Thi will returns the body of the document:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2&gt;This is Heading&lt;/h2&gt;
+&lt;p&gt;This is paragraph.&lt;/p&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x =  document.body.innerHTML;
+document.getElementById("demo").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-document-body" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<h3><span class="hilight">document.documentElement</span></h3>
+<p>Thi will returns the full document:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2&gt;This is Heading&lt;/h2&gt;
+&lt;p&gt;This is paragraph.&lt;/p&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+let x =  document.documentElement.innerHTML;
+document.getElementById("demo").innerHTML = x;
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-document-documentelement" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The nodeName Property</h2>
+<p>The JavaScript <span class="hilight">nodeName</span> property specifies the name of a node (returns tag name).</p>
+<p>The <span class="hilight">nodeName</span> of a text node returns <span class="hilight">#text</span> and document node returns <span class="hilight">#document</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 id="id01"&gt;This is Heading&lt;/h2&gt;
+&lt;p id="id02"&gt;&lt;/p&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+document.documentElement.nodeName; // HTML
+
+document.body.nodeName; // BODY
+
+document.getElementById("id01").nodeName; // H2
+
+document.getElementById("id02").nodeName; // P
+
+document.getElementById("id01").firstChild.nodeName; // #text
+
+document.nodeName; // #document
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodename" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> nodeName always contains the uppercase tag name of an HTML element.</p>
+
+<br><hr><br>
+
+<h2>The nodeValue Property</h2>
+<p>The <span class="hilight">nodeValue</span> property specifies the value of a node.</p>
+<p>The <span class="hilight">nodeValue</span> for element nodes is <span class="hilight">null</span>, for text nodes is the <span class="hilight">text</span> and for attribute nodes is the <span class="hilight">attribute value</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>document.getElementById("input").lastChild.nodeValue;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-last-child" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The nodeType Property</h2>
+<p>The DOM tree is consists of different types of nodes, such as elements, text, comments, etc.</p>
+<p>Every node has a <span class="hilight">nodeType</span> property that you can use to find out what type of node you are dealing with.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h2 id="id01"&gt;This is Heading&lt;/h2&gt;
+&lt;p id="id02"&gt;&lt;/p&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+document.documentElement.nodeType; // 1
+
+document.body.nodeType; // 1
+
+document.getElementById("id01").nodeType; // 1
+
+document.getElementById("id02").nodeType; // 1
+
+document.getElementById("id01").firstChild.nodeType; // 3
+
+document.nodeType; // 9
+&lt;/script&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-htmldom-nodetype" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The following table lists the most important node types:</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>Constant</th>
+<th>Value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ELEMENT_NODE</td>
+<td align="right">1</td>
+<td>An element node such as <span class="hilight">&lt;p&gt;</span> or <span class="hilight">&lt;img&gt;<span class="hilight">.</td>
+</tr>
+<tr>
+<td>TEXT_NODE</td>
+<td align="right">3</td>
+<td>The actual text of element.</td>
+</tr>
+<tr>
+<td>COMMENT_NODE</td>
+<td align="right">8</td>
+<td>A comment node i.e. <span class="hilight">&lt;!-- comment --&gt;</span></td>
+</tr>
+<tr>
+<td>DOCUMENT_NODE</td>
+<td align="right">9</td>
+<td>A document node i.e. the parent of <span class="hilight">&lt;html&gt;</span> element.</td>
+</tr>
+<tr>
+<td>DOCUMENT_TYPE_NODE</td>
+<td align="right">10</td>
+<td>A document type node e.g. <span class="hilight">&lt;!DOCTYPE html&gt;</span> for HTML5 documents.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-htmldom-events.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-htmldom-nodes.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The canvas fillRect() Method</h1>',
+'',
+'<canvas id="myCanvas" width="150" height="150" style="border:1px dashed black;">',
+'  Your browser does not support the HTML5 canvas tag.',
+'</canvas>',
+'',
+'<script>',
+'let c = document.getElementById("myCanvas");',
+'let ctx = c.getContext("2d");',
+'',
+'ctx.fillRect(25, 25, 75, 50);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

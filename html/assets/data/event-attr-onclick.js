@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onclick Event Attribute</h1>',
+'',
+'<button onclick="myFunction()">Click me</button>',
+'',
+'<p id="demo">Hello World!</p>',
+'',
+'<p>A function is run when the button is clicked.</p>',
+'',
+'<script>',
+'function myFunction() {',
+'  document.getElementById("demo").style.color = "red";',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

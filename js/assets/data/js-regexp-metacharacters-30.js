@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Regular Expression</h1>',
+'',
+'<p>In JavaScript,the hexadecimal number 0057 (W) in a string:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let x = "Hello World!"; ',
+'',
+'document.getElementById("demo").innerHTML = x.match(/\u0057/g);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

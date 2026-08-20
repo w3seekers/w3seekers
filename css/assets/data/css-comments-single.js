@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* This is a single line comment */',
+'p {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Single Line Comments</h1>',
+'',
+'<p>The Paragraph</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

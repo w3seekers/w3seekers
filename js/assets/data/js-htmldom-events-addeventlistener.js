@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript HTML DOM</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<button id="btn">Click me!</button>',
+'',
+'<script>',
+'document.getElementById("btn").addEventListener("click", function() {',
+'  document.getElementById("demo").innerHTML = "Hello World!";',
+'});',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

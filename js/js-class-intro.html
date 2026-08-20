@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Class Introduction - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Class Introduction</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-advanced.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-constructor.html">Next &#10095;</a>
+</div><br>
+
+<p>ECMAScript 2015 (<span class="hilight">ES6</span>), introduced JavaScript <span class="hilight">Classes</span>.</p>
+<p>JavaScript Classes are templates for JavaScript Objects.</p>
+
+<h3>Syntax:</h3>
+<p>By using <span class="hilight">class</span> keyword you can create a class:</p>
+<pre class="language-javascript"><code>class ClassName {
+  constructor() { ... }
+}</code></pre>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(firstName, lastName) {
+    this.firstName = firstName;
+    this.lastName = lastName;
+  }
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<p>The above example creates a class named "<span class="hilight">Person</span>".</p>
+<p>The class has two initial properties: "<span class="hilight">firstName</span>" and "<span class="hilight">lastName</span>".</p>
+<p>A JavaScript class is not an object it is a template for JavaScript objects.</p>
+
+<br><hr><br>
+
+<h2>Creating JavaScript Class</h2>
+<p>JavaScript class is similar to the Javascript constructor function.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// constructor function
+function myFunction() {
+    this.name = "John",
+    this.age = 24
+}
+
+// create an object
+const person1 = new myFunction();
+
+person1.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-constructor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use <span class="hilight">class</span> keyword instead of using the <span class="hilight">function</span> keyword for creating JavaScript classes:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// creating a class
+class Person {
+  constructor() {
+    this.name = "John",
+    this.age = 24    
+  }
+}
+
+// create an object
+const person1 = new Person();
+
+person1.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><b>Note:</b> The <span class="hilight">constructor()</span> method inside a class gets called automatically each time an object is created.</p>
+
+<br><hr><br>
+
+<h2>Before Classes</h2>
+<p>Before <span class="hilight">ES6</span> ECMAScript 6, JavaScript didn’t have classes.</p>
+<p>Ordinary functions were used as constructor functions:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function Person(name) {
+	this.name = name;
+}
+
+const person1 = new Person("John");
+
+person1.name; // John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-intro-before" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>After <span class="hilight">ES6</span> Classes provide better syntax as shown in the following example:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name) {
+    this.name = name;
+  }
+}
+const person1 = new Person("John");
+
+person1.name; // John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-intro-after" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Class Methods</h2>
+<p>Class methods are created with the same syntax as object methods.</p>
+<p>By using the keyword <span class="hilight">class</span> to create a class and add a <span class="hilight">constructor()</span> method.</p>
+<p>Then add any number of methods.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>class ClassName {
+  constructor() { ... }
+  method1() { ... }
+  method2() { ... }
+  methodN() { ... }
+}</code></pre>
+<p>The following example create class methods:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor() {
+    this.name = "John";
+    this.age = 24;
+  }
+  hello() {
+    return `Hello ${this.name}`;
+  }
+}
+
+let person1 = new Person();
+
+person1.hello() // Returns Hello John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<p>You can also use constructor parameter(s):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+}
+
+let person1 = new Person("John", 24);
+
+person1.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-constructor-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can create multiple object using single class:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+}
+
+let person1 = new Person("John", 24);
+let person2 = new Person("Jane", 34);
+
+person1.name;  // Returns John
+person2.name;  // Returns Jane</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-constructor-multiple" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Class expressions</h2>
+<p>There are two ways of defining classes:</p>
+<h3><span class="hilight">Class declarations</span></h3>
+<p>(see the above example)</p>
+<h3><span class="hilight">Class expressions</span></h3>
+<p>Class expressions can be anonymous:</p>
+<pre class="language-javascript"><code>const Person = class { ··· };</code></pre>
+<p>Class expressions can be named:</p>
+<pre class="language-javascript"><code>const Person = class MyClass { ··· };</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const Person = class MyClass {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+}
+
+let person1 = new Person("John", 24);
+
+person1.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-expression" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The name of a named class expression works similarly to the name of a named function expression.</p>
+<p>It can only be accessed inside the body of a class and stays the same, regard-less of what the class is assigned to.</p>
+
+<br><hr><br>
+
+<p>JavaScript <span class="hilight">class</span> is a special type of function and <span class="hilight">typeof</span> operator returns <span class="hilight">function</span> for a class:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {};
+
+typeof Person; // function;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-typeof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>The instanceof operator</h2>
+<p>The instanceof operator returns if a value is an instance of a given class:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>new Person('Jane') instanceof Person; // true;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes-instanceof" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Class Modules</h2>
+<p>You can easily export a class as part of an <span class="hilight">ES2015</span> module.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>export default class User {
+  ...
+}
+
+export class User {
+  ...
+}</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>export class Person {
+  constructor() {
+    this.name = "John",
+    this.age = 24    
+  }
+}</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>What is Instance?</h2>
+<p>The class becomes useful when you create an <span class="hilight">instance</span> of the class.</p>
+<p>An instance is an object containing data and behavior described by the class.</p>
+<p>The <span class="hilight">new</span> operator instantiates the class in JavaScript:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>instance = new ClassName();</code></pre>
+<p>For example, you can <span class="hilight">instantiate</span> the <span class="hilight">Person</span> class using the <span class="hilight">new</span> operator:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// creating a class
+class Person {
+  constructor() {
+    this.name = "John",
+    this.age = 24    
+  }
+}
+
+// create an object
+const person1 = new Person();
+
+person1.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-classes" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p><span class="hilight">new Person()</span> creates an instance of the <span class="hilight">Person</span> class.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="js-function-advanced.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-constructor.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

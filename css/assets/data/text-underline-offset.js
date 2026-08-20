@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  text-decoration: underline;',
+'  text-underline-offset: 1em;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The text-underline-offset Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

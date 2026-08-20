@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  writing-mode: vertical-rl;',
+'  padding-inline-start: 40px;',
+'  border: 4px solid #1A73E8;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The padding-inline-start Property</h1>',
+'',
+'<div>Hello World!</div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

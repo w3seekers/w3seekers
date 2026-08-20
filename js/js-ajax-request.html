@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript AJAX - XMLHttpRequest - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript AJAX - XMLHttpRequest</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-ajax-xmlhttp.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-ajax-response.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">XMLHttpRequest</span> object is used to request data from a server.</p>
+
+<h2>Send a Request To a Server</h2>
+<p>The following methods are used to send a request to a server:</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>open(method, url, async, user, psw)</td>
+<td>Initializes a request.</td>
+</tr>
+<tr>
+<td>send()</td>
+<td>Sends the request. If the request is asynchronous (which is the default), this method returns as soon as the request is sent.</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>The open() method</h2>
+<p>The <span class="hilight">XMLHttpRequest</span> method <span class="hilight">open()</span> initializes a newly-created request, or re-initializes an existing one.</p>
+<p class="note"><b>Note:</b> Calling this method for an already active request is the equivalent of calling abort().</p>
+<h3>Syntax</h3>
+<pre class="language-javascript"><code>open(method, url, async, user, password)</code></pre>
+
+<ul>
+<li><span class="hilight">method</span> - The HTTP request method to use, such as "GET", "POST", "PUT", "DELETE", etc. Ignored for non-HTTP(S) URLs.</li>
+<li><span class="hilight">url</span> -A string representing the URL to send the request to.</li>
+<li><span class="hilight">async</span> - Optional. default value is <span class="hilight">true</span>, indicating whether or not to perform the operation asynchronously. If this value is <span class="hilight">false</span>, the send() method does not return until the response is received.</li>
+<li><span class="hilight">user</span> - Optional. The optional user name to use for authentication purposes; by default, this is the null value.</li>
+<li><span class="hilight">password</span> - Optional. The optional password to use for authentication purposes; by default, this is the null value.</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>// Sending a Request
+xhttp.open("GET", "js-ajax.txt");
+xhttp.send();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-ajax-request" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>The send() Method</h2>
+<p>The <span class="hilight">XMLHttpRequest</span> method <span class="hilight">send()</span> sends the request to the server.</p>
+<p>If the request is <span class="hilight">asynchronous</span> (which is the default), this method returns as soon as the request is sent and the result is delivered using events.</p>
+<p>If the request is <span class="hilight">synchronous</span>, this method doesn't return until the response has arrived.</p>
+<p>The <span class="hilight">send()</span> accepts an optional parameter which lets you specify the request's body; this is primarily used for requests such as PUT.</p>
+<p>If the request method is GET or HEAD, the body parameter is ignored and the request body is set to <span class="hilight">null</span>.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>send(body)</code></pre>
+<p><span class="hilight">body</span> - Optional. A body of data to be sent in the XHR request.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>xhttp.open("GET", "js-ajax.txt");
+xhttp.send();
+// xhttp.send(null);
+// xhttp.send("string");
+// xhttp.send(new Blob());
+// xhttp.send(new myArray());
+// xhttp.send(document);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-ajax-request-send" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-ajax-xmlhttp.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-ajax-response.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

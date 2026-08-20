@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p[lang|="en"] {',
+'  background: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The [attribute|=value] Selector</h1>',
+'',
+'<p lang="en">This is English. (red)</p>',
+'<p lang="en-in">This is Indian English. (red)</p>',
+'<p>No lang specified. (Not red)</p>',
+'<p lang="fr">C`est Francais. (Not red)</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML File Patha - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML File Paths</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-js.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-head.html">Next &#10095;</a>
+</div>
+
+
+<h2>HTML File Path</h2>
+
+<p>The HTML file paths are the route to link one file to another. That we can easily access website files. And sometimes it is used to linking external resources.</p>
+<p>The <a href="attr-src.html" class="hilight">src</a> attribute and the <a href="attr-href.html" class="hilight">href</a> attribute contain the HTML file path. Here we explain file path types and how to write file paths.</p>
+<p>File paths are used when linking files, like:</p>
+<ol>
+<li>Web pages</li>
+<li>Images</li>
+<li>Style sheets</li>
+<li>JavaScripts</li>
+</ol>
+<br><hr><br>
+
+<h2>File path Types</h2>
+
+<p>In HTML there are two types of file paths. One contains the full URL structure of a file it will work only on the server-side. And other types only contain the folder structure. This is the best way to linking external files because it works locally.</p>
+
+<ol>
+<li>Absolute file path</li>
+<li>Relative file path</li>
+</ol>
+
+<br><hr><br>
+
+<h2>Absolute File path</h2>
+<p>The absolute file path contains the full URL address of the file. The absolute file path works only on the server.</p>
+<pre class="language-html syntax"><code>&lt;img src="https://www.domain.com/smiley.jpg"&gt;</code></pre>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Relative File path</h2>
+<p>The relative file paths contain only the folder structure of the file. It completely works on your local computer/same domain only.</p>
+<!--p>Here you can see the four types of examples on relative file paths:</p>
+<ol>
+<li>when the file located in the same folder as the current page.</li>
+<li>when the file located one level down folder from the current page.</li>
+<li>when the file located one level up the folder from the current page and</li>
+<li>when the file process is working from the root.</li>
+</ol-->
+
+<p>Here is an example of the relative file paths.</p>
+
+<h3>Located in the same folder</h3>
+<p>When the file is located in the same folder of the current page then the relative file path writes in this process.</p>
+<pre class="language-html syntax"><code>&lt;img src="smiley.jpg"&gt;
+
+OR
+
+&lt;img src="./smiley.jpg"&gt;</code></pre>
+
+<h3>Located in the one level down folder</h3>
+<p>When the file is located in the one-level down folder from the current page then the relative file path write in this process.</p>
+<pre class="language-html syntax"><code>&lt;img src="image/smiley.jpg"&gt;</code></pre>
+
+<h3>Located in the two-level down folder</h3>
+<p>When the file is located in the two-level down folder then the file path writes in this process.</p>
+<pre class="language-html syntax"><code>&lt;img src="demo/image/smiley.jpg"&gt;</code></pre>
+
+<h3>Located in the one level up folder</h3>
+<p>When the file is located in the one level up folder then the file path write in this process.</p>
+<pre class="language-html syntax"><code>&lt;img src="../smiley.jpg"&gt;</code></pre>
+
+<h3>Located in the two-level up folder</h3>
+<p>When the file is located in the two-level up folder then the file path writes in this process.</p>
+<pre class="language-html syntax"><code>&lt;img src="../../smiley.jpg"&gt;</code></pre>
+
+<h3>Located in the one-level up and another one level down folder</h3>
+<p>When the file is located in the two-level up and another one level down folder then the file path writes in this process.</p>
+<pre class="language-html syntax"><code>&lt;img src="../image/smiley.jpg"&gt;</code></pre>
+
+<h3>Working From The Root</h3>
+<p>When the file is two or more levels up to location from the current page. Then here is a short process, working from the root directory. This HTML file path sends the browser to the root directory of the web page. And then the browser will find the particular file.</p>
+<pre class="language-html syntax"><code>&lt;img src="/smiley.jpg"&gt;</code></pre>
+
+<br><hr><br>
+
+<p><b>Note:</b>The Windows file system tends to use backslashes, not forward slashes, e.g. C:\windows.</p>
+<p><b>Note:</b> On Windows computers, you might have trouble seeing the file names, because Windows has an option called Hide extensions for known file types turned on by default.</p>
+
+
+<div class="btn-container">
+	<a class="btn left" href="html-js.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-head.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

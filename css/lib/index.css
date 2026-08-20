@@ -1,0 +1,339 @@
+@import url("code.css");
+
+* {
+box-sizing: border-box;
+}
+
+.left{float:left!important}.right{float:right!important}
+.btn-container {
+padding: 16px 10px;
+text-align: center;
+}
+
+.btn-container .btn {
+text-decoration: none;
+background-color: rgb(26, 115, 232);
+border-radius: 0.25rem;
+color: white;
+cursor: pointer;
+display: inline-block;
+min-width: 88px;
+padding: 10px 0;
+position: relative;
+text-align: center;
+box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+color: rgb(255, 255, 255);
+white-space: nowrap;
+}
+.btn-container .btn:hover {
+box-shadow: box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;;
+}
+.btn-outline {
+text-decoration: none;
+background-color: rgb(255, 255, 255);
+border: 1px solid rgb(218, 220, 224);
+border-radius: 0.25rem;
+color: rgb(26, 115, 232);
+cursor: pointer;
+display: inline-block;
+min-width: 88px;
+padding: 10px 0;
+position: relative;
+text-align: center;
+box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+.btn-2 {
+padding: 8px 8px;
+border: 1px solid #CCCCCC;
+border-radius: 2px;
+text-decoration: none;
+color:black;
+}
+.btn-2:hover {
+background: #EEEEEE;
+}
+/*codebox*/
+.codebox{
+background: #F5F2F0;
+/*border-left:4px solid rgb(26, 115, 232);*/
+/*box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;*/
+}
+
+.codebox-header{
+min-height:40px;
+padding-left:12px;
+border-bottom:1px solid #ddd;
+background: #ddd;
+}
+.codebox pre {
+margin: 0;
+border-left:4px solid rgb(26, 115, 232);
+}
+.codebox-footer{
+height:40px;
+padding-left:12px;
+border-top:1px solid #ddd;
+background: #ddd;
+}
+
+.codebox-header h4{
+margin:0;
+font-size:18px;
+line-height:40px;
+/*float:left;*/
+font-weight:600;
+color: #251F3D;
+}
+.codebox-header p{
+display: block;
+}
+a.try-btn{
+width:140px;
+height:40px;
+color:#251F3D;
+font-size:15px;
+line-height:41px;
+font-weight:600;
+text-align:center;
+text-decoration:none;
+float:right;
+background-color: rgb(26, 115, 232);
+color: white;
+display:block;
+border-left:1px solid #251F3D;
+box-sizing:border-box;
+}
+/**/
+.syntax {
+border: 1px solid #ddd;
+padding: 16px;
+border-radius: 2px;
+}
+
+.main {
+padding: 16px;
+}
+
+.overflow {
+overflow-x: auto;
+}
+
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table td, table th {
+border: 1px solid #E0E0E0;
+padding: 5px 16px;
+font-weight: 400;
+}
+
+table tr:nth-child(even){background-color: #f2f2f2;}
+
+@media (min-width:300px) {
+#showbrssup table td:nth-child(1),
+#showbrssup table th:nth-child(1) {
+position:sticky;
+left:0;
+background: white;
+}
+}
+
+.hilight {
+padding: 2px 8px;
+color: #C7254E;
+font-family:Monaco;
+border-radius: 4px;
+}
+
+a {
+color: black;
+}
+.markit {
+
+padding: 2px 8px;
+background: #10A37F;/*#D2F4D3;*/
+font-family:Monaco;
+border-radius: 4px;
+
+}
+
+.note {
+background:#FFFFCC;
+font-family:monaco;
+padding: 12px;
+}
+
+
+.depre-txt {
+color: #C7254E;
+}
+
+.deprecated {
+color: #CC0000;
+background: #F9E5E5;
+padding: 8px 8px;
+border-left: 4px solid #CC0000;
+display: block;
+font-family:Monaco;
+border-radius: 4px;
+}
+
+.warning {
+color: black;
+background: #FBEC74;
+padding: 8px 8px;
+border-left: 4px solid #CBBD30;
+display: block;
+font-family:Monaco;
+border-radius: 4px;
+}
+
+
+
+.draft {
+padding: 8px 8px;
+background: #FBEC74;
+color: black;
+border-left: 4px solid #CBBD30;
+font-family:Monaco;
+border-radius: 4px;
+}
+
+pre.badPractice {
+background: #F9F2F4;
+border-left: 4px solid #C7254E;
+}
+
+pre.goodPractice {
+background: #D0F1DE;
+border-left: 4px solid #009E66;
+}
+
+
+.Versioninfo {
+border: 1px solid #ddd;
+padding: 16px;
+}
+
+
+.clearfix,.clearfix:after, .clearfix:before {
+clear: both;
+display: table;
+}
+
+h1 {
+
+}
+h1,h2,h3,h4,h5,h6 {
+font-family: "segoe UI", Arial, sans-serif;
+font-weight: 400;
+margin-bottom: 10px;
+margin-left: 0;
+margin-right: 0;
+}
+
+
+p {
+font-size: 15px;
+margin-bottom: 1.2em;
+margin-top: 1.2em;
+}
+hr {
+margin: 0 -16px;
+}
+
+
+
+
+div.aList> a {
+max-width: 100px;
+width: 50%;
+display: inline-block;
+width: 100px;
+}
+
+/*svg */
+.svg-delete {
+content: url("svg/trash.svg");
+}
+
+img {
+max-width: 100%;
+border: 1px solid #EEEEEE;
+border-radius: 3px;
+}
+/*code*/
+
+
+/*additionalData*/
+
+.additionalData {
+margin: 16px auto;
+}
+
+.additionalData .report {
+background-color: #E7E9EB;
+padding: 16px;
+border-radius: 4px;
+max-width: 300px;
+margin: auto;
+font-size: 16px;
+}
+.additionalData h3 {
+  text-align: center;
+}
+.additionalData a {
+  color: black;
+  display: block;
+  font-size: 16px;
+  text-align: center;
+  padding: 4px;
+}
+
+
+/*livedemo*/
+.livedemobtn {
+padding: 8px 16px;
+border: 2px solid #425465;
+background: white;
+border-radius: 4px;
+font-family: Monaco;
+font-size: 18px
+}
+
+.livedemoContainer {
+padding: 8px 16px;
+border: 2px dashed #1A73E8;
+background: white;
+border-radius: 4px;
+font-family: Monaco;
+font-size: 18px
+}
+
+.lvbtn {
+outline: none;
+border: 0;
+margin: 4px;
+padding: 8px;
+background-color: #0069FF;
+color: white;
+border-radius: 2px;
+}
+
+.transition-all{transition:all .3s ease-in}
+
+/*svg*/
+.icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  stroke-width: 0;
+  stroke: currentColor;
+  fill: currentColor;
+}
+.icon-experimental {
+content: url("data:image/svg+xml,%3Csvg version='1.1' xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 640 640'%3E%3Cg id='icomoon-ignore'%3E%3C/g%3E%3Cpath fill='%23000' d='M525.824 480c-65.44-163.424-141.824-206.496-141.824-288v-96h16c8.832 0 16-7.168 16-16v-32c0-8.832-7.168-16-16-16h-160c-8.832 0-16 7.168-16 16v32c0 8.832 7.168 16 16 16h16v96c0 81.504-76.384 124.576-141.824 288-20.832 52-74.336 128 205.824 128s226.656-76 205.824-128zM474.080 536.032c-22.464 6.72-67.168 14.368-154.080 14.368s-131.616-7.648-154.080-14.368c-7.968-2.368-11.072-11.616-8.256-20.096 7.040-21.44 20.32-58.496 45.152-99.872 60.672-101.088 123.616 15.904 176 15.904s38.016-49.952 58.368-15.904c24.768 41.408 38.112 78.432 45.152 99.872 2.816 8.48-0.288 17.696-8.256 20.096z'%3E%3C/path%3E%3C/svg%3E");
+}

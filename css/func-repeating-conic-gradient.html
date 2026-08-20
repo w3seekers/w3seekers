@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS repeating-conic-gradient() Function</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS repeating-conic-gradient() Function</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="func-repeat.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-functions.html">Functions</a>
+	<a class="btn right" href="func-repeating-linear-gradient.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  background: repeating-conic-gradient(red 0%, yellow 15%, red 33%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-repeating-conic-gradient" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br>
+<style>
+.livedemo {
+height: 300px;
+width: 300px;
+max-width: 100%;
+background: repeating-conic-gradient(red 0%, yellow 15%, red 33%);
+}
+</style>
+<button onclick="livedemo('livedemo','background','repeating-conic-gradient(red 0%, yellow 15%, red 33%)')" class="lvbtn">repeating-conic-gradient(red 0%, yellow 15%, red 33%)</button>
+<button onclick="livedemo('livedemo','background','repeating-conic-gradient(red 0deg 10deg, green 10deg 20deg, blue 20deg 30deg)')" class="lvbtn">repeating-conic-gradient(red 0deg 10deg, green 10deg 20deg, blue 20deg 30deg)</button>
+<button onclick="livedemo('livedemo','background','repeating-conic-gradient(from 0deg, red 0deg 30deg, yellow 30deg 60deg, blue 60deg 90deg)')" class="lvbtn">repeating-conic-gradient(from 0deg, red 0deg 30deg, yellow 30deg 60deg, blue 60deg 90deg)</button>
+<br><br>
+<div class="livedemoContainer">
+<div id="livedemo" class="livedemo"></div>
+</div>
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+<br>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">repeating-conic-gradient()</span> css function creates an image consisting of a repeating gradient with color transitions rotated around a center point.</p>
+<p><b>Note:</b> To create a conic gradient that does not repeat, make the gradient a full <span class="hilight">360</span> degree rotation, or use the <a href="func-conic-gradient.html" class="hilight">conic-gradient()</a> function instead.</p>
+
+<p class="Versioninfo"><strong>Version:</strong> CSS3</p>
+
+<br><hr><br>
+
+<h2>Standard Syntax</h2>
+<pre class="syntax language-css" ><code>repeating-conic-gradient([from angle] [at position,] color degree, color degree, ...)</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+
+<h2>Function Arguments</h2>
+<p>The following table describes the arguments of this function.</p>
+<div class="overflow">
+<table>
+<tr>
+<th>Argument</th>
+<th style="min-width: 250px">Description</th>
+</tr>
+<tr>
+<td>from angle</td>
+<td>Optional. Default value is 0deg. The entire conic gradient is rotated by this angle.</td>
+</tr>
+<tr>
+<td>at position</td>
+<td>Optional. Default value is center. Specifies the gradient center of the conic gradient.</td>
+</tr>
+<tr>
+<td>color degree, ..., color degree</td>
+<td>Color stops are the colors you want to render smooth transitions among. This value consists of a color value, followed by an optional stop position (a degree between 0 and 360 or a percent between 0% and 100%).</td>
+</tr>
+</table>
+</div>
+
+<br><hr><br>
+
+<h2>More Example</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  background: repeating-conic-gradient(from 0deg, red 0deg 30deg, yellow 30deg 60deg, blue 60deg 90deg);
+}
+
+.example2 {
+  background: repeating-radial-gradient(red 0 8%, yellow 8% 16%, blue 16% 24%);
+}
+
+.example3 {
+  background: conic-gradient(red 120deg, yellow 120deg 240deg, blue 240deg);
+}
+
+.example4 {
+  background: radial-gradient(red 33%, yellow 33% 66%, blue 66%);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-repeating-conic-gradient-1" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div style="height:200px;width:200px;background: repeating-conic-gradient(red 0deg 10deg, green 10deg 20deg, blue 20deg 30deg);"></div><br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  height: 200px;
+  width: 200px;
+  background: repeating-conic-gradient(red 0deg 10deg, green 10deg 20deg, blue 20deg 30deg);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-gradients-repeating-conic" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="func-repeat.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-functions.html">Functions</a>
+	<a class="btn right" href="func-repeating-linear-gradient.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>repeating-conic-gradient()</span>",
+"Chrome": "69",
+"Chrome Android": "69",
+"Edge": "79",
+"Firefox": "83",
+"Firefox Android": "83",
+"IE": "No",
+"Opera": "56",
+"Opera Android": "48",
+"Safari": "12.1",
+"Safari IOS": "12.2",
+"Samsung Internet Android": "10",
+"Webview Android": "69",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/tagsappfunctions.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS @supports Rule</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS @supports Rule</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="at-page.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="at-viewport.html">Next &#10095;</a>
+</div><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.flex-container > * {
+  padding: 0.3em;
+  color: red;
+  float: left;
+}
+
+@supports (display: flex) {
+  .flex-container > * {
+     color: green;
+     float: none;
+  }
+
+  .flex-container {
+     display: flex;
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=at-supports" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">@supports</span> CSS at-rule lets you specify CSS declarations that depend on a browser's support for CSS features. Using this at-rule is commonly called a feature query. The rule must be placed at the top level of your code or nested inside any other conditional group at-rule.</p>
+
+
+<br><hr><br>
+
+<h2>Standard Syntax:</h2>
+<p>The <span class="hilight">@supports</span> at-rule consists of a block of statements with a supports condition. The supports condition is a set of one or more <span class="hilight">name-value</span> pairs.</p>
+<pre class="syntax language-css" ><code>@supports (supportsCondition) {
+  /* If the condition is true, use the CSS in this block. */
+}
+</code></pre>
+
+<p>The conditions can be combined by conjunctions (<code>and</code>), disjunctions (<code>or</code>), and/or negations (<code>not</code>).</p>
+<pre class="syntax language-css" ><code>@supports (<supports-condition>) and (<supports-condition>) {
+  /* If both conditions are true, use the CSS in this block. */
+}</code></pre>
+<h2>Declaration syntax:</h2>
+<p>The declaration syntax checks if a browser supports the specified <code>property: value</code> declaration. The declaration must be surrounded by parentheses. The following example returns true and applies the CSS style if the browser supports the expression <code>transform-origin: 5% 5%:</code></p>
+<pre class="syntax language-css" ><code>@supports (transform-origin: 5% 5%) {
+}</code></pre>
+<h2>The not operator syntax:</h2>
+<p>The <code>not</code> operator precedes an expression resulting in the negation of the expression. The following returns true if the browser's transform-origin property considers 10em 10em 10em to be invalid:</p>
+<pre class="syntax language-css" ><code>@supports not (transform-origin: 10em 10em 10em) {
+}</code></pre>
+<h2>The and operator syntax:</h2>
+<p>The <code>and</code> operator creates a new expression from the conjunction of two shorter expressions. It returns true only if both of the shorter expressions are also true. The following example returns true if and only if the two shorter expressions are simultaneously true:</p>
+<pre class="syntax language-css" ><code>@supports (display: table-cell) and (display: list-item) {
+}</code></pre>
+<h2>The or operator syntax:</h2>
+<p>The <code>or</code> operator creates a new expression from the disjunction of two shorter expressions. It returns true if one or both of the shorter expressions is also true. The following example returns true if at least one of the two shorter expressions is true:</p>
+<pre class="syntax language-css" ><code>@supports (transform-style: preserve) or (-moz-transform-style: preserve) {
+}</code></pre>
+<h2>Function syntax:</h2>
+<p>The function syntax checks if a browser supports values or expressions within the function. The functions supported in the function syntax are described in the following sections.</p>
+<h3>selector()</h3>
+<p>This function evaluates if a browser supports the specified selector syntax. The following example returns true and applies the CSS style if the browser supports the child combinator:</p>
+<pre class="syntax language-css" ><code>@supports selector(h2 > p) {
+}</code></pre>
+<h3>font-tech()</h3>
+<p>This function checks if a browser supports the specified font technology for layout and rendering. The following example returns true and applies the CSS style if the browser supports the COLRv1 font technology:</p>
+<pre class="syntax language-css" ><code>@supports font-tech(color-COLRv1) {
+}</code></pre>
+<h3>font-format()</h3>
+<p>This function checks if a browser supports the specified font format for layout and rendering. The following example returns true and applies the CSS style if the browser supports the opentype font format:</p>
+<pre class="syntax language-css" ><code>@supports font-format(opentype) {
+}</code></pre>
+
+<br><hr><br>
+<h2>Browser Support</h2>
+<p>The numbers in the table specify the first browser version that fully supports the property.</p>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="at-page.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="css-reference.html">Reference</a>
+	<a class="btn right" href="at-viewport.html">Next &#10095;</a>
+</div><br>
+<script type="text/javascript">
+var browsersup = [{"Browsers": "<span class='hilight'>@media</span>",
+"Chrome": "4",
+"Chrome Android": "4",
+"Edge": "12",
+"Firefox": "2",
+"Firefox Android": "2",
+"IE": "6",
+"Opera": "10",
+"Opera Android": "11",
+"Safari": "3.1",
+"Safari IOS": "3.2",
+"Samsung Internet Android": "4",
+"Webview Android": "2.1",
+}];
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}];
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

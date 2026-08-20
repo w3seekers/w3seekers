@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  height: 200px;',
+'  width: 200px;',
+'  background: repeating-linear-gradient( red, green 10%, blue 20%);',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Repeating Gradients</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

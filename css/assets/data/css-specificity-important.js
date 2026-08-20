@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'#example {color: red;} /* weight 100 */',
+'.demo {color: green;} /* weight 10 */',
+'p {color: blue !important;} /* weight 1 + 10000 = 10001 */',
+'/* inline style weight 1000 */',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Specificity</h1>',
+'',
+'<p id="example" class="demo" style="color: yellow;">Hello World!</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

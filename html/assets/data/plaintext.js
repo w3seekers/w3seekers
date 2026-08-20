@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The plaintext Element</h1>',
+'',
+'<p>This is outside the plaintext element</p>',
+'',
+'<plaintext>',
+'  <p>This is inside the plaintext element</p>',
+'</plaintext>',
+'',
+'<p>This is outside the plaintext element</p>',
+'',
+'<p><b>Deprecated:</b> Not Supported in HTML5.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example {',
+'  margin: 100px;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The margin Property</h1>',
+'',
+'<h2>Default (0px margin)</h2>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'<h2>margin: 100px;</h2>',
+'<p class="example">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

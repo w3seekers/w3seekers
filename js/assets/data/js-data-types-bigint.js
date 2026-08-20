@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Data Type</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// BigInt value',
+'let x = 8000992n;',
+'',
+'// Adding BigInt',
+'let y = x + 1n;',
+'',
+'// Result: 8000993',
+'document.getElementById("demo").innerHTML = y;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

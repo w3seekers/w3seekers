@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Errors</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let num = 1;',
+'try {',
+'  num.toUpperCase();  // JavaScript cannot convert a number to upper case',
+'}',
+'catch(err) {',
+'  document.getElementById("demo").innerHTML = err.name;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

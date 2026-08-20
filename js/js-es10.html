@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 2019 (ES10) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 2019 (ES10)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es9.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es11.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript original version name is ECMAScript 2019, version is ES10.</p>
+<p>The following features were introduced in ECMAScript 2019:</p>
+<ul>
+<li><a href="#target1" class="hilight">String.trimStart()</a></li>
+<li><a href="#target2" class="hilight">String.trimEnd()</a></li>
+<li><a href="#target3" class="hilight">Object.fromEntries</a></li>
+<li><a href="#target4" class="hilight">Optional catch binding</a></li>
+<li><a href="#target5" class="hilight">Array.flat()</a></li>
+<li><a href="#target6" class="hilight">Array.flatMap()</a></li>
+<li><a href="#target7" class="hilight">Revised Array.Sort()</a></li>
+<li><a href="#target8" class="hilight">Revised JSON.stringify()</a></li>
+<li><a href="#target9" class="hilight">Revised Function.toString()</a></li>
+<li><a href="#target10" class="hilight">Symbol.prototype.description</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>String.trimStart()</h2>
+<p>The <span class="hilight">trimStart()</span> removes whitespace only from the start of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "  Hello World!  ";
+
+x.trimStart();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-trimstart" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>String.trimEnd()</h2>
+<p>The <span class="hilight">trimEnd()</span> method removes whitespace only from the end of a string:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = "  Hello World!  ";
+
+x.trimEnd();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-string-methods-trimend" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>Object.fromEntries</h2>
+<p>The <span class="hilight">Object.fromEntries</span> allows to transform a list of <span class="hilight">key/value</span> pairs into an object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const user = [
+  ["fullName", "John"],
+  ["lastName", "Doe"],
+  ["age", 24]
+];
+
+const x = Object.fromEntries(user);
+
+x.age;  // Returns 24</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es10-fromentries" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target4"><hr><br>
+
+<h2>Optional catch binding</h2>
+<p>You can now omit the parameter of a catch clause if we don’t use it:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Before ES2019</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch(err) {
+  document.getElementById("demo").innerHTML = err.message;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>After ES2019</h4>
+</div>
+<pre class="language-javascript"><code>try {
+  alter("Hello World!");
+} catch {
+  document.getElementById("demo").innerHTML = "Something went wrong";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-errors-es10" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target5"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Array flat()</h2>
+<p>The <span class="hilight">flat()</span> method creates a new array by flattening a nested array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const myArray = [[1,2],[3,4],[5,6]];
+
+const x = myArray.flat();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es10-array-flat" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target6"><hr><br>
+
+<h2>Array flatMap()</h2>
+<p>The <span class="hilight">flatMap()</span> method first maps all elements of an Array and then creates a new array by flattening the array:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const myArray = [1, 2, 3, 4, 5,6];
+
+const x = myArray.flatMap((x) => x * 2);</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es10-array-flatmap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target7"><hr><br>
+
+<h2>Stable Array.sort()</h2>
+<p>ES2019 revised the Array sort() method.</p>
+<p>Before JavaScript ES2019, the specification allowed unstable sorting algorithms such as QuickSort.</p>
+
+<br id="target8"><hr><br>
+
+<h2>Revised JSON.stringify()</h2>
+<p>Before JavaScript ES2019, JSON could not stringify character encoded with <span class="hilight">\</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = JSON.stringify("\u21D4");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es10-stringify" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target9"><hr><br>
+
+<h2>Revised Function toString()</h2>
+<p>The <span class="hilight">toString()</span> method returns the source code of the function as a string.</p>
+<p>Before 2019, different browsers returned different variants of the function (like without comments and spaces). From 2019 the function should be returned exactly as it is written.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>function myFunction(x, y) {
+  // This is a comment
+  return x * y;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es10-tostring" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target10"><hr><br>
+
+<h2>Symbol.prototype.description</h2>
+<p>ES2019 introduced to read-only a description property to the Symbol object, which returns a string containing the description of the Symbol:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let x = Symbol("Hello World!");
+
+x.description;  // Returns Hello World!</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es10-symbols" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es9.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-es11.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

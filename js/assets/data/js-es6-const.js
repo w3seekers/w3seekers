@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript ES6</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'let  x = 5;',
+'// Here x is 5',
+'{  ',
+'  const x = 10;',
+'  // Here x is 10',
+'}',
+'// Here x is 5',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

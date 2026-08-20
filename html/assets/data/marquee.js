@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The marquee Element</h1>',
+'',
+'<marquee>This text will scroll from right to left</marquee>',
+'',
+'<marquee direction="up">This text will scroll from bottom to top</marquee>',
+'',
+'<marquee direction="down" width="250" height="200" behavior="alternate" style="border:solid">',
+'  <marquee behavior="alternate">',
+'    This text will bounce',
+'  </marquee>',
+'</marquee>',
+'',
+'<p><b>Deprecated:</b> Not Supported in HTML5.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

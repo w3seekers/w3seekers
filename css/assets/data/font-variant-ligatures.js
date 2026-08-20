@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  font-family: "Times New Roman", Times, serif;',
+'  font-size: 32px;',
+'  font-variant-ligatures: historical-ligatures;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The font-variant-ligatures Property</h1>',
+'',
+'<p>Hello World!</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

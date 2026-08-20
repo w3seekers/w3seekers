@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* This is a ',
+'multiple line',
+'comment */',
+'p {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Multiple Line Comments</h1>',
+'',
+'<p>The Paragraph</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Objects</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const person = {',
+'  firstName: "John",',
+'  lastName: "Doe",',
+'  age: 24,',
+'  date: new Date()',
+'};',
+'',
+'document.getElementById("demo").innerHTML = person.date',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

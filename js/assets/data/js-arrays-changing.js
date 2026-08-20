@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Arrays</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = ["Apple", "Samsung", "Google"];',
+'',
+'// Change Google to Motolora',
+'mobiles[2] = "Motolora"',
+'document.getElementById("demo").innerHTML = mobiles[2];',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

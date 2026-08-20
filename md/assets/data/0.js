@@ -1,0 +1,3 @@
+var content = [
+
+].join('\n');

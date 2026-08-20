@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript HTML DOM</h1>',
+'',
+'<div>',
+'  <p id="p1">First paragraph.</p>',
+'  <p>Second paragraph.</p>',
+'</div>',
+'',
+'<script>',
+'const child = document.getElementById("p1");',
+'child.remove();',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

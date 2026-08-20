@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'.example:hover {',
+'  color: red;',
+'  background-color: yellow;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The Pseudo-classes with HTML Classes</h1>',
+'',
+'<p class="example">Hover me to see changes.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

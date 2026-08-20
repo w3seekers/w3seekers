@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'a:active {',
+'  color: red;',
+'  border: 2px solid black;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :active Selector</h1>',
+'',
+'<a href="https://www.w3seekers.com" >w3seekers.com</a>',
+'',
+'</body>',
+'</html>'
+].join('\n');

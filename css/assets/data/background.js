@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'body {',
+'  background: green url("smiley.png") repeat-y fixed center;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The background Property</h1>',
+'',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

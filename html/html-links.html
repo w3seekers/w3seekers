@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Links - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Links</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-colors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-images.html">Next &#10095;</a>
+</div>
+<h2>HTML Links - Hyperlinks</h2>
+<p>A links that take you directly to other pages and even specific parts of a given page. These links are known as hyperlinks.</p>
+<p>Hyperlinks allow visitors to navigate between Web sites by clicking on words, phrases, and images.</p>
+
+<br><hr><br>
+
+<h2>HTML Links - Syntax</h2>
+<p>The HTML <a href="a.html" class="hilight">&lt;a&gt;</a> tag defines a hyperlink.</p>
+<p>It has the following syntax:</p>
+<pre class="language-html syntax"><code>&lt;a href="url"&gt;link text&lt;/a&gt;</code></pre>
+
+<p>This example shows how to create a link to google.com:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="https://www.google.com/"&gt;Visit Google.com!&lt;/a&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>By default, links will appear as follows in all browsers:</p>
+<ul>
+<li>An unvisited link is underlined and blue.</li>
+<li>A visited link is underlined and purple</li>
+<li>An active link is underlined and red</li>
+</ul>
+
+<br><hr><br>
+
+<h2>HTML Links - The target Attribute</h2>
+<p>This attribute is used to specify the location where linked document is opened. Following are the possible values:</p>
+
+<div class="overflow">
+<table>
+<tr><th>Option</th><th>Description</th></tr>
+<tr><td>_blank</td><td>Opens the linked document in a new window or tab.</td></tr>
+<tr><td>_self</td><td>Opens the linked document in the same frame.</td></tr>
+<tr><td>_parent</td><td>Opens the linked document in the parent frame.</td></tr>
+<tr><td>_top</td><td>Opens the linked document in the full body of the window.</td></tr>
+<tr><td>targetframe</td><td>Opens the linked document in a named targetframe.</td></tr>
+</table>
+</div>
+<br><br>
+<p>This example shows how to open the linked document in a new browser window or tab:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="https://www.google.com/" target="_blank"&gt;Visit Google.com!&lt;/a&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-target" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Absolute URLs vs. Relative URLs</h2>
+
+<p><b>Absolute URL:</b> a full web address in the href attribute.</p>
+<p><b>Relative URL:</b> A local link a link to a page within the same website is specified with a relative URL (without the "https://www" part).</p>
+<p>This example shows how to add absolute and relative URLs:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;h1&gt;Absolute URLs&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://www.w3.org/"&gt;W3C&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.google.com/"&gt;Google&lt;/a&gt;&lt;/p&gt;
+
+&lt;h1&gt;Relative URLs&lt;/h1&gt;
+&lt;p&gt;&lt;a href="html-intro.html"&gt;HTML Introduction&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="tags.html"&gt;HTML Elements&lt;/a&gt;&lt;/p&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-absolute-relative" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML Linking to a Page Section</h2>
+<p>You can create a link to a particular section of a given webpage by targeting id attribute.</p>
+<p>This example shows how to link within a webpage:</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="#bottom" id="top"&gt;Go bottom&lt;/a&gt;
+
+&lt;div style="height: 1000px; background: red"&gt;&lt;/div&gt;
+&lt;div style="height: 1000px; background: green"&gt;&lt;/div&gt;
+
+&lt;a href="#top" id="bottom"&gt;Go top&lt;/a&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<p>HTML Links - Image Link</p>
+<p>To use an image as a link, just put the <a href="img.html" class="hilight">&lt;img&gt;</a> tag inside the <a href="a.html" class="hilight">&lt;a&gt;</a> tag:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="index.html"&gt;
+	&lt;img src="smiley.png" alt="HTML tutorial" style="width:32px;height:32px;"&gt;
+&lt;/a&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-img" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML Link to an Email Address</h2>
+<p>The HTML <a href="a.html" class="hilight">&lt;a&gt;</a> tag provides you option to specify an email address to send an email.</p>
+<p>This example shows how to use email link:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="mailto:username@example.com"&gt;Send email&lt;/a&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-email" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can specify a default email subject and email body along with your email address.</p>
+<p>This example shows how to set predefined subject and body content:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;a href="mailto:username@example.com?subject=Feedback&body=Message"&gt;
+Send Feedback
+&lt;/a&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-email2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>HTML Button as a Link</h2>
+<p>JavaScript allows you to use an HTML button as a link.
+<p>This example shows how to use button as link:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;button onclick="document.location='tags.html'"&gt;HTML Elements&lt;/button&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-button" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Setting Link Colors</h2>
+<p>This example shows how to change link colors:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;head&gt;
+&lt;style&gt;
+a:link {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: red;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: green;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+&lt;/style&gt;
+&lt;/head&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=html-links-colors" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>By default, links will appear as follows in all browsers:</p>
+<ul>
+<li>An unvisited link is underlined and blue.</li>
+<li>A visited link is underlined and purple</li>
+<li>An active link is underlined and red</li>
+</ul>
+
+<p class="note">A complete list of all HTML tags, <a href="tags.html" >see HTML Tag Reference</a>.</p>
+
+<div class="btn-container">
+	<a class="btn left" href="html-colors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-images.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>The onkeyup Event Attribute</h1>',
+'',
+'Enter your first name: <input type="text" id="fname" onkeyup="myFunction()">',
+'<br>',
+'<output id="demo"></output>',
+'',
+'<script>',
+'function myFunction() {',
+'  let x = document.getElementById("fname").value;',
+'  document.getElementById("demo").innerHTML = x;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

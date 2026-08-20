@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Errors</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'try {',
+'  decodeURI("%");   // JavaScript cannot URI decode percent signs',
+'}',
+'catch(err) {',
+'  document.getElementById("demo").innerHTML = err.name;',
+'}',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

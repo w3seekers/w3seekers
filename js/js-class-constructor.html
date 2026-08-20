@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Class Constructor - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Class Constructor</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-fields.html">Next &#10095;</a>
+</div><br>
+
+<p>The <span class="hilight">constructor</span> method is used for creating and initializing an object instance of that class.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>constructor() { ... }
+  //Or
+constructor(argumentn, argumentn, ... argumentN) { ... }</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor() {
+    this.name = "John";
+  }
+}
+
+const person = new Person();
+
+person.name;  // Returns John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-constructor" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Constructor Argument</h2>
+<p>A constructor enables you to provide any custom initialization that must be done before any other methods can be called on an instantiated object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name) {
+    this.name = name;
+  }
+  hello() {
+    return `Hello, ${this.name}`
+  }
+}
+
+const person = new Person("John");
+
+person.hello();  // Returns Hello, John</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-constructor-argument" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Initialization: constructor()</h2>
+<p>In JavaScript Classes, <span class="hilight">constructor(argumentn, argumentn, ... argumentN)</span> is a special method in the body of a class that initializes the instance.</p>
+<p>When you set the initial values for the fields, or you setup any kind of object.</p>
+<p>In the following example the constructor sets the initial value of the field name:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name) {
+    this.name = name;
+  }
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-constructor-initialization" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>In above example <span class="hilight">Person</span> constructor has one parameter <span class="hilight">name</span>, which is used to set the initial value of the field <span class="hilight">this.name</span>.</p>
+<p>Inside the constructor <span class="hilight">this</span> value equals to the newly created <span class="hilight">instance</span>.</p>
+<p>The arguments used to instantiate the class become the parameters of the constructor:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class Person {
+  constructor(name) {
+    this.name = name;
+  }
+}
+
+const person = new Person("John");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-class-constructor-initialization" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>In the above example <span class="hilight">name</span> parameter inside the constructor has the value <span class="hilight">John</span>.</p>
+<div class="note">
+<h3>Note:</h3> 
+<p>If you do not define a constructor for the class, a default one is created.</p>
+<p>If you omit the constructor, an <span class="hilight">implicit default constructor is used</span>.</p> 
+<p>The default constructor is an empty function, which cannot be modify the instance.</p>
+<p>At the same time, a JavaScript class can have up to one constructor.</p>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-class-intro.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-class-fields.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

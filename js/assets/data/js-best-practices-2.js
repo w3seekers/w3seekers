@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Best Practice</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'// Declare and initialized',
+'let x = 2;',
+'let y = 3;',
+'let z = x + y;',
+'',
+'// Display',
+'document.getElementById("demo").innerHTML = z;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

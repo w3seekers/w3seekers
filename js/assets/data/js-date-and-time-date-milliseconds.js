@@ -1,0 +1,20 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Date and Time</h1>',
+'',
+'<p>The new Date(milliseconds) creates a new date object as January 1, 1970, 00:00:00 Universal Time (UTC) plus the milliseconds:</p>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const x = new Date(0)',
+'',
+'document.getElementById("demo").innerHTML = x;',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

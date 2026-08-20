@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript ECMAScript 2022 (ES13) - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript ECMAScript 2022 (ES13)</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es12.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-intro.html">Next &#10095;</a>
+</div><br>
+
+<p>JavaScript original version name is ECMAScript 2022, version is ES13.</p>
+<p>The following features were introduced in ECMAScript 2021:</p>
+
+<ul>
+<li><a href="#target1" class="hilight">Top-level await in modules</a></li>
+<li><a href="#target2" class="hilight">Error cause</a></li>
+<li><a href="#target3" class="hilight">Method .at() of indexable values</a></li>
+<li><a href="#target4" class="hilight">Object.hasOwn(obj, propKey)</a></li>
+<li><a href="#target5" class="hilight">RegExp match indices</a></li>
+<li><a href="#target6" class="hilight">Private slot checks</a></li>
+<li><a href="#target7" class="hilight">New members of classes</a></li>
+</ul>
+
+<br id="target1"><hr><br>
+
+<h2>Top-level await in modules</h2>
+<p>You can now use await at the top levels of modules and don’t have to enter <span class="hilight">async</span> functions or methods anymore:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>import { process } from "./module.js";
+let output;
+async function main() {
+  const dynamic = await import(computedModuleSpecifier);
+  const data = await fetch(url);
+  output = process(dynamic.default, data);
+}
+main();
+export { output };</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br id="target2"><hr><br>
+
+<h2>Error cause</h2>
+<p>Error and its subclasses allows to specify which error caused the current one:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>new Error("Something went wrong", {cause: otherError})</code></pre>
+<div class="codebox-footer">
+</div>
+</div>
+
+<br id="target3"><hr><br>
+
+<h2>Method .at() of indexable values</h2>
+<p>The <span class="hilight">.at()</span> method on built-in indexables now supports negative indices:</p>
+<p>The following “indexable” types have method .at():</p>
+<ul>
+<li>string</li>
+<li>Array</li>
+</ul>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const x = ["Apple", "Samsung", "Google"];
+let y = "JavaScript";
+
+x.at(2);  // Returns Google
+y.at(4);  // Returns S</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es13-at" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br id="target4"><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Object.hasOwn(obj, propKey)</h2>
+<p>The <span class="hilight">Object.hasOwn()</span> static method returns <span class="hilight">true</span> if the specified object has the indicated property as its own property.</p>
+<p>If the property is inherited, or does not exist, the method returns <span class="hilight">false</span>.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const mobiles = ["Apple", "Samsung", "Google"];
+let x = Object.hasOwn(mobiles, 2);  // Returns true
+let y = Object.hasOwn(mobiles, 3);  // Returns false</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es13-hasown" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target5"><hr><br>
+
+<h2>RegExp match indices</h2>
+<p>It produces match objects that record the start and end index of each group capture:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const regExp = /a+(?<Z>z)?/d;
+
+const x = "xaaaz";
+const out = regExp.exec(x);
+let a = out.indices[0][0] === 1;
+let b = out.indices[0][1] === 5;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es13-match-indices" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target6"><hr><br>
+
+<h2>Private slot checks</h2>
+<p>The Private slot checks (“ergonomic brand checks for private fields”) it checks if obj has a private slot <span class="hilight">#privateSlot</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class myFunction { 
+  #privateSlot; 
+  checkField(){ 
+    return #privateSlot in this;
+  } 
+}
+let f = new myFunction();
+var x = f.checkField();  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es13-privateslot" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="target7"><hr><br>
+
+<h2>New members of classes</h2>
+<h3 class="hilight">Properties (public slots) can now be created via:</h3>
+<ul>
+<li>Instance public fields</li>
+<li>Static public fields</li>
+</ul>
+<h3 class="hilight">Private slots are new and can be created via:</h3>
+<ul>
+<li>Private fields (instance private fields and static private fields)</li>
+<li>Private methods and accessors (non-static and static)</li>
+</ul>
+<h3 class="hilight">Static initialization blocks</h3>
+<p>The JavaScript <span class="hilight">ES2022</span> introduces static initialization blocks to JavaScript.</p>
+<p>The <span class="hilight">Class static initialization blocks</span> are a special feature of a class that enable more flexible initialization of static properties than can be achieved using per-field initialization.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>class myFunction {
+  static staticProperty1 = "Property 1";
+  static staticProperty2;
+  static {
+    this.staticProperty2 = "Property 2";
+  }
+}
+
+myFunction.staticProperty1;  // Returns Property 1
+myFunction.staticProperty2;  // Returns Property 2</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-es13-static-initialization-blocks" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-es12.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-intro.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

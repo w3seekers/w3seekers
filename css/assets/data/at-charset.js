@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'@charset "utf-8";',
+'',
+'p {',
+'  color: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The @charset Property</h1>',
+'',
+'<p>Hello World!</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

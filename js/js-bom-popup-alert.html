@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript BOM Popup Alert - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript BOM Popup Alert</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-navigator.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-timing.html">Next &#10095;</a>
+</div><br>
+
+<p>In JavaScript you can create dialog boxes or popups to interact with the user.</p>
+<p>You can either use them to notify a user or to receive some information of user input before proceeding.</p>
+<p>JavaScript has three kind of popup boxes:</p>
+<ul>
+<li><span class="hilight">Alert box</span></li>
+<li><span class="hilight">Confirm box</span></li>
+<li><span class="hilight">Prompt box</span></li>
+</ul>
+
+<br><hr><br>
+
+<h2>Alert box</h2>
+<p>The <span class="hilight">alert box</span> is used to show alert message/warning/error to user:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.alert("alert message");</code></pre>
+<p>The <span class="hilight">window.alert();</span> method can be written without the <span class="hilight">window</span> prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>alert("Hello World!");</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-popup-alert" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Confirm box</h2>
+<p>A confirm box is used to confirmation from user, but only <span class="hilight">ok</span> or <span class="hilight">cancel</span> is accepted:</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.confirm("confirmation message");</code></pre>
+<p>The <span class="hilight">window.confirm();</span> method can be written without the window prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>if (confirm("Press a button!")) {
+  txt = "You pressed OK!";
+} else {
+  txt = "You pressed Cancel!";
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-popup-confirm" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Prompt box</h2>
+<p>A <span class="hilight">prompt box</span> is used if you want the user to input a value before entering a page.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>window.prompt("prompt message","default text");</code></pre>
+<p>The <span class="hilight">window.prompt();</span> method can be written without the window prefix.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>let person = prompt("Please enter your name", "John Doe");
+let txt;
+if (person == null || person == "") {
+  txt = "User cancelled the prompt.";
+} else {
+  txt = person;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-popup-prompt" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Line Breaks</h2>
+<p>If you want to display line breaks inside a popup box, use regular expression <span class="hilight">\n</span>:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>alert("Hello \nWorld!")</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-bom-popup-line-break" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="js-bom-navigator.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-bom-timing.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

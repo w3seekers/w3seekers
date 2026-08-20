@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'p {',
+'  font-variant-numeric: diagonal-fractions;',
+'  font-family:sans-serif;',
+'  font-weight:400;',
+'  font-style:normal',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The font-variant-numeric Property</h1>',
+'',
+'<p>You score is 2.22</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

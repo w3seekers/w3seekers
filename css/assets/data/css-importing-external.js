@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'@import url("demo.css");',
+'p {',
+'  background-color: yellow;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The CSS Importing External Style Sheets</h1>',
+'',
+'<p>This is paragraph</p>',
+'',
+'<p>CSS External file: <a href="demo.css" target="_blank">demo.css</a></p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,22 @@
+{
+  "name" : "John",
+  "age" : 24,
+  "eligible" : true,
+  "childrens" : [
+    {
+      "name" : "Jane",
+      "age" : 4,
+      "eligible" : true
+    },
+    {
+      "name" : "Jack",
+      "age" : 6,
+      "eligible" : false
+    },
+    {
+      "name" : "Tony",
+      "age" : 10,
+      "eligible" : true
+    }
+  ]
+}

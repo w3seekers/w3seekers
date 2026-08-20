@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML Attributes Reference</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML Attributes Reference</h1>
+
+<div class="btn-container" >
+	<a class="btn left" href="reference-event-attributes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="reference-canvas.html">Next &#10095;</a>
+</div>
+
+<h3>HTML Attribute Reference</h3>
+<p>The table below lists of all HTML attributes:</p>
+
+<style type="text/css">
+.order-table td:nth-child(4) span{display: none;}
+
+.table-filter {
+padding: 8px;
+background: #ddd;
+}
+.table-filter input {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: calc(100% - 108px);
+font-family: monaco
+}
+
+.table-filter select {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: 100px;
+text-align: right;
+
+}
+
+.html5dep {
+color: #C7254E;
+}
+</style>
+
+
+<div class="table-filter">
+<input type="search" class="light-table-filter" data-table="order-table" placeholder="Filter" />
+
+<select type="search" class="select-table-filter" data-table="order-table">
+<option value="">All</option>
+<option value="deprecated">Deprecated</option>
+<option value="All visible elements">All visible elements</option>
+<option value="Global Attributes">Global Attributes</option>
+<option value="<a>">&lt;a&gt;</option>
+<option value="<area>">&lt;area&gt;</option>
+<option value="<audio>">&lt;audio&gt;</option>
+<option value="<base>">&lt;base&gt;</option>
+<option value="<blockquote>">&lt;blockquote&gt;</option>
+<option value="<body>">&lt;body&gt;</option>
+<option value="<button>">&lt;button&gt;</option>
+<option value="<canvas>">&lt;canvas&gt;</option>
+<option value="<col>">&lt;col&gt;</option>
+<option value="<colgroup>">&lt;colgroup&gt;</option>
+<option value="<del>">&lt;del&gt;</option>
+<option value="<details>">&lt;details&gt;</option>
+<option value="<embed>">&lt;embed&gt;</option>
+<option value="<fieldset>">&lt;fieldset&gt;</option>
+<option value="<form>">&lt;form&gt;</option>
+<option value="<iframe>">&lt;iframe&gt;</option>
+<option value="<img>">&lt;img&gt;</option>
+<option value="<input>">&lt;input&gt;</option>
+<option value="<ins>">&lt;ins&gt;</option>
+<option value="<label>">&lt;label&gt;</option>
+<option value="<li>">&lt;li&gt;</option>
+<option value="<link>">&lt;link&gt;</option>
+<option value="<map>">&lt;map&gt;</option>
+<option value="<menu>">&lt;menu&gt;</option>
+<option value="<meta>">&lt;meta&gt;</option>
+<option value="<meter>">&lt;meter&gt;</option>
+<option value="<object>">&lt;object&gt;</option>
+<option value="<ol>">&lt;ol&gt;</option>
+<option value="<optgroup>">&lt;optgroup&gt;</option>
+<option value="<option>">&lt;option&gt;</option>
+<option value="<output>">&lt;output&gt;</option>
+<option value="<param>">&lt;param&gt;</option>
+<option value="<progress>">&lt;progress&gt;</option>
+<option value="<q>">&lt;q&gt;</option>
+<option value="<script>">&lt;script&gt;</option>
+<option value="<select>">&lt;select&gt;</option>
+<option value="<source>">&lt;source&gt;</option>
+<option value="<style>">&lt;style&gt;</option>
+<option value="<td>">&lt;td&gt;</option>
+<option value="<textarea>">&lt;textarea&gt;</option>
+<option value="<th>">&lt;th&gt;</option>
+<option value="<time>">&lt;time&gt;</option>
+<option value="<track>">&lt;track&gt;</option>
+<option value="<video>">&lt;video&gt;</option>
+</select>
+</div>
+
+<div class="overflow">
+<table class="order-table">
+<thead>
+<tr>
+<th style="width:25%; height: 37px;">Attribute</th>
+<th style="height: 37px">Belongs to</th>
+<th style="height: 35px">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="attr-accept.html">accept</a></td>
+<td><a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies the types of files that the server accepts (only allowed for <a href="input-attr-type-file.html" class="hilight">type=&quot;file&quot;</a>)</td>
+</tr>
+<tr>
+<td><a href="attr-accept-charset.html">accept-charset</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Specifies the character encodings that are to be used for the form submission.</td>
+</tr>
+<tr>
+<td><a href="attr-accesskey.html">accesskey</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies a shortcut key to activate/focus an element.</td>
+</tr>
+<tr>
+<td><a href="attr-action.html">action</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Specifies to send the form data when a form is submitted.</td>
+</tr>
+<tr>
+<td>align</td>
+<td><a href="caption.html">&lt;caption&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="table.html">&lt;table&gt;</a>, <a href="hr.html">&lt;hr&gt;</a>, <a href="div.html">&lt;div&gt;</a>, <a href="hn.html">&lt;h1&gt; - &lt;h6&gt;</a>, <a href="p.html">&lt;p&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the alignment of the elements.</td>
+</tr>
+<tr>
+<td>alink</td>
+<td><a href="body.html" class="hilight">&lt;body&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the active link color in a document</td>
+</tr>
+<tr>
+<td><a href="attr-alt.html">alt</a></td>
+<td><a href="area.html">&lt;area&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies an alternate text.</td>
+</tr>
+<tr>
+<td><a href="attr-async.html">async</a></td>
+<td><a href="script.html">&lt;script&gt;</a></td>
+<td>Specifies that the script is executed asynchronously.</td>
+</tr>
+<tr>
+<td><a href="attr-autocomplete.html">autocomplete</a></td>
+<td><a href="form.html">&lt;form&gt;</a>, <a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies the element should have autocomplete enabled.</td>
+</tr>
+<tr>
+<td><a href="attr-autofocus.html">autofocus</a></td>
+<td><a href="button.html">&lt;button&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="select.html">&lt;select&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the element should automatically get focus when the page loaded.</td>
+</tr>
+<tr>
+<td><a href="attr-autoplay.html">autoplay</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies the audio/video will start playing when page is loaded.</td>
+</tr>
+<tr>
+<td>background</td>
+<td><a href="body.html" class="hilight">&lt;body&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the background image.</td>
+</tr>
+<tr>
+<td>bgcolor</td>
+<td><a href="body.html">&lt;body&gt;</a>, <a href="table.html">&lt;table&gt;</a>, <a href="tr.html">&lt;tr&gt;</a>, <a href="td.html">&lt;td&gt;</a>, <a href="th.html">&lt;th&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the background color of an element.</td>
+</tr>
+<tr>
+<td>border</td>
+<td><a href="img.html">&lt;img&gt;</a>, <a href="object.html">&lt;object&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the width of the border of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-charset.html">charset</a></td>
+<td><a href="meta.html">&lt;meta&gt;</a>, <a href="script.html">&lt;script&gt;</a></td>
+<td>Specifies the character encoding.</td>
+</tr>
+<tr>
+<td><a href="attr-checked.html">checked</a></td>
+<td><a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies the &lt;input&gt; element should be pre-selected when the page loads. (only work for type=&quot;checkbox&quot; or type=&quot;radio&quot;)</td>
+</tr>
+<tr>
+<td><a href="attr-cite.html">cite</a></td>
+<td><a href="blockquote.html" >&lt;blockquote&gt;</a>, <a href="del.html">&lt;del&gt;</a>, <a href="ins.html">&lt;ins&gt;</a>, <a href="q.html" >&lt;q&gt;</a></td>
+<td>Specifies the URL which explains the quote/deleted/inserted text.</td>
+</tr>
+<tr>
+<td><a href="attr-class.html">class</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies one or more classNames for an element.</td>
+</tr>
+<tr>
+<td>clear</td>
+<td><a href="br.html" class="hilight">&lt;br&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Clears any right or left alignments.</td>
+</tr>
+<tr>
+<td>color</td>
+<td>All visible elements</td>
+<td><span class="deprecated">Deprecated</span> Specifies the text color of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-cols.html">cols</a></td>
+<td><a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the width of a text area.</td>
+</tr>
+<tr>
+<td><a href="attr-colspan.html">colspan</a></td>
+<td><a href="td.html">&lt;td&gt;</a>, <a href="th.html">&lt;th&gt;</a></td>
+<td>Specifies the number of columns a table cell should be span.</td>
+</tr>
+<tr>
+<td><a href="attr-content.html">content</a></td>
+<td><a href="meta.html">&lt;meta&gt;</a></td>
+<td>Specifies the value associated with the http-equiv or name attribute.</td>
+</tr>
+<tr>
+<td><a href="attr-contenteditable.html">contenteditable</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies the content of an element is to be editable or not.</td>
+</tr>
+<tr>
+<td><a href="attr-controls.html">controls</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies that audio/video controls should be displayed.</td>
+</tr>
+<tr>
+<td>compact</td>
+<td><a href="ol.html" class="hilight">&lt;ol&gt;</a>, <a href="ul.html" class="hilight">&lt;ul&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the list should render smaller than normal.</td>
+</tr>
+<tr>
+<td><a href="attr-coords.html">coords</a></td>
+<td><a href="area.html">&lt;area&gt;</a></td>
+<td>Specifies the coordinates of the area.</td>
+</tr>
+<tr>
+<td><a href="attr-data.html">data</a></td>
+<td><a href="object.html">&lt;object&gt;</a></td>
+<td>Specifies the URL of the resource to be used by the object</td>
+</tr>
+<tr>
+<td><a href="attr-data-x.html">data-*</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>This attribute is used to store custom data private to the page or application.</td>
+</tr>
+<tr>
+<td><a href="attr-datetime.html">datetime</a></td>
+<td><a href="del.html">&lt;del&gt;</a>, <a href="ins.html">&lt;ins&gt;</a>, <a href="time.html">&lt;time&gt;</a></td>
+<td>Specifies the date and time.</td>
+</tr>
+<tr>
+<td><a href="attr-default.html">default</a></td>
+<td><a href="track.html">&lt;track&gt;</a></td>
+<td>Specifies the track is to be enabled if the user's preferences do not specifies that another track would be more appropriate.</td>
+</tr>
+<tr>
+<td><a href="attr-defer.html">defer</a></td>
+<td><a href="script.html">&lt;script&gt;</a></td>
+<td>Specifies the script is executed when the page has finished parsing. [only for external scripts]</td>
+</tr>
+<tr>
+<td><a href="attr-dir.html">dir</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies the text direction for the content in an element</td>
+</tr>
+<tr>
+<td><a href="attr-dirname.html">dirname</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the text direction of element will be submitted.</td>
+</tr>
+<tr>
+<td><a href="attr-disabled.html">disabled</a></td>
+<td><a href="button.html">&lt;button&gt;</a>, <a href="fieldset.html">&lt;fieldset&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="optgroup.html" >&lt;optgroup&gt;</a>, <a href="option.html">&lt;option&gt;</a>, <a href="select.html">&lt;select&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the element/group of elements should be disabled.</td>
+</tr>
+<tr>
+<td><a href="attr-download.html">download</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="area.html">&lt;area&gt;</a></td>
+<td>Specifies the target will be downloaded when a user clicks on the hyperlink.</td>
+</tr>
+<tr>
+<td><a href="attr-draggable.html">draggable</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>The draggable attribute is used to set whether or not an element is draggable.</td>
+</tr>
+<tr>
+<td><a href="attr-enctype.html">enctype</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Specifies how form data should be encoded before being sent to the server.</td>
+</tr>
+<tr>
+<td><a href="attr-for.html">for</a></td>
+<td><a href="label.html">&lt;label&gt;</a>, <a href="output.html">&lt;output&gt;</a></td>
+<td>Specifies the id for the form control element.</td>
+</tr>
+<tr>
+<td><a href="attr-form.html">form</a></td>
+<td><a href="button.html">&lt;button&gt;</a>, <a href="fieldset.html">&lt;fieldset&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="label.html">&lt;label&gt;</a>, <a href="meter.html">&lt;meter&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="output.html">&lt;output&gt;</a>, <a href="select.html">&lt;select&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies that corresponds to the id of the form element is associated with.</td>
+</tr>
+<tr>
+<td><a href="attr-formaction.html">formaction</a></td>
+<td><a href="button.html">&lt;button&gt;</a>, <a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies where to send the form-data.</td>
+</tr>
+<tr>
+<td><a href="attr-headers.html">headers</a></td>
+<td><a href="td.html">&lt;td&gt;</a>, <a href="th.html">&lt;th&gt;</a></td>
+<td>Specifies a space-separated list of id values that correspond to the header cells related to this cell.</td>
+</tr>
+<tr>
+<td><a href="attr-height.html">height</a></td>
+<td><a href="canvas.html" >&lt;canvas&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="iframe.html">&lt;iframe&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies the height of the element.</td>
+</tr>
+<tr>
+<td><a href="attr-hidden.html">hidden</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>The <span class="hilight">hidden</span> attribute is a Boolean, or presence-based, attribute that does not require a value.</td>
+</tr>
+<tr>
+<td><a href="attr-high.html">high</a></td>
+<td><a href="meter.html">&lt;meter&gt;</a></td>
+<td>Specifies the lower numeric bound of the high end of the measured range.</td>
+</tr>
+<tr>
+<td><a href="attr-href.html">href</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="area.html">&lt;area&gt;</a>, <a href="base.html">&lt;base&gt;</a>, <a href="link.html">&lt;link&gt;</a></td>
+<td>Specifies the  Hyperlink of the page used to navigate.</td>
+</tr>
+<tr>
+<td><a href="attr-hreflang.html">hreflang</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="area.html">&lt;area&gt;</a>, <a href="link.html">&lt;link&gt;</a></td>
+<td>Specifies the language of the hyperlinked page or document.</td>
+</tr>
+<tr>
+<td>hspace</td>
+<td><a href="img.html" class="hilight">&lt;img&gt;</a>, <a href="object.html" class="hilight">&lt;object&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the whitespace or padding on left or right sides of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-http-equiv.html">http-equiv</a></td>
+<td><a href="meta.html">&lt;meta&gt;</a></td>
+<td>The http-equiv attribute binds the meta-information in the content attribute to an equivalent HTTP response header.</td>
+</tr>
+<tr>
+<td><a href="attr-id.html">id</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies a unique alphanumeric identifier to be associated with an element.</td>
+</tr>
+<tr>
+<td><a href="attr-ismap.html">ismap</a></td>
+<td><a href="img.html">&lt;img&gt;</a></td>
+<td>Specifies that the image is a server-side image map.</td>
+</tr>
+<tr>
+<td><a href="attr-kind.html">kind</a></td>
+<td><a href="track.html">&lt;track&gt;</a></td>
+<td>Specifies how the text track is meant to be used.</td>
+</tr>
+<tr>
+<td><a href="attr-label.html">label</a></td>
+<td><a href="track.html">&lt;track&gt;</a>, <a href="option.html">&lt;option&gt;</a>, <a href="optgroup.html">&lt;optgroup&gt;</a></td>
+<td>Specifies title of the text track.</td>
+</tr>
+<tr>
+<td><a href="attr-lang.html">lang</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies the language being used for the enclosed content.</td>
+</tr>
+<tr>
+<td>language</td>
+<td><a href="script.html" class="hilight">&lt;script&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies scripting language.</td>
+</tr>
+<tr>
+<td><a href="attr-list.html">list</a></td>
+<td><a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies id of a datalist element used to provide a predefined list of options suggested to the user for entry.</td>
+</tr>
+<tr>
+<td>link</td>
+<td><a href="body.html" class="hilight">&lt;body&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies the default color of the links.</td>
+</tr>
+<tr>
+<td><a href="attr-loop.html">loop</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies that the audio and video should loop.</td>
+</tr>
+<tr>
+<td><a href="attr-low.html">low</a></td>
+<td><a href="meter.html">&lt;meter&gt;</a></td>
+<td>Specifies a numeric value that is the high range allowed in the form control.</td>
+</tr>
+<tr>
+<td><a href="attr-max.html">max</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="meter.html">&lt;meter&gt;</a>, <a href="progress.html">&lt;progress&gt;</a></td>
+<td>Specifies the maximum value</td>
+</tr>
+<tr>
+<td><a href="attr-maxlength.html">maxlength</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the maximum content length that can be entered in a text form control.</td>
+</tr>
+<tr>
+<td><a href="attr-media.html">media</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="area.html">&lt;area&gt;</a>, <a href="link.html">&lt;link&gt;</a>, <a href="source.html">&lt;source&gt;</a>, <a href="style.html">&lt;style&gt;</a></td>
+<td>Specifies what media/device the linked document is optimized for</td>
+</tr>
+<tr>
+<td><a href="attr-method.html">method</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Specifies how form information should be transferred to the server using a particular HTTP method.</td>
+</tr>
+<tr>
+<td><a href="attr-min.html">min</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="meter.html">&lt;meter&gt;</a></td>
+<td>Specifies a minimum value.</td>
+</tr>
+<tr>
+<td><a href="attr-minlength.html">minlength</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the mainimum content length that can be entered in a text form control.</td>
+</tr>
+<tr>
+<td><a href="attr-multiple.html">multiple</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="select.html">&lt;select&gt;</a></td>
+<td>Specifies that a user can enter more than one value or items.</td>
+</tr>
+<tr>
+<td><a href="attr-muted.html">muted</a></td>
+<td><a href="video.html">&lt;video&gt;</a>, <a href="audio.html">&lt;audio&gt;</a></td>
+<td>Specifies the default setting of the audio contained in the video or audio elements.</td>
+</tr>
+<tr>
+<td><a href="attr-name.html">name</a></td>
+<td><a href="button.html">&lt;button&gt;</a>, <a href="fieldset.html">&lt;fieldset&gt;</a>, <a href="form.html">&lt;form&gt;</a>, <a href="iframe.html">&lt;iframe&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="map.html">&lt;map&gt;</a>, <a href="meta.html">&lt;meta&gt;</a>, 
+<a href="object.html">&lt;object&gt;</a>, <a href="output.html">&lt;output&gt;</a>, <a href="param.html">&lt;param&gt;</a>, <a href="select.html">&lt;select&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the name of the element.</td>
+</tr>
+<tr>
+<td><a href="attr-novalidate.html">novalidate</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Specifies that whether or not form validation should be applied on the elements within.</td>
+</tr>
+<tr>
+<td>noshade</td>
+<td><a href="hr.html" class="hilight">&lt;hr&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> It specifies that a horizontal line should render in one solid color (noshaded).</td>
+</tr>
+<tr>
+<td>nowrap</td>
+<td><a href="td.html" class="hilight">&lt;td&gt;</a>, <a href="th.html" class="hilight">&lt;th&gt;</a></td>
+<td><span class="deprecated">Deprecated</span> Specifies that the text should not wrap within the table cell.</td>
+</tr>
+<tr>
+<td><a href="attr-onabort.html">onabort</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to run when the loading of an audio/video is aborted.</td>
+</tr>
+<tr>
+<td><a href="attr-onafterprint.html">onafterprint</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run after the document is printed.</td>
+</tr>
+<tr>
+<td><a href="attr-onbeforeprint.html">onbeforeprint</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run before the document is printed.</td>
+</tr>
+<tr>
+<td><a href="attr-onbeforeunload.html">onbeforeunload</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run when the document is about to be unloaded.</td>
+</tr>
+<tr>
+<td><a href="attr-onblur.html">onblur</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the element loses focus.</td>
+</tr>
+<tr>
+<td><a href="attr-oncanplay.html">oncanplay</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when a file is ready to start playing.</td>
+</tr>
+<tr>
+<td><a href="attr-oncanplaythrough.html">oncanplaythrough</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the browser can play through the audio/video without stopping for buffering.</td>
+</tr>
+<tr>
+<td><a href="attr-onchange.html">onchange</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the value of the element is changed.</td>
+</tr>
+<tr>
+<td><a href="attr-onclick.html">onclick</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the element has been clicked.</td>
+</tr>
+<tr>
+<td><a href="attr-oncontextmenu.html">oncontextmenu</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when a context menu is triggered.</td>
+</tr>
+<tr>
+<td><a href="attr-oncopy.html">oncopy</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the content of the element has been copied.</td>
+</tr>
+<tr>
+<td><a href="attr-oncuechange.html">oncuechange</a></td>
+<td><a href="track.html">&lt;track&gt;</a></td>
+<td>The oncuechange attribute specifies a script to run when the cue changes in a <a href="track.html" class="hilight">&lt;track&gt;</a> element.</td>
+</tr>
+<tr>
+<td><a href="attr-oncut.html">oncut</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the user cuts the content of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-ondblclick.html">ondblclick</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the element is being double-clicked by user.</td>
+</tr>
+<tr>
+<td><a href="attr-ondrag.html">ondrag</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the element is being dragged.</td>
+</tr>
+<tr>
+<td><a href="attr-ondragend.html">ondragend</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the end of a drag.</td>
+</tr>
+<tr>
+<td><a href="attr-ondragenter.html">ondragenter</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when an element has been dragged to a valid drop target.</td>
+</tr>
+<tr>
+<td><a href="attr-ondragleave.html">ondragleave</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when an element leaves a valid drop target.</td>
+</tr>
+<tr>
+<td><a href="attr-ondragover.html">ondragover</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when an element is being dragged over a valid drop target.</td>
+</tr>
+<tr>
+<td><a href="attr-ondragstart.html">ondragstart</a></td>
+<td>All visible elements.</td>
+<td>Script to be run at the start of a drag.</td>
+</tr>
+<tr>
+<td><a href="attr-ondrop.html">ondrop</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when dragged element has been dropped.</td>
+</tr>
+<tr>
+<td><a href="attr-ondurationchange.html">ondurationchange</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when the length of the media changes.</td>
+</tr>
+<tr>
+<td><a href="attr-onemptied.html">onemptied</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when something went wrong and the file is unavailable.</td>
+</tr>
+<tr>
+<td><a href="attr-onended.html">onended</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when the media has reach the end.</td>
+</tr>
+<tr>
+<td><a href="attr-onerror.html">onerror</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="body.html">&lt;body&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="script.html">&lt;script&gt;</a>, <a href="style.html">&lt;style&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when an error occurs.</td>
+</tr>
+<tr>
+<td><a href="attr-onfocus.html">onfocus</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when the element gets focus.</td>
+</tr>
+<tr>
+<td><a href="attr-onhashchange.html">onhashchange</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be fired when the URL’s hash identifier value changes.</td>
+</tr>
+<tr>
+<td><a href="attr-oninput.html">oninput</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when the element gets user input.</td>
+</tr>
+<tr>
+<td><a href="attr-oninvalid.html">oninvalid</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when the element is invalid.</td>
+</tr>
+<tr>
+<td><a href="attr-onkeydown.html">onkeydown</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a user is pressing a key.</td>
+</tr>
+<tr>
+<td><a href="attr-onkeypress.html">onkeypress</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a user presses a key.</td>
+</tr>
+<tr>
+<td><a href="attr-onkeyup.html">onkeyup</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a user releases a key.</td>
+</tr>
+<tr>
+<td><a href="attr-onload.html">onload</a></td>
+<td><a href="body.html">&lt;body&gt;</a>, <a href="iframe.html">&lt;iframe&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="link.html">&lt;link&gt;</a>, <a href="script.html">&lt;script&gt;</a>, <a href="style.html">&lt;style&gt;</a></td>
+<td>Script to be fired when the element is finished loading.</td>
+</tr>
+<tr>
+<td><a href="attr-onloadeddata.html">onloadeddata</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when media data is loaded.</td>
+</tr>
+<tr>
+<td><a href="attr-onloadedmetadata.html">onloadedmetadata</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when meta data are loaded.</td>
+</tr>
+<tr>
+<td><a href="attr-onloadstart.html">onloadstart</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired just when the file begins to load before actually loaded.</td>
+</tr>
+<tr>
+<td><a href="attr-onmousedown.html">onmousedown</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a mouse button is pressed down on an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onmousemove.html">onmousemove</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired as long as the mouse pointer is moving over an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onmouseout.html">onmouseout</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a mouse pointer moves out of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onmouseover.html">onmouseover</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a mouse pointer moves over an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onmouseup.html">onmouseup</a></td>
+<td>All visible elements.</td>
+<td>Script to be fired when a mouse button is released over an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onmousewheel.html">onmousewheel</a></td>
+<td>All visible elements.</td>
+<td><span class="deprecated">Deprecated</span> Script to be fired when a mouse wheel is being scrolled over an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onoffline.html">onoffline</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be fired when the user agent goes back offline.</td>
+</tr>
+<tr>
+<td><a href="attr-ononline.html">ononline</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be fired when the user agent goes back online.</td>
+</tr>
+<tr>
+<td>onpagehide</td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be fired when a user navigates away from a page.</td>
+</tr>
+<tr>
+<td><a href="attr-onpageshow.html">onpageshow</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be fires when a suspended page is shown again.</td>
+</tr>
+<tr>
+<td><a href="attr-onpaste.html">onpaste</a></td>
+<td>All visible elements.</td>
+<td>Script to be fires when the user pastes some text in an element.</td>
+</tr>
+<tr>
+<td><a href="attr-onpause.html">onpause</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when the media is paused.</td>
+</tr>
+<tr>
+<td><a href="attr-onplay.html">onplay</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be fired when the media has started playing.</td>
+</tr>
+<tr>
+<td><a href="attr-onplaying.html">onplaying</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the media has started playing.</td>
+</tr>
+<tr>
+<td>onpopstate</td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run when the window history changes.</td>
+</tr>
+<tr>
+<td><a href="attr-onprogress.html">onprogress</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the browser is getting the media data.</td>
+</tr>
+<tr>
+<td><a href="attr-onratechange.html">onratechange</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run each time the playback rate changes.</td>
+</tr>
+<tr>
+<td><a href="attr-onreset.html">onreset</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Script to be run when a reset button is clicked in a form element.</td>
+</tr>
+<tr>
+<td><a href="attr-onresize.html">onresize</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run when the browser window has been resized.</td>
+</tr>
+<tr>
+<td><a href="attr-onscroll.html">onscroll</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when an element's scrollbar is being scrolled.</td>
+</tr>
+<tr>
+<td><a href="attr-onsearch.html">onsearch</a></td>
+<td><a href="input.html">&lt;input&gt;</a></td>
+<td>Script to be run when the user writes in a search field.</td>
+</tr>
+<tr>
+<td><a href="attr-onseeked.html">onseeked</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the user is finished moving/skipping to a new position in the audio/video.</td>
+</tr>
+<tr>
+<td><a href="attr-onseeking.html">onseeking</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the user starts moving/skipping to a new position in the audio/video.</td>
+</tr>
+<tr>
+<td><a href="attr-onselect.html">onselect</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the element is selected.</td>
+</tr>
+<tr>
+<td><a href="attr-onstalled.html">onstalled</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the browser is unable to fetch the media data.</td>
+</tr>
+<tr>
+<td>onstorage</td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run when a Web Storage area is updated.</td>
+</tr>
+<tr>
+<td><a href="attr-onsubmit.html">onsubmit</a></td>
+<td><a href="form.html">&lt;form&gt;</a></td>
+<td>Script to be run when a form is submitted.</td>
+</tr>
+<tr>
+<td><a href="attr-onsuspend.html">onsuspend</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when fetching the media data is stopped before it is completely loaded.</td>
+</tr>
+<tr>
+<td><a href="attr-ontimeupdate.html">ontimeupdate</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the playing position has been changed.</td>
+</tr>
+<tr>
+<td><a href="attr-ontoggle.html">ontoggle</a></td>
+<td><a href="details.html">&lt;details&gt;</a></td>
+<td>Script to be run when the user opens or closes the &lt;details&gt; element.</td>
+</tr>
+<tr>
+<td><a href="attr-onunload.html">onunload</a></td>
+<td><a href="body.html">&lt;body&gt;</a></td>
+<td>Script to be run when a page has unloaded.</td>
+</tr>
+<tr>
+<td><a href="attr-onvolumechange.html">onvolumechange</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run each time the volume of a audio/video has been changed.</td>
+</tr>
+<tr>
+<td><a href="attr-onwaiting.html">onwaiting</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Script to be run when the media has paused but it might be resume.</td>
+</tr>
+<tr>
+<td><a href="attr-onwheel.html">onwheel</a></td>
+<td>All visible elements.</td>
+<td>Script to be run when the mouse wheel rolls up or down over an element.</td>
+</tr>
+<tr>
+<td><a href="attr-open.html">open</a></td>
+<td><a href="details.html">&lt;details&gt;</a>, <a href="dialog.html" class="hilight">&lt;dialog&gt;</a></td>
+<td>Specifies that the detail/dialog element should be open(visible) to the user.</td>
+</tr>
+<tr>
+<td><a href="attr-optimum.html">optimum</a></td>
+<td><a href="meter.html">&lt;meter&gt;</a></td>
+<td>Specifies what value is the optimal value for the gauge.</td>
+</tr>
+<tr>
+<td><a href="attr-pattern.html">pattern</a></td>
+<td><a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies a regular expression that the value is checked against.</td>
+</tr>
+<tr>
+<td><a href="attr-placeholder.html">placeholder</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies a short bit of text that is used to help the user figure out what type of information to fill in for a form control.</td>
+</tr>
+<tr>
+<td><a href="attr-poster.html">poster</a></td>
+<td><a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies an image to be shown while the user hits the play button.</td>
+</tr>
+<tr>
+<td><a href="attr-preload.html">preload</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies if and how the author thinks the audio/video should be loaded when the page loads.</td>
+</tr>
+<tr>
+<td><a href="attr-readonly.html">readonly</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies that the element is read-only.</td>
+</tr>
+<tr>
+<td><a href="attr-rel.html">rel</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="area.html">&lt;area&gt;</a>, 
+<a href="form.html">&lt;form&gt;</a>, <a href="link.html">&lt;link&gt;</a></td>
+<td>Specifies the relationship between the current document and the linked page.</td>
+</tr>
+<tr>
+<td><a href="attr-required.html">required</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="select.html">&lt;select&gt;</a>, <a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies that the element must be filled out before submitting the form.</td>
+</tr>
+<tr>
+<td><a href="attr-reversed.html">reversed</a></td>
+<td><a href="ol.html">&lt;ol&gt;</a></td>
+<td>Specifies that the list order should be descending (3,2,1).</td>
+</tr>
+<tr>
+<td><a href="attr-rows.html">rows</a></td>
+<td><a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies the visible number of lines in a text area.</td>
+</tr>
+<tr>
+<td><a href="attr-rowspan.html">rowspan</a></td>
+<td><a href="td.html">&lt;td&gt;</a>, <a href="th.html">&lt;th&gt;</a></td>
+<td>Specifies the number of rows a table cell should span.</td>
+</tr>
+<tr>
+<td><a href="attr-sandbox.html">sandbox</a></td>
+<td><a href="iframe.html">&lt;iframe&gt;</a></td>
+<td>Enables an extra set of restrictions for the content in an &lt;iframe&gt;.</td>
+</tr>
+<tr>
+<td><a href="attr-scope.html">scope</a></td>
+<td><a href="th.html">&lt;th&gt;</a></td>
+<td>Specifies whether a header cell is a header for a column, row, or group of columns or rows.</td>
+</tr>
+<tr>
+<td><a href="attr-selected.html">selected</a></td>
+<td><a href="option.html">&lt;option&gt;</a></td>
+<td>Specifies that an option should be pre-selected when the page loads.</td>
+</tr>
+<tr>
+<td><a href="attr-shape.html">shape</a></td>
+<td><a href="area.html">&lt;area&gt;</a></td>
+<td>Specifies the shape of the area.</td>
+</tr>
+<tr>
+<td><a href="attr-size.html">size</a></td>
+<td><a href="input.html">&lt;input&gt;</a>, <a href="select.html">&lt;select&gt;</a></td>
+<td>Specifies the visible dimension, in characters, of a text form control.</td>
+</tr>
+<tr>
+<td><a href="attr-sizes.html">sizes</a></td>
+<td><a href="img.html">&lt;img&gt;</a>, <a href="link.html">&lt;link&gt;</a>, <a href="source.html">&lt;source&gt;</a></td>
+<td>Specifies the size of the linked resource.</td>
+</tr>
+<tr>
+<td><a href="attr-span.html">span</a></td>
+<td><a href="col.html">&lt;col&gt;</a>, <a href="colgroup.html">&lt;colgroup&gt;</a></td>
+<td>Specifies the number of columns to span.</td>
+</tr>
+<tr>
+<td><a href="attr-spellcheck.html">spellcheck</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies whether the element is to have its spelling and grammar checked or not.</td>
+</tr>
+<tr>
+<td><a href="attr-src.html">src</a></td>
+<td><a href="audio.html">&lt;audio&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="iframe.html">&lt;iframe&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="script.html">&lt;script&gt;</a>, <a href="source.html">&lt;source&gt;</a>, <a href="track.html">&lt;track&gt;</a>, 
+<a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies the URL of the media file.</td>
+</tr>
+<tr>
+<td><a href="attr-srcdoc.html">srcdoc</a></td>
+<td><a href="iframe.html">&lt;iframe&gt;</a></td>
+<td>Specifies the HTML content of the page to show in the &lt;iframe&gt;.</td>
+</tr>
+<tr>
+<td><a href="attr-srclang.html">srclang</a></td>
+<td><a href="track.html">&lt;track&gt;</a></td>
+<td>Specifies the language of the track text data.</td>
+</tr>
+<tr>
+<td><a href="attr-srcset.html">srcset</a></td>
+<td><a href="img.html">&lt;img&gt;</a>, <a href="source.html">&lt;source&gt;</a></td>
+<td>Specifies one or more strings separated by commas, indicating possible image sources for the user agent to use.</td>
+</tr>
+<tr>
+<td><a href="attr-start.html">start</a></td>
+<td><a href="ol.html">&lt;ol&gt;</a></td>
+<td>Specifies the start value of an ordered list.</td>
+</tr>
+<tr>
+<td><a href="attr-step.html">step</a></td>
+<td><a href="input.html">&lt;input&gt;</a></td>
+<td>Specifies the legal number intervals for an input field.</td>
+</tr>
+<tr>
+<td><a href="attr-style.html">style</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies an inline CSS style for an element.</td>
+</tr>
+<tr>
+<td><a href="attr-tabindex.html">tabindex</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies the tabbing order of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-target.html">target</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="area.html">&lt;area&gt;</a>, <a href="base.html">&lt;base&gt;</a>, <a href="form.html">&lt;form&gt;</a></td>
+<td>Specifies the target for where to open the linked document or where to submit the form.</td>
+</tr>
+<tr>
+<td><a href="attr-title.html">title</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>It used to provide advisory text about an element or its contents.</td>
+</tr>
+<tr>
+<td><a href="attr-translate.html">translate</a></td>
+<td><a href="reference-global-attributes.html">Global Attributes</a></td>
+<td>Specifies the content of an element should be translated or not.</td>
+</tr>
+<tr>
+<td><a href="attr-type.html">type</a></td>
+<td><a href="a.html">&lt;a&gt;</a>, <a href="button.html">&lt;button&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="link.html">&lt;link&gt;</a>, <a href="menu.html">&lt;menu&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="script.html">&lt;script&gt;</a>, <a href="source.html">&lt;source&gt;</a>, <a href="style.html">&lt;style&gt;</a></td>
+<td>Specifies the media type in the form of a MIME type.</td>
+</tr>
+<tr>
+<td><a href="attr-usemap.html">usemap</a></td>
+<td><a href="img.html">&lt;img&gt;</a>, <a href="object.html">&lt;object&gt;</a></td>
+<td>Specifies the URL of the image map to be used with the object/image.</td>
+</tr>
+<tr>
+<td><a href="attr-value.html">value</a></td>
+<td><a href="button.html">&lt;button&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="li.html">&lt;li&gt;</a>, <a href="option.html">&lt;option&gt;</a>, 
+<a href="meter.html">&lt;meter&gt;</a>, <a href="progress.html">&lt;progress&gt;</a>, <a href="param.html">&lt;param&gt;</a></td>
+<td>Specifies the value for elements(initial value for some elements).</td>
+</tr>
+<tr>
+<td><a href="attr-width.html">width</a></td>
+<td><a href="canvas.html" >&lt;canvas&gt;</a>, <a href="embed.html">&lt;embed&gt;</a>, <a href="iframe.html">&lt;iframe&gt;</a>, <a href="img.html">&lt;img&gt;</a>, <a href="input.html">&lt;input&gt;</a>, <a href="object.html">&lt;object&gt;</a>, <a href="video.html">&lt;video&gt;</a></td>
+<td>Specifies the width of an element.</td>
+</tr>
+<tr>
+<td><a href="attr-wrap.html">wrap</a></td>
+<td><a href="textarea.html">&lt;textarea&gt;</a></td>
+<td>Specifies how the control wraps text.</td>
+</tr>
+</tbody>
+</table>
+
+<script src="lib/filter.js" type="text/javascript"></script>
+</div>
+
+<div class="btn-container" >
+	<a class="btn left" href="reference-event-attributes.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="tags.html">Reference</a>
+	<a class="btn right" href="reference-canvas.html">Next &#10095;</a>
+</div>
+
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

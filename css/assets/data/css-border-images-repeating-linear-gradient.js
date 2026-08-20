@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'div {',
+'  border: 10px solid;',
+'  margin: auto;',
+'  height: 100px;',
+'  border-image: repeating-linear-gradient( 45deg, green, red 1%, #118F61 1%, #0069FF 8%) 10;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The Border Image Repeating Linear Gradient</h1>',
+'',
+'<div></div>',
+'',
+'</body>',
+'</html>'
+].join('\n');

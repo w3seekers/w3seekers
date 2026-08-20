@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Grid Spacing</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Grid Spacing</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid-alignment.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-reference.html">Next &#10095;</a>
+</div><br>
+
+<style type="text/css">
+.livedemogrid {
+  border: 2px dashed #0069FF;
+  display: grid;
+  padding: 10px;
+  max-width: 500px;
+}
+.livedemogrid > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+
+<p>The <span class="hilight">row-gap</span> and <span class="hilight">column-gap</span> properties (and their gap shorthand), when specified on a grid container, define the gutters between grid rows and grid columns.</p>
+<p>The effect of these properties is as though the affected grid lines acquired thickness: the grid track between two grid lines is the space between the gutters that represent them.</p>
+<p>For the purpose of track sizing, each <span class="hilight">gutter</span> is treated as an extra, empty track of the specified size.</p>
+<p><b>Note</b> - Additional spacing may be added between tracks due to justify-content/align-content.</p>
+<p>If a grid is fragmented between tracks, the gutter spacing between those tracks must be suppressed.</p>
+<p><b>Note</b> - Gutters are suppressed even after forced breaks, unlike margins.</p>
+<p>When a collapsed track’s gutters collapse, they coincide exactly—the two gutters overlap so that their start and end edges coincide.</p>
+<img alt="row-gap and column-gap" src="css-grid-gap.png">
+
+<br><hr><br>
+
+<h2>row-gap</h2>
+<p>The <span class="hilight">row-gap</span> property sets the size of the gap (gutter) between an element's rows.</p>
+<pre class="syntax language-css" ><code>row-gap: normal|length|%(percentage);</code></pre>
+<br>
+<button onclick="livedemo('livedemo1','row-gap','50px')" class="lvbtn">50px</button>
+<button onclick="livedemo('livedemo1','row-gap','100px')" class="lvbtn">100px</button>
+<button onclick="livedemo('livedemo1','row-gap','10%')" class="lvbtn">10%</button>
+<button onclick="livedemo('livedemo1','row-gap','normal')" class="lvbtn">normal</button>
+<br><br>
+<div id="livedemo1" class="livedemogrid" style="row-gap: 50px;grid-template-columns: auto auto auto;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: auto auto auto;
+  row-gap: 50px
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-gap-row" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>column-gap</h2>
+<p>The <span class="hilight">column-gap</span> property defines the gap between columns in a multicolumn text flow.</p>
+<pre class="syntax language-css" ><code>column-gap: normal|length|%(percentage);</code></pre>
+<br>
+<button onclick="livedemo('livedemo2','column-gap','50px')" class="lvbtn">50px</button>
+<button onclick="livedemo('livedemo2','column-gap','100px')" class="lvbtn">100px</button>
+<button onclick="livedemo('livedemo2','column-gap','10%')" class="lvbtn">10%</button>
+<button onclick="livedemo('livedemo2','column-gap','normal')" class="lvbtn">normal</button>
+<br><br>
+<div id="livedemo2" class="livedemogrid" style="column-gap: 50px;grid-template-columns: auto auto auto;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: auto auto auto;
+  column-gap: 50px
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-gap-column" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>gap</h2>
+
+<pre class="syntax language-css" ><code>column-gap: normal|length|%(percentage);</code></pre>
+<br>
+<button onclick="livedemo('livedemo3','gap','50px')" class="lvbtn">50px</button>
+<button onclick="livedemo('livedemo3','gap','100px')" class="lvbtn">100px</button>
+<button onclick="livedemo('livedemo3','gap','10%')" class="lvbtn">10%</button>
+<button onclick="livedemo('livedemo3','gap','50px 10px')" class="lvbtn">50px 10px</button>
+<button onclick="livedemo('livedemo3','gap','100px 50px')" class="lvbtn">100px 50px</button>
+<button onclick="livedemo('livedemo3','gap','10% 30%')" class="lvbtn">10% 30%</button>
+<button onclick="livedemo('livedemo3','gap','normal')" class="lvbtn">normal</button>
+<br><br>
+<div id="livedemo3" class="livedemogrid" style="gap: 50px;grid-template-columns: auto auto auto;">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: auto auto auto;
+  gap: 50px
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-gap" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+
+<br><hr><br>
+
+
+
+<h2>All CSS Grid Spacing Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th style="min-width:300px;">Description</th>
+</tr>
+<tr>
+<td><a href="column-gap.html">column-gap</a></td>
+<td>Defines the gap between columns in a multicolumn text flow.</td>
+</tr>
+<tr>
+<td><a href="gap.html">gap</a></td>
+<td>A shorthand property for the row-gap and the column-gap properties.</td>
+</tr>
+<tr>
+<td><a href="row-gap.html">row-gap</a></td>
+<td>sets the size of the gap (gutter) between an element's rows.</td>
+</tr>
+
+</table>
+</div>
+
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid-alignment.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-reference.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

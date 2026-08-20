@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML &lt;input&gt; capture Attribute</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML &lt;input&gt; capture Attribute</h1>
+
+<div class="btn-container clearfix" >
+	<a class="btn-2 left" href="input.html">&#10094;  HTML &lt;input&gt; tag</a>
+</div>
+<p class="draft">This page is not complete.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-html"><code>&lt;label for="soundFile"&gt;Upload a sound: (user)&lt;/label&gt;
+&lt;input type="file" id="soundFile" capture="user" accept="audio/*"&gt;&lt;br&gt;&lt;br&gt;
+&lt;label for="soundFile2"&gt;Upload a sound: (environment)&lt;/label&gt;
+&lt;input type="file" id="soundFile2" capture="environment" accept="audio/*"&gt;
+
+&lt;hr&gt;
+
+&lt;label for="videoFile"&gt;Upload a video: (user)&lt;/label&gt;
+&lt;input type="file" id="videoFile" capture="user" accept="video/*"&gt;&lt;br&gt;&lt;br&gt;
+&lt;label for="videoFile2"&gt;Upload a video: (environment)&lt;/label&gt;
+&lt;input type="file" id="videoFile2" capture="environment" accept="video/*"&gt;
+
+&lt;hr&gt;
+
+&lt;label for="imageFile"&gt;Upload a photo: (user)&lt;/label&gt;
+&lt;input type="file" id="imageFile" capture="user" accept="image/*"&gt;&lt;br&gt;&lt;br&gt;
+&lt;label for="imageFile2"&gt;Upload a photo: (environment)&lt;/label&gt;
+&lt;input type="file" id="imageFile2" capture="environment" accept="image/*"&gt;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=input-attr-capture" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<h2>Meaning</h2>
+<p>The <span class="hilight">capture</span> attribute specifies that, optionally, a new file should be captured, and which device should be used to capture that new media of a type defined by the accept attribute.</p>
+<p>The capture attribute is supported on the <a href="input-attr-type-file.html" class="hilight">file input type</a>.</p>
+<p>The capture attribute takes as it's value a string that specifies which camera to use for capture of image or video data, if the <a href="input-attr-accept.html" class="hilight">accept</a> attribute specifies that the input should be of one of those types.</p>
+<p><b>Note:</b> capture was previously a Boolean attribute which, if present, requested that the device's media capture device(s) such as camera or microphone be used instead of requesting a file input.</p>
+<p><b>Note:</b> <span class="hilight">capture</span> attribute work better on mobile devices; if your device is a desktop computer, you'll likely get a typical file picker.</p>
+
+<hr>
+<h2>Standard Syntax</h2>
+<pre class="syntax language-html" ><code>HTML:&lt;input capture="user|environment"&gt;,
+XHTML:&lt;input capture="user|environment"/&gt;</code></pre>
+<br><hr><br>
+<h2>Browser Support</h2>
+<div class="overflow" id="showbrssup"></div>
+<br><hr><br>
+<h2>Status</h2>
+<div class="overflow" id="showbrsst"></div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>Attribute Values</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>user</td>
+<td>The user-facing camera and/or microphone should be used.</td>
+</tr>
+<tr>
+<td>environment</td>
+<td>The outward-facing camera and/or microphone should be used.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container clearfix" >
+	<a class="btn-2 left" href="input.html">&#10094;  HTML &lt;input&gt; tag</a>
+</div>
+<script type="text/javascript">
+var browsersup = [{
+"Browsers": "<span class='hilight'>capture</span>",
+"Chrome": "N/A",
+"Chrome Android": "92",
+"Edge": "N/A",
+"Firefox": "N/A",
+"Firefox Android": "Yes",
+"IE": "N/A",
+"Opera": "64",
+"Opera Android": "N/A",
+"Safari": "N/A",
+"Safari IOS": "6",
+"Samsung Internet Android": "4",
+"Webview Android": "2.2",
+}]
+var showbrsst = [{
+"Experimental": "No",
+"Standard track": "Yes",
+"Deprecated": "No"
+}]
+</script>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

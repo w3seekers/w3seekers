@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Math Functions</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Math Functions</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-specificity.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-rounded-corners.html">Next &#10095;</a>
+</div><br>
+
+<p>There are currently four well supported math functions in CSS.</p>
+<p>I've found each of them to be extremely useful in my daily work.</p>
+<p>These CSS functions can be used in perhaps unexpected ways, such as within <span class="hilight">gradients</span> and <span class="hilight">color</span> functions and in combination with CSS custom properties.</p>
+<p>First you have to learn the syntax each, view basic demos of their functional.</p>
+
+<br><hr><br>
+
+<h2>calc()</h2>
+<p>The <span class="hilight">calc()</span> math function has the highest cross-browser support.</p>
+<p>It is used to do client-side math within your styles.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>img {
+  width: calc(100% - 100px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-calc" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<p>You can extend the capabilities of <span class="hilight">calc()</span> by passing in CSS custom properties.</p>
+<p>The following example create color palette using <span class="hilight">hsl()</span> (which stands for hue, saturation, and lightness).</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>div {
+  --base-hue: 120;
+  --saturation: 55%;
+  --lightness: 40%;
+  --rotation: 40;
+}
+
+div {
+  padding: 0.25rem;
+  background-color: hsl(var(--hue), var(--saturation), var(--lightness));
+}
+
+.example1 {
+  --hue: calc(var(--base-hue));
+}
+
+.example2 {
+  --hue: calc(var(--base-hue) + var(--rotation));
+}
+
+.example3 {
+  --hue: calc(var(--base-hue) + var(--rotation) * 2);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-calc-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>The given values for saturation, lightness, and a starting hue, you can calculate complementary values to build a full palette.</p>
+<p>Because of the commonality among the saturation and lightness values, the palette will feel cohesive.</p>
+
+<br><hr><br>
+
+<h2>clamp()</h2>
+<p>The <span class="hilight">clamp()</span> css function clamps a value between an upper and lower bound.</p>
+<p>The <span class="hilight">clamp()</span> function takes three values, and order matters.</p>
+<ul>
+<li>The first is the lowest value in your range.</li>
+<li>The second is your ideal value.</li>
+<li>The third is the highest value in your range.</li>
+</ul>
+<p>An area you may have already encountered the use of clamp() is for fluid typography.</p>
+<p>The essential concept is that the font-size value can fluidly adjust based on the viewport size.</p>
+<p>This is intended to prevent large headlines triggering overflow, or taking up too much of the viewport.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  font-size: clamp(1.5rem, 2.5vw, 4rem);
+}
+
+.example2 {
+  font-size: clamp(1rem, 2.5vw, 2rem);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-clamp" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>max()</h2>
+<p>The <span class="hilight">max()</span> css function uses the largest (most positive) value from a list of comma-separated expressions as the value of a CSS property value.</p>
+<p>It can combine <a href="func-min.html" class="hilight">min()</a> and <a href="func-max.html" class="hilight">max()</a> values, or use <a href="func-min.html" class="hilight">min()</a> within a <a href="func-clamp.html" class="hilight">clamp()</a> or <a href="func-calc.html" class="hilight">calc()</a> function.</p>
+<p>It can accept more than two arguments, if you have multiple constraints to apply.</p>
+<p>The expression can be values combining the addition ( + ), subtraction ( - ), multiplication ( * ) and division ( / ) operators, using standard operator precedence rules.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  width: max(20%, 100px);
+}
+
+.example2 {
+  width: max(20%, 100px);
+}
+
+.example3 {
+  width: max(50%, 400px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-max" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>min()</h2>
+<p>The <span class="hilight">min()</span> css function uses the smallest (most negative) value from a list of comma-separated expressions as the value of a CSS property value.</p>
+<p>It can combine <a href="func-min.html" class="hilight">min()</a> and <a href="func-max.html" class="hilight">max()</a> values, or use <a href="func-min.html" class="hilight">min()</a> within a <a href="func-clamp.html" class="hilight">clamp()</a> or <a href="func-calc.html" class="hilight">calc()</a> function.</p>
+<p>It can accept more than two arguments, if you have multiple constraints to apply.</p>
+<p>The expression can be values combining the addition ( + ), subtraction ( - ), multiplication ( * ) and division ( / ) operators, using standard operator precedence rules.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.example1 {
+  width: min(20%, 100px);
+}
+
+.example2 {
+  width: min(20%, 100px);
+}
+
+.example3 {
+  width: min(50%, 400px);
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=func-min" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>In simple words setting boundaries on the maximum allowed value in a way that encompasses the responsive context of an element.</p>
+
+<br><hr><br>
+
+<h2>All CSS Math Functions</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><a href="func-calc.html" >calc()</a></td>
+<td>Perform calculations when specifying CSS property values.</td>
+</tr>
+<tr>
+<td><a href="func-clamp.html" >clamp()</a></td>
+<td>Defines clamps a value between an upper and lower bound.</td>
+</tr>
+<tr>
+<td><a href="func-max.html" >max()</a></td>
+<td>Uses the largest (most positive) value from a list of comma-separated expressions as the value of a CSS property value.</td>
+</tr>
+<tr>
+<td><a href="func-min.html" >min()</a></td>
+<td>Uses the smallest (most negative) value from a list of comma-separated expressions as the value of a CSS property value.</td>
+</tr>
+</table>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-specificity.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-rounded-corners.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

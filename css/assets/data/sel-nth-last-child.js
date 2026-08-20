@@ -1,0 +1,23 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<head>',
+'<style>',
+'/* Sets the color to red if the p element is its parents second to last child */',
+'p:nth-last-child(2) {',
+'  background: red;',
+'}',
+'</style>',
+'</head>',
+'<body>',
+'',
+'<h1>The :nth-last-child Selector</h1>',
+'',
+'<p>First paragraph.</p>',
+'<p>Second paragraph.</p>',
+'<p>Third paragraph.</p>',
+'<p>Fourth paragraph.</p>',
+'',
+'</body>',
+'</html>'
+].join('\n');

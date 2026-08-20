@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>HTML vs XHTML - W3seekers</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>HTML vs XHTML</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="html-url-encode.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-forms.html">Next &#10095;</a>
+</div>
+
+<h2>XHTML</h2>
+<p>XHTML stands for <b>EX</b>tensible <b>H</b>yperText <b>M</b>arkup <b>L</b>anguage.</p>
+<p>The XHTML 1.0 is the first document type in the XHTML family.</p>
+<p>XHTML is almost identical to HTML 4.01 with only few differences. This is a cleaner and stricter version of HTML 4.01.</p>
+<p>XHTML was developed by World Wide Web Consortium (W3C) to help web developers make the transition from HTML to XML. By migrating to XHTML today, web developers can enter the XML world with all of its benefits, while still remaining confident in the backward and future compatibility of the content.</p>
+
+<br><hr><br>
+
+<h2>What is HTML?</h2>
+<p>This is Standard Generalized Markup Language (SGML) application conforming to International Standard ISO 8879. HTML is widely regarded as the standard publishing language of the World Wide Web.</p>
+
+<br><hr><br>
+
+<h2>What is SGML?</h2>
+<p>This is a language for describing markup languages, particularly those used in electronic document exchange, document management, and document publishing. HTML is an example of a language defined in SGML.</p>
+
+<br><hr><br>
+
+<h2>What is XML?</h2>
+<p>XML stands for EXtensible Markup Language. XML is a markup language much like HTML and it was designed to describe data. XML tags are not predefined. You must define your own tags according to your needs.</p>
+
+<br><hr><br>
+
+<h2>Important Points to Remember</h2>
+<ol>
+<li>Write a DOCTYPE declaration at the start of the XHTML document.</li>
+<li>Close all XHTML tags properly.</li>
+<li>Write all XHTML tags and attributes in lower case only.</li>
+<li>Forbid Attribute minimization.</li>
+<li>Nest all the tags properly.</li>
+<li>Quote all the attribute values.</li>
+<li>Nest all the tags properly.</li>
+<li>Replace the name attribute with the id attribute.</li>
+</ol>
+
+<br><hr><br>
+
+<h2>DOCTYPE Declaration</h2>
+<p>XHTML &lt;!DOCTYPE "DTD IDENTIFIER"&gt; Is Mandatory</p>
+<pre class="language-html syntax"><code>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"&gt;
+&lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;</code></pre>
+
+<br><hr><br>
+
+<h2>Case Sensitivity</h2>
+<p>XHTML is case sensitive markup language. All the XHTML tags and attributes need to be written in lower case only.</p>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>&lt;A Href="https://www.example.com"&gt;Example&lt;/A&gt;</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>&lt;a href="https://www.example.com"&gt;Example&lt;/a&gt;</code></pre>
+</div>
+
+<br><hr><br>
+
+<h2>XHTML Empty Elements</h2>
+<p>In XHTML, empty elements must always be closed, like this:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>A break: &lt;br&gt;
+A horizontal rule: &lt;hr&gt;</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>A break: &lt;br /&gt;
+A horizontal rule: &lt;hr /&gt;</code></pre>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br><hr><br>
+
+<h2>XHTML Elements Must be in Lowercase</h2>
+<p>In XHTML, element names must always be in lowercase, like this:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>&lt;P&gt;Paragraph&lt;/P&gt;</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>&lt;p&gt;Paragraph&lt;/p&gt;</code></pre>
+</div>
+
+<br><hr><br>
+
+<h2>XHTML Attribute Names Must be in Lowercase</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>&lt;p CLASS="one"&gt;Paragraph&lt;/p&gt;</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>&lt;p class="one"&gt;Paragraph&lt;/p&gt;</code></pre>
+</div>
+
+<br><hr><br>
+
+<h2>XHTML Attribute Values Must be Quoted</h2>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>&lt;p class=one&gt;Paragraph&lt;/p&gt;</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>&lt;p class="one"&gt;Paragraph&lt;/p&gt;</code></pre>
+</div>
+
+<br><hr><br>
+
+<h2>Attribute Minimization</h2>
+<p>XHTML does not allow attribute minimization. It means you need to explicitly state the attribute and its value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>&lt;input disabled /&gt;</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>&lt;input disabled="disabled" /&gt;</code></pre>
+</div>
+
+<p>Here is a list of the minimized attributes in HTML and the way you need to write them in XHTML</p>
+<div class="overflow">
+<table>
+<thead>
+<tr>
+<th>HTML</th>
+<th>XHTML</th>
+</tr></thead>
+<tbody><tr>
+<td>compact</td>
+<td>compact=&quot;compact&quot;</td>
+</tr>
+<tr>
+<td>checked</td>
+<td>checked=&quot;checked&quot;</td>
+</tr>
+<tr>
+<td>declare</td>
+<td>declare=&quot;declare&quot;</td>
+</tr>
+<tr>
+<td>readonly</td>
+<td>readonly=&quot;readonly&quot;</td>
+</tr>
+<tr>
+<td>disabled</td>
+<td>disabled=&quot;disabled&quot;</td>
+</tr>
+<tr>
+<td>selected</td>
+<td>selected=&quot;selected&quot;</td>
+</tr>
+<tr>
+<td>defer</td>
+<td>defer=&quot;defer&quot;</td>
+</tr>
+<tr>
+<td>ismap</td>
+<td>ismap=&quot;ismap&quot;</td>
+</tr>
+<tr>
+<td>nohref</td>
+<td>nohref=&quot;nohref&quot;</td>
+</tr>
+<tr>
+<td>noshade</td>
+<td>noshade=&quot;noshade&quot;</td>
+</tr>
+<tr>
+<td>nowrap</td>
+<td>nowrap=&quot;nowrap&quot;</td>
+</tr>
+<tr>
+<td>multiple</td>
+<td>multiple=&quot;multiple&quot;</td>
+</tr>
+<tr>
+<td>noresize</td>
+<td>noresize=&quot;noresize&quot;</td>
+</tr>
+</tbody></table>
+</div>
+
+<br><hr><br>
+
+<h2>Closing the Tags</h2>
+<p>Each and every XHTML tag should have an equivalent closing tag, even empty elements should also have closing tags.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Wrong Practice</h4>
+</div>
+<pre class="language-html badPractice"><code>&lt;p&gt;Paragraph</code></pre>
+</div>
+
+<br><br>
+
+<div class="codebox">
+<div class="codebox-header">
+<h4>Correct Practice</h4>
+</div>
+<pre class="language-html goodPractice"><code>&lt;p&gt;Paragraph&lt;/p&gt;</code></pre>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="html-url-encode.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="html-forms.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

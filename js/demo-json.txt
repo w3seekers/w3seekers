@@ -1,0 +1,9 @@
+{
+    "name":"John",
+    "age":24,
+    "device":[
+        { "mobile":"Apple", "model":"14 pro max" },
+        { "mobile":"Samsung", "name":"s22 ultra" },
+        { "mobile":"Google", "name":"pixel 7" }
+    ]
+}

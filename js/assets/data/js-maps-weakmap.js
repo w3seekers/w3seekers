@@ -1,0 +1,21 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript WeakMaps</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'const mobiles = new WeakMap();',
+'const obj = {};',
+'',
+'mobiles.set(obj , "Apple");',
+'',
+'document.getElementById("demo").innerHTML = mobiles.get(obj);',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Grid Items</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Grid Items</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid-containers.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid-alignment.html">Next &#10095;</a>
+</div><br>
+
+<style type="text/css">
+.livedemogrid {
+  border: 2px dashed #0069FF;
+  display: grid;
+  padding: 10px;
+  gap: 10px;
+  grid-template-columns: auto auto auto;
+}
+.livedemogrid > div {
+  background-color: #0069FF;
+  padding:16px;
+  margin: 1px;
+  text-align: center;
+  font-size: 32px;
+}
+</style>
+
+<p>Every grid item is associated with a <span class="hilight">grid area</span>, a rectangular set of adjacent grid cells that the grid item occupies.</p>
+<p>The <span class="hilight">grid area</span> defines the containing block for the grid item within which the <span class="hilight">self-alignment</span> properties (<span class="hilight">justify-self</span> and <span class="hilight">align-self</span>) determine their actual position.</p>
+<p>The cells that a grid item occupies also influence the sizing of the grid’s rows and columns.</p>
+
+<br><hr><br>
+
+<p>The location of a grid item’s grid area within the grid is defined by its placement, which consists of:</p>
+<ul>
+<li><span class="hilight">grid position</span></li>
+<li><span class="hilight">grid span</span></li>
+</ul>
+
+<p><span class="hilight">grid position</span> - The grid item’s location in the grid in each axis. A grid position can be either definite (explicitly specified) or automatic (determined by auto-placement).</p>
+<p><span class="hilight">grid span</span> - How many grid tracks the grid item occupies in each axis. A grid item’s grid span is always definite, defaulting to 1 in each axis if it can’t be otherwise determined for that axis.</p>
+
+<br><hr><br>
+
+<h2>The Grid Items Placement Properties</h2>
+
+<p>The following is used to specify a grid item’s placement:</p>
+<p>Longhand properties:</p>
+<ul>
+<li><span class="hilight">grid-row-start</span></li>
+<li><span class="hilight">grid-row-end</span></li>
+<li><span class="hilight">grid-column-start</span></li>
+<li><span class="hilight">grid-column-end</span></li>
+</ul>
+<p>Shorthand properties:</p>
+<ul>
+<li><span class="hilight">grid-row</span></li>
+<li><span class="hilight">grid-column</span></li>
+<li><span class="hilight">grid-area</span></li>
+</ul>
+
+<p>The grid-placement property longhands are organized into three shorthands:</p>
+<div class="overflow">
+<table>
+<tr>
+<th colspan="4"><a href="#gridarea" class="hilight">grid-area</a></th>
+</tr>
+<tr>
+<td colspan="2"><a href="#gridcolumn" class="hilight">grid-column</a></td>
+<td colspan="2"><a href="#gridrow" class="hilight">grid-row</a></td>
+</tr>
+<td><a href="#gridcolumnstart" class="hilight">grid-column-start</a></td>
+<td><a href="#gridcolumnend" class="hilight">grid-column-end</a></td>
+<td><a href="#gridrowstart" class="hilight">grid-row-start</a></td>
+<td><a href="#gridrowend" class="hilight">grid-row-end</a></td>
+</table>
+</div>
+
+<br id="gridrowstart"><hr><br>
+
+<h2>grid-row-start</h2>
+<p>The <span class="hilight">grid-row-start</span> property specifies a grid item's start position within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start edge of its grid area.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-row-start: auto|row-line;</code></pre>
+<br>
+<button onclick="livedemo('livedemo1','grid-row-start','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo1','grid-row-start','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo1','grid-row-start','3')" class="lvbtn">3</button>
+<button onclick="livedemo('livedemo1','grid-row-start','1 span')" class="lvbtn">1 span</button>
+<button onclick="livedemo('livedemo1','grid-row-start','2 span')" class="lvbtn">2 span</button>
+<button onclick="livedemo('livedemo1','grid-row-start','span 2')" class="lvbtn">span 2</button>
+<button onclick="livedemo('livedemo1','grid-row-start','3 span')" class="lvbtn">3 span</button>
+<button onclick="livedemo('livedemo1','grid-row-start','auto')" class="lvbtn">auto</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo1" style="grid-row-start:1;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-row-start: 1;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-row-start" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="gridrowend"><hr><br>
+
+<h2>grid-row-end</h2>
+<p>The <span class="hilight">grid-row-end</span> property specifies a grid item's end position within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-end edge of its grid area.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-row-end: auto|row-line|span n;</code></pre>
+<br>
+<button onclick="livedemo('livedemo2','grid-row-end','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo2','grid-row-end','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo2','grid-row-end','3')" class="lvbtn">3</button>
+<button onclick="livedemo('livedemo2','grid-row-end','1 span')" class="lvbtn">1 span</button>
+<button onclick="livedemo('livedemo2','grid-row-end','2 span')" class="lvbtn">2 span</button>
+<button onclick="livedemo('livedemo2','grid-row-end','span 2')" class="lvbtn">span 2</button>
+<button onclick="livedemo('livedemo2','grid-row-end','3 span')" class="lvbtn">3 span</button>
+<button onclick="livedemo('livedemo2','grid-row-end','auto')" class="lvbtn">auto</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo2" style="grid-row-end:1;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-row-end: 1;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-row-end" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>grid-row-start + grid-row-end</h2>
+<button onclick="livedemo('livedemo3','grid-row-start','1'),
+livedemo('livedemo3','grid-row-end','2')" class="lvbtn">1/2</button>
+<button onclick="livedemo('livedemo3','grid-row-start','1'),
+livedemo('livedemo3','grid-row-end','4')" class="lvbtn">1/4</button>
+<button onclick="livedemo('livedemo3','grid-row-start','2'),
+livedemo('livedemo3','grid-row-end','4')" class="lvbtn">2/4</button>
+<button onclick="livedemo('livedemo3','grid-row-start','-1'),
+livedemo('livedemo3','grid-row-end','-3')" class="lvbtn">-1/-3</button>
+<button onclick="livedemo('livedemo3','grid-row-start','span 2'),
+livedemo('livedemo3','grid-row-end','-1')" class="lvbtn">span 2/-1</button>
+<button onclick="livedemo('livedemo3','grid-row-start','1'),
+livedemo('livedemo3','grid-row-end','span 2')" class="lvbtn">1/span 2</button>
+<button onclick="livedemo('livedemo3','grid-row-start','normal'),
+livedemo('livedemo3','grid-row-end','nomal')" class="lvbtn">normal/normal</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo3" style="grid-row-start:1;grid-row-end:4;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-row-start: 1;
+  grid-row-end: 4;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-row-end-row-start" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="gridcolumnstart"><hr><br>
+
+<h2>grid-column-start</h2>
+<p>The <span class="hilight">grid-column-start</span> property specifies a grid item's start position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement. This start position defines the block-start edge of the grid area.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-column-start: auto|span n|column-line;</code></pre>
+<br>
+<button onclick="livedemo('livedemo4','grid-column-start','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo4','grid-column-start','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo4','grid-column-start','3')" class="lvbtn">3</button>
+<button onclick="livedemo('livedemo4','grid-column-start','1 span')" class="lvbtn">1 span</button>
+<button onclick="livedemo('livedemo4','grid-column-start','2 span')" class="lvbtn">2 span</button>
+<button onclick="livedemo('livedemo4','grid-column-start','span 2')" class="lvbtn">span 2</button>
+<button onclick="livedemo('livedemo4','grid-column-start','3 span')" class="lvbtn">3 span</button>
+<button onclick="livedemo('livedemo4','grid-column-start','auto')" class="lvbtn">auto</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo4" style="grid-column-start:1;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-column-start: 1;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-column-start" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="gridcolumnend"><hr><br>
+
+<h2>grid-column-end</h2>
+<p>The <span class="hilight">grid-column-end</span>  property specifies a grid item's end position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the block-end edge of its grid area.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-column-end: auto|span n|column-line;</code></pre>
+<br>
+<button onclick="livedemo('livedemo5','grid-column-end','1')" class="lvbtn">1</button>
+<button onclick="livedemo('livedemo5','grid-column-end','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo5','grid-column-end','3')" class="lvbtn">3</button>
+<button onclick="livedemo('livedemo5','grid-column-end','1 span')" class="lvbtn">1 span</button>
+<button onclick="livedemo('livedemo5','grid-column-end','2 span')" class="lvbtn">2 span</button>
+<button onclick="livedemo('livedemo5','grid-column-end','span 2')" class="lvbtn">span 2</button>
+<button onclick="livedemo('livedemo5','grid-column-end','3 span')" class="lvbtn">3 span</button>
+<button onclick="livedemo('livedemo5','grid-column-end','auto')" class="lvbtn">auto</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo5" style="grid-column-end:1;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-column-end: 1;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-column-end" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>grid-column-start + grid-column-end</h2>
+<button onclick="livedemo('livedemo6','grid-column-start','1'),
+livedemo('livedemo6','grid-column-end','2')" class="lvbtn">1/2</button>
+<button onclick="livedemo('livedemo6','grid-column-start','1'),
+livedemo('livedemo6','grid-column-end','4')" class="lvbtn">1/4</button>
+<button onclick="livedemo('livedemo6','grid-column-start','2'),
+livedemo('livedemo6','grid-column-end','4')" class="lvbtn">2/4</button>
+<button onclick="livedemo('livedemo6','grid-column-start','-1'),
+livedemo('livedemo6','grid-column-end','-3')" class="lvbtn">-1/-3</button>
+<button onclick="livedemo('livedemo6','grid-column-start','span 2'),
+livedemo('livedemo6','grid-column-end','-1')" class="lvbtn">span 2/-1</button>
+<button onclick="livedemo('livedemo6','grid-column-start','1'),
+livedemo('livedemo6','grid-column-end','span 2')" class="lvbtn">1/span 2</button>
+<button onclick="livedemo('livedemo6','grid-column-start','normal'),
+livedemo('livedemo6','grid-column-end','nomal')" class="lvbtn">normal/normal</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo6" style="grid-column-start:1;grid-column-end:4;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-column-end-column-start" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div class="midadsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle midads" style="display:block;max-width:580px;max-width:100%;max-height:410px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<br id="gridrow"><hr><br>
+
+<h2>grid-row</h2>
+<p>The <span class="hilight">grid-row</span> shorthand property specifies a grid item's size and location within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start and inline-end edge of its grid area.</p>
+<ul>
+<li><a href="grid-row-start.html" >grid-row-start</a></li>
+<li><a href="grid-row-end.html" >grid-row-end</a></li>
+</ul>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-row: grid-row-start / grid-row-end;</code></pre>
+<br>
+<button onclick="livedemo('livedemo7','grid-row','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo7','grid-row','1/2')" class="lvbtn">1/2</button>
+<button onclick="livedemo('livedemo7','grid-row','1/4')" class="lvbtn">1/4</button>
+<button onclick="livedemo('livedemo7','grid-row','2/4')" class="lvbtn">2/4</button>
+<button onclick="livedemo('livedemo7','grid-row','-1/-3')" class="lvbtn">-1/-3</button>
+<button onclick="livedemo('livedemo7','grid-row','span 2/-1')" class="lvbtn">span 2/-1</button>
+<button onclick="livedemo('livedemo7','grid-row','1/span 2')" class="lvbtn">1/span 2</button>
+<button onclick="livedemo('livedemo7','grid-row','normal/normal')" class="lvbtn">normal/normal</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo7" style="grid-row:1/4;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-row: 1/4;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-row" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="gridcolumn"><hr><br>
+
+<h2>grid-column</h2>
+<p>The <span class="hilight">grid-column</span> shorthand property specifies a grid item's size and location within a grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start and inline-end edge of its grid area.</p>
+<ul>
+<li><a href="grid-column-start.html" >grid-column-start</a></li>
+<li><a href="grid-column-end.html" >grid-column-end</a></li>
+</ul>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-column: grid-column-start / grid-column-end;</code></pre>
+<br>
+<button onclick="livedemo('livedemo8','grid-column','2')" class="lvbtn">2</button>
+<button onclick="livedemo('livedemo8','grid-column','1/2')" class="lvbtn">1/2</button>
+<button onclick="livedemo('livedemo8','grid-column','1/4')" class="lvbtn">1/4</button>
+<button onclick="livedemo('livedemo8','grid-column','2/4')" class="lvbtn">2/4</button>
+<button onclick="livedemo('livedemo8','grid-column','-1/-3')" class="lvbtn">-1/-3</button>
+<button onclick="livedemo('livedemo8','grid-column','span 2/-1')" class="lvbtn">span 2/-1</button>
+<button onclick="livedemo('livedemo8','grid-column','1/span 2')" class="lvbtn">1/span 2</button>
+<button onclick="livedemo('livedemo8','grid-column','normal/normal')" class="lvbtn">normal/normal</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo8" style="grid-column:1/4;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-column: 1/4;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-column" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br id="gridarea"><hr><br>
+
+<h2>grid-area</h2>
+<p>The <span class="hilight">grid-area</span> shorthand property specifies a grid item's size and location within a grid by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the edges of its grid area.</p>
+<h3>Syntax:</h3>
+<pre class="syntax language-css" ><code>grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end | itemname;</code></pre>
+<br>
+<button onclick="livedemo('livedemo9','grid-area','1/2/3/4')" class="lvbtn">1/2/3/4</button>
+<button onclick="livedemo('livedemo9','grid-area','1/1/1/1')" class="lvbtn">1/1/1/1</button>
+<button onclick="livedemo('livedemo9','grid-area','2/2/2/2')" class="lvbtn">2/2/2/2</button>
+<button onclick="livedemo('livedemo9','grid-area','3/3/3/3')" class="lvbtn">3/3/3/3</button>
+<button onclick="livedemo('livedemo9','grid-area','4/4/4/4')" class="lvbtn">4/4/4/4</button>
+<button onclick="livedemo('livedemo9','grid-area','4/3/2/1')" class="lvbtn">4/3/2/1</button>
+<button onclick="livedemo('livedemo9','grid-area','1/2')" class="lvbtn">1/2</button>
+<button onclick="livedemo('livedemo9','grid-area','2/2')" class="lvbtn">2/2</button>
+<button onclick="livedemo('livedemo9','grid-area','span 2/2 span')" class="lvbtn">span 2/2 span</button>
+<button onclick="livedemo('livedemo9','grid-area','normal')" class="lvbtn">normal</button>
+<br><br>
+<div class="livedemogrid" style="max-width: 500px;">
+<div>1</div>
+<div>2</div>
+<div id="livedemo9" style="grid-area:1/2/3/4;border: 2px solid red;">3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+</div>
+<br>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-css"><code>.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.item3 {
+  grid-area: 1/2/3/4;
+  border: 2px solid red;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=css-grid-area" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>All CSS Grid Item Properties</h2>
+<div class="overflow">
+<table>
+<tr>
+<th>Property</th>
+<th style="min-width:300px;">Description</th>
+</tr>
+<tr>
+<td><a href="grid-area.html">grid-area</a></td>
+<td>Specifies a grid item's size and location within a grid by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the edges of its grid area.</td>
+</tr>
+<tr>
+<td><a href="grid-column.html">grid-column</a></td>
+<td>A shorthand property specifies a grid item's size and location within a grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start and inline-end edge of its grid area.</td>
+</tr>
+<tr>
+<td><a href="grid-column-end.html">grid-column-end</a></td>
+<td>specifies a grid item's end position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the block-end edge of its grid area.</td>
+</tr>
+<tr>
+<td><a href="grid-column-start.html">grid-column-start</a></td>
+<td>specifies a grid item's start position within the grid column by contributing a line, a span, or nothing (automatic) to its grid placement. This start position defines the block-start edge of the grid area.</td>
+</tr>
+<tr>
+<td><a href="grid-row.html">grid-row</a></td>
+<td>A shorthand specifies the size of an implicitly-created grid row track or pattern of tracks.</td>
+</tr>
+<tr>
+<td><a href="grid-row-end.html">grid-row-end</a></td>
+<td>Specifies a grid item's end position within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-end edge of its grid area.</td>
+</tr>
+<tr>
+<td><a href="grid-row-start.html">grid-row-start</a></td>
+<td>Specifies a grid item's start position within the grid row by contributing a line, a span, or nothing (automatic) to its grid placement, thereby specifying the inline-start edge of its grid area.</td>
+</tr>
+</table>
+</div>
+
+<script type="text/javascript">
+function livedemo(x,y,z) {
+document.getElementById(x).style.setProperty(y,z)
+}
+</script>
+
+<div class="btn-container">
+	<a class="btn left" href="css-grid-containers.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-grid-alignment.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>JavaScript Object Methods - W3seekers </title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta name="Description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div id="topAds"></div>
+<div class="main">
+
+<h1>JavaScript Object Methods</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-display.html">Next &#10095;</a>
+</div><br>
+
+<h2>JavaScript <span class="hilight">this</span> keyword</h2>
+<p>In JavaScript, the this keyword refers to an object.</p>
+<p>Which object depends on how this is being invoked (used or called).</p>
+<p><b>Note:</b> this is not a variable, it is a keyword. You cannot change the value of this.</p>
+<p>In JavaScript, <span class="hilight">this</span> keyword when used with the object's method refers to the object. <span class="hilight">this</span> is bound to an object.</p>
+<p>To know more about <span class="hilight">this</span> keyword see <a href="js-this-keyword.html" class="hilight">JavaScript this</a> chapter.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  fullName: function() {
+    return this.firstName + " " + this.lastName;
+  }
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>JavaScript Methods</h2>
+<p>In JavaScript, objects can also contain <span class="hilight">functions</span>. </p>
+<p>The JavaScript <span class="hilight">method</span> is an object property that has a function value.</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24,
+  fullName: function() {
+    return this.firstName + " " + this.lastName;
+  }
+};</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Accessing Object Methods</h2>
+<p>You can access an object method using a <span class="hilight">dot</span> notation.</p>
+<h3>Syntax:</h3>
+<pre class="language-javascript"><code>objectName.methodName()</code></pre>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>person.fullName();</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>If you access the <span class="hilight">fullName</span> property, without <span class="hilight">()</span>, it will return the function definition:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>person.fullName;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+<div id="midads"></div>
+<br><hr><br>
+
+<h2>Adding a Method to an Object</h2>
+<p>You can also add methods to object:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+person.fullName = function() {
+    return this.firstName + " " + this.lastName;
+}</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods-adding" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Using Built-In Methods</h2>
+<p>You can also use JavaScript built-in methods.</p>
+<p>You can use Object.keys() method to access object property names (keys):</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+Object.keys(person);;</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods-keys" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>You can use the toUpperCase() method of the String object, to convert a text to uppercase:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 24
+};
+
+person.firstName.toUpperCase();   // Returns JOHN</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods-touppercase" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<h2>Object.hasOwn() Method</h2>
+<p>The <span class="hilight">Object.hasOwn()</span> is introduced in <span class="hilight">ES2022</span>, before <span class="hilight">ES2022</span> <span class="hilight">Object.prototype.hasOwnProperty()</span> is used:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  fname: "John",
+  lname: "Doe",
+  age: 24
+}
+
+Object.hasOwn(person, "age");  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods-hasown" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+<p>This method is only supported by latest browser versions, so you can use this:</p>
+<div class="codebox">
+<div class="codebox-header">
+<h4>Example</h4>
+</div>
+<pre class="language-javascript"><code>const person = {
+  fname: "John",
+  lname: "Doe",
+  age: 24
+}
+
+"fname" in person;  // Returns true</code></pre>
+<div class="codebox-footer">
+<a href="editor.html?example=js-object-methods-hasown-2" target="_blank" class="try-btn" >Try this code &#10095;</a>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="btn-container">
+	<a class="btn left" href="js-object-properties.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="js-object-display.html">Next &#10095;</a>
+</div><br>
+</div>
+<div id="bottomAds"></div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>

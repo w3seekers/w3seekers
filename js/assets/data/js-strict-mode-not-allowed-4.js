@@ -1,0 +1,22 @@
+var content = [
+'<!DOCTYPE html>',
+'<html>',
+'<body>',
+'',
+'<h1>JavaScript Strict Mode</h1>',
+'',
+'<p id="demo"></p>',
+'',
+'<script>',
+'"use strict";',
+'',
+'function myFunction(x, x) { ',
+'  document.getElementById("demo").innerHTML = 2;',
+'};',
+'',
+'myFunction()',
+'</script>',
+'',
+'</body>',
+'</html>'
+].join('\n');

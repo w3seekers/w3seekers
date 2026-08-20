@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Functions Reference</title>
+<meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="Description" content="Learn coding with w3seekers">
+<meta name="Keywords" content="HTML, CSS, JavaScript, jQuery, Bootstrap, XML, Tutorials, Programming, Web Development, Training, Learning, Courses, Lessons, References, Examples, Source code, Demos, Tips,html tutorial,html5,learn html,html tutorial for beginners,web development tutorial for beginners,web design, full stack web development,web development full course,how to learn web development,web development from scratch">
+<meta property="og:image" content="https://www.w3seekers.com/lib/og-logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="200">
+<meta property="og:title" content="W3Seekers Free Online Web Tutorials">
+<meta property="og:description" content="W3Seekers offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like Markdown, HTML, CSS, JavaScript, and more.">
+<link rel="icon" href="/lib/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="lib/tagsapp.css">
+<link rel="stylesheet" href="lib/index.css">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEXWCFLD7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XEXWCFLD7M');
+</script>
+</head>
+<body>
+<div id="header"></div>
+<div id="subNav"></div>
+<div class="topAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle topads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="main">
+
+<h1>CSS Functions Reference</h1>
+
+<div class="btn-container">
+	<a class="btn left" href="css-selectors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="at-rules.html">Next &#10095;</a>
+</div><br>
+
+
+<style type="text/css">
+.order-table td:nth-child(4) span{display: none;}
+
+.table-filter {
+padding: 8px;
+background: #ddd;
+}
+.table-filter input {
+padding: 8px;
+background: white;
+border: 1px solid black;
+border-radius: 2px;
+width: calc(100% - 8px);
+font-family: monaco
+}
+.html5dep {
+color: #C7254E;
+}
+</style>
+
+
+<div class="table-filter">
+<input type="search" class="light-table-filter" data-table="order-table" placeholder="Filter" />
+</div>
+
+<div class="overflow">
+<table class="order-table">
+<thead>
+<tr>
+<th>Functions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="func-attr.html" >attr()</a></td>
+<td>Retrieve the value of an attribute of the selected element and use it in the stylesheet.</td>
+</tr>
+<tr>
+<td><a href="func-blur.html" >blur()</a></td>
+<td>Applies a blur effect to the image.</td>
+</tr>
+<tr>
+<td><a href="func-brightness.html" >brightness()</a></td>
+<td>Defines visual effects (brightness effects) to an element.</td>
+</tr>
+<tr>
+<td><a href="func-calc.html" >calc()</a></td>
+<td>Perform calculations when specifying CSS property values.</td>
+</tr>
+<tr>
+<td><a href="func-circle.html" >circle()</a></td>
+<td>Defines a circle using a radius and a position.</td>
+</tr>
+<tr>
+<td><a href="func-clamp.html" >clamp()</a></td>
+<td>Defines clamps a value between an upper and lower bound.</td>
+</tr>
+<tr>
+<td><a href="func-conic-gradient.html" >conic-gradient()</a></td>
+<td>Creates an image consisting of a gradient with color transitions rotated around a center point.</td>
+</tr>
+<tr>
+<td><a href="func-contrast.html" >contrast()</a></td>
+<td>Defines visual effects (contrast effects) to an element.</td>
+</tr>
+<tr>
+<td><a href="func-counters.html" >counters()</a></td>
+<td>Sets nested counters, returning a concatenated string representing the current values of the named counters, if there are any.</td>
+</tr>
+<tr>
+<td><a href="func-cross-fade.html" >cross-fade()</a></td>
+<td>Sets blend two or more images at a defined transparency.</td>
+</tr>
+<tr>
+<td><a href="func-cubic-bezier.html" >cubic-bezier()</a></td>
+<td>Defines a cubic Bézier curve.</td>
+</tr>
+<tr>
+<td><a href="func-drop-shadow.html" >drop-shadow()</a></td>
+<td>Defines a drop shadow effect to the image.</td>
+</tr>
+<tr>
+<td><a href="func-ellipse.html" >ellipse()</a></td>
+<td>Defines an ellipse using two radii and a position.</td>
+</tr>
+<tr>
+<td><a href="func-grayscale.html" >grayscale()</a></td>
+<td>Converts the image to grayscale.</td>
+</tr>
+<tr>
+<td><a href="func-hsl.html" >hsl()</a></td>
+<td>Specifies colors using the Hue-Saturation-Lightness model.</td>
+</tr>
+<tr>
+<td><a href="func-hsla.html" >hsla()</a></td>
+<td>Specifies colors using the Hue-Saturation-Lightness-Alpha model.</td>
+</tr>
+<tr>
+<td><a href="func-hue-rotate.html" >hue-rotate()</a></td>
+<td>Defines a hue rotation on the image.</td>
+</tr>
+<tr>
+<td><a href="func-hwb.html" >hwb()</a></td>
+<td>Notation expresses a given color according to its hue, whiteness, and blackness.</td>
+</tr>
+<tr>
+<td><a href="func-hwba.html" >hwba()</a></td>
+<td>Notation expresses a given color according to its hue, whiteness, blackness and alpha.</td>
+</tr>
+<tr>
+<td><a href="func-inset.html" >inset()</a></td>
+<td>Defines an inset rectangle.</td>
+</tr>
+<tr>
+<td><a href="func-invert.html" >invert()</a></td>
+<td>defines visual effects (invert effects) to an element.</td>
+</tr>
+<tr>
+<td><a href="func-linear-gradient.html" >linear-gradient()</a></td>
+<td>Creates an image consisting of a progressive transition between two or more colors along a straight line.</td>
+</tr>
+<tr>
+<td><a href="func-matrix.html" >matrix()</a></td>
+<td>Defines a homogeneous 2D transformation matrix.</td>
+</tr>
+<tr>
+<td><a href="func-matrix3d.html" >matrix3d()</a></td>
+<td>Defines a 3D transformation as a 4x4 homogeneous matrix.</td>
+</tr>
+<tr>
+<td><a href="func-max.html" >max()</a></td>
+<td>Uses the largest (most positive) value from a list of comma-separated expressions as the value of a CSS property value.</td>
+</tr>
+<tr>
+<td><a href="func-min.html" >min()</a></td>
+<td>Uses the smallest (most negative) value from a list of comma-separated expressions as the value of a CSS property value.</td>
+</tr>
+<tr>
+<td><a href="func-minmax.html" >minmax()</a></td>
+<td>Defines a size range greater than or equal to min and less than or equal to max.</td>
+</tr>
+<tr>
+<td><a href="func-opacity.html" >opacity()</a></td>
+<td>Defines the opacity level for the image.</td>
+</tr>
+<tr>
+<td><a href="func-path.html" >path()</a></td>
+<td>Defines a shape using an SVG fill-rule and an SVG path definition.</td>
+</tr>
+<tr>
+<td><a href="func-perspective.html" >perspective()</a></td>
+<td>Defines a transformation that sets the distance between the user and the z=0 plane</td>
+</tr>
+<tr>
+<td><a href="func-polygon.html" >polygon()</a></td>
+<td>Defines a polygon using an SVG fill-rule and a set of vertices.</td>
+</tr>
+<tr>
+<td><a href="func-radial-gradient.html" >radial-gradient()</a></td>
+<td>Creates an image consisting of a progressive transition between two or more colors that radiate from an origin.</td>
+</tr>
+<tr>
+<td><a href="func-repeating-conic-gradient.html" >repeating-conic-gradient()</a></td>
+<td>Creates an image consisting of a repeating gradient with color transitions rotated around a center point.</td>
+</tr>
+<tr>
+<td><a href="func-repeating-linear-gradient.html" >repeating-linear-gradient()</a></td>
+<td>Creates an image consisting of repeating linear gradients.</td>
+</tr>
+<tr>
+<td><a href="func-repeating-radial-gradient.html" >repeating-radial-gradient()</a></td>
+<td>Creates repeat radial gradients.</td>
+</tr>
+<tr>
+<td><a href="func-rgb.html" >rgb()</a></td>
+<td>Defines a given color in the sRGB color space according to its red, green, and blue components.</td>
+</tr>
+<tr>
+<td><a href="func-rgba.html" >rgba()</a></td>
+<td>Defines a given color in the sRGB color space according to its red, green, and blue components.</td>
+</tr>
+<tr>
+<td><a href="func-rotate.html" >rotate()</a></td>
+<td>Defines a transformation that rotates an element around a fixed point on the 2D plane, without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-rotate3d.html" >rotate3d()</a></td>
+<td>Defines a transformation that rotates an element around a fixed axis in 3D space, without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-rotatex.html" >rotateX()</a></td>
+<td>Defines a transformation that rotates an element around the abscissa (horizontal axis) without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-rotatey.html" >rotateY()</a></td>
+<td>Defines a transformation that rotates an element around the ordinate (vertical axis) without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-rotatez.html" >rotateZ()</a></td>
+<td>Defines a transformation that rotates an element around the z-axis without deforming it.</td>
+</tr>
+<tr>
+<td><a href="func-saturate.html" >saturate()</a></td>
+<td>Saturates the image.</td>
+</tr>
+<tr>
+<td><a href="func-scale.html" >scale()</a></td>
+<td>Defines a transformation that resizes an element on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-scale3d.html" >scale3d()</a></td>
+<td>Defines a transformation that resizes an element in 3D space.</td>
+</tr>
+<tr>
+<td><a href="func-scalex.html" >scaleX()</a></td>
+<td>Defines a transformation that resizes an element along the x-axis (horizontally).</td>
+</tr>
+<tr>
+<td><a href="func-scaley.html" >scaleY()</a></td>
+<td>Defines a transformation that resizes an element along the y-axis (vertically).</td>
+</tr>
+<tr>
+<td><a href="func-scalez.html" >scaleZ()</a></td>
+<td>Defines a transformation that resizes an element along the z-axis.</td>
+</tr>
+<tr>
+<td><a href="func-sepia.html" >sepia()</a></td>
+<td>Converts the image to sepia.</td>
+</tr>
+<tr>
+<td><a href="func-skew.html" >skew()</a></td>
+<td>Defines a transformation that skews an element on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-skewx.html" >skewX()</a></td>
+<td>Defines a transformation that skews an element in the horizontal direction on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-skewy.html" >skewY()</a></td>
+<td>Defines a transformation that skews an element in the vertical direction on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-translate.html" >translate()</a></td>
+<td>Repositions an element in the horizontal and/or vertical directions.</td>
+</tr>
+<tr>
+<td><a href="func-translate3d.html" >translate3d()</a></td>
+<td>Repositions an element in 3D space.</td>
+</tr>
+<tr>
+<td><a href="func-translatex.html" >translateX()</a></td>
+<td>Repositions an element horizontally on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-translatey.html" >translateY()</a></td>
+<td>Repositions an element vertically on the 2D plane.</td>
+</tr>
+<tr>
+<td><a href="func-translatez.html" >translateZ()</a></td>
+<td>Repositions an element along the z-axis in 3D space, i.e., closer to or farther away from the viewer.</td>
+</tr>
+<tr>
+<td><a href="func-url.html" >url()</a></td>
+<td>Specifies the parameter is an absolute URL, a relative URL, a blob URL, or a data URL.</td>
+</tr>
+<tr>
+<td><a href="func-var.html" >var()</a></td>
+<td>Specifies the value of a custom property (CSS variable) instead of any part of a value of another property.</td>
+</tr>
+</tbody>
+</table>
+<script src="lib/filter.js" type="text/javascript"></script>
+</div>
+
+<div class="btn-container">
+	<a class="btn left" href="css-selectors.html">&#10094; Previous</a>
+	<a class=" btn-outline" href="index.html">Home</a>
+	<a class="btn right" href="css-aural-properties.html">Next &#10095;</a>
+</div><br>
+</div>
+<div class="bottomAdsContainer">
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353938062620718" crossorigin="anonymous"></script>
+<ins class="adsbygoogle bottomads" style="display:block;max-width:100%;max-height:100px" data-ad-client="ca-pub-7353938062620718" data-ad-slot="7606684162"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div id="additionalData"></div>
+<div id="footer"></div>
+<script src="lib/tagsapp.js" type="text/javascript"></script>
+<script src="lib/tagsappfunctions.js" type="text/javascript"></script>
+<script src="lib/index.js" type="text/javascript"></script>
+</body>
+</html>
